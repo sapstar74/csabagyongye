@@ -172,6 +172,7 @@ from topics.dj_producer import DJ_PRODUCER_QUESTIONS
 from topics.almombol_felebresztve import ALMOMBOL_FELEBRESZTVE_QUESTIONS
 from topics.rock_70s import ROCK_70S_QUESTIONS
 from topics.epiteszek import EPITESZEK_QUESTIONS
+from topics.csatak import CSATAK_QUESTIONS
 from topics.kalandorok import FELFEDEZOK_QUESTIONS, URSZONDAK_QUESTIONS
 
 # Összevont témakörök: Magyar királyok+Magyar történelem, Háborúk+Világtörténelem, Földrajz+Természettudomány
@@ -209,6 +210,7 @@ QUIZ_DATA_BY_TOPIC = {
     "irodalom": list(IRODALOM_QUESTIONS) + list(DRAMAK_QUESTIONS),
     "politika": POLITIKA_QUESTIONS,
     "világtörténelem": VILAGTORTENELM_OSSZES,
+    "csaták": CSATAK_QUESTIONS,
     "magyar történelem": MAGYAR_TORTENELM_OSSZES,
     "biológia": BIOLOGIA_QUESTIONS,
     "sport": SPORT_QUESTIONS,
