@@ -53,6 +53,7 @@ TOPICS: list[TopicMeta] = [
     TopicMeta("sport_logók", "Sportlogók", "Kép"),
     TopicMeta("magyar történelem", "Magyar történelem", "Történelem"),
     TopicMeta("világtörténelem", "Világtörténelem", "Történelem"),
+    TopicMeta("csaták", "Nagy csaták", "Történelem"),
     TopicMeta("politika", "Politika", "Történelem"),
     TopicMeta("vallás és egyháztörténet", "Vallás és egyháztörténet", "Történelem"),
     TopicMeta("természettudomány", "Természettudomány és földrajz", "Tudomány és természet"),
