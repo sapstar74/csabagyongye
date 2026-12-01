@@ -102,6 +102,25 @@ button { cursor: pointer; }
 .topic .count { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; }
 .topic[aria-pressed="true"] { color: var(--accent); }
 .topic[aria-pressed="true"] .mark { visibility: visible; animation: nudge 0.9s ease-in-out infinite; }
+.topic[aria-pressed="mixed"] { color: var(--ink); }
+.topic[aria-pressed="mixed"] .mark { visibility: visible; opacity: 0.55; }
+/* Altémás témakör: a sor jobb szélén kibontó gomb, alatta az altémák. */
+.trow { display: flex; align-items: stretch; border-bottom: 1px solid var(--line); animation: rise 0.45s both; }
+.trow .topic { flex: 1; min-width: 0; border-bottom: 0; animation: none; }
+.chev { flex: none; width: 48px; display: grid; place-items: center; border: 0; background: transparent; color: var(--dim); }
+.chev svg { transition: transform 0.25s; }
+.chev[aria-expanded="true"] { color: var(--ink); }
+.chev[aria-expanded="true"] svg { transform: rotate(180deg); }
+.subs { padding: 2px 0 8px 24px; border-bottom: 1px solid var(--line); }
+.sub {
+  width: 100%; min-height: 44px; padding: 4px 0; display: flex; align-items: center; gap: 10px;
+  border: 0; background: transparent; color: var(--dim); text-align: left;
+}
+.sub .mark { width: 12px; flex: none; color: var(--accent); visibility: hidden; }
+.sub .name { flex: 1; min-width: 0; font-size: 18px; font-weight: 600; overflow-wrap: break-word; }
+.sub .count { font-size: 13px; font-weight: 600; letter-spacing: 0.06em; }
+.sub[aria-pressed="true"] { color: var(--accent); }
+.sub[aria-pressed="true"] .mark { visibility: visible; }
 
 .startbar {
   position: sticky; bottom: 0; margin: 0 -20px; padding: 12px 20px max(16px, env(safe-area-inset-bottom));

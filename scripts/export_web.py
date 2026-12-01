@@ -2,9 +2,9 @@
 
 Futtatás a repó gyökeréből:  python scripts/export_web.py
 
-A `gyongy.catalog` egységesített kérdéseit írja ki; a helyi médiafájlokra a
-repó gyökeréhez viszonyított, URL-kódolt útvonallal hivatkozik. Új vagy
-módosított kérdés után újra kell futtatni.
+A `gyongy.catalog` egységesített kérdéseit írja ki (forrás: data/quiz/); a helyi
+médiafájlokra a repó gyökeréhez viszonyított, URL-kódolt útvonallal hivatkozik.
+A GitHub Pages build minden közzétételkor lefuttatja.
 """
 
 from __future__ import annotations
@@ -35,9 +35,21 @@ def main() -> None:
         qs = bank.get(meta.key)
         if not qs:
             continue
-        topics.append({"key": meta.key, "name": meta.name, "group": meta.group, "count": len(qs)})
+        topic = {"key": meta.key, "name": meta.name, "group": meta.group, "count": len(qs)}
+        # Altémák: csak a kérdést tartalmazók; ami egyikbe sem tartozik, az „Egyéb”.
+        known = {s.key for s in meta.subs}
+        sub_of = {q.uid: (q.sub if q.sub in known else "") for q in qs}
+        if meta.subs:
+            subs = [{"key": s.key, "name": s.name, "count": sum(1 for q in qs if sub_of[q.uid] == s.key)} for s in meta.subs]
+            rest = sum(1 for q in qs if not sub_of[q.uid])
+            if rest:
+                subs.append({"key": "", "name": "Egyéb", "count": rest})
+            topic["subs"] = [x for x in subs if x["count"]]
+        topics.append(topic)
         for q in qs:
             item = {"id": q.uid, "t": q.topic, "q": q.text, "o": q.options, "c": q.correct, "e": q.explanation}
+            if meta.subs:
+                item["s"] = sub_of[q.uid]
             if q.audio:
                 item["a"] = _media(q.audio)
             if q.image:

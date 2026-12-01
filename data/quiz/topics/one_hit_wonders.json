@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "one_hit_wonders#0",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Wheatus",
+      "Good Charlotte",
+      "Bowling for Soup",
+      "Sum 41"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Wheatus.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/01_Wheatus_Teenage Dirtbag.mp3"
+  },
+  {
+    "id": "one_hit_wonders#1",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Gotye",
+      "MGMT",
+      "Foster the People",
+      "Passion Pit"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Gotye.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/02_Gotye_Somebody That I Used To Know.mp3"
+  },
+  {
+    "id": "one_hit_wonders#2",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Blackstreet",
+      "Mark Morrison",
+      "Ginuwine",
+      "Montell Jordan"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Mark Morrison.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/05_Mark Morrison_Return of the Mack.mp3"
+  },
+  {
+    "id": "one_hit_wonders#3",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "James Blunt",
+      "Daniel Bedingfield",
+      "Daniel Powter",
+      "Howie Day"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Daniel Powter.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/08_Daniel Powter_Bad Day.mp3"
+  },
+  {
+    "id": "one_hit_wonders#4",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Natalie Imbruglia",
+      "Alanis Morissette",
+      "Paula Cole",
+      "Meredith Brooks"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Meredith Brooks.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/12_Meredith Brooks_Bitch.mp3"
+  },
+  {
+    "id": "one_hit_wonders#5",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Tone Lōc",
+      "Young MC",
+      "Vanilla Ice",
+      "MC Hammer"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Vanilla Ice.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/14_Vanilla Ice_Ice Ice Baby.mp3"
+  },
+  {
+    "id": "one_hit_wonders#6",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Gary Numan",
+      "The Buggles",
+      "Visage",
+      "The Korgis"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: The Buggles.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/16_The Buggles_Video Killed The Radio Star.mp3"
+  },
+  {
+    "id": "one_hit_wonders#7",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Marc Cohn",
+      "Bob Dylan",
+      "Tom Petty",
+      "Bruce Springsteen"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Marc Cohn.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/17_Marc Cohn_Walking in Memphis.mp3"
+  },
+  {
+    "id": "one_hit_wonders#8",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Real McCoy",
+      "La Bouche",
+      "Ace of Base",
+      "Whigfield"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Whigfield.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/18_Whigfield_Saturday Night.mp3"
+  },
+  {
+    "id": "one_hit_wonders#9",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Las Ketchup",
+      "Shaggy",
+      "Crazy Frog",
+      "Baha Men"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Baha Men.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/19_Baha Men_Who Let The Dogs Out.mp3"
+  },
+  {
+    "id": "one_hit_wonders#10",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Metro Station",
+      "My Chemical Romance",
+      "Fall Out Boy",
+      "Panic! At The Disco"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Metro Station.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/20_Metro Station_Shake It.mp3"
+  },
+  {
+    "id": "one_hit_wonders#11",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Mark Morrison",
+      "Snow",
+      "Shaggy",
+      "Maxi Priest"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Snow.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/21_Snow_Informer.mp3"
+  },
+  {
+    "id": "one_hit_wonders#12",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "The Vines",
+      "Caesars",
+      "The Strokes",
+      "The Hives"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Caesars.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/22_Caesars_Jerk It Out.mp3"
+  },
+  {
+    "id": "one_hit_wonders#13",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "José González",
+      "Fleet Foxes",
+      "Bon Iver",
+      "Iron & Wine"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: José González.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/23_José González_Heartbeats.mp3"
+  },
+  {
+    "id": "one_hit_wonders#14",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "OMI",
+      "MAGIC!",
+      "Sean Kingston",
+      "Shaggy"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: MAGIC!.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/24_MAGIC!_Rude.mp3"
+  },
+  {
+    "id": "one_hit_wonders#15",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Shaggy",
+      "Sean Paul",
+      "Kevin Lyttle",
+      "Beenie Man"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Kevin Lyttle.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/25_Kevin Lyttle_Turn Me On.mp3"
+  },
+  {
+    "id": "one_hit_wonders#16",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Anita Ward",
+      "Diana Ross",
+      "Donna Summer",
+      "Gloria Gaynor"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Anita Ward.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/26_Anita Ward_Ring My Bell.mp3"
+  },
+  {
+    "id": "one_hit_wonders#17",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Basement Jaxx",
+      "The Chemical Brothers",
+      "Daft Punk",
+      "Tim Deluxe"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Tim Deluxe.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/27_Tim Deluxe_It Just Won't Do.mp3"
+  },
+  {
+    "id": "one_hit_wonders#18",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "A Flock of Seagulls",
+      "Naked Eyes",
+      "Men Without Hats",
+      "The Vapors"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Men Without Hats.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/28_Men Without Hats_Safety Dance.mp3"
+  },
+  {
+    "id": "one_hit_wonders#19",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Robyn",
+      "Tove Lo",
+      "Zara Larsson",
+      "Icona Pop"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Icona Pop.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/29_Icona Pop_I Love It.mp3"
+  },
+  {
+    "id": "one_hit_wonders#20",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Beenie Man",
+      "Sean Paul",
+      "Shaggy",
+      "Gyptian"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Gyptian.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/30_Gyptian_Hold You - Hold Yuh.mp3"
+  },
+  {
+    "id": "one_hit_wonders#21",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Kaoma",
+      "Los del Río",
+      "Lou Bega",
+      "Las Ketchup"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Los del Río.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/31_Los del Río_Macarena.mp3"
+  },
+  {
+    "id": "one_hit_wonders#22",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Wonder Girls",
+      "2NE1",
+      "Big Bang",
+      "PSY"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: PSY.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/32_PSY_Gangnam Style.mp3"
+  },
+  {
+    "id": "one_hit_wonders#23",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Baauer",
+      "Deadmau5",
+      "Daft Punk",
+      "Skrillex"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Baauer.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/33_Baauer_Harlem Shake.mp3"
+  },
+  {
+    "id": "one_hit_wonders#24",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "MGMT",
+      "Passion Pit",
+      "Vampire Weekend",
+      "Foster the People"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Foster the People.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/36_Foster the People_Pumped Up Kicks.mp3"
+  },
+  {
+    "id": "one_hit_wonders#25",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "AWOLNATION",
+      "The Lumineers",
+      "Imagine Dragons",
+      "Mumford & Sons"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: AWOLNATION.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/41_AWOLNATION_Sail.mp3"
+  },
+  {
+    "id": "one_hit_wonders#26",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Justin Timberlake",
+      "Jason Derulo",
+      "Robin Thicke",
+      "Usher"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Robin Thicke.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/45_Robin Thicke_Blurred Lines.mp3"
+  },
+  {
+    "id": "one_hit_wonders#27",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "My Chemical Romance",
+      "WALK THE MOON",
+      "Panic! At The Disco",
+      "Fall Out Boy"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: WALK THE MOON.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/49_WALK THE MOON_Shut Up and Dance.mp3"
+  },
+  {
+    "id": "one_hit_wonders#28",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Sean Paul",
+      "Shaggy",
+      "Beenie Man",
+      "OMI"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: OMI.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/50_OMI_Cheerleader.mp3"
+  },
+  {
+    "id": "one_hit_wonders#29",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Halsey",
+      "Lorde",
+      "Billie Eilish",
+      "Tones and I"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Tones and I.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/71_Tones and I_Dance Monkey.mp3"
+  },
+  {
+    "id": "one_hit_wonders#30",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Papa Roach",
+      "Linkin Park",
+      "Alien Ant Farm",
+      "Limp Bizkit"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Alien Ant Farm.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/69_Alien Ant Farm_Smooth Criminal.mp3"
+  },
+  {
+    "id": "one_hit_wonders#31",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "The Cardigans",
+      "The Corrs",
+      "The Cranberries",
+      "Fools Garden"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Fools Garden.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/70_Fools Garden_Lemon Tree.mp3"
+  },
+  {
+    "id": "one_hit_wonders#32",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Passenger",
+      "Of Monsters and Men",
+      "Milky Chance",
+      "Vance Joy"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Milky Chance.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/60_Milky Chance_Stolen Dance.mp3"
+  },
+  {
+    "id": "one_hit_wonders#33",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Ylvis",
+      "The Lonely Island",
+      "Flight of the Conchords",
+      "Tenacious D"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Ylvis.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/61. Ylvis - Mr. Toot.mp3"
+  },
+  {
+    "id": "one_hit_wonders#34",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Nik Kershaw",
+      "Chris de Burgh",
+      "Murray Head",
+      "Howard Jones"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Murray Head.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/09_Murray Head_One Night in Bangkok.mp3"
+  },
+  {
+    "id": "one_hit_wonders#35",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Urge Overkill",
+      "Dusty Springfield",
+      "Shivaree",
+      "Tanita Tikaram"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Shivaree.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/65. Shiwaree - Goodnight Moon.mp3"
+  },
+  {
+    "id": "one_hit_wonders#36",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "RamJam",
+      "Thin Lizzy",
+      "Lynyrd Skynyrd",
+      "ZZ Top"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: RamJam.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/66. RamJam - Black Betty.mp3"
+  },
+  {
+    "id": "one_hit_wonders#37",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "The Jam",
+      "Madness",
+      "Dexys Midnight Runners",
+      "The Clash"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Dexys Midnight Runners.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Dexys Midnight Runners - Come On Eileen.mp3"
+  },
+  {
+    "id": "one_hit_wonders#38",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Frankie Goes to Hollywood",
+      "Kajagoogoo",
+      "Right Said Fred",
+      "Spandau Ballet"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Right Said Fred.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Right Said Fred - Im Too Sexy.mp3"
+  },
+  {
+    "id": "one_hit_wonders#39",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Kim Carnes",
+      "Olivia Newton-John",
+      "Debby Boone",
+      "Carly Simon"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Debby Boone.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Debby Boone - You Light Up My Life.mp3"
+  },
+  {
+    "id": "one_hit_wonders#40",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "MC Hammer",
+      "Biz Markie",
+      "Vanilla Ice",
+      "Sir Mix-A-Lot"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Sir Mix-A-Lot.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Sir Mix-A-Lot - Baby Got Back.mp3"
+  },
+  {
+    "id": "one_hit_wonders#41",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Van McCoy",
+      "KC and the Sunshine Band",
+      "Barry White",
+      "Chic"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Van McCoy.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Van McCoy - The Hustle.mp3"
+  },
+  {
+    "id": "one_hit_wonders#42",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Snap!",
+      "Deee-Lite",
+      "2 Unlimited",
+      "C+C Music Factory"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Deee-Lite.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Deee-Lite - Groove Is In The Heart.mp3"
+  },
+  {
+    "id": "one_hit_wonders#43",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Grandmaster Flash",
+      "Kurtis Blow",
+      "Afrika Bambaataa",
+      "The Sugarhill Gang"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: The Sugarhill Gang.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Sugarhill Gang - Rappers Delight.mp3"
+  },
+  {
+    "id": "one_hit_wonders#44",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Tracy Chapman",
+      "Annie Lennox",
+      "k.d. lang",
+      "Sinéad O'Connor"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Sinéad O'Connor.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Sinead OConnor - Nothing Compares 2 U.mp3"
+  },
+  {
+    "id": "one_hit_wonders#45",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Tower of Power",
+      "War",
+      "Wild Cherry",
+      "Average White Band"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Wild Cherry.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Wild Cherry - Play That Funky Music.mp3"
+  },
+  {
+    "id": "one_hit_wonders#46",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Boyz II Men",
+      "K-Ci & JoJo",
+      "112",
+      "Brian McKnight"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: K-Ci & JoJo.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/K-Ci and JoJo - All My Life.mp3"
+  },
+  {
+    "id": "one_hit_wonders#47",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "A Flock of Seagulls",
+      "Spandau Ballet",
+      "Culture Club",
+      "Kajagoogoo"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Kajagoogoo.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Kajagoogoo - Too Shy.mp3"
+  },
+  {
+    "id": "one_hit_wonders#48",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Pat Benatar",
+      "Suzi Quatro",
+      "Joan Jett",
+      "Blondie"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Suzi Quatro.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Suzi Quatro - Stumblin In.mp3"
+  },
+  {
+    "id": "one_hit_wonders#49",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "John Denver",
+      "Harry Nilsson",
+      "Terry Jacks",
+      "Glen Campbell"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Terry Jacks.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Terry Jacks - Seasons in the Sun.mp3"
+  },
+  {
+    "id": "one_hit_wonders#50",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Carter USM",
+      "Jesus Jones",
+      "Ned's Atomic Dustbin",
+      "EMF"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: EMF.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/EMF - Unbelievable.mp3"
+  },
+  {
+    "id": "one_hit_wonders#51",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Gloria Gaynor",
+      "Donna Summer",
+      "Cheryl Lynn",
+      "Chaka Khan"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Cheryl Lynn.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Cheryl Lynn - Got to Be Real.mp3"
+  },
+  {
+    "id": "one_hit_wonders#52",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Marvin Gaye",
+      "Billy Paul",
+      "Teddy Pendergrass",
+      "Al Green"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Billy Paul.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Billy Paul - Me And Mrs. Jones.mp3"
+  },
+  {
+    "id": "one_hit_wonders#53",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Bobby McFerrin",
+      "Jimmy Cliff",
+      "UB40",
+      "Bob Marley"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Bobby McFerrin.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Bobby McFerrin - Dont Worry Be Happy.mp3"
+  },
+  {
+    "id": "one_hit_wonders#54",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Deacon Blue",
+      "Aztec Camera",
+      "The Proclaimers",
+      "The Waterboys"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: The Proclaimers.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/The Proclaimers - 500 Miles.mp3"
+  },
+  {
+    "id": "one_hit_wonders#55",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Gloria Gaynor",
+      "The Weather Girls",
+      "Sister Sledge",
+      "Pointer Sisters"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: The Weather Girls.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/The Weather Girls - Its Raining Men.mp3"
+  },
+  {
+    "id": "one_hit_wonders#56",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Snap!",
+      "Real McCoy",
+      "Haddaway",
+      "2 Unlimited"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Haddaway.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Haddaway - What Is Love.mp3"
+  },
+  {
+    "id": "one_hit_wonders#57",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "They Might Be Giants",
+      "The B-52s",
+      "R.E.M.",
+      "Timbuk 3"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Timbuk 3.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Timbuk 3 - The Future's So Bright.mp3"
+  },
+  {
+    "id": "one_hit_wonders#58",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Naughty By Nature",
+      "Tag Team",
+      "House of Pain",
+      "Cypress Hill"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: House of Pain.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/House of Pain - Jump Around.mp3"
+  },
+  {
+    "id": "one_hit_wonders#59",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "New Radicals",
+      "Semisonic",
+      "Third Eye Blind",
+      "Fastball"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: New Radicals.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/New Radicals - You Get What You Give.mp3"
+  },
+  {
+    "id": "one_hit_wonders#60",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Ricky Martin",
+      "Marc Anthony",
+      "Enrique Iglesias",
+      "Lou Bega"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Lou Bega.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Lou Bega - Mambo No. 5.mp3"
+  },
+  {
+    "id": "one_hit_wonders#61",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Edwyn Collins",
+      "The Proclaimers",
+      "Lloyd Cole",
+      "Prefab Sprout"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Edwyn Collins.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Edwyn Collins - A Girl Like You.mp3"
+  },
+  {
+    "id": "one_hit_wonders#62",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Split Enz",
+      "Crowded House",
+      "OMC",
+      "Shihad"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: OMC.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/OMC - How Bizarre.mp3"
+  },
+  {
+    "id": "one_hit_wonders#63",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Kenny Loggins",
+      "Harold Faltermeyer",
+      "Giorgio Moroder",
+      "Michael Sembello"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Michael Sembello.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Michael Sembello - Maniac.mp3"
+  },
+  {
+    "id": "one_hit_wonders#64",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Great Big Sea",
+      "Crash Test Dummies",
+      "Barenaked Ladies",
+      "The Tragically Hip"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Crash Test Dummies.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Crash Test Dummies - Mmm Mmm Mmm Mmm.mp3"
+  },
+  {
+    "id": "one_hit_wonders#65",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Nena",
+      "Peter Schilling",
+      "Taco",
+      "Falco"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Taco.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Taco - Puttin on the Ritz.mp3"
+  },
+  {
+    "id": "one_hit_wonders#66",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Lisa Stansfield",
+      "Tracy Chapman",
+      "Sade",
+      "Des'ree"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Des'ree.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Desree - You Gotta Be.mp3"
+  },
+  {
+    "id": "one_hit_wonders#67",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Garth Brooks",
+      "Alan Jackson",
+      "Billy Ray Cyrus",
+      "Brooks & Dunn"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Billy Ray Cyrus.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Billy Ray Cyrus - Achy Breaky Heart.mp3"
+  },
+  {
+    "id": "one_hit_wonders#68",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "UB40",
+      "Jimmy Cliff",
+      "Steel Pulse",
+      "Eddy Grant"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Eddy Grant.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Eddy Grant - Electric Avenue.mp3"
+  },
+  {
+    "id": "one_hit_wonders#69",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Shakespears Sister",
+      "T'Pau",
+      "Kim Wilde",
+      "Transvision Vamp"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: T'Pau.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/TPau - China in Your Hand.mp3"
+  },
+  {
+    "id": "one_hit_wonders#70",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Alanis Morissette",
+      "Melissa Etheridge",
+      "4 Non Blondes",
+      "Sheryl Crow"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: 4 Non Blondes.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/4 Non Blondes - Whats Up.mp3"
+  },
+  {
+    "id": "one_hit_wonders#71",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "The B-52s",
+      "Blondie",
+      "Bow Wow Wow",
+      "The Bangles"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Bow Wow Wow.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Bow Wow Wow - I Want Candy.mp3"
+  },
+  {
+    "id": "one_hit_wonders#72",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Carl Douglas",
+      "Hot Chocolate",
+      "KC and the Sunshine Band",
+      "The Hues Corporation"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Carl Douglas.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Carl Douglas - Kung Fu Fighting.mp3"
+  },
+  {
+    "id": "one_hit_wonders#73",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "ATB",
+      "Cascada",
+      "Scooter",
+      "Basshunter"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Cascada.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Cascada - Everytime We Touch.mp3"
+  },
+  {
+    "id": "one_hit_wonders#74",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Bay City Rollers",
+      "Mud",
+      "Sweet",
+      "Smokie"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Smokie.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Smokie - Living Next Door to Alice.mp3"
+  },
+  {
+    "id": "one_hit_wonders#75",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Fun Factory",
+      "2 Unlimited",
+      "Corona",
+      "Haddaway"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Fun Factory.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Fun Factory - I Wanna Be with U.mp3"
+  },
+  {
+    "id": "one_hit_wonders#76",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "London Beat",
+      "Soul II Soul",
+      "Lisa Stansfield",
+      "Swing Out Sister"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: London Beat.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/London Beat - Ive Been Thinking About You.mp3"
+  },
+  {
+    "id": "one_hit_wonders#77",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Vengaboys",
+      "2 Unlimited",
+      "Corona",
+      "Haddaway"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Vengaboys.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Vengaboys - Boom Boom Boom Boom.mp3"
+  },
+  {
+    "id": "one_hit_wonders#78",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Lloyd Cole",
+      "The Blue Nile",
+      "Prefab Sprout",
+      "Aztec Camera"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Aztec Camera.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Aztec Camera - Somewhere in My Heart.mp3"
+  },
+  {
+    "id": "one_hit_wonders#79",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Bryan Adams",
+      "Chris Rea",
+      "Lenny Kravitz",
+      "Chris Isaak"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Chris Isaak.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Chris Isaak - Wicked Game.mp3"
+  },
+  {
+    "id": "one_hit_wonders#80",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Carter USM",
+      "The Levellers",
+      "Pop Will Eat Itself",
+      "Chumbawamba"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Chumbawamba.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Chumbawamba - Tubthumping.mp3"
+  },
+  {
+    "id": "one_hit_wonders#81",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Bitty McLean",
+      "UB40",
+      "Maxi Priest",
+      "Big Mountain"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Big Mountain.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Big Mountain - Baby I Love Your Way.mp3"
+  },
+  {
+    "id": "one_hit_wonders#82",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Lisa Stansfield",
+      "Alison Moyet",
+      "Tasmin Archer",
+      "Tanita Tikaram"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Tasmin Archer.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Tasmin Archer - Sleeping Satellite.mp3"
+  },
+  {
+    "id": "one_hit_wonders#83",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Eagle-Eye Cherry",
+      "Fastball",
+      "Wheatus",
+      "Semisonic"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Eagle-Eye Cherry.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Eagle-Eye Cherry - Save Tonight.mp3"
+  },
+  {
+    "id": "one_hit_wonders#84",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Toad the Wet Sprocket",
+      "Deep Blue Something",
+      "Gin Blossoms",
+      "Dishwalla"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Deep Blue Something.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Deep Blue Something - Breakfast at Tiffanys.mp3"
+  },
+  {
+    "id": "one_hit_wonders#85",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Smash Mouth",
+      "Fountains of Wayne",
+      "Len",
+      "Sugar Ray"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Len.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Len - Steal My Sunshine.mp3"
+  },
+  {
+    "id": "one_hit_wonders#86",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "White Town",
+      "Pulp",
+      "Saint Etienne",
+      "Menswe@r"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: White Town.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/White Town - Your Woman.mp3"
+  },
+  {
+    "id": "one_hit_wonders#87",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Tricky",
+      "Massive Attack",
+      "Stereo MCs",
+      "Portishead"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Stereo MCs.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Stereo MCs - Connected.mp3"
+  },
+  {
+    "id": "one_hit_wonders#88",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "John Mellencamp",
+      "Bryan Adams",
+      "Bob Seger",
+      "Tom Cochrane"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Tom Cochrane.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Tom Cochrane - Life Is a Highway.mp3"
+  },
+  {
+    "id": "one_hit_wonders#89",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Tracy Chapman",
+      "Sheryl Crow",
+      "Joan Osborne",
+      "Alanis Morissette"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Joan Osborne.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Joan Osborne - One of Us.mp3"
+  },
+  {
+    "id": "one_hit_wonders#90",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Inner Circle",
+      "Ini Kamoze",
+      "UB40",
+      "Shaggy"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Inner Circle.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Inner Circle - Bad Boys.mp3"
+  },
+  {
+    "id": "one_hit_wonders#91",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Black Box",
+      "C+C Music Factory",
+      "Technotronic",
+      "2 Unlimited"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Technotronic.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Technotronic - Pump Up the Jam.mp3"
+  },
+  {
+    "id": "one_hit_wonders#92",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Jill Scott",
+      "India.Arie",
+      "Macy Gray",
+      "Erykah Badu"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Macy Gray.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Macy Gray - I Try.mp3"
+  },
+  {
+    "id": "one_hit_wonders#93",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Shaggy",
+      "Chaka Demus",
+      "Inner Circle",
+      "Ini Kamoze"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Ini Kamoze.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Ini Kamoze - Here Comes the Hotstepper.mp3"
+  },
+  {
+    "id": "one_hit_wonders#94",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Corona",
+      "Haddaway",
+      "2 Unlimited",
+      "Robin S."
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Corona.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Corona - The Rhythm of the Night.mp3"
+  },
+  {
+    "id": "one_hit_wonders#95",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "K'maro",
+      "Sinik",
+      "Rohff",
+      "Booba"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: K'maro.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Kmaro - Femme Like You.mp3"
+  },
+  {
+    "id": "one_hit_wonders#96",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Portishead",
+      "Sneaker Pimps",
+      "Everything but the Girl",
+      "Lamb"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Everything but the Girl.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Everything but the Girl - Missing.mp3"
+  },
+  {
+    "id": "one_hit_wonders#97",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Secondhand Serenade",
+      "Plain White Ts",
+      "Augustana",
+      "The Fray"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Plain White Ts.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Plain White Ts - Hey There Delilah.mp3"
+  },
+  {
+    "id": "one_hit_wonders#98",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Real McCoy",
+      "Corona",
+      "Captain Jack",
+      "La Bouche"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Real McCoy.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Real McCoy - Another Night.mp3"
+  },
+  {
+    "id": "one_hit_wonders#99",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Corona",
+      "Real McCoy",
+      "Alexia",
+      "La Bouche"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: La Bouche.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/La Bouche - Be My Lover.mp3"
+  },
+  {
+    "id": "one_hit_wonders#100",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Scooter",
+      "Captain Jack",
+      "Real McCoy",
+      "Fun Factory"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Captain Jack.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Captain Jack - Captain Jack.mp3"
+  },
+  {
+    "id": "one_hit_wonders#101",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Vengaboys",
+      "Captain Jack",
+      "Mr President",
+      "La Bouche"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Mr President.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Mr President - Coco Jamboo.mp3"
+  },
+  {
+    "id": "one_hit_wonders#102",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Haddaway",
+      "2 Unlimited",
+      "Technotronic",
+      "Snap!"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: 2 Unlimited.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/2 Unlimited - No Limit.mp3"
+  },
+  {
+    "id": "one_hit_wonders#103",
+    "question": "Hallgasd meg! Ki az előadó?",
+    "options": [
+      "Goodboys",
+      "Vize",
+      "Topic",
+      "Felix Jaehn"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Goodboys.",
+    "topic": "one_hit_wonders",
+    "audio_file": "one_hit_wonders/Goodboys - Bongo Cha Cha Cha.mp3"
+  }
+]

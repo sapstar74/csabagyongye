@@ -1,0 +1,598 @@
+[
+  {
+    "id": "hip_hop#0",
+    "question": "Ki az előadó?",
+    "options": [
+      "Run-D.M.C.",
+      "Beastie Boys",
+      "LL Cool J",
+      "Public Enemy"
+    ],
+    "correct": 0,
+    "explanation": "Run-D.M.C. – Walk This Way",
+    "audio_file": "01_Run_DMC.mp3",
+    "topic": "hip_hop",
+    "song_title": "Walk This Way"
+  },
+  {
+    "id": "hip_hop#1",
+    "question": "Ki az előadó?",
+    "options": [
+      "2Pac",
+      "The Notorious B.I.G.",
+      "Snoop Dogg",
+      "Ice Cube"
+    ],
+    "correct": 0,
+    "explanation": "2Pac – California Love",
+    "audio_file": "02_2Pac.mp3",
+    "topic": "hip_hop",
+    "song_title": "California Love"
+  },
+  {
+    "id": "hip_hop#2",
+    "question": "Ki az előadó?",
+    "options": [
+      "Public Enemy",
+      "N.W.A",
+      "Run-D.M.C.",
+      "Ice Cube"
+    ],
+    "correct": 0,
+    "explanation": "Public Enemy – Fight the Power",
+    "audio_file": "03_Public_Enemy.mp3",
+    "topic": "hip_hop",
+    "song_title": "Fight the Power"
+  },
+  {
+    "id": "hip_hop#3",
+    "question": "Ki az előadó?",
+    "options": [
+      "Jay-Z",
+      "Kanye West",
+      "Drake",
+      "50 Cent"
+    ],
+    "correct": 0,
+    "explanation": "Jay-Z – 99 Problems",
+    "audio_file": "04_Jay_Z.mp3",
+    "topic": "hip_hop",
+    "song_title": "99 Problems"
+  },
+  {
+    "id": "hip_hop#4",
+    "question": "Ki az előadó?",
+    "options": [
+      "N.W.A",
+      "Public Enemy",
+      "Ice Cube",
+      "Cypress Hill"
+    ],
+    "correct": 0,
+    "explanation": "N.W.A – Straight Outta Compton",
+    "audio_file": "05_NWA.mp3",
+    "topic": "hip_hop",
+    "song_title": "Straight Outta Compton"
+  },
+  {
+    "id": "hip_hop#5",
+    "question": "Ki az előadó?",
+    "options": [
+      "Grandmaster Flash & the Furious Five",
+      "The Sugarhill Gang",
+      "Kurtis Blow",
+      "Afrika Bambaataa"
+    ],
+    "correct": 0,
+    "explanation": "Grandmaster Flash – The Message",
+    "audio_file": "06_Grandmaster_Flash.mp3",
+    "topic": "hip_hop",
+    "song_title": "The Message"
+  },
+  {
+    "id": "hip_hop#6",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Notorious B.I.G.",
+      "2Pac",
+      "Jay-Z",
+      "Snoop Dogg"
+    ],
+    "correct": 0,
+    "explanation": "The Notorious B.I.G. – Hypnotize",
+    "audio_file": "07_Notorious_BIG.mp3",
+    "topic": "hip_hop",
+    "song_title": "Hypnotize"
+  },
+  {
+    "id": "hip_hop#7",
+    "question": "Ki az előadó?",
+    "options": [
+      "LL Cool J",
+      "Run-D.M.C.",
+      "Beastie Boys",
+      "Ice Cube"
+    ],
+    "correct": 0,
+    "explanation": "LL Cool J – Mama Said Knock You Out",
+    "audio_file": "08_LL_Cool_J.mp3",
+    "topic": "hip_hop",
+    "song_title": "Mama Said Knock You Out"
+  },
+  {
+    "id": "hip_hop#8",
+    "question": "Ki az előadó?",
+    "options": [
+      "De La Soul",
+      "The Fugees",
+      "OutKast",
+      "Arrested Development"
+    ],
+    "correct": 0,
+    "explanation": "De La Soul – Ring Ring Ring",
+    "audio_file": "09_De_La_Soul.mp3",
+    "topic": "hip_hop",
+    "song_title": "Ring Ring Ring"
+  },
+  {
+    "id": "hip_hop#9",
+    "question": "Ki az előadó?",
+    "options": [
+      "OutKast",
+      "De La Soul",
+      "Kanye West",
+      "Jay-Z"
+    ],
+    "correct": 0,
+    "explanation": "OutKast – Hey Ya!",
+    "audio_file": "10_OutKast.mp3",
+    "topic": "hip_hop",
+    "song_title": "Hey Ya!"
+  },
+  {
+    "id": "hip_hop#10",
+    "question": "Ki az előadó?",
+    "options": [
+      "Eminem",
+      "Jay-Z",
+      "Dr. Dre",
+      "50 Cent"
+    ],
+    "correct": 0,
+    "explanation": "Eminem – Lose Yourself",
+    "audio_file": "11_Eminem.mp3",
+    "topic": "hip_hop",
+    "song_title": "Lose Yourself"
+  },
+  {
+    "id": "hip_hop#11",
+    "question": "Ki az előadó?",
+    "options": [
+      "Beastie Boys",
+      "Run-D.M.C.",
+      "LL Cool J",
+      "Public Enemy"
+    ],
+    "correct": 0,
+    "explanation": "Beastie Boys – (You Gotta) Fight for Your Right",
+    "audio_file": "12_Beastie_Boys.mp3",
+    "topic": "hip_hop",
+    "song_title": "Fight for Your Right"
+  },
+  {
+    "id": "hip_hop#12",
+    "question": "Ki az előadó?",
+    "options": [
+      "Afrika Bambaataa",
+      "Grandmaster Flash",
+      "Kurtis Blow",
+      "The Sugarhill Gang"
+    ],
+    "correct": 0,
+    "explanation": "Afrika Bambaataa – Planet Rock",
+    "audio_file": "13_Afrika_Bambaataa.mp3",
+    "topic": "hip_hop",
+    "song_title": "Planet Rock"
+  },
+  {
+    "id": "hip_hop#13",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dr. Dre",
+      "Snoop Dogg",
+      "Ice Cube",
+      "Eminem"
+    ],
+    "correct": 0,
+    "explanation": "Dr. Dre – Still D.R.E.",
+    "audio_file": "14_Dr_Dre.mp3",
+    "topic": "hip_hop",
+    "song_title": "Still D.R.E."
+  },
+  {
+    "id": "hip_hop#14",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kanye West",
+      "Jay-Z",
+      "Drake",
+      "Eminem"
+    ],
+    "correct": 0,
+    "explanation": "Kanye West – Gold Digger",
+    "audio_file": "15_Kanye_West.mp3",
+    "topic": "hip_hop",
+    "song_title": "Gold Digger"
+  },
+  {
+    "id": "hip_hop#15",
+    "question": "Ki az előadó?",
+    "options": [
+      "Wu-Tang Clan",
+      "N.W.A",
+      "Cypress Hill",
+      "Public Enemy"
+    ],
+    "correct": 0,
+    "explanation": "Wu-Tang Clan – C.R.E.A.M.",
+    "audio_file": "16_Wu_Tang_Clan.mp3",
+    "topic": "hip_hop",
+    "song_title": "C.R.E.A.M."
+  },
+  {
+    "id": "hip_hop#16",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ice Cube",
+      "N.W.A",
+      "Snoop Dogg",
+      "2Pac"
+    ],
+    "correct": 0,
+    "explanation": "Ice Cube – It Was a Good Day",
+    "audio_file": "17_Ice_Cube.mp3",
+    "topic": "hip_hop",
+    "song_title": "It Was a Good Day"
+  },
+  {
+    "id": "hip_hop#17",
+    "question": "Ki az előadó?",
+    "options": [
+      "Snoop Dogg",
+      "Dr. Dre",
+      "Ice Cube",
+      "2Pac"
+    ],
+    "correct": 0,
+    "explanation": "Snoop Dogg – Gin and Juice",
+    "audio_file": "18_Snoop_Dogg.mp3",
+    "topic": "hip_hop",
+    "song_title": "Gin and Juice"
+  },
+  {
+    "id": "hip_hop#18",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kurtis Blow",
+      "The Sugarhill Gang",
+      "Grandmaster Flash",
+      "Afrika Bambaataa"
+    ],
+    "correct": 0,
+    "explanation": "Kurtis Blow – The Breaks",
+    "audio_file": "19_Kurtis_Blow.mp3",
+    "topic": "hip_hop",
+    "song_title": "The Breaks"
+  },
+  {
+    "id": "hip_hop#19",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lauryn Hill",
+      "Missy Elliott",
+      "Salt-N-Pepa",
+      "Eve"
+    ],
+    "correct": 0,
+    "explanation": "Lauryn Hill – Doo Wop (That Thing)",
+    "audio_file": "20_Lauryn_Hill.mp3",
+    "topic": "hip_hop",
+    "song_title": "Doo Wop (That Thing)"
+  },
+  {
+    "id": "hip_hop#20",
+    "question": "Ki az előadó?",
+    "options": [
+      "Missy Elliott",
+      "Lauryn Hill",
+      "Nicki Minaj",
+      "Cardi B"
+    ],
+    "correct": 0,
+    "explanation": "Missy Elliott – Work It",
+    "audio_file": "21_Missy_Elliott.mp3",
+    "topic": "hip_hop",
+    "song_title": "Work It"
+  },
+  {
+    "id": "hip_hop#21",
+    "question": "Ki az előadó?",
+    "options": [
+      "Salt-N-Pepa",
+      "Missy Elliott",
+      "Lauryn Hill",
+      "Eve"
+    ],
+    "correct": 0,
+    "explanation": "Salt-N-Pepa – Push It",
+    "audio_file": "22_Salt_N_Pepa.mp3",
+    "topic": "hip_hop",
+    "song_title": "Push It"
+  },
+  {
+    "id": "hip_hop#22",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cardi B",
+      "Nicki Minaj",
+      "Missy Elliott",
+      "Eve"
+    ],
+    "correct": 0,
+    "explanation": "Cardi B – Bodak Yellow",
+    "audio_file": "23_Cardi_B.mp3",
+    "topic": "hip_hop",
+    "song_title": "Bodak Yellow"
+  },
+  {
+    "id": "hip_hop#23",
+    "question": "Ki az előadó?",
+    "options": [
+      "Nicki Minaj",
+      "Cardi B",
+      "Missy Elliott",
+      "Lauryn Hill"
+    ],
+    "correct": 0,
+    "explanation": "Nicki Minaj – Super Bass",
+    "audio_file": "24_Nicki_Minaj.mp3",
+    "topic": "hip_hop",
+    "song_title": "Super Bass"
+  },
+  {
+    "id": "hip_hop#24",
+    "question": "Ki az előadó?",
+    "options": [
+      "Busta Rhymes",
+      "The Fugees",
+      "Wu-Tang Clan",
+      "Cypress Hill"
+    ],
+    "correct": 0,
+    "explanation": "Busta Rhymes – Put Your Hands Where My Eyes Could See",
+    "audio_file": "25_Busta_Rhymes.mp3",
+    "topic": "hip_hop",
+    "song_title": "Put Your Hands…"
+  },
+  {
+    "id": "hip_hop#25",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Fugees",
+      "De La Soul",
+      "Arrested Development",
+      "Lauryn Hill"
+    ],
+    "correct": 0,
+    "explanation": "The Fugees – Killing Me Softly",
+    "audio_file": "26_The_Fugees.mp3",
+    "topic": "hip_hop",
+    "song_title": "Killing Me Softly"
+  },
+  {
+    "id": "hip_hop#26",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Sugarhill Gang",
+      "Grandmaster Flash",
+      "Kurtis Blow",
+      "Afrika Bambaataa"
+    ],
+    "correct": 0,
+    "explanation": "The Sugarhill Gang – Rapper's Delight",
+    "audio_file": "27_Sugarhill_Gang.mp3",
+    "topic": "hip_hop",
+    "song_title": "Rapper's Delight"
+  },
+  {
+    "id": "hip_hop#27",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cypress Hill",
+      "N.W.A",
+      "Wu-Tang Clan",
+      "Ice Cube"
+    ],
+    "correct": 0,
+    "explanation": "Cypress Hill – Insane in the Brain",
+    "audio_file": "28_Cypress_Hill.mp3",
+    "topic": "hip_hop",
+    "song_title": "Insane in the Brain"
+  },
+  {
+    "id": "hip_hop#28",
+    "question": "Ki az előadó?",
+    "options": [
+      "Naughty By Nature",
+      "The Sugarhill Gang",
+      "De La Soul",
+      "Busta Rhymes"
+    ],
+    "correct": 0,
+    "explanation": "Naughty By Nature – Hip Hop Hooray",
+    "audio_file": "29_Naughty_By_Nature.mp3",
+    "topic": "hip_hop",
+    "song_title": "Hip Hop Hooray"
+  },
+  {
+    "id": "hip_hop#29",
+    "question": "Ki az előadó?",
+    "options": [
+      "50 Cent",
+      "Eminem",
+      "Jay-Z",
+      "Dr. Dre"
+    ],
+    "correct": 0,
+    "explanation": "50 Cent – In Da Club",
+    "audio_file": "30_50_Cent.mp3",
+    "topic": "hip_hop",
+    "song_title": "In Da Club"
+  },
+  {
+    "id": "hip_hop#30",
+    "question": "Ki az előadó?",
+    "options": [
+      "Drake",
+      "Kanye West",
+      "Jay-Z",
+      "50 Cent"
+    ],
+    "correct": 0,
+    "explanation": "Drake – Hotline Bling",
+    "audio_file": "31_Drake.mp3",
+    "topic": "hip_hop",
+    "song_title": "Hotline Bling"
+  },
+  {
+    "id": "hip_hop#31",
+    "question": "Ki az előadó?",
+    "options": [
+      "DJ Jazzy Jeff & the Fresh Prince",
+      "Run-D.M.C.",
+      "Beastie Boys",
+      "Naughty By Nature"
+    ],
+    "correct": 0,
+    "explanation": "DJ Jazzy Jeff & the Fresh Prince – Summertime",
+    "audio_file": "32_DJ_Jazzy_Jeff.mp3",
+    "topic": "hip_hop",
+    "song_title": "Summertime"
+  },
+  {
+    "id": "hip_hop#32",
+    "question": "Ki az előadó?",
+    "options": [
+      "Arrested Development",
+      "De La Soul",
+      "The Fugees",
+      "OutKast"
+    ],
+    "correct": 0,
+    "explanation": "Arrested Development – Tennessee",
+    "audio_file": "33_Arrested_Development.mp3",
+    "topic": "hip_hop",
+    "song_title": "Tennessee"
+  },
+  {
+    "id": "hip_hop#33",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kool Keith",
+      "Afrika Bambaataa",
+      "Grandmaster Flash",
+      "Kurtis Blow"
+    ],
+    "correct": 0,
+    "explanation": "Kool Keith (Ultramagnetic MCs) – Ego Trippin'",
+    "audio_file": "34_Kool_Keith.mp3",
+    "topic": "hip_hop",
+    "song_title": "Ego Trippin'"
+  },
+  {
+    "id": "hip_hop#34",
+    "question": "Ki az előadó?",
+    "options": [
+      "Eve",
+      "Missy Elliott",
+      "Lauryn Hill",
+      "Salt-N-Pepa"
+    ],
+    "correct": 0,
+    "explanation": "Eve – Let Me Blow Ya Mind",
+    "audio_file": "35_Eve.mp3",
+    "topic": "hip_hop",
+    "song_title": "Let Me Blow Ya Mind"
+  },
+  {
+    "id": "hip_hop#35",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bad Bunny",
+      "J Balvin",
+      "Ozuna",
+      "Maluma"
+    ],
+    "correct": 0,
+    "explanation": "Bad Bunny – Dakiti (ft. Jhay Cortez)",
+    "audio_file": "36_Bad_Bunny.mp3",
+    "topic": "hip_hop",
+    "song_title": "Dakiti"
+  },
+  {
+    "id": "hip_hop#36",
+    "question": "Ki az előadó?",
+    "options": [
+      "Flo Rida",
+      "LMFAO",
+      "Pitbull",
+      "Macklemore & Ryan Lewis"
+    ],
+    "correct": 3,
+    "explanation": "Az előadó: Macklemore & Ryan Lewis.",
+    "audio_file": "one_hit_wonders/42_Macklemore & Ryan Lewis_Thrift Shop.mp3",
+    "topic": "hip_hop"
+  },
+  {
+    "id": "hip_hop#37",
+    "question": "Ki az előadó?",
+    "options": [
+      "Macklemore & Ryan Lewis",
+      "LMFAO",
+      "Kid Cudi",
+      "B.o.B"
+    ],
+    "correct": 0,
+    "explanation": "Az előadó: Macklemore & Ryan Lewis.",
+    "audio_file": "one_hit_wonders/43_Macklemore & Ryan Lewis_Can't Hold Us.mp3",
+    "topic": "hip_hop"
+  },
+  {
+    "id": "hip_hop#38",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lukas Graham",
+      "Flo Rida ft. Sia",
+      "Wiz Khalifa ft. Charlie Puth",
+      "Pitbull ft. Ne-Yo"
+    ],
+    "correct": 2,
+    "explanation": "Az előadó: Wiz Khalifa ft. Charlie Puth.",
+    "audio_file": "one_hit_wonders/51_Wiz Khalifa ft. Charlie Puth_See You Again.mp3",
+    "topic": "hip_hop"
+  },
+  {
+    "id": "hip_hop#39",
+    "question": "Ki az előadó?",
+    "options": [
+      "Jessie J",
+      "Iggy Azalea ft. Charli XCX",
+      "Nicki Minaj",
+      "Rita Ora"
+    ],
+    "correct": 1,
+    "explanation": "Az előadó: Iggy Azalea ft. Charli XCX.",
+    "audio_file": "one_hit_wonders/52_Iggy Azalea ft. Charli XCX_Fancy.mp3",
+    "topic": "hip_hop"
+  }
+]

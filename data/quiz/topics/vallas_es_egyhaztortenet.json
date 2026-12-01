@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "vallás és egyháztörténet#0",
+    "question": "November 1-je mindenszentek napja: keresztény ünnep, az üdvözült lelkek emléknapja. Sok európai országban szokás, hogy az emberek rendbeteszik elhunyt hozzátartozóik sírját, virágot visznek és gyertyát gyújtanak. Mikor lett újra munkaszüneti nap Magyarországon ez a nap?",
+    "options": [
+      "1989",
+      "1994",
+      "2000",
+      "2015"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 2000",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#1",
+    "question": "November 2-a keresztény ünnep az elhunyt, de az üdvösséget még el nem nyert, a tisztítótűzben lévő hívekért. Először 998-ban ünnepelték, Szent Odiló bencés apát kezdeményezésére, hogy a mindenszentek napja után, amely az üdvözült lelkekre emlékezik, emlékezzenek meg valamennyi elhunyt hívőről is. Kik kerülnek a purgatóriumba (tisztítótűzbe)?",
+    "options": [
+      "akik már eleget szenvedtek a pokolban ahhoz, hogy még egy tisztulási folyamatot követően elnyerjék a mennyei boldogságot",
+      "minden megkeresztelt ember ide jut először, miután meghalt",
+      "minden ember a Földön, amikor meghal, de vannak, akik hamarosan továbbjuthatnak a mennyei boldogságba",
+      "mindenki, aki a megszentelő kegyelem állapotában hal meg, de még tisztulásra van szüksége a mennyei boldogsághoz"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: mindenki, aki a megszentelő kegyelem állapotában hal meg, de még tisztulásra van szüksége a mennyei boldogsághoz",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#2",
+    "question": "November 5-e Erzsébet, Keresztelő Szent János anyja emléknapja a katolikus egyházban. Melyik állítás NEM igaz vele kapcsolatban?",
+    "options": [
+      "csak idős korában született gyermeke, akinek érkezését Gábriel arkangyal adta tudtára férjének",
+      "ő mondta Máriának: Áldott vagy az asszonyok között, és áldott a te méhed gyümölcse!",
+      "Szűz Mária rokona, valószínűleg nagynénje volt",
+      "általában fiatal asszonyként ábrázolják, gyerekekkel körülvéve"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: általában fiatal asszonyként ábrázolják, gyerekekkel körülvéve",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#3",
+    "question": "November 5-e Szent Imre herceg ünnepe a katolikus egyházban, aki Szent István király és Boldog Gizella királyné fia, a magyar trón örököse volt. Szent Imre nevét sok település viseli. Melyik NEM létezik?",
+    "options": [
+      "Tiszaszentimre",
+      "Mátraszentimre",
+      "Dunaszentimre",
+      "Marosszentimre"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Dunaszentimre",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#4",
+    "question": "1793. november 8-án nyílt meg a Louvre Múzeum Párizs központi részén, a Szajna jobb partján. Az európai képzőművészetek gyűjteménye mellett egyiptomi, iszlám, keleti, görög, római és etruszk emlékek is megtekinthetők itt. Melyik műalkotást NEM ebben a múzeumban őrzik?",
+    "options": [
+      "Botticelli: Vénusz születése",
+      "Perugino: Harc a szerelem és a tisztaság között",
+      "Leonardo da Vinci: Mona Lisa",
+      "Delacroix: A Szabadság vezeti a népet"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Botticelli: Vénusz születése",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#5",
+    "question": "November 11-e Tours-i Szent Márton napja. Szent Márton Tours harmadik püspöke volt és Franciaország egyik legismertebb keresztény szentjévé vált. A Harmadik Francia Köztársaság védőszentjének hirdették, továbbá számos közösség és szervezet védőszentje lett Európa-szerte. Hol született?",
+    "options": [
+      "a mai Marseilles-től nem messze",
+      "Róma mellett egy kis faluban",
+      "Tours-ban",
+      "a mai Szombathely területén"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: a mai Szombathely területén",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#6",
+    "question": "1620-ban ezen a napon kötött ki Amerikában a Mayflower nevű hajó, amely az angol puritánok első csoportját, a zarándokatyákat szállította. Az utasok Amerikában létrehoztak egy ugyanolyan nevű kolóniát, mint a város, ahonnan a hajó útnak indult. Mi volt a neve?",
+    "options": [
+      "Brighton",
+      "Plymouth",
+      "Southampton",
+      "Exeter"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Plymouth",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#7",
+    "question": "1840. november 12-én született Auguste Rodin francia szobrászművész. Két leghíresebb műve A csók és A gondolkodó. Melyik mű ihlette az utóbbit?",
+    "options": [
+      "Biblia",
+      "Shakespeare: Hamlet",
+      "Dante: Isteni színjáték",
+      "Voltaire: Candide vagy az optimizmus"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Dante: Isteni színjáték",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#8",
+    "question": "November 13-a a magyar szentek és boldogok emléknapja a katolikus egyházban. Ki volt az egyik legkorábbi magyar szent, aki a negyediknek számontartott esztergomi, majd az első kalocsai érsek volt, és akit Szent István király 1000-ben Rómába küldött II. Szilveszter pápához koronáért és áldásért?",
+    "options": [
+      "Szent Adalbert",
+      "Szent Benedek",
+      "Szent Asztrik",
+      "Szent Gellért"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Szent Asztrik",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#9",
+    "question": "1895. november 15-én született Olga Nyikolajevna Romanova orosz nagyhercegnő, II. Miklós orosz cár és Alekszandra Fjodorovna cárné legidősebb leánya. 1918. július 16-ról 17-re virradóra a bolsevikok Jekatyerinburgban agyonlőtték őt és családja tagjait. 2000-ben az orosz ortodox egyház mindannyiukat szentté avatta. Hány testvére volt Olgának?",
+    "options": [
+      "egy",
+      "kettő",
+      "három",
+      "négy"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: négy",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#10",
+    "question": "November 16-a Szent Máté apostol napja az ortodox egyházban. Máté evangélista, vagy másik nevén Lévi ben Halfai egyike Jézus első követőinek és apostolainak. Mi volt az eredeti foglalkozása?",
+    "options": [
+      "orvos",
+      "halász",
+      "vámszedő",
+      "tolmács"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: vámszedő",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#11",
+    "question": "1626. november 18-án szentelték fel a római Szent Péter- és Szent Pál-bazilikákat. A Szent Pál Róma második legnagyobb bazilikája, állítólag Pál apostol sírja fölé emelték. A Szent Péter-bazilika a római katolikus egyház első számú szentélye. Hány embert tud befogadni?",
+    "options": [
+      "kb. 10 ezer",
+      "kb. 25 ezer",
+      "kb. 40 ezer",
+      "kb. 60 ezer"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: kb. 60 ezer",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#12",
+    "question": "November 22-e a katolikus egyházban Szent Cecília, szentként tisztelt szűz és vértanú, a tizennégy segítőszent egyikének ünnepe. Élete körül sok a bizonytalanság, a történelemtudomány sem azt nem tudja bizonyítani, hogy élt, sem pedig arra nincsenek egyértelmű bizonyítékok, hogy kitalált személy. Minek a védőszentje Szent Cecília?",
+    "options": [
+      "meddő asszonyok",
+      "megtért utcanők és a vezeklők",
+      "gabonaaratás és a szüreti munkák",
+      "zene és a zenészek"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: zene és a zenészek",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#13",
+    "question": "1878. november 22-én hunyt el Rózsa Sándor, az egyik legismertebb magyar betyár. 1857-ben fogták el, először kötél általi halálra ítélték, de ezt megváltoztatták, mert nem akartak mártírt csinálni a 48-as szabadságharcban való részvétele óta nagy népszerűségnek örvendő betyárból. Melyik várban raboskodott sokáig, ahol a mai napig megtekinthető a cellája?",
+    "options": [
+      "Pozsony",
+      "Bécs",
+      "Salzburg",
+      "Kufstein"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Kufstein",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#14",
+    "question": "1951. november 26-án született Staller Ilona, művésznevén Cicciolina, magyar fotómodell, énekesnő, színésznő, pornószínésznő és politikai aktivista. 1987–1992 között az Olasz Köztársaság parlamenti képviselője volt. Milyen politikát képviselő párt színeiben?",
+    "options": [
+      "szocialista",
+      "radikális, libertariánus",
+      "keresztény-konzervatív",
+      "zöld"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: radikális, libertariánus",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#15",
+    "question": "1780. november 29-én lépett trónra II. József magyar király. Egyik legfontosabb intézkedése a türelmi rendelet volt 1781-ben, amely az unitáriusok, reformátusok, evangélikusok és ortodoxok számára a korábbinál szabadabb vallásgyakorlást engedett. Mi volt a király ragadványneve?",
+    "options": [
+      "istenfélő király",
+      "véreskezű uralkodó",
+      "haragos király",
+      "kalapos király"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: kalapos király",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#16",
+    "question": "November 30-a András-nap, Szent András apostol ünnepe. A népi kalendáriumban ennek kapcsán november hónapot is Szent András hava néven illették. A szent két országnak is védőszentje, az egyik ezek közül szomszédunk, Románia. És a másik?",
+    "options": [
+      "Andorra",
+      "Skócia",
+      "Litvánia",
+      "Örményország"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Skócia",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#17",
+    "question": "1563. december 4-én ért véget a tridenti zsinat, amely az ellenreformáció kezdetét jelentette. A zsinatot 1542-ben hívta össze III. Pál pápa, majd helyszínét többször megváltoztatták, működését évekre felfüggesztették. Hány pápa állt a katolikus egyház élén a zsinat 18 éve alatt?",
+    "options": [
+      "egy",
+      "kettő",
+      "három",
+      "négy"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: három",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#18",
+    "question": "343. december 6-án hunyt el Szent Miklós, a katolikus és a görögkeleti egyház szentje, a tengerészek, kereskedők, az illatszerészek, a gyógyszerészek, a zálogházak, gyermekek, diákok és általában minden nehéz körülmények között élők védőszentje. Melyik ország területén fekszik ma Myra, amelynek püspöke volt?",
+    "options": [
+      "Görögország",
+      "Olaszország",
+      "Finnország",
+      "Törökország"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Törökország",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#19",
+    "question": "December 8-a Szűz Mária szeplőtelen fogantatásának főünnepe a katolikus egyházban: a hittétel szerint Szűz Mária már édesanyja, Szent Anna méhében szeplőtelenül, vagyis eredendő bűn nélkül fogant. A tant dogmává IX. Piusz pápa emelte, ettől kezdve az már nem csak ajánlott hittétel volt a hívek számára. Melyik évben történt ez?",
+    "options": [
+      "1254",
+      "1454",
+      "1654",
+      "1854"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1854",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#20",
+    "question": "A mai nap az első indián szent, Szent Juan Diego Cuauhtlatoatzin emléknapja a katolikus egyházban. Feljegyzések szerint 1531-ben megjelent neki a Guadalupei Szűzanya a Mexikóvárosban található Tepeyac dombon, amely azóta a világ leglátogatottabb zarándokhelyévé vált. A Föld lakóinak hány százaléka katolikus?",
+    "options": [
+      "7,56%",
+      "12,4%",
+      "17,7%",
+      "25,1%"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 17,7%",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#21",
+    "question": "December 10-e az emberi jogok világnapja: 1948-ban ezen a napon fogadta el az ENSZ közgyűlése Az emberi jogok egyetemes nyilatkozatát. Melyik állítás NEM igaz?",
+    "options": [
+      "Az ENSZ közgyűlésén az összes résztvevő egyhangúan megszavazta a nyilatkozatot, ellenszavazat és tartózkodás nélkül",
+      "Ez a világ legtöbb nyelvre lefordított dokumentuma (több mint 500 nyelv és nyelvjárás)",
+      "A nyilatkozatot a második világháború borzalmai ihlették",
+      "Az emberi jogok megilletnek minden embert, fajra, színre, nemre, nyelvre, vallásra vagy politikai meggyőződésre való tekintet nélkül"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Az ENSZ közgyűlésén az összes résztvevő egyhangúan megszavazta a nyilatkozatot, ellenszavazat és tartózkodás nélkül",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#22",
+    "question": "1850. december 10-én hunyt el Józef Zachariasz Bem, magyarosan Bem József, „Bem apó”. Síremléke egy kőszarkofág, melyet hat gigantikus oszlop emel a magasba. Miért e szokatlan temetkezési mód?",
+    "options": [
+      "élete vége felé áttért az iszlám hitre, ezért nem nyugodhat keresztény földben",
+      "Lengyelország megmentőjeként így jobban emlékezteti a népet a szabadság fontosságára",
+      "földi maradványai eltűntek, maga a szarkofág üres, ezért nem is kellene a földben lennie",
+      "ez volt a végakarata, hogy közelebb legyen Istenhez"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: élete vége felé áttért az iszlám hitre, ezért nem nyugodhat keresztény földben",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#23",
+    "question": "1993. december 12-én, 61 éves korában hunyt el Antall József, Magyarország első szabadon választott miniszterelnöke a rendszerváltás után. Melyik párt nem volt koalíciójának tagja?",
+    "options": [
+      "Fiatal Demokraták Szövetsége",
+      "Független Kisgazdapárt",
+      "Magyar Demokrata Fórum",
+      "Kereszténydemokrata Néppárt"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Fiatal Demokraták Szövetsége",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#24",
+    "question": "December 13-ához, Luca napjához sok népszokás kapcsolódik. Készült Luca-naptár, amellyel a következő évi időjárást lehetett megjósolni; búzát csíráztattak, amely a következő évi termésről adott információt, és ekkor kezdték faragni Luca székét is, többféle fából. Mire szolgált 13 nap alatt, karácsonyra elkészített bútordarab?",
+    "options": [
+      "a karácsonyi ebédnél Luca-székre ültették a legkisebbeket, hogy ne hangoskodjanak",
+      "aki ráállt a karácsonyi éjféli misén, az felismerte a boszorkányokat",
+      "karácsonykor a Luca-széken ülve fejték meg a teheneket, a tej fogyasztása pedig megóvta a gyerekeket a betegségektől",
+      "a legények ajándékként készítették annak a lánynak, akit a következő évben feleségül akartak venni"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: aki ráállt a karácsonyi éjféli misén, az felismerte a boszorkányokat",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#25",
+    "question": "1999. december 15-én, az épületben rendezett karácsonyi vásáron égve felejtett gyertyától lángra kapva leégett a Budapest Sportcsarnok. A csarnok építésének tervezése 1973-ban indult, az Állami Tervbizottság 1977-ben hagyta jóvá a beruházást. Mikor adták át az épületet?",
+    "options": [
+      "1979",
+      "1982",
+      "1985",
+      "1989"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1982",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#26",
+    "question": "1989. december 6-án kezdődött a romániai forradalom, amikor több száz ember élőláncban akadályozta meg Tőkés László református lelkész kilakoltatását. Melyik városban?",
+    "options": [
+      "Nagyvárad",
+      "Marosvásárhely",
+      "Temesvár",
+      "Arad"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Temesvár",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#27",
+    "question": "1497. december 20-án lett esztergomi érsek Bakócz Tamás, aki évtizedekig Magyarország egyik legnagyobb méltósága volt. Ő volt az egyetlen magyar pap, akinek komoly esélye volt, hogy pápa legyen. Hol van végső nyughelye?",
+    "options": [
+      "Egerben",
+      "Esztergomban",
+      "Budán",
+      "Győrött"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Esztergomban",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#28",
+    "question": "1476-ban ezen a napon kötött házasságot Budán Mátyás király és Aragóniai Beatrix, aki nápolyi királyi hercegnő volt. Melyik királyunk felesége lett Mátyás halálát követően, 1490-ben – bár a házasságot később a pápa felbontotta?",
+    "options": [
+      "II. Lajos",
+      "II. Ulászló",
+      "I. János",
+      "I. Ulászló"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: II. Ulászló",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#29",
+    "question": "1991. december 23-án robbantásos merénylet történt a Ferihegyi gyorsforgalmi úton, amit szélsőbaloldali terroristák követtek el? Ki(k) ellen irányult?",
+    "options": [
+      "iszlám terroristák ellen",
+      "Göncz Árpád köztársasasági elnök ellen",
+      "a Szovjetunióból kivándorló zsidók ellen",
+      "szélsőjobboldali politikusok ellen"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: a Szovjetunióból kivándorló zsidók ellen",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#30",
+    "question": "December 24-e Ádám és Éva, az ábrahámi vallások (zsidó, keresztény, iszlám) szerinti első emberpár emléknapja, ezen a napon ünnepeljük a két névnapot is. Az Ádám név eredete valószínűleg a sumér nyelv „atya” jelentésű szava. Mit jelent Éva neve?",
+    "options": [
+      "társ",
+      "második",
+      "anya",
+      "élet, élő"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: élet, élő",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#31",
+    "question": "December 24-e az advent utolsó napja, kezdete pedig a karácsony előtti negyedik vasárnap, ami november 27. és december 3. közé esik. Melyik szín az advent liturgikus színe a katolikus egyházban?",
+    "options": [
+      "fehér",
+      "zöld",
+      "piros (vörös)",
+      "lila"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: lila",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#32",
+    "question": "A keresztény világ december 25-én ünnepli Jézus születésének napját. Jézus az evangéliumok szerint Betlehemben született, születését csodálatos jelek kísérték. Ki volt az uralkodó Jézus születésekor a mai Izrael területén, ahol Jézus született és ahol élete nagy részét töltötte?",
+    "options": [
+      "Heródes Antipász",
+      "Nagy Heródes",
+      "Heródes Arkhelaosz",
+      "Pontius Pilatus"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Nagy Heródes",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#33",
+    "question": "800. december 25-én III. Leó pápa Rómában, a karácsonyi misén császárrá koronázta I. (Nagy) Károly frank uralkodót, és ezzel a római császárok jogutódjának nyilvánította. Károly hódításai és reformjai indították el Nyugat-Európa igazi történelmét és a középkort. Uralkodása a művészetek, a kultúra és a vallás feléledésének időszaka. Hogy nevezzük ezt a korszakot?",
+    "options": [
+      "ébredő középkor",
+      "Karoling reneszánsz",
+      "a kultúra születése",
+      "keresztény megújulás"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Karoling reneszánsz",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#34",
+    "question": "1942. december 26-án adták át a mai Móricz Zsigmond körtéren az új villamos hurokvégállomás-komplexumot a Gombával, a tér közepén álló épülettel. Mi volt akkor a tér neve?",
+    "options": [
+      "Horthy Miklós körtér",
+      "Budai körtér",
+      "Szentháromság tér",
+      "Szent Imre herceg tér"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Horthy Miklós körtér",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#35",
+    "question": "December 27-e János apostol ünnepnapja. Kb. 6 és 100 között élt, ő volt a tizenkét apostol egyike, a legfiatalabb. A hagyomány szerint a Biblia több részének szerzője. Melyik nem tartozik ezek közé?",
+    "options": [
+      "János első levele",
+      "A jelenések könyve",
+      "János evangéliuma",
+      "Az apostolok cselekedetei"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Az apostolok cselekedetei",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#36",
+    "question": "537-ben ezen a napon szentelte fel a Hagia Szophia székesegyházat Menas patriárka Isztambulban. Nevének jelentése: Szent [= isteni] Bölcsesség. Mi az épület mai funkciója?",
+    "options": [
+      "mecset",
+      "múzeum",
+      "ortodox bazilika",
+      "katolikus templom"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: mecset",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#37",
+    "question": "December 28-a a katolikus egyházban az aprószentek ünnepe. Ezen a napon emlékeznek a bibliai hagyomány szerint Heródes által Jézus születése után lemészárolt két év alatti fiúgyermekekre. Heródes attól tartott, hogy a „zsidók újszülött királya” a hatalmára tör. Hova menekült Mária, Jézus és József Heródes haragja elől?",
+    "options": [
+      "Názáretbe",
+      "egy istállóba",
+      "Egyiptomba",
+      "Betlehembe"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Egyiptomba",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#38",
+    "question": "1065. december 28-án szentelték fel a londoni westminsteri apátságot. Építtetője Hitvalló Eduárd angolszász király volt, az építkezés 20 évig tartott. A székesegyház hagyományosan az angol királyok koronázási és temetkezési helye. Milyen stílusú a mai templom, amelynek építése 1245-ben kezdődött?",
+    "options": [
+      "klasszicista",
+      "román",
+      "gótikus",
+      "historizáló"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: gótikus",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#39",
+    "question": "1916-ban ezen a napon koronázták meg az utolsó magyar királyt, IV. Károlyt és Zita királynét. Hol történt a koronázás?",
+    "options": [
+      "A Szent Márton-dómban (Pozsony)",
+      "A Szent István-bazilikában, Budapesten",
+      "A Szent István-székesegyházban (Székesfehérvár)",
+      "A budavári Nagyboldogasszony-templomban (Mátyás-templom)"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: A budavári Nagyboldogasszony-templomban (Mátyás-templom)",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#40",
+    "question": "December 31-e a Gergely-naptár szerinti naptári év utolsó napja, Újév előestéje, a karácsonyi időszak hetedik napja. Sok országban összejövetelekkel, evéssel-ivással, különféle rendezvényekkel és tűzijátékokkal ünneplik; egyes keresztény templomokban szilveszter éjszakáján virrasztási szertartás van. Mi a szokás spanyol nyelvterületen (Spanyolországban és Dél-Amerikában) az éjféli harangszókor, hogy szerencsés legyen a következő év?",
+    "options": [
+      "az emberek kidobálják a régi, felesleges dolgokat az ablakon",
+      "minden harangkonduláskor tapsolnak egyet",
+      "12 szem szőlőt kapnak be, minden harangkonduláskor egyet",
+      "becsukják a szemüket és hangosan kiabálnak"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 12 szem szőlőt kapnak be, minden harangkonduláskor egyet",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#41",
+    "question": "335. december 31-én hunyt el I. Szent Szilveszter, aki a 33. pápa volt. Pápasága alatt jelentős templomépítések zajlottak, ekkor épült a római egyházmegye székesegyháza, Róma püspöke – azaz a pápa – címtemploma is, amelyek azóta többször újjáépítettek. Melyik ez a templom?",
+    "options": [
+      "Lateráni Keresztelő Szent János-főszékesegyház",
+      "Szent Péter-bazilika",
+      "Santa Maria Maggiore-bazilika",
+      "Il Gesù templom"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Lateráni Keresztelő Szent János-főszékesegyház",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#42",
+    "question": "A Közép-Afrikában található Kongói Demokratikus Köztársaságban ma van a függetlenség mártírjainak napja. Hogy hívták korábban az országot?",
+    "options": [
+      "Botswana",
+      "Zaire",
+      "Zambia",
+      "Zimbabwe"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Zaire",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#43",
+    "question": "Január 5-e vízkereszt előestéje. Mi történik ilyenkor a katolikus templomokban?",
+    "options": [
+      "Az előző évről megmaradt misebort kiöntik, új hordót állítanak be helyette",
+      "Újraszentelik a templom harangját",
+      "Egész éjszaka gyertyákat égetnek, így várva a háromkirályok érkezését",
+      "Ilyenkor szentelik fel a szentelt vizet és a tömjént a katolikus papok"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Ilyenkor szentelik fel a szentelt vizet és a tömjént a katolikus papok",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#44",
+    "question": "1880. január 11-én született Jedlik Ányos, magyar természettudós, feltaláló, bencés szerzetes, kiváló oktató. Az alábbiak közül melyik NEM az ő nevéhez fűződik?",
+    "options": [
+      "a helikopter feltalálása",
+      "a dinamóelv első leírása",
+      "a szódavíz magyarországi gyártása",
+      "az első villanymotor megalkotása"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: a helikopter feltalálása",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#45",
+    "question": "Január 17-e a katolikus egyházban Nagy Szent Antal ünnepe. Kiknek vagy miknek a védőszentje Szent Antal?",
+    "options": [
+      "háziállatok",
+      "házasulandók",
+      "utazók",
+      "kereskedők"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: háziállatok",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#46",
+    "question": "1377-ben a pápa visszahelyezte a székhelyét Rómába. 1309 és 1377 között melyik város volt a pápa tartózkodási helye?",
+    "options": [
+      "Párizs",
+      "Bécs",
+      "Avignon",
+      "Firenze"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Avignon",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#47",
+    "question": "Ma többek között a Sárák ünneplik névnapjukat. Mit jelent ez a héber eredetű bibliai név?",
+    "options": [
+      "biztosan célzó",
+      "csodálatra méltó",
+      "liliom vagy lótuszvirág",
+      "hercegnő, fejedelemasszony"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: hercegnő, fejedelemasszony",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#48",
+    "question": "Január 22-e Szent Vince ünnepe a katolikus egyházban. A babona szerint jó lesz a szőlőtermés, ha ezen a napon...",
+    "options": [
+      "ónos eső esik",
+      "olvad a hó és szép napos az idő",
+      "esik a hó",
+      "erős szél fúj"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: olvad a hó és szép napos az idő",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#49",
+    "question": "1891. január 22-én hunyt el Ybl Miklós, akinek többek között a Szent István-bazilika tervezésében volt jelentős szerepe. Melyik állítás NEM igaz a bazilikával kapcsolatban?",
+    "options": [
+      "a bazilikában őrzik a Szent Jobbot",
+      "a 18. században állatviadatokat tartottak a bazilika helyén",
+      "a bazilika tervezői Hild József, Ybl Miklós és Kauser József",
+      "a bazilika a legnagyobb egyházi épület Magyarországon"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: a bazilika a legnagyobb egyházi épület Magyarországon",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#50",
+    "question": "Január 25-e Szent Pál apostol megtérésének napja a katolikus egyházban, egyben egy róla elnevezett város alapításának napja is. Melyik országban található São Paulo?",
+    "options": [
+      "Brazília",
+      "Mexikó",
+      "Peru",
+      "Argentína"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Brazília",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#51",
+    "question": "1564. január 26-án hirdették ki a tridenti zsinat határozatait. A zsinat az ellenreformáció kezdetét jelentette. Melyik szerzetesrend alakult ebben az időben, szintén azzal a céllal, hogy segítsen megállítani a katolikus egyház hanyatlását?",
+    "options": [
+      "Jézus Társasága (jezsuiták)",
+      "Karmeliták",
+      "Domonkosok",
+      "Szent Ágoston rend"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Jézus Társasága (jezsuiták)",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#52",
+    "question": "1077-ban IV. Henrik német király kénytelen volt megalázkodni a pápa előtt, hogy az egyházi átok alól feloldozást nyerjen – ez volt a Canossa-járás. Miért átkozta ki őt VII. Gergely?",
+    "options": [
+      "Mert IV. Henrik házasságtörést követett el",
+      "Mert IV. Henrik megölette unakaöccsét, a trónörököst",
+      "Mert IV. Henrik lemondásra szólította fel őt",
+      "Mert IV. Henrik megszegte a böjt szabályait"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Mert IV. Henrik lemondásra szólította fel őt",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#53",
+    "question": "Február 3-a Szent Balázs napja a katolikus egyházban. A balázsolás során milyen betegségben szenvedőknek kérnek ilyenkor segítséget a templomokban a szenttől?",
+    "options": [
+      "gyomorpanaszok",
+      "lábfájás",
+      "gyenge látás, vakság",
+      "torokbaj"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: torokbaj",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#54",
+    "question": "1468. február 3-án hunyt el Johannes Gutenberg, a mozgatható betűelemekkel való könyvnyomtatás európai feltalálója. Fő műve a 42 soros Biblia. És mi volt az első nyomtatványa?",
+    "options": [
+      "Latin nyelvkönyv",
+      "Kártya",
+      "Egy vers, a címe Weltgericht (Végítélet)",
+      "Bűnbábó cédulák"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Egy vers, a címe Weltgericht (Végítélet)",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#55",
+    "question": "1812. február 7-én született Charles Dickens, angol író, az angol nyelv egyik legkiválóbb művelője. Melyik NEM az ő műve?",
+    "options": [
+      "Karácsonyi ének (A Christmas Carol)",
+      "Twist Olivér (Oliver Twist)",
+      "Tom Sawyer kalandjai (The Adventures of Tom Sawyer)",
+      "Copperfield Dávid (David Copperfield)"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Tom Sawyer kalandjai (The Adventures of Tom Sawyer)",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#56",
+    "question": "1929. február 11-én írták alá a Vatikán szuverenitását biztosító lateráni egyezményt. Melyik állítás NEM igaz a Vatikánnal kapcsolatban?",
+    "options": [
+      "Területét a Szent Péter teret leszámítva falak veszik körül, hat kapun lehet bejutni",
+      "A világ legkisebb területű és népességű független állama",
+      "Teljes egészében körülveszi Róma, Olaszország fővárosa",
+      "A városállam fölött tilos a légi közlekedés, sem repülők, sem helikopterek nem használhatják a légterét"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: A városállam fölött tilos a légi közlekedés, sem repülők, sem helikopterek nem használhatják a légterét",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#57",
+    "question": "2016-ban, sok-sok év után ezen a napon ült először tárgyalóasztalhoz a római katolikus egyház és az ortodox keresztény egyház vezetője. Mikor volt a nagy egyházszakadás, amikor kettévált a keresztény egyház?",
+    "options": [
+      "854",
+      "1054",
+      "1254",
+      "1454"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1054",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#58",
+    "question": "1564. február 15-én született Galileo Galilei olasz matematikus, természettudós, fizikus, csillagász. Kutatási eredményei ellentmondtak a Föld-központú világképnek, ezért a katolikus egyház perbe fogta, 1633-ban betiltotta a könyveit és elítélte őt. Mikor érvénytelenítette az egyház ezt az ítéletet?",
+    "options": [
+      "1692",
+      "1792",
+      "1892",
+      "1992"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1992",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#59",
+    "question": "Február 15-e a buddhisták egyik ünnepe, a Nirvána-nap. Mikor élt Buddha?",
+    "options": [
+      "i. e. 1000 körül",
+      "i. e. 6. és 4. század között",
+      "Jézussal egy időben",
+      "valamikor 600 és 800 között"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: i. e. 6. és 4. század között",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#60",
+    "question": "1600-ban ezen a napon halt máglyahalált Giordano Bruno itáliai tudós, filozófus, csillagász. Az egyházi bíróság eretnekség miatt ítélte el. Az alábbiak közül melyik NEM szerepelt a tanai között?",
+    "options": [
+      "A csillagok tulajdonképpen távoli Napok, körülöttük bolygók keringhetnek, s azokon élet lehetséges",
+      "A lélek egyik testből a másikba vagy egy másik világba vándorol (reinkarnáció)",
+      "A Szentírás megtévesztés, az ördögök pedig áldásos tetteket tudnak véghezvinni",
+      "Az emberek az emlős állatokból alakultak ki, azok pedig a halakból"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Az emberek az emlős állatokból alakultak ki, azok pedig a halakból",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#61",
+    "question": "A szombat (héberül sabbat, jiddisül sábesz) a zsidó vallás hetente visszatérő pihenőnapja, a teremtés hetedik napjának emléke. Mikor kezdődik?",
+    "options": [
+      "szombat éjfélkor",
+      "szombat napkeltekor",
+      "péntek napnyugtakor",
+      "péntek délben"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: péntek napnyugtakor. A zsidó naptárban a nap este kezdődik, ezért a szombat péntek naplementétől szombat estig, a csillagok feltűnéséig tart; a havdala szertartás zárja.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#62",
+    "question": "Ros hasana a zsidó újév, Tisri hónap első két napja, az ítélet és az emlékezés ünnepe. Szokás ilyenkor mézbe mártott almát enni, hogy édes legyen az új év. Melyik hangszert fújják meg ilyenkor a zsinagógában?",
+    "options": [
+      "harsonát",
+      "sófárt",
+      "ezüsttrombitát",
+      "pásztorsípot"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: sófárt. A sófár kosszarvból készült kürt; hangja bűnbánatra szólít, és Izsák feláldozásának történetére, a helyette feláldozott kosra is emlékeztet.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#63",
+    "question": "Jom kipur, az engesztelés napja a zsidó év legszentebb napja, Tisri hónap 10. napján, nem sokkal Ros hasana után. Mi jellemző rá?",
+    "options": [
+      "kovásztalan kenyeret esznek",
+      "lombsátorban étkeznek",
+      "kb. 25 órás teljes böjt, étel és ital nélkül",
+      "jelmezbe öltöznek és lármáznak"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: kb. 25 órás teljes böjt, étel és ital nélkül. A hívők a napot a zsinagógában töltik imával, bűnbánattal; a záróimát (neila) a sófár hangja követi.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#64",
+    "question": "Szukkot, a lombsátrak ünnepe hét napig tart; ilyenkor a családok a szabad ég alatt felállított, lombokkal fedett sátorban (szukka) étkeznek. Mire emlékeztet a szukka?",
+    "options": [
+      "az egyiptomi kivonulás utáni pusztai vándorlás ideiglenes hajlékaira",
+      "Ábrahám sátrára Mamré tölgyesénél",
+      "Salamon templomának építésére",
+      "a babiloni fogságból való hazatérésre"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: az egyiptomi kivonulás utáni pusztai vándorlás ideiglenes hajlékaira. Szukkot egyben az őszi betakarítás ünnepe is; a négy növényt (etrog, pálmaág, mirtusz, fűzfaág) együtt lengetik.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#65",
+    "question": "Szimhat Tora, a „Tóra öröme” Szukkot után következik; a zsinagógában a tóratekercsekkel táncolva hét kört járnak. Mit ünnepelnek ezen a napon?",
+    "options": [
+      "a Tíz parancsolat kőtábláinak megtalálását",
+      "az első zsinagóga felszentelését",
+      "Mózes születésnapját",
+      "a Tóra éves felolvasási ciklusának lezárását és újrakezdését"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: a Tóra éves felolvasási ciklusának lezárását és újrakezdését. Ilyenkor olvassák fel Mózes ötödik könyvének utolsó és az első könyv első szakaszát.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#66",
+    "question": "Hanuka, a fény ünnepe nyolc napig tart, és a jeruzsálemi Szentély i. e. 164-es újraszentelésére emlékezik. A hagyomány szerint az egy napra elegendő szent olaj nyolc napig égett. Kinek az uralma ellen lázadtak fel a Makkabeusok?",
+    "options": [
+      "Nebukadnezár babiloni királyé",
+      "IV. Antiokhosz Epiphanész szeleukida királyé",
+      "Nagy Heródesé",
+      "Titus római hadvezéré"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: IV. Antiokhosz Epiphanész szeleukida királyé. Antiokhosz betiltotta a zsidó vallásgyakorlatot és meggyalázta a Szentélyt; a Júdás Makkabeus vezette felkelés visszafoglalta Jeruzsálemet.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#67",
+    "question": "Hanukakor esténként eggyel több gyertyát gyújtanak meg, amíg a nyolcadik estén mind ég. Hány ágú a hanukai gyertyatartó, a hanukija?",
+    "options": [
+      "hét",
+      "nyolc",
+      "kilenc",
+      "tizenkettő"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: kilenc. A nyolc ág mellett van egy kiemelt helyen álló szolga-gyertya (sámesz), amellyel a többit meggyújtják. A hétágú menóra a Szentély gyertyatartója volt.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#68",
+    "question": "Purim a perzsiai zsidóság megmenekülésére emlékezik: Hámán, Ahasvérus király főembere ki akarta irtani őket, de Eszter királyné és nagybátyja, Mordecháj megmentették népüket. Melyik bibliai könyvet olvassák fel Purimkor?",
+    "options": [
+      "Rut könyvét",
+      "Eszter könyvét",
+      "Jónás könyvét",
+      "az Énekek énekét"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Eszter könyvét. Hámán nevének elhangzásakor kereplővel, lármával „törlik ki” a nevét; Purim a jelmezek és az ajándékozás vidám ünnepe. Rut könyvét Sávuotkor, Jónásét Jom kipurkor, az Énekek énekét Pészahkor olvassák.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#69",
+    "question": "Pészah, a zsidó húsvét az egyiptomi rabszolgaságból való szabadulásra emlékezik; az ünnep alatt kovászos ételt nem esznek, csak maceszt. Hogy hívják azt a könyvet, amelyből a széder-estén a kivonulás történetét felolvassák?",
+    "options": [
+      "Haggada",
+      "Talmud",
+      "Misna",
+      "Zohár"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Haggada. A széder-esti vacsora rendjét a Haggada írja le; a kovásztalan kenyér arra emlékeztet, hogy a kivonuláskor nem volt idő megkeleszteni a tésztát.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#70",
+    "question": "Sávuot, a hetek ünnepe hét héttel Pészah után, az 50. napon következik; egyben az aratás és a zsenge gyümölcsök ünnepe, ilyenkor tejes ételeket szokás enni. Mire emlékezik a hagyomány szerint?",
+    "options": [
+      "az egyiptomi kivonulásra",
+      "a Szentély lerombolására",
+      "a Makkabeusok győzelmére",
+      "a Tóra átadására a Sínai-hegyen"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: a Tóra átadására a Sínai-hegyen. A keresztény pünkösd időpontja is ebből az ünnepből ered.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#71",
+    "question": "Tisa beáv, Áv hónap 9. napja a zsidó gyász és böjt napja. Mire emlékeznek ilyenkor?",
+    "options": [
+      "az egyiptomi elsőszülöttek halálára",
+      "Mózes halálára",
+      "mindkét jeruzsálemi Szentély lerombolására",
+      "Hámán kivégzésére"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: mindkét jeruzsálemi Szentély lerombolására. Az elsőt i. e. 586-ban a babiloniak, a másodikat i. sz. 70-ben a rómaiak pusztították el; a napon Jeremiás Siralmait olvassák fel.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#72",
+    "question": "A húsvét mozgó ünnep: az időpontját a 325-ös niceai zsinat óta egy csillagászati szabály határozza meg. Melyik?",
+    "options": [
+      "mindig április első vasárnapja",
+      "a tavaszi napéjegyenlőség utáni első holdtöltét követő vasárnap",
+      "mindig a zsidó Pészah első napja",
+      "a március 25. utáni első vasárnap"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: a tavaszi napéjegyenlőség utáni első holdtöltét követő vasárnap. A nyugati egyházakban ezért húsvét legkorábban március 22-re, legkésőbb április 25-re eshet.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#73",
+    "question": "Az orosz, a szerb és több más ortodox egyház január 7-én ünnepli a karácsonyt. Miért?",
+    "options": [
+      "mert összevonják vízkereszttel",
+      "mert hagyományuk szerint Jézus januárban született",
+      "mert a Julián-naptárt követik, amelyben december 25. jelenleg a Gergely-naptár szerinti január 7-re esik",
+      "mert a nagy egyházszakadáskor a pápa így rendelkezett"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: mert a Julián-naptárt követik. A két naptár közötti különbség ma 13 nap; a görög, a román és a bolgár ortodox egyház viszont már december 25-én ünnepel.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#74",
+    "question": "A nagyhét napjai Jézus életének utolsó eseményeire emlékeznek. Mire emlékezik a nagypéntek?",
+    "options": [
+      "az utolsó vacsorára",
+      "a feltámadásra",
+      "a jeruzsálemi bevonulásra",
+      "Jézus kereszthalálára"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Jézus kereszthalálára. Virágvasárnap a bevonulás, nagycsütörtök az utolsó vacsora, húsvétvasárnap a feltámadás ünnepe; nagypéntek a katolikusoknál szigorú böjtnap.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#75",
+    "question": "Hamvazószerdán a pap hamuval keresztet rajzol a hívek homlokára. Mit jelöl ez a nap?",
+    "options": [
+      "a húsvét előtti negyvennapos nagyböjt kezdetét",
+      "az advent kezdetét",
+      "a farsang kezdetét",
+      "az egyházi év végét"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: a húsvét előtti negyvennapos nagyböjt kezdetét. A hamu a mulandóságra és a bűnbánatra emlékeztet; a hamvazószerdát megelőző napokkal ér véget a farsang.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#76",
+    "question": "Hányadik napon ünneplik húsvét után Jézus mennybemenetelét?",
+    "options": [
+      "a 7.",
+      "a 40.",
+      "az 50.",
+      "a 33."
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: a 40. Ezért a mennybemenetel mindig csütörtökre esik; tíz nappal később, a húsvét utáni 50. napon következik pünkösd.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#77",
+    "question": "Pünkösd a húsvét utáni 50. napon a keresztény egyház születésnapjának is számít. Mire emlékezik?",
+    "options": [
+      "Jézus mennybemenetelére",
+      "a Szentlélek kiáradására az apostolokra",
+      "Mária mennybevételére",
+      "Jézus megkeresztelkedésére"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: a Szentlélek kiáradására az apostolokra. Az Apostolok cselekedetei szerint a Szentlélek tűznyelvek formájában szállt le, és az apostolok különféle nyelveken kezdtek beszélni.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#78",
+    "question": "Augusztus 15-e Nagyboldogasszony ünnepe, Magyarország egyik legrégebbi egyházi ünnepe. Mire emlékezik?",
+    "options": [
+      "Mária születésére",
+      "Jézus bemutatására a templomban",
+      "Mária testestül-lelkestül való mennybevételére",
+      "az angyali üdvözletre"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Mária mennybevételére. A tanítást XII. Piusz pápa 1950-ben hirdette ki dogmaként; Szent István a hagyomány szerint Szűz Mária oltalmába ajánlotta az országot.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#79",
+    "question": "Az iszlám naptár kilencedik hónapja, a ramadán a böjt hónapja. Mikor böjtölnek ilyenkor a hívők?",
+    "options": [
+      "a hónap minden napján éjjel-nappal, csak vizet isznak",
+      "csak pénteken",
+      "hajnaltól napnyugtáig, ételtől és italtól is tartózkodva",
+      "napnyugtától hajnalig"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: hajnaltól napnyugtáig. Napnyugta után a böjtöt az iftár vacsorával törik meg; a ramadáni böjt az iszlám öt pillérének egyike.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#80",
+    "question": "A ramadán és a többi muszlim ünnep a Gergely-naptárban évről évre kb. 11 nappal korábbra kerül. Miért?",
+    "options": [
+      "mert minden évben a próféta születésnapjához igazítják",
+      "mert az iszlám naptár tisztán holdnaptár, éve kb. 354 napos",
+      "mert Mekka és Európa időzónája eltér",
+      "mert a muszlim naptár éve 376 napos"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: mert az iszlám naptár tisztán holdnaptár. Szökőhónap nincs benne, ezért az ünnepek kb. 33 év alatt végigvándorolnak az összes évszakon.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#81",
+    "question": "Melyik ünnep jelzi a ramadáni böjt végét? Törökül Ramazan Bayramı, magyarul cukorünnepnek is nevezik.",
+    "options": [
+      "Íd al-adha",
+      "Íd al-fitr",
+      "Mavlid",
+      "Asura"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Íd al-fitr, a böjtmegtörés ünnepe. Ilyenkor közös ima, ünnepi lakoma, ajándékozás és a szegényeknek adott kötelező adomány (zakát al-fitr) a szokás.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#82",
+    "question": "Az Íd al-adha (Kurban bajrám), az áldozati ünnep a mekkai zarándoklat idejére esik, a családok ilyenkor állatot áldoznak. Kinek a történetére emlékezik?",
+    "options": [
+      "Núhra (Noéra) és a vízözönre",
+      "Múszára (Mózesre) és a kivonulásra",
+      "Júszufra (Józsefre) és testvéreire",
+      "Ibrahimra (Ábrahámra), aki kész volt feláldozni a fiát"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Ibrahimra (Ábrahámra). Isten a fiú helyett egy kost fogadott el áldozatul; az áldozati állat húsát a család, a rokonok és a szegények között osztják szét.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#83",
+    "question": "A Kadr éjszakáját (Lajlat al-kadr) a ramadán utolsó tíz éjszakájának egyikén ünneplik, „ezer hónapnál jobb” éjszakaként. Mi történt a hagyomány szerint ezen az éjszakán?",
+    "options": [
+      "Mohamed próféta megkapta a Korán első kinyilatkoztatását",
+      "Mohamed éjszakai utazást tett Jeruzsálembe",
+      "Mohamed elindult Mekkából Medinába",
+      "Mohamed meghalt Medinában"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: a Korán első kinyilatkoztatása. A jeruzsálemi éjszakai utazás (iszrá és miradzs) és a Medinába költözés (hidzsra) más-más ünnepek, illetve évfordulók.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#84",
+    "question": "Muharram hónap 10. napján, Asura napján a síita muszlimok gyászolnak. Kinek a halálára emlékeznek?",
+    "options": [
+      "Alié, a negyedik kalifáé",
+      "Fátimáé, Mohamed lányáé",
+      "Husszeiné, Mohamed unokájáé, aki 680-ban Kerbelánál esett el",
+      "Abu Bakré, az első kalifáé"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Husszeiné. Kerbela ma Irakban van, a síiták egyik legfontosabb zarándokhelye; a szunniták Asurát főként önkéntes böjttel tartják.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#85",
+    "question": "Diválí, a fények ünnepe a hinduizmus egyik legnagyobb ünnepe: mécsesekkel világítják ki a házakat, és Laksmí istennőt tisztelik. A hagyomány egyik ága szerint kinek a hazatérésére emlékezik Ajódhjába?",
+    "options": [
+      "Krisnáé",
+      "Sziváé",
+      "Rámáé, aki legyőzte Rávanát",
+      "Ganésáé"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Rámáé. A Rámájana szerint Ráma tizennégy év száműzetés és Rávana démonkirály legyőzése után tért haza; Diválít a dzsainok és a szikhek is ünneplik.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#86",
+    "question": "Holi a tavasz kezdetét köszöntő hindu ünnep, a Phálguna hónap teliholdján. Mi a legismertebb szokása?",
+    "options": [
+      "mécseseket eresztenek a Gangeszre",
+      "egy teljes napig böjtölnek és hallgatnak",
+      "elefántokat díszítenek fel",
+      "színes porral és festékes vízzel szórják, öntik le egymást"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: színes porral és festékes vízzel. Előestéjén máglyát gyújtanak (Holika dahan), ami a jó győzelmét jelképezi a gonosz felett; az ünnep Krisnához is kapcsolódik.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#87",
+    "question": "A kilenc éjszakás Navarátri után következő Dasahra (Vidzsajadasami) napján Észak-Indiában hatalmas bábukat égetnek el. Kit ábrázolnak?",
+    "options": [
+      "Rávana démonkirályt",
+      "Kanszát, Krisna nagybátyját",
+      "Mahisászurát, a bivalydémont",
+      "Hiranjakasiput, a démonkirályt"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Rávanát (gyakran testvérével és fiával együtt). Az ünnep Ráma győzelmét ünnepli; Bengálban ugyanez a nap Durgá győzelme Mahisászura felett.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#88",
+    "question": "A Ganésa Csaturthi az elefántfejű Ganésa isten születésének ünnepe. Mit tesznek az ünnep végén a szobraival?",
+    "options": [
+      "elégetik",
+      "körmenetben vízbe – folyóba, tóba vagy tengerbe – merítik",
+      "a templomban őrzik a következő évig",
+      "darabokra törik és szétosztják"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: vízbe merítik. A visszaküldés jelképezi, hogy az isten visszatér hajlékába; Mumbaiban százezrek kísérik a szobrokat a tengerpartra.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#89",
+    "question": "A Kumbh Mela a világ legnagyobb vallási összejövetele: négy indiai helyszín között vándorol, és több tízmillió zarándokot vonz. Mi a központi szertartása?",
+    "options": [
+      "tűzön járás",
+      "tehénáldozat",
+      "egész éjszakás táncrituálé",
+      "fürdés a szent folyóban, amely megtisztít a bűnöktől"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: fürdés a szent folyóban. A legnagyobbat Prajágrádzsban rendezik, a Gangesz, a Jamuna és a mitikus Szaraszvatí folyó összefolyásánál.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#90",
+    "question": "A théraváda buddhizmus legnagyobb ünnepe, a Vesak a hagyomány szerint Buddha életének három eseményére emlékezik, amelyek ugyanarra a teliholdas napra estek. Melyik NEM tartozik közéjük?",
+    "options": [
+      "Buddha születése",
+      "Buddha megvilágosodása",
+      "Buddha halála (parinirvánája)",
+      "Buddha első tanítóbeszéde"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: az első tanítóbeszéd. Azt a szárnáthi Szarvas-ligetben mondta el, és külön ünnep, az Ászálha púdzsa emlékezik rá; a Vesakot 1999 óta az ENSZ is elismeri.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#91",
+    "question": "Az Obon a japán buddhizmus nyári ünnepe: ilyenkor tisztítják a sírokat, táncolnak (bon-odori), a végén pedig lámpásokat eresztenek a vízre. Kiknek a szellemét várják haza?",
+    "options": [
+      "a szamurájokét",
+      "a még meg nem született gyermekekét",
+      "az elhunyt ősökét",
+      "a hegyek isteneiét"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: az elhunyt ősökét. A vízre eresztett lámpások (tóró nagasi) a szellemeket kísérik vissza a túlvilágra.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#92",
+    "question": "Mi a Loszar?",
+    "options": [
+      "Buddha japán születésnapi ünnepe",
+      "a tibeti buddhisták újéve",
+      "a dalai láma születésnapja",
+      "a Himalája hegyistenének ünnepe"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: a tibeti újév. A tibeti holdnaptár első napján kezdődik, általában február–márciusra esik; Bhutánban és Nepálban is ünneplik.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#93",
+    "question": "A szikhek legfontosabb ünnepe a tavaszi Vaiszákhi (április 13–14.). 1699-ben ezen a napon Guru Góbind Szingh valami máig meghatározót alapított. Mit?",
+    "options": [
+      "az amritszári Arany Templomot",
+      "a szent könyv, a Guru Granth Szahib első összeállítását",
+      "a Khálszát, a beavatott szikhek közösségét",
+      "Amritszár városát"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: a Khálszát. Az Arany Templomot és a szent könyv első összeállítását Guru Ardzsan, Amritszárt Guru Rám Dász nevéhez kötik.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#94",
+    "question": "Ki a szikh vallás alapítója, akinek születésnapja (gurpurab) a szikhek egyik legnagyobb ünnepe?",
+    "options": [
+      "Guru Nának",
+      "Guru Góbind Szingh",
+      "Guru Ardzsan",
+      "Kabír"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Guru Nának (1469–1539), a tíz szikh guru közül az első. Kabír középkori misztikus költő volt, akinek verseit a szikh szent könyv is tartalmazza.",
+    "topic": "vallás_egyháztörténet"
+  },
+  {
+    "id": "vallás és egyháztörténet#95",
+    "question": "A Navruz („új nap”) a zoroasztriánus gyökerű iráni újév, amelyet ma Irántól Közép-Ázsiáig sokan ünnepelnek, a bahái vallás újéve is. Mikor van?",
+    "options": [
+      "a téli napfordulókor",
+      "a tavaszi napéjegyenlőségkor, március 20–21. körül",
+      "január 1-jén",
+      "az első tavaszi újholdkor"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: a tavaszi napéjegyenlőségkor. Ilyenkor terítik meg a haft-szín asztalt hét, perzsául „sz” betűvel kezdődő jelképes tárggyal.",
+    "topic": "vallás_egyháztörténet"
+  }
+]

@@ -1,0 +1,2927 @@
+[
+  {
+    "id": "zászlórészlet#0",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/AD_crop_440_330.png",
+    "options": [
+      "Bahrain",
+      "Andorra",
+      "Spain",
+      "France"
+    ],
+    "correct": 1,
+    "explanation": "Ez Andorra zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Andorra"
+  },
+  {
+    "id": "zászlórészlet#1",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ga_1000px_crop_001_20260215_210633.jpg",
+    "options": [
+      "Gabon",
+      "Cameroon",
+      "Equatorial Guinea",
+      "Republic of the Congo"
+    ],
+    "correct": 0,
+    "explanation": "Ez Gabon zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Gabon"
+  },
+  {
+    "id": "zászlórészlet#2",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pa_1000px_crop_001_20260215_194322.jpg",
+    "options": [
+      "Panama",
+      "Bangladesh",
+      "Colombia",
+      "Costa Rica"
+    ],
+    "correct": 0,
+    "explanation": "Ez Panama zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Panama"
+  },
+  {
+    "id": "zászlórészlet#3",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ga_1000px_crop_001_20260215_210641.jpg",
+    "options": [
+      "Cameroon",
+      "Gabon",
+      "Republic of the Congo",
+      "Equatorial Guinea"
+    ],
+    "correct": 1,
+    "explanation": "Ez Gabon zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Gabon"
+  },
+  {
+    "id": "zászlórészlet#4",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bq_1000px_crop_001_20260215_213053.jpg",
+    "options": [
+      "Romania",
+      "New Zealand",
+      "Peru",
+      "Bonaire, Sint Eustatius and Saba"
+    ],
+    "correct": 3,
+    "explanation": "Ez Bonaire, Sint Eustatius and Saba zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Bonaire, Sint Eustatius and Saba"
+  },
+  {
+    "id": "zászlórészlet#5",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/dk_1000px_crop_001_20260215_211517.jpg",
+    "options": [
+      "Bermuda",
+      "Madagascar",
+      "Singapore",
+      "Denmark"
+    ],
+    "correct": 3,
+    "explanation": "Ez Denmark zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Denmark"
+  },
+  {
+    "id": "zászlórészlet#6",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/nu_1000px_crop_001_20260215_194554.jpg",
+    "options": [
+      "Tanzania",
+      "Cyprus",
+      "Niue",
+      "Turkey"
+    ],
+    "correct": 2,
+    "explanation": "Ez Niue zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Niue"
+  },
+  {
+    "id": "zászlórészlet#7",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ir_1000px_crop_001_20260215_204952.jpg",
+    "options": [
+      "Azerbaijan",
+      "Iran",
+      "Iraq",
+      "Pakistan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Iran zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Iran"
+  },
+  {
+    "id": "zászlórészlet#8",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tc_1000px_crop_001_20260215_191629.jpg",
+    "options": [
+      "Moldova",
+      "Ecuador",
+      "Philippines",
+      "Turks and Caicos Islands"
+    ],
+    "correct": 3,
+    "explanation": "Ez Turks and Caicos Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Turks and Caicos Islands"
+  },
+  {
+    "id": "zászlórészlet#9",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ki_1000px_crop_001_20260215_204245.jpg",
+    "options": [
+      "Sierra Leone",
+      "Eswatini (Swaziland)",
+      "Kenya",
+      "Kiribati"
+    ],
+    "correct": 3,
+    "explanation": "Ez Kiribati zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Kiribati"
+  },
+  {
+    "id": "zászlórészlet#10",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/nz_1000px_crop_001_20260215_194507.jpg",
+    "options": [
+      "French Polynesia",
+      "Guatemala",
+      "Heard Island and McDonald Islands",
+      "New Zealand"
+    ],
+    "correct": 3,
+    "explanation": "Ez New Zealand zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "New Zealand"
+  },
+  {
+    "id": "zászlórészlet#11",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/st_1000px_crop_001_20260215_192049.jpg",
+    "options": [
+      "British Virgin Islands",
+      "Samoa",
+      "São Tomé and Príncipe",
+      "Maldives"
+    ],
+    "correct": 2,
+    "explanation": "Ez São Tomé and Príncipe zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "São Tomé and Príncipe"
+  },
+  {
+    "id": "zászlórészlet#12",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tw_1000px_crop_001_20260215_182845.jpg",
+    "options": [
+      "Taiwan",
+      "Iran",
+      "Montenegro",
+      "Mayotte"
+    ],
+    "correct": 0,
+    "explanation": "Ez Taiwan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Taiwan"
+  },
+  {
+    "id": "zászlórészlet#13",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/fk_1000px_crop_001_20260215_210754.jpg",
+    "options": [
+      "North Macedonia",
+      "Zambia",
+      "Falkland Islands",
+      "Wallis and Futuna"
+    ],
+    "correct": 2,
+    "explanation": "Ez Falkland Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Falkland Islands"
+  },
+  {
+    "id": "zászlórészlet#14",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/dm_1000px_crop_001_20260215_211453.jpg",
+    "options": [
+      "Dominica",
+      "Luxembourg",
+      "Cayman Islands",
+      "Nicaragua"
+    ],
+    "correct": 0,
+    "explanation": "Ez Dominica zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Dominica"
+  },
+  {
+    "id": "zászlórészlet#15",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ph_1000px_crop_001_20260215_194112.jpg",
+    "options": [
+      "Seychelles",
+      "Yemen",
+      "Philippines",
+      "Ecuador"
+    ],
+    "correct": 2,
+    "explanation": "Ez Philippines zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Philippines"
+  },
+  {
+    "id": "zászlórészlet#16",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ec_1000px_crop_001_20260215_211301.jpg",
+    "options": [
+      "Peru",
+      "Angola",
+      "Ecuador",
+      "Colombia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Ecuador zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Ecuador"
+  },
+  {
+    "id": "zászlórészlet#17",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cw_1000px_crop_001_20260215_211759.jpg",
+    "options": [
+      "Uzbekistan",
+      "Syria",
+      "Curaçao",
+      "Tokelau"
+    ],
+    "correct": 2,
+    "explanation": "Ez Curaçao zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Curaçao"
+  },
+  {
+    "id": "zászlórészlet#18",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ky_1000px_crop_001_20260215_203659.jpg",
+    "options": [
+      "Eswatini (Swaziland)",
+      "Australia",
+      "Croatia",
+      "Cayman Islands"
+    ],
+    "correct": 3,
+    "explanation": "Ez Cayman Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cayman Islands"
+  },
+  {
+    "id": "zászlórészlet#19",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cg_1000px_crop_001_20260215_212433.jpg",
+    "options": [
+      "Gabon",
+      "Central African Republic",
+      "Republic of the Congo",
+      "Angola"
+    ],
+    "correct": 2,
+    "explanation": "Ez Republic of the Congo zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Republic of the Congo"
+  },
+  {
+    "id": "zászlórészlet#20",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tn_1000px_crop_001_20260215_183117.jpg",
+    "options": [
+      "Tunisia",
+      "Oman",
+      "Algeria",
+      "Libya"
+    ],
+    "correct": 0,
+    "explanation": "Ez Tunisia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Tunisia"
+  },
+  {
+    "id": "zászlórészlet#21",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/yt_1000px_crop_001_20260215_181937.jpg",
+    "options": [
+      "Malta",
+      "Portugal",
+      "Mayotte",
+      "Réunion"
+    ],
+    "correct": 2,
+    "explanation": "Ez Mayotte zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Mayotte"
+  },
+  {
+    "id": "zászlórészlet#22",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/je_1000px_crop_001_20260215_204804.jpg",
+    "options": [
+      "France",
+      "Philippines",
+      "Monaco",
+      "Jersey"
+    ],
+    "correct": 3,
+    "explanation": "Ez Jersey zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Jersey"
+  },
+  {
+    "id": "zászlórészlet#23",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bw_1000px_crop_001_20260215_212849.jpg",
+    "options": [
+      "Botswana",
+      "Zimbabwe",
+      "Namibia",
+      "Zambia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Botswana zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Botswana"
+  },
+  {
+    "id": "zászlórészlet#24",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/et_1000px_crop_001_20260215_210943.jpg",
+    "options": [
+      "South Sudan",
+      "Ethiopia",
+      "Somalia",
+      "Sudan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Ethiopia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Ethiopia"
+  },
+  {
+    "id": "zászlórészlet#25",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/er_1000px_crop_001_20260215_211048.jpg",
+    "options": [
+      "Ethiopia",
+      "Sudan",
+      "Eritrea",
+      "Djibouti"
+    ],
+    "correct": 2,
+    "explanation": "Ez Eritrea zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Eritrea"
+  },
+  {
+    "id": "zászlórészlet#26",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tm_1000px_crop_001_20260215_183212.jpg",
+    "options": [
+      "Uzbekistan",
+      "Turkmenistan",
+      "Iran",
+      "Afghanistan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Turkmenistan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Turkmenistan"
+  },
+  {
+    "id": "zászlórészlet#27",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sn_1000px_crop_001_20260215_192332.jpg",
+    "options": [
+      "Mauritania",
+      "Guinea",
+      "Senegal",
+      "Mali"
+    ],
+    "correct": 2,
+    "explanation": "Ez Senegal zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Senegal"
+  },
+  {
+    "id": "zászlórészlet#28",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/hn_1000px_crop_001_20260215_205507.jpg",
+    "options": [
+      "El Salvador",
+      "Nicaragua",
+      "Guatemala",
+      "Honduras"
+    ],
+    "correct": 3,
+    "explanation": "Ez Honduras zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Honduras"
+  },
+  {
+    "id": "zászlórészlet#29",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ug_1000px_crop_001_20260215_182719.jpg",
+    "options": [
+      "DR Congo",
+      "South Sudan",
+      "Kenya",
+      "Uganda"
+    ],
+    "correct": 3,
+    "explanation": "Ez Uganda zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Uganda"
+  },
+  {
+    "id": "zászlórészlet#30",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ru_1000px_crop_001_20260215_193002.jpg",
+    "options": [
+      "Lithuania",
+      "Russia",
+      "Norway",
+      "Finland"
+    ],
+    "correct": 1,
+    "explanation": "Ez Russia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Russia"
+  },
+  {
+    "id": "zászlórészlet#31",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/rs_1000px_crop_001_20260215_193035.jpg",
+    "options": [
+      "Hungary",
+      "Serbia",
+      "Croatia",
+      "North Macedonia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Serbia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Serbia"
+  },
+  {
+    "id": "zászlórészlet#32",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tl_1000px_crop_001_20260215_183311.jpg",
+    "options": [
+      "Falkland Islands",
+      "Indonesia",
+      "Brazil",
+      "Timor-Leste"
+    ],
+    "correct": 3,
+    "explanation": "Ez Timor-Leste zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Timor-Leste"
+  },
+  {
+    "id": "zászlórészlet#33",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pf_1000px_crop_001_20260215_194243.jpg",
+    "options": [
+      "French Polynesia",
+      "Sierra Leone",
+      "Hong Kong",
+      "Ukraine"
+    ],
+    "correct": 0,
+    "explanation": "Ez French Polynesia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "French Polynesia"
+  },
+  {
+    "id": "zászlórészlet#34",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kg_1000px_crop_001_20260215_204421.jpg",
+    "options": [
+      "Uzbekistan",
+      "Kyrgyzstan",
+      "China",
+      "Kazakhstan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Kyrgyzstan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Kyrgyzstan"
+  },
+  {
+    "id": "zászlórészlet#35",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tr_1000px_crop_001_20260215_183019.jpg",
+    "options": [
+      "Azerbaijan",
+      "Armenia",
+      "Greece",
+      "Turkey"
+    ],
+    "correct": 3,
+    "explanation": "Ez Turkey zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Turkey"
+  },
+  {
+    "id": "zászlórészlet#36",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ws_1000px_crop_001_20260215_182056.jpg",
+    "options": [
+      "Kenya",
+      "Ghana",
+      "North Korea",
+      "Samoa"
+    ],
+    "correct": 3,
+    "explanation": "Ez Samoa zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Samoa"
+  },
+  {
+    "id": "zászlórészlet#37",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ne_1000px_crop_001_20260215_195110.jpg",
+    "options": [
+      "Mali",
+      "Nigeria",
+      "Burkina Faso",
+      "Niger"
+    ],
+    "correct": 3,
+    "explanation": "Ez Niger zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Niger"
+  },
+  {
+    "id": "zászlórészlet#38",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/jo_1000px_crop_001_20260215_204644.jpg",
+    "options": [
+      "Israel",
+      "Saudi Arabia",
+      "Palestine",
+      "Jordan"
+    ],
+    "correct": 3,
+    "explanation": "Ez Jordan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Jordan"
+  },
+  {
+    "id": "zászlórészlet#39",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pr_1000px_crop_001_20260215_193735.jpg",
+    "options": [
+      "Liechtenstein",
+      "Niger",
+      "Togo",
+      "Puerto Rico"
+    ],
+    "correct": 3,
+    "explanation": "Ez Puerto Rico zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Puerto Rico"
+  },
+  {
+    "id": "zászlórészlet#40",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/nc_1000px_crop_001_20260215_195215.jpg",
+    "options": [
+      "New Caledonia",
+      "Taiwan",
+      "Guam",
+      "Brazil"
+    ],
+    "correct": 0,
+    "explanation": "Ez New Caledonia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "New Caledonia"
+  },
+  {
+    "id": "zászlórészlet#41",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sh_1000px_crop_001_20260215_192647.jpg",
+    "options": [
+      "Palestine",
+      "Saint Helena",
+      "Mozambique",
+      "Macao"
+    ],
+    "correct": 1,
+    "explanation": "Ez Saint Helena zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saint Helena"
+  },
+  {
+    "id": "zászlórészlet#42",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mk_1000px_crop_001_20260215_202814.jpg",
+    "options": [
+      "North Macedonia",
+      "Gibraltar",
+      "Tonga",
+      "Kenya"
+    ],
+    "correct": 0,
+    "explanation": "Ez North Macedonia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "North Macedonia"
+  },
+  {
+    "id": "zászlórészlet#43",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sl_1000px_crop_001_20260215_192421.jpg",
+    "options": [
+      "French Polynesia",
+      "Liberia",
+      "Guinea",
+      "Sierra Leone"
+    ],
+    "correct": 3,
+    "explanation": "Ez Sierra Leone zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Sierra Leone"
+  },
+  {
+    "id": "zászlórészlet#44",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/in_1000px_crop_001_20260215_205149.jpg",
+    "options": [
+      "China",
+      "India",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "correct": 1,
+    "explanation": "Ez India zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "India"
+  },
+  {
+    "id": "zászlórészlet#45",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/uz_1000px_crop_001_20260215_182551.jpg",
+    "options": [
+      "Turkmenistan",
+      "Uzbekistan",
+      "Kyrgyzstan",
+      "Kazakhstan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Uzbekistan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Uzbekistan"
+  },
+  {
+    "id": "zászlórészlet#46",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/to_1000px_crop_001_20260215_183046.jpg",
+    "options": [
+      "Iraq",
+      "New Zealand",
+      "Tonga",
+      "Kuwait"
+    ],
+    "correct": 2,
+    "explanation": "Ez Tonga zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Tonga"
+  },
+  {
+    "id": "zászlórészlet#47",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sx_1000px_crop_001_20260215_191923.jpg",
+    "options": [
+      "Equatorial Guinea",
+      "Sint Maarten",
+      "Saint Lucia",
+      "Brunei"
+    ],
+    "correct": 1,
+    "explanation": "Ez Sint Maarten zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Sint Maarten"
+  },
+  {
+    "id": "zászlórészlet#48",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/py_1000px_crop_001_20260215_193245.jpg",
+    "options": [
+      "Paraguay",
+      "Bolivia",
+      "Brazil",
+      "Argentina"
+    ],
+    "correct": 0,
+    "explanation": "Ez Paraguay zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Paraguay"
+  },
+  {
+    "id": "zászlórészlet#49",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pm_1000px_crop_001_20260215_193933.jpg",
+    "options": [
+      "Saint Pierre and Miquelon",
+      "Sweden",
+      "Uruguay",
+      "Liechtenstein"
+    ],
+    "correct": 0,
+    "explanation": "Ez Saint Pierre and Miquelon zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saint Pierre and Miquelon"
+  },
+  {
+    "id": "zászlórészlet#50",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kh_1000px_crop_001_20260215_204320.jpg",
+    "options": [
+      "Vietnam",
+      "Thailand",
+      "Cambodia",
+      "Laos"
+    ],
+    "correct": 2,
+    "explanation": "Ez Cambodia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cambodia"
+  },
+  {
+    "id": "zászlórészlet#51",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ag_1000px_crop_001_20260215_214140.jpg",
+    "options": [
+      "Lesotho",
+      "Croatia",
+      "Antigua and Barbuda",
+      "Zambia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Antigua and Barbuda zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Antigua and Barbuda"
+  },
+  {
+    "id": "zászlórészlet#52",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/nr_1000px_crop_001_20260215_194638.jpg",
+    "options": [
+      "British Virgin Islands",
+      "Algeria",
+      "Nauru",
+      "Israel"
+    ],
+    "correct": 2,
+    "explanation": "Ez Nauru zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Nauru"
+  },
+  {
+    "id": "zászlórészlet#53",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/lk_1000px_crop_001_20260215_203341.jpg",
+    "options": [
+      "Australia",
+      "Botswana",
+      "Mongolia",
+      "Sri Lanka"
+    ],
+    "correct": 3,
+    "explanation": "Ez Sri Lanka zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Sri Lanka"
+  },
+  {
+    "id": "zászlórészlet#54",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sz_1000px_crop_001_20260215_191736.jpg",
+    "options": [
+      "Mozambique",
+      "South Africa",
+      "Lesotho",
+      "Eswatini (Swaziland)"
+    ],
+    "correct": 3,
+    "explanation": "Ez Eswatini (Swaziland) zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Eswatini (Swaziland)"
+  },
+  {
+    "id": "zászlórészlet#55",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/qa_1000px_crop_001_20260215_193215.jpg",
+    "options": [
+      "Qatar",
+      "Guadeloupe",
+      "Saudi Arabia",
+      "Bermuda"
+    ],
+    "correct": 0,
+    "explanation": "Ez Qatar zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Qatar"
+  },
+  {
+    "id": "zászlórészlet#56",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/md_1000px_crop_001_20260215_203107.jpg",
+    "options": [
+      "Romania",
+      "Ukraine",
+      "Uruguay",
+      "Moldova"
+    ],
+    "correct": 3,
+    "explanation": "Ez Moldova zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Moldova"
+  },
+  {
+    "id": "zászlórészlet#57",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/zw_1000px_crop_001_20260215_181706.jpg",
+    "options": [
+      "Botswana",
+      "Zimbabwe",
+      "Mozambique",
+      "South Africa"
+    ],
+    "correct": 1,
+    "explanation": "Ez Zimbabwe zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Zimbabwe"
+  },
+  {
+    "id": "zászlórészlet#58",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/so_1000px_crop_001_20260215_192256.jpg",
+    "options": [
+      "Ethiopia",
+      "Djibouti",
+      "Somalia",
+      "Kenya"
+    ],
+    "correct": 2,
+    "explanation": "Ez Somalia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Somalia"
+  },
+  {
+    "id": "zászlórészlet#59",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cr_1000px_crop_001_20260215_212034.jpg",
+    "options": [
+      "Nicaragua",
+      "Laos",
+      "Costa Rica",
+      "Panama"
+    ],
+    "correct": 2,
+    "explanation": "Ez Costa Rica zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Costa Rica"
+  },
+  {
+    "id": "zászlórészlet#60",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/si_1000px_crop_001_20260215_192606.jpg",
+    "options": [
+      "Austria",
+      "Italy",
+      "Slovenia",
+      "Hungary"
+    ],
+    "correct": 2,
+    "explanation": "Ez Slovenia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Slovenia"
+  },
+  {
+    "id": "zászlórészlet#61",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bm_1000px_crop_001_20260215_213218.jpg",
+    "options": [
+      "Cambodia",
+      "Paraguay",
+      "Bermuda",
+      "Egypt"
+    ],
+    "correct": 2,
+    "explanation": "Ez Bermuda zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Bermuda"
+  },
+  {
+    "id": "zászlórészlet#62",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/jm_1000px_crop_001_20260215_204736.jpg",
+    "options": [
+      "Panama",
+      "Uruguay",
+      "Jamaica",
+      "Hong Kong"
+    ],
+    "correct": 2,
+    "explanation": "Ez Jamaica zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Jamaica"
+  },
+  {
+    "id": "zászlórészlet#63",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ni_1000px_crop_001_20260215_194834.jpg",
+    "options": [
+      "Svalbard and Jan Mayen",
+      "Nicaragua",
+      "Costa Rica",
+      "Honduras"
+    ],
+    "correct": 1,
+    "explanation": "Ez Nicaragua zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Nicaragua"
+  },
+  {
+    "id": "zászlórészlet#64",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ao_1000px_crop_001_20260215_213938.jpg",
+    "options": [
+      "Namibia",
+      "Republic of the Congo",
+      "Angola",
+      "DR Congo"
+    ],
+    "correct": 2,
+    "explanation": "Ez Angola zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Angola"
+  },
+  {
+    "id": "zászlórészlet#65",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kz_1000px_crop_001_20260215_203629.jpg",
+    "options": [
+      "Turkmenistan",
+      "China",
+      "Kazakhstan",
+      "Russia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Kazakhstan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Kazakhstan"
+  },
+  {
+    "id": "zászlórészlet#66",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ht_1000px_crop_001_20260215_205407.jpg",
+    "options": [
+      "Dominican Republic",
+      "Haiti",
+      "Martinique",
+      "Tanzania"
+    ],
+    "correct": 1,
+    "explanation": "Ez Haiti zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Haiti"
+  },
+  {
+    "id": "zászlórészlet#67",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sj_1000px_crop_001_20260215_192545.jpg",
+    "options": [
+      "Svalbard and Jan Mayen",
+      "Senegal",
+      "Eswatini (Swaziland)",
+      "Slovenia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Svalbard and Jan Mayen zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Svalbard and Jan Mayen"
+  },
+  {
+    "id": "zászlórészlet#68",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ax_1000px_crop_001_20260215_213656.jpg",
+    "options": [
+      "Belize",
+      "Honduras",
+      "Åland Islands",
+      "Liberia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Åland Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Åland Islands"
+  },
+  {
+    "id": "zászlórészlet#69",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sm_1000px_crop_001_20260215_192354.jpg",
+    "options": [
+      "Italy",
+      "San Marino",
+      "Bonaire, Sint Eustatius and Saba",
+      "British Indian Ocean Territory"
+    ],
+    "correct": 1,
+    "explanation": "Ez San Marino zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "San Marino"
+  },
+  {
+    "id": "zászlórészlet#70",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/by_1000px_crop_001_20260215_212825.jpg",
+    "options": [
+      "Lithuania",
+      "Poland",
+      "Belarus",
+      "Russia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Belarus zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Belarus"
+  },
+  {
+    "id": "zászlórészlet#71",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gd_1000px_crop_001_20260215_210557.jpg",
+    "options": [
+      "Grenada",
+      "Gambia",
+      "Syria",
+      "Zimbabwe"
+    ],
+    "correct": 0,
+    "explanation": "Ez Grenada zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Grenada"
+  },
+  {
+    "id": "zászlórészlet#72",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bl_1000px_crop_001_20260215_213246.jpg",
+    "options": [
+      "Gabon",
+      "Mayotte",
+      "Saint Barthélemy",
+      "Syria"
+    ],
+    "correct": 2,
+    "explanation": "Ez Saint Barthélemy zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saint Barthélemy"
+  },
+  {
+    "id": "zászlórészlet#73",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gq_1000px_crop_001_20260215_205952.jpg",
+    "options": [
+      "Equatorial Guinea",
+      "Gabon",
+      "Cameroon",
+      "Nicaragua"
+    ],
+    "correct": 0,
+    "explanation": "Ez Equatorial Guinea zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Equatorial Guinea"
+  },
+  {
+    "id": "zászlórészlet#74",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sb_1000px_crop_001_20260215_192857.jpg",
+    "options": [
+      "Ghana",
+      "Costa Rica",
+      "Solomon Islands",
+      "Turkmenistan"
+    ],
+    "correct": 2,
+    "explanation": "Ez Solomon Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Solomon Islands"
+  },
+  {
+    "id": "zászlórészlet#75",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cu_1000px_crop_001_20260215_211925.jpg",
+    "options": [
+      "Cuba",
+      "Sierra Leone",
+      "Mali",
+      "Saint Barthélemy"
+    ],
+    "correct": 0,
+    "explanation": "Ez Cuba zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cuba"
+  },
+  {
+    "id": "zászlórészlet#76",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/hm_1000px_crop_001_20260215_205541.jpg",
+    "options": [
+      "Heard Island and McDonald Islands",
+      "Kiribati",
+      "Jersey",
+      "Brunei"
+    ],
+    "correct": 0,
+    "explanation": "Ez Heard Island and McDonald Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Heard Island and McDonald Islands"
+  },
+  {
+    "id": "zászlórészlet#77",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mn_1000px_crop_001_20260215_202640.jpg",
+    "options": [
+      "Niger",
+      "China",
+      "Russia",
+      "Mongolia"
+    ],
+    "correct": 3,
+    "explanation": "Ez Mongolia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Mongolia"
+  },
+  {
+    "id": "zászlórészlet#78",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bo_1000px_crop_001_20260215_213117.jpg",
+    "options": [
+      "Peru",
+      "Brazil",
+      "Bolivia",
+      "Argentina"
+    ],
+    "correct": 2,
+    "explanation": "Ez Bolivia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Bolivia"
+  },
+  {
+    "id": "zászlórészlet#79",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sa_1000px_crop_001_20260215_192920.jpg",
+    "options": [
+      "Oman",
+      "Saudi Arabia",
+      "Jordan",
+      "Kuwait"
+    ],
+    "correct": 1,
+    "explanation": "Ez Saudi Arabia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saudi Arabia"
+  },
+  {
+    "id": "zászlórészlet#80",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mw_1000px_crop_001_20260215_201955.jpg",
+    "options": [
+      "Malawi",
+      "Mozambique",
+      "Zambia",
+      "Tanzania"
+    ],
+    "correct": 0,
+    "explanation": "Ez Malawi zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Malawi"
+  },
+  {
+    "id": "zászlórészlet#81",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ca_1000px_crop_001_20260215_212725.jpg",
+    "options": [
+      "Canada",
+      "Nepal",
+      "Panama",
+      "United States"
+    ],
+    "correct": 0,
+    "explanation": "Ez Canada zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Canada"
+  },
+  {
+    "id": "zászlórészlet#82",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bs_1000px_crop_001_20260215_212954.jpg",
+    "options": [
+      "Botswana",
+      "Bahamas",
+      "Pitcairn Islands",
+      "Australia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Bahamas zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Bahamas"
+  },
+  {
+    "id": "zászlórészlet#83",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/aw_1000px_crop_001_20260215_213739.jpg",
+    "options": [
+      "Georgia",
+      "Jamaica",
+      "Uzbekistan",
+      "Aruba"
+    ],
+    "correct": 3,
+    "explanation": "Ez Aruba zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Aruba"
+  },
+  {
+    "id": "zászlórészlet#84",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/no_1000px_crop_001_20260215_194754.jpg",
+    "options": [
+      "Russia",
+      "Finland",
+      "Sweden",
+      "Norway"
+    ],
+    "correct": 3,
+    "explanation": "Ez Norway zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Norway"
+  },
+  {
+    "id": "zászlórészlet#85",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gt_1000px_crop_001_20260215_205805.jpg",
+    "options": [
+      "Belize",
+      "El Salvador",
+      "Mexico",
+      "Guatemala"
+    ],
+    "correct": 3,
+    "explanation": "Ez Guatemala zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Guatemala"
+  },
+  {
+    "id": "zászlórészlet#86",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gs_1000px_crop_001_20260215_205840.jpg",
+    "options": [
+      "Slovakia",
+      "Bulgaria",
+      "Western Sahara",
+      "South Georgia and the South Sandwich Islands"
+    ],
+    "correct": 3,
+    "explanation": "Ez South Georgia and the South Sandwich Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "South Georgia and the South Sandwich Islands"
+  },
+  {
+    "id": "zászlórészlet#87",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/uy_1000px_crop_001_20260215_182612.jpg",
+    "options": [
+      "Uruguay",
+      "Brazil",
+      "Dominican Republic",
+      "Argentina"
+    ],
+    "correct": 0,
+    "explanation": "Ez Uruguay zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Uruguay"
+  },
+  {
+    "id": "zászlórészlet#88",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tz_1000px_crop_001_20260215_182801.jpg",
+    "options": [
+      "Tanzania",
+      "Malawi",
+      "Zambia",
+      "Mozambique"
+    ],
+    "correct": 0,
+    "explanation": "Ez Tanzania zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Tanzania"
+  },
+  {
+    "id": "zászlórészlet#89",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/es_1000px_crop_001_20260215_211022.jpg",
+    "options": [
+      "Spain",
+      "Portugal",
+      "France",
+      "Morocco"
+    ],
+    "correct": 0,
+    "explanation": "Ez Spain zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Spain"
+  },
+  {
+    "id": "zászlórészlet#90",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/do_1000px_crop_001_20260215_211414.jpg",
+    "options": [
+      "Dominican Republic",
+      "Haiti",
+      "Lesotho",
+      "Canada"
+    ],
+    "correct": 0,
+    "explanation": "Ez Dominican Republic zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Dominican Republic"
+  },
+  {
+    "id": "zászlórészlet#91",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/uy_1000px_crop_001_20260215_182630.jpg",
+    "options": [
+      "Brazil",
+      "Suriname",
+      "Argentina",
+      "Uruguay"
+    ],
+    "correct": 3,
+    "explanation": "Ez Uruguay zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Uruguay"
+  },
+  {
+    "id": "zászlórészlet#92",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ge_1000px_crop_001_20260215_210526.jpg",
+    "options": [
+      "Georgia",
+      "Russia",
+      "Azerbaijan",
+      "Armenia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Georgia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Georgia"
+  },
+  {
+    "id": "zászlórészlet#93",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/dz_1000px_crop_001_20260215_211346.jpg",
+    "options": [
+      "Tunisia",
+      "Libya",
+      "Algeria",
+      "Mali"
+    ],
+    "correct": 2,
+    "explanation": "Ez Algeria zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Algeria"
+  },
+  {
+    "id": "zászlórészlet#94",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/af_1000px_crop_001_20260215_214210.jpg",
+    "options": [
+      "Turkmenistan",
+      "Uzbekistan",
+      "Afghanistan",
+      "Tajikistan"
+    ],
+    "correct": 2,
+    "explanation": "Ez Afghanistan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Afghanistan"
+  },
+  {
+    "id": "zászlórészlet#95",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ps_1000px_crop_001_20260215_193535.jpg",
+    "options": [
+      "Egypt",
+      "Jordan",
+      "Palestine",
+      "Israel"
+    ],
+    "correct": 2,
+    "explanation": "Ez Palestine zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Palestine"
+  },
+  {
+    "id": "zászlórészlet#96",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/nf_1000px_crop_001_20260215_194919.jpg",
+    "options": [
+      "Brunei",
+      "Norfolk Island",
+      "Jersey",
+      "Syria"
+    ],
+    "correct": 1,
+    "explanation": "Ez Norfolk Island zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Norfolk Island"
+  },
+  {
+    "id": "zászlórészlet#97",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/fm_1000px_crop_001_20260215_210722.jpg",
+    "options": [
+      "Portugal",
+      "Philippines",
+      "Micronesia",
+      "Antigua and Barbuda"
+    ],
+    "correct": 2,
+    "explanation": "Ez Micronesia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Micronesia"
+  },
+  {
+    "id": "zászlórészlet#98",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cl_1000px_crop_001_20260215_212305.jpg",
+    "options": [
+      "Chile",
+      "Bolivia",
+      "Peru",
+      "Argentina"
+    ],
+    "correct": 0,
+    "explanation": "Ez Chile zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Chile"
+  },
+  {
+    "id": "zászlórészlet#99",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gh_1000px_crop_001_20260215_210335.jpg",
+    "options": [
+      "Burkina Faso",
+      "Ghana",
+      "Togo",
+      "Côte d'Ivoire (Ivory Coast)"
+    ],
+    "correct": 1,
+    "explanation": "Ez Ghana zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Ghana"
+  },
+  {
+    "id": "zászlórészlet#100",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ad_1000px_crop_001_20260215_214224.jpg",
+    "options": [
+      "Andorra",
+      "Equatorial Guinea",
+      "France",
+      "Spain"
+    ],
+    "correct": 0,
+    "explanation": "Ez Andorra zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Andorra"
+  },
+  {
+    "id": "zászlórészlet#101",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/na_1000px_crop_001_20260215_195315.jpg",
+    "options": [
+      "Botswana",
+      "South Africa",
+      "Namibia",
+      "Zambia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Namibia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Namibia"
+  },
+  {
+    "id": "zászlórészlet#102",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kn_1000px_crop_001_20260215_204118.jpg",
+    "options": [
+      "North Korea",
+      "Heard Island and McDonald Islands",
+      "Saint Kitts and Nevis",
+      "Belarus"
+    ],
+    "correct": 2,
+    "explanation": "Ez Saint Kitts and Nevis zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "id": "zászlórészlet#103",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ve_1000px_crop_001_20260215_182412.jpg",
+    "options": [
+      "Guyana",
+      "Venezuela",
+      "Brazil",
+      "Colombia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Venezuela zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Venezuela"
+  },
+  {
+    "id": "zászlórészlet#104",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gu_1000px_crop_001_20260215_205720.jpg",
+    "options": [
+      "Mongolia",
+      "France",
+      "Falkland Islands",
+      "Guam"
+    ],
+    "correct": 3,
+    "explanation": "Ez Guam zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Guam"
+  },
+  {
+    "id": "zászlórészlet#105",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pk_1000px_crop_001_20260215_194049.jpg",
+    "options": [
+      "Pakistan",
+      "Afghanistan",
+      "China",
+      "Iran"
+    ],
+    "correct": 0,
+    "explanation": "Ez Pakistan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Pakistan"
+  },
+  {
+    "id": "zászlórészlet#106",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/lc_1000px_crop_001_20260215_203452.jpg",
+    "options": [
+      "Bhutan",
+      "Saint Lucia",
+      "Mauritania",
+      "Mali"
+    ],
+    "correct": 1,
+    "explanation": "Ez Saint Lucia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saint Lucia"
+  },
+  {
+    "id": "zászlórészlet#107",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bn_1000px_crop_001_20260215_213140.jpg",
+    "options": [
+      "Brunei",
+      "Vatican City",
+      "Malaysia",
+      "South Georgia and the South Sandwich Islands"
+    ],
+    "correct": 0,
+    "explanation": "Ez Brunei zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Brunei"
+  },
+  {
+    "id": "zászlórészlet#108",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kw_1000px_crop_001_20260215_203737.jpg",
+    "options": [
+      "Kuwait",
+      "Iraq",
+      "Cambodia",
+      "Saudi Arabia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Kuwait zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Kuwait"
+  },
+  {
+    "id": "zászlórészlet#109",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pt_1000px_crop_001_20260215_193505.jpg",
+    "options": [
+      "Mexico",
+      "Belize",
+      "Spain",
+      "Portugal"
+    ],
+    "correct": 3,
+    "explanation": "Ez Portugal zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Portugal"
+  },
+  {
+    "id": "zászlórészlet#110",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kr_1000px_crop_001_20260215_203845.jpg",
+    "options": [
+      "Micronesia",
+      "North Korea",
+      "Mali",
+      "South Korea"
+    ],
+    "correct": 3,
+    "explanation": "Ez South Korea zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "South Korea"
+  },
+  {
+    "id": "zászlórészlet#111",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cv_1000px_crop_001_20260215_211847.jpg",
+    "options": [
+      "Cape Verde",
+      "Somalia",
+      "Serbia",
+      "Burkina Faso"
+    ],
+    "correct": 0,
+    "explanation": "Ez Cape Verde zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cape Verde"
+  },
+  {
+    "id": "zászlórészlet#112",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pw_1000px_crop_001_20260215_193412.jpg",
+    "options": [
+      "Saint Barthélemy",
+      "Palau",
+      "Iran",
+      "Palestine"
+    ],
+    "correct": 1,
+    "explanation": "Ez Palau zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Palau"
+  },
+  {
+    "id": "zászlórészlet#113",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/il_1000px_crop_001_20260215_205316.jpg",
+    "options": [
+      "Israel",
+      "Palestine",
+      "Jordan",
+      "Egypt"
+    ],
+    "correct": 0,
+    "explanation": "Ez Israel zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Israel"
+  },
+  {
+    "id": "zászlórészlet#114",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/zm_1000px_crop_001_20260215_181911.jpg",
+    "options": [
+      "Zambia",
+      "Tanzania",
+      "DR Congo",
+      "Mozambique"
+    ],
+    "correct": 0,
+    "explanation": "Ez Zambia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Zambia"
+  },
+  {
+    "id": "zászlórészlet#115",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bi_1000px_crop_001_20260215_213335.jpg",
+    "options": [
+      "Tanzania",
+      "DR Congo",
+      "Burundi",
+      "Rwanda"
+    ],
+    "correct": 2,
+    "explanation": "Ez Burundi zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Burundi"
+  },
+  {
+    "id": "zászlórészlet#116",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/fi_1000px_crop_001_20260215_210859.jpg",
+    "options": [
+      "Russia",
+      "Finland",
+      "Norway",
+      "Sweden"
+    ],
+    "correct": 1,
+    "explanation": "Ez Finland zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Finland"
+  },
+  {
+    "id": "zászlórészlet#117",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/vg_1000px_crop_001_20260215_182326.jpg",
+    "options": [
+      "Jordan",
+      "Benin",
+      "Italy",
+      "British Virgin Islands"
+    ],
+    "correct": 3,
+    "explanation": "Ez British Virgin Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "British Virgin Islands"
+  },
+  {
+    "id": "zászlórészlet#118",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/fj_1000px_crop_001_20260215_210826.jpg",
+    "options": [
+      "Fiji",
+      "Mozambique",
+      "Micronesia",
+      "Falkland Islands"
+    ],
+    "correct": 0,
+    "explanation": "Ez Fiji zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Fiji"
+  },
+  {
+    "id": "zászlórészlet#119",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mz_1000px_crop_001_20260215_195429.jpg",
+    "options": [
+      "Malawi",
+      "Eswatini (Swaziland)",
+      "Tanzania",
+      "Mozambique"
+    ],
+    "correct": 3,
+    "explanation": "Ez Mozambique zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Mozambique"
+  },
+  {
+    "id": "zászlórészlet#120",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tf_1000px_crop_001_20260215_190036.jpg",
+    "options": [
+      "French Southern Territories",
+      "Central African Republic",
+      "Czechia",
+      "Jersey"
+    ],
+    "correct": 0,
+    "explanation": "Ez French Southern Territories zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "French Southern Territories"
+  },
+  {
+    "id": "zászlórészlet#121",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ba_1000px_crop_001_20260215_213554.jpg",
+    "options": [
+      "Montenegro",
+      "Serbia",
+      "Bosnia and Herzegovina",
+      "Croatia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Bosnia and Herzegovina zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Bosnia and Herzegovina"
+  },
+  {
+    "id": "zászlórészlet#122",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/az_1000px_crop_001_20260215_213630.jpg",
+    "options": [
+      "Turkey",
+      "Armenia",
+      "Iran",
+      "Azerbaijan"
+    ],
+    "correct": 3,
+    "explanation": "Ez Azerbaijan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Azerbaijan"
+  },
+  {
+    "id": "zászlórészlet#123",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ai_1000px_crop_001_20260215_214020.jpg",
+    "options": [
+      "Bahrain",
+      "Macao",
+      "Australia",
+      "Anguilla"
+    ],
+    "correct": 3,
+    "explanation": "Ez Anguilla zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Anguilla"
+  },
+  {
+    "id": "zászlórészlet#124",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/fo_1000px_crop_001_20260215_210703.jpg",
+    "options": [
+      "Tanzania",
+      "North Macedonia",
+      "Guam",
+      "Faroe Islands"
+    ],
+    "correct": 3,
+    "explanation": "Ez Faroe Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Faroe Islands"
+  },
+  {
+    "id": "zászlórészlet#125",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tk_1000px_crop_001_20260215_183342.jpg",
+    "options": [
+      "El Salvador",
+      "U.S. Virgin Islands",
+      "Tokelau",
+      "Angola"
+    ],
+    "correct": 2,
+    "explanation": "Ez Tokelau zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Tokelau"
+  },
+  {
+    "id": "zászlórészlet#126",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/vi_1000px_crop_001_20260215_182251.jpg",
+    "options": [
+      "U.S. Virgin Islands",
+      "Palestine",
+      "Zambia",
+      "Martinique"
+    ],
+    "correct": 0,
+    "explanation": "Ez U.S. Virgin Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "U.S. Virgin Islands"
+  },
+  {
+    "id": "zászlórészlet#127",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/br_1000px_crop_001_20260215_213023.jpg",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Guyana",
+      "Colombia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Brazil zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Brazil"
+  },
+  {
+    "id": "zászlórészlet#128",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mq_1000px_crop_001_20260215_202533.jpg",
+    "options": [
+      "Iraq",
+      "Kenya",
+      "Turkmenistan",
+      "Martinique"
+    ],
+    "correct": 3,
+    "explanation": "Ez Martinique zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Martinique"
+  },
+  {
+    "id": "zászlórészlet#129",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cr_1000px_crop_001_20260215_212012.jpg",
+    "options": [
+      "Nicaragua",
+      "Costa Rica",
+      "Panama",
+      "Heard Island and McDonald Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Costa Rica zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Costa Rica"
+  },
+  {
+    "id": "zászlórészlet#130",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mo_1000px_crop_001_20260215_202612.jpg",
+    "options": [
+      "Macao",
+      "São Tomé and Príncipe",
+      "Saudi Arabia",
+      "Guinea"
+    ],
+    "correct": 0,
+    "explanation": "Ez Macao zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Macao"
+  },
+  {
+    "id": "zászlórészlet#131",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bd_1000px_crop_001_20260215_213425.jpg",
+    "options": [
+      "Turkmenistan",
+      "Bangladesh",
+      "India",
+      "Myanmar"
+    ],
+    "correct": 1,
+    "explanation": "Ez Bangladesh zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Bangladesh"
+  },
+  {
+    "id": "zászlórészlet#132",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ss_1000px_crop_001_20260215_192142.jpg",
+    "options": [
+      "Sudan",
+      "Central African Republic",
+      "South Sudan",
+      "Kenya"
+    ],
+    "correct": 2,
+    "explanation": "Ez South Sudan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "South Sudan"
+  },
+  {
+    "id": "zászlórészlet#133",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/re_1000px_crop_001_20260215_193138.jpg",
+    "options": [
+      "Venezuela",
+      "Armenia",
+      "Bhutan",
+      "Réunion"
+    ],
+    "correct": 3,
+    "explanation": "Ez Réunion zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Réunion"
+  },
+  {
+    "id": "zászlórészlet#134",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cn_1000px_crop_001_20260215_212122.jpg",
+    "options": [
+      "North Korea",
+      "China",
+      "Bhutan",
+      "Russia"
+    ],
+    "correct": 1,
+    "explanation": "Ez China zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "China"
+  },
+  {
+    "id": "zászlórészlet#135",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tg_1000px_crop_001_20260215_183547.jpg",
+    "options": [
+      "Benin",
+      "Burkina Faso",
+      "Togo",
+      "Ghana"
+    ],
+    "correct": 2,
+    "explanation": "Ez Togo zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Togo"
+  },
+  {
+    "id": "zászlórészlet#136",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/iq_1000px_crop_001_20260215_205028.jpg",
+    "options": [
+      "Syria",
+      "Iraq",
+      "Iran",
+      "Saudi Arabia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Iraq zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Iraq"
+  },
+  {
+    "id": "zászlórészlet#137",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/hr_1000px_crop_001_20260215_205446.jpg",
+    "options": [
+      "Croatia",
+      "Montenegro",
+      "Hungary",
+      "Bosnia and Herzegovina"
+    ],
+    "correct": 0,
+    "explanation": "Ez Croatia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Croatia"
+  },
+  {
+    "id": "zászlórészlet#138",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/dj_1000px_crop_001_20260215_211548.jpg",
+    "options": [
+      "Ethiopia",
+      "Eritrea",
+      "Djibouti",
+      "Somalia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Djibouti zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Djibouti"
+  },
+  {
+    "id": "zászlórészlet#139",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sy_1000px_crop_001_20260215_191755.jpg",
+    "options": [
+      "Iraq",
+      "Syria",
+      "Turkey",
+      "Jordan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Syria zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Syria"
+  },
+  {
+    "id": "zászlórészlet#140",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/th_1000px_crop_001_20260215_183503.jpg",
+    "options": [
+      "Cambodia",
+      "Laos",
+      "Thailand",
+      "Myanmar"
+    ],
+    "correct": 2,
+    "explanation": "Ez Thailand zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Thailand"
+  },
+  {
+    "id": "zászlórészlet#141",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cd_1000px_crop_001_20260215_212658.jpg",
+    "options": [
+      "Burundi",
+      "South Sudan",
+      "Uganda",
+      "DR Congo"
+    ],
+    "correct": 3,
+    "explanation": "Ez DR Congo zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "DR Congo"
+  },
+  {
+    "id": "zászlórészlet#142",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/lr_1000px_crop_001_20260215_203304.jpg",
+    "options": [
+      "Côte d'Ivoire (Ivory Coast)",
+      "Liberia",
+      "Sierra Leone",
+      "Guinea"
+    ],
+    "correct": 1,
+    "explanation": "Ez Liberia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Liberia"
+  },
+  {
+    "id": "zászlórészlet#143",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gm_1000px_crop_001_20260215_210126.jpg",
+    "options": [
+      "Senegal",
+      "Gambia",
+      "Tanzania",
+      "Solomon Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Gambia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Gambia"
+  },
+  {
+    "id": "zászlórészlet#144",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cf_1000px_crop_001_20260215_212638.jpg",
+    "options": [
+      "DR Congo",
+      "Central African Republic",
+      "Sudan",
+      "Chad"
+    ],
+    "correct": 1,
+    "explanation": "Ez Central African Republic zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Central African Republic"
+  },
+  {
+    "id": "zászlórészlet#145",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/lb_1000px_crop_001_20260215_203521.jpg",
+    "options": [
+      "Israel",
+      "Bangladesh",
+      "Syria",
+      "Lebanon"
+    ],
+    "correct": 3,
+    "explanation": "Ez Lebanon zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Lebanon"
+  },
+  {
+    "id": "zászlórészlet#146",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gy_1000px_crop_001_20260215_205640.jpg",
+    "options": [
+      "Guyana",
+      "Heard Island and McDonald Islands",
+      "Zimbabwe",
+      "Tuvalu"
+    ],
+    "correct": 0,
+    "explanation": "Ez Guyana zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Guyana"
+  },
+  {
+    "id": "zászlórészlet#147",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/io_1000px_crop_001_20260215_205107.jpg",
+    "options": [
+      "Paraguay",
+      "Aruba",
+      "Kuwait",
+      "British Indian Ocean Territory"
+    ],
+    "correct": 3,
+    "explanation": "Ez British Indian Ocean Territory zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "British Indian Ocean Territory"
+  },
+  {
+    "id": "zászlórészlet#148",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/au_1000px_crop_001_20260215_213821.jpg",
+    "options": [
+      "Togo",
+      "Martinique",
+      "Australia",
+      "Mozambique"
+    ],
+    "correct": 2,
+    "explanation": "Ez Australia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Australia"
+  },
+  {
+    "id": "zászlórészlet#149",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cx_1000px_crop_001_20260215_211716.jpg",
+    "options": [
+      "Macao",
+      "Christmas Island",
+      "Albania",
+      "Morocco"
+    ],
+    "correct": 1,
+    "explanation": "Ez Christmas Island zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Christmas Island"
+  },
+  {
+    "id": "zászlórészlet#150",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mx_1000px_crop_001_20260215_195548.jpg",
+    "options": [
+      "Mexico",
+      "Guatemala",
+      "Belize",
+      "United States"
+    ],
+    "correct": 0,
+    "explanation": "Ez Mexico zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Mexico"
+  },
+  {
+    "id": "zászlórészlet#151",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/la_1000px_crop_001_20260215_203553.jpg",
+    "options": [
+      "Thailand",
+      "China",
+      "Myanmar",
+      "Laos"
+    ],
+    "correct": 3,
+    "explanation": "Ez Laos zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Laos"
+  },
+  {
+    "id": "zászlórészlet#152",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sg_1000px_crop_001_20260215_192731.jpg",
+    "options": [
+      "Nauru",
+      "Singapore",
+      "Saint Vincent and the Grenadines",
+      "Equatorial Guinea"
+    ],
+    "correct": 1,
+    "explanation": "Ez Singapore zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Singapore"
+  },
+  {
+    "id": "zászlórészlet#153",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mh_1000px_crop_001_20260215_202901.jpg",
+    "options": [
+      "Liechtenstein",
+      "Nepal",
+      "Marshall Islands",
+      "Seychelles"
+    ],
+    "correct": 2,
+    "explanation": "Ez Marshall Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Marshall Islands"
+  },
+  {
+    "id": "zászlórészlet#154",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bz_1000px_crop_001_20260215_212803.jpg",
+    "options": [
+      "Mexico",
+      "Guatemala",
+      "Belize",
+      "Canada"
+    ],
+    "correct": 2,
+    "explanation": "Ez Belize zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Belize"
+  },
+  {
+    "id": "zászlórészlet#155",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pg_1000px_crop_001_20260215_194206.jpg",
+    "options": [
+      "Mauritius",
+      "Indonesia",
+      "Tokelau",
+      "Papua New Guinea"
+    ],
+    "correct": 3,
+    "explanation": "Ez Papua New Guinea zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Papua New Guinea"
+  },
+  {
+    "id": "zászlórészlet#156",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gp_1000px_crop_001_20260215_210035.jpg",
+    "options": [
+      "Guadeloupe",
+      "DR Congo",
+      "Tuvalu",
+      "Seychelles"
+    ],
+    "correct": 0,
+    "explanation": "Ez Guadeloupe zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Guadeloupe"
+  },
+  {
+    "id": "zászlórészlet#157",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/eh_1000px_crop_001_20260215_211150.jpg",
+    "options": [
+      "Guyana",
+      "Japan",
+      "Papua New Guinea",
+      "Western Sahara"
+    ],
+    "correct": 3,
+    "explanation": "Ez Western Sahara zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Western Sahara"
+  },
+  {
+    "id": "zászlórészlet#158",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/kp_1000px_crop_001_20260215_203947.jpg",
+    "options": [
+      "South Korea",
+      "Russia",
+      "China",
+      "North Korea"
+    ],
+    "correct": 3,
+    "explanation": "Ez North Korea zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "North Korea"
+  },
+  {
+    "id": "zászlórészlet#159",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ck_1000px_crop_001_20260215_212345.jpg",
+    "options": [
+      "Guinea",
+      "Cook Islands",
+      "Indonesia",
+      "Palestine"
+    ],
+    "correct": 1,
+    "explanation": "Ez Cook Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cook Islands"
+  },
+  {
+    "id": "zászlórészlet#160",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/me_1000px_crop_001_20260215_203029.jpg",
+    "options": [
+      "Montenegro",
+      "Croatia",
+      "Serbia",
+      "Albania"
+    ],
+    "correct": 0,
+    "explanation": "Ez Montenegro zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Montenegro"
+  },
+  {
+    "id": "zászlórészlet#161",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/is_1000px_crop_001_20260215_204854.jpg",
+    "options": [
+      "Iceland",
+      "Maldives",
+      "Vanuatu",
+      "Vietnam"
+    ],
+    "correct": 0,
+    "explanation": "Ez Iceland zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Iceland"
+  },
+  {
+    "id": "zászlórészlet#162",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mg_1000px_crop_001_20260215_202943.jpg",
+    "options": [
+      "Nauru",
+      "Madagascar",
+      "Sri Lanka",
+      "Syria"
+    ],
+    "correct": 1,
+    "explanation": "Ez Madagascar zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Madagascar"
+  },
+  {
+    "id": "zászlórészlet#163",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bb_1000px_crop_001_20260215_213459.jpg",
+    "options": [
+      "Barbados",
+      "Mongolia",
+      "Macao",
+      "Vanuatu"
+    ],
+    "correct": 0,
+    "explanation": "Ez Barbados zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Barbados"
+  },
+  {
+    "id": "zászlórészlet#164",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ly_1000px_crop_001_20260215_203155.jpg",
+    "options": [
+      "Tunisia",
+      "Chad",
+      "Sudan",
+      "Libya"
+    ],
+    "correct": 3,
+    "explanation": "Ez Libya zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Libya"
+  },
+  {
+    "id": "zászlórészlet#165",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/pn_1000px_crop_001_20260215_193843.jpg",
+    "options": [
+      "Pitcairn Islands",
+      "Barbados",
+      "Israel",
+      "Solomon Islands"
+    ],
+    "correct": 0,
+    "explanation": "Ez Pitcairn Islands zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Pitcairn Islands"
+  },
+  {
+    "id": "zászlórészlet#166",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cy_1000px_crop_001_20260215_211638.jpg",
+    "options": [
+      "Burkina Faso",
+      "Nicaragua",
+      "Hong Kong",
+      "Cyprus"
+    ],
+    "correct": 3,
+    "explanation": "Ez Cyprus zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cyprus"
+  },
+  {
+    "id": "zászlórészlet#167",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/vc_1000px_crop_001_20260215_182444.jpg",
+    "options": [
+      "Saint Vincent and the Grenadines",
+      "Vatican City",
+      "Tunisia",
+      "Tokelau"
+    ],
+    "correct": 0,
+    "explanation": "Ez Saint Vincent and the Grenadines zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Saint Vincent and the Grenadines"
+  },
+  {
+    "id": "zászlórészlet#168",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/my_1000px_crop_001_20260215_195456.jpg",
+    "options": [
+      "Bonaire, Sint Eustatius and Saba",
+      "Peru",
+      "Malaysia",
+      "China"
+    ],
+    "correct": 2,
+    "explanation": "Ez Malaysia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Malaysia"
+  },
+  {
+    "id": "zászlórészlet#169",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/vu_1000px_crop_001_20260215_182156.jpg",
+    "options": [
+      "Iceland",
+      "Luxembourg",
+      "Vanuatu",
+      "Canada"
+    ],
+    "correct": 2,
+    "explanation": "Ez Vanuatu zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Vanuatu"
+  },
+  {
+    "id": "zászlórészlet#170",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gg_1000px_crop_001_20260215_210421.jpg",
+    "options": [
+      "Guernsey",
+      "Afghanistan",
+      "Liechtenstein",
+      "Albania"
+    ],
+    "correct": 0,
+    "explanation": "Ez Guernsey zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Guernsey"
+  },
+  {
+    "id": "zászlórészlet#171",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sv_1000px_crop_001_20260215_192010.jpg",
+    "options": [
+      "Angola",
+      "El Salvador",
+      "Kyrgyzstan",
+      "U.S. Virgin Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez El Salvador zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "El Salvador"
+  },
+  {
+    "id": "zászlórészlet#172",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ke_1000px_crop_001_20260215_204543.jpg",
+    "options": [
+      "Uganda",
+      "Kenya",
+      "Somalia",
+      "Tanzania"
+    ],
+    "correct": 1,
+    "explanation": "Ez Kenya zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Kenya"
+  },
+  {
+    "id": "zászlórészlet#173",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ch_1000px_crop_001_20260215_212412.jpg",
+    "options": [
+      "France",
+      "Liechtenstein",
+      "Switzerland",
+      "Austria"
+    ],
+    "correct": 2,
+    "explanation": "Ez Switzerland zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Switzerland"
+  },
+  {
+    "id": "zászlórészlet#174",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/rw_1000px_crop_001_20260215_192936.jpg",
+    "options": [
+      "Burundi",
+      "Uganda",
+      "Rwanda",
+      "Tanzania"
+    ],
+    "correct": 2,
+    "explanation": "Ez Rwanda zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Rwanda"
+  },
+  {
+    "id": "zászlórészlet#175",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/km_1000px_crop_001_20260215_204155.jpg",
+    "options": [
+      "Comoros",
+      "Madagascar",
+      "Bonaire, Sint Eustatius and Saba",
+      "South Sudan"
+    ],
+    "correct": 0,
+    "explanation": "Ez Comoros zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Comoros"
+  },
+  {
+    "id": "zászlórészlet#176",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/va_1000px_crop_001_20260215_182527.jpg",
+    "options": [
+      "Italy",
+      "Vatican City",
+      "Trinidad and Tobago",
+      "Palestine"
+    ],
+    "correct": 1,
+    "explanation": "Ez Vatican City zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Vatican City"
+  },
+  {
+    "id": "zászlórészlet#177",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/vn_1000px_crop_001_20260215_181801.jpg",
+    "options": [
+      "China",
+      "Laos",
+      "Cambodia",
+      "Vietnam"
+    ],
+    "correct": 3,
+    "explanation": "Ez Vietnam zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Vietnam"
+  },
+  {
+    "id": "zászlórészlet#178",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/wf_1000px_crop_001_20260215_182121.jpg",
+    "options": [
+      "Luxembourg",
+      "Serbia",
+      "Wallis and Futuna",
+      "Madagascar"
+    ],
+    "correct": 2,
+    "explanation": "Ez Wallis and Futuna zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Wallis and Futuna"
+  },
+  {
+    "id": "zászlórészlet#179",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tj_1000px_crop_001_20260215_183426.jpg",
+    "options": [
+      "Kyrgyzstan",
+      "Uzbekistan",
+      "Tajikistan",
+      "Afghanistan"
+    ],
+    "correct": 2,
+    "explanation": "Ez Tajikistan zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Tajikistan"
+  },
+  {
+    "id": "zászlórészlet#180",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/bj_1000px_crop_001_20260215_213308.jpg",
+    "options": [
+      "Benin",
+      "Niger",
+      "Togo",
+      "Nigeria"
+    ],
+    "correct": 0,
+    "explanation": "Ez Benin zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Benin"
+  },
+  {
+    "id": "zászlórészlet#181",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/om_1000px_crop_001_20260215_194354.jpg",
+    "options": [
+      "Oman",
+      "United Arab Emirates",
+      "Saudi Arabia",
+      "Yemen"
+    ],
+    "correct": 0,
+    "explanation": "Ez Oman zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Oman"
+  },
+  {
+    "id": "zászlórészlet#182",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sc_1000px_crop_001_20260215_192831.jpg",
+    "options": [
+      "Brazil",
+      "Namibia",
+      "Turkey",
+      "Seychelles"
+    ],
+    "correct": 3,
+    "explanation": "Ez Seychelles zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Seychelles"
+  },
+  {
+    "id": "zászlórészlet#183",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ls_1000px_crop_001_20260215_203232.jpg",
+    "options": [
+      "Ecuador",
+      "United Kingdom",
+      "Lesotho",
+      "South Africa"
+    ],
+    "correct": 2,
+    "explanation": "Ez Lesotho zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Lesotho"
+  },
+  {
+    "id": "zászlórészlet#184",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tv_1000px_crop_001_20260215_182914.jpg",
+    "options": [
+      "Pitcairn Islands",
+      "Portugal",
+      "Tuvalu",
+      "Argentina"
+    ],
+    "correct": 2,
+    "explanation": "Ez Tuvalu zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Tuvalu"
+  },
+  {
+    "id": "zászlórészlet#185",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/hk_1000px_crop_001_20260215_205617.jpg",
+    "options": [
+      "Germany",
+      "Turkmenistan",
+      "Hong Kong",
+      "DR Congo"
+    ],
+    "correct": 2,
+    "explanation": "Ez Hong Kong zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Hong Kong"
+  },
+  {
+    "id": "zászlórészlet#186",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/mv_1000px_crop_001_20260215_202020.jpg",
+    "options": [
+      "Bulgaria",
+      "Maldives",
+      "Portugal",
+      "Sri Lanka"
+    ],
+    "correct": 1,
+    "explanation": "Ez Maldives zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Maldives"
+  },
+  {
+    "id": "zászlórészlet#187",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/cm_1000px_crop_001_20260215_212230.jpg",
+    "options": [
+      "Central African Republic",
+      "Equatorial Guinea",
+      "Chad",
+      "Cameroon"
+    ],
+    "correct": 3,
+    "explanation": "Ez Cameroon zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Cameroon"
+  },
+  {
+    "id": "zászlórészlet#188",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/ms_1000px_crop_001_20260215_202439.jpg",
+    "options": [
+      "Bulgaria",
+      "Solomon Islands",
+      "Paraguay",
+      "Montserrat"
+    ],
+    "correct": 3,
+    "explanation": "Ez Montserrat zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Montserrat"
+  },
+  {
+    "id": "zászlórészlet#189",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gr_1000px_crop_001_20260215_205920.jpg",
+    "options": [
+      "Albania",
+      "Greece",
+      "Bulgaria",
+      "Turkey"
+    ],
+    "correct": 1,
+    "explanation": "Ez Greece zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Greece"
+  },
+  {
+    "id": "zászlórészlet#190",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/as_1000px_crop_001_20260215_213852.jpg",
+    "options": [
+      "Heard Island and McDonald Islands",
+      "Belarus",
+      "American Samoa",
+      "Barbados"
+    ],
+    "correct": 2,
+    "explanation": "Ez American Samoa zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "American Samoa"
+  },
+  {
+    "id": "zászlórészlet#191",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/tt_1000px_crop_001_20260215_182944.jpg",
+    "options": [
+      "Trinidad and Tobago",
+      "Argentina",
+      "Benin",
+      "British Virgin Islands"
+    ],
+    "correct": 0,
+    "explanation": "Ez Trinidad and Tobago zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Trinidad and Tobago"
+  },
+  {
+    "id": "zászlórészlet#192",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/sk_1000px_crop_001_20260215_192520.jpg",
+    "options": [
+      "Poland",
+      "Austria",
+      "Czechia",
+      "Slovakia"
+    ],
+    "correct": 3,
+    "explanation": "Ez Slovakia zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Slovakia"
+  },
+  {
+    "id": "zászlórészlet#193",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/np_1000px_crop_001_20260215_194736.jpg",
+    "options": [
+      "China",
+      "French Southern Territories",
+      "Nepal",
+      "India"
+    ],
+    "correct": 2,
+    "explanation": "Ez Nepal zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Nepal"
+  },
+  {
+    "id": "zászlórészlet#194",
+    "question": "Melyik ország zászlajából származik a részlet?",
+    "logo_path": "data/flags/crop/gi_1000px_crop_001_20260215_210303.jpg",
+    "options": [
+      "Spain",
+      "Gibraltar",
+      "Malaysia",
+      "Romania"
+    ],
+    "correct": 1,
+    "explanation": "Ez Gibraltar zászlójának egy részlete.",
+    "topic": "zászlórészlet",
+    "_country_name": "Gibraltar"
+  }
+]

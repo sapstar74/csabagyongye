@@ -1,0 +1,1050 @@
+[
+  {
+    "id": "űrszondák#0",
+    "question": "Melyik volt az első ember alkotta tárgy, amely elérte egy másik égitest felszínét (a Holdat, 1959)?",
+    "options": [
+      "Luna–2",
+      "Luna–3",
+      "Ranger 4",
+      "Pioneer 4"
+    ],
+    "correct": 0,
+    "explanation": "A szovjet Luna–2 1959 szeptemberében csapódott a Holdba.",
+    "topic": "űrszondák",
+    "accept": [
+      "Luna 2",
+      "Lunyik–2"
+    ]
+  },
+  {
+    "id": "űrszondák#1",
+    "question": "Melyik szonda készítette az első felvételeket a Hold túlsó oldaláról (1959)?",
+    "options": [
+      "Luna–9",
+      "Ranger 7",
+      "Surveyor 1",
+      "Luna–3"
+    ],
+    "correct": 3,
+    "explanation": "A Luna–3 a fedélzeten hívta elő a filmet, majd beszkennelve rádión sugározta a képeket a Földre.",
+    "topic": "űrszondák",
+    "accept": [
+      "Luna 3",
+      "Lunyik–3"
+    ]
+  },
+  {
+    "id": "űrszondák#2",
+    "question": "Melyik szonda hajtotta végre az első sima leszállást a Holdon (1966)?",
+    "options": [
+      "Luna–9",
+      "Lunohod–1",
+      "Luna–2",
+      "Surveyor 1"
+    ],
+    "correct": 0,
+    "explanation": "A Luna–9 1966 februárjában szállt le, és panorámaképeket küldött; az amerikai Surveyor 1 négy hónappal később követte.",
+    "topic": "űrszondák",
+    "accept": [
+      "Luna 9"
+    ]
+  },
+  {
+    "id": "űrszondák#3",
+    "question": "Mi volt az első távirányított jármű, amely egy másik égitest felszínén közlekedett (1970)?",
+    "options": [
+      "Sojourner",
+      "Luna–16",
+      "Lunohod–1",
+      "Jutu"
+    ],
+    "correct": 2,
+    "explanation": "A szovjet holdjárót a Földről irányították; 11 hónap alatt több mint 10 km-t tett meg.",
+    "topic": "űrszondák",
+    "accept": [
+      "Lunohod 1",
+      "Lunokhod 1"
+    ]
+  },
+  {
+    "id": "űrszondák#4",
+    "question": "Melyik szonda szállt le elsőként a Hold túlsó oldalán (2019)?",
+    "options": [
+      "Csang’o–4",
+      "SLIM",
+      "Csang’o–3",
+      "Luna–9"
+    ],
+    "correct": 0,
+    "explanation": "A szonda a Von Kármán-kráterben (a magyar születésű Kármán Tódorról elnevezve) szállt le, a kapcsolatot egy közvetítő műhold biztosította. 2024-ben a Csang’o–6 mintát is hozott a túlsó oldalról.",
+    "topic": "űrszondák",
+    "accept": [
+      "Chang'e 4",
+      "Change 4",
+      "Csango 4"
+    ]
+  },
+  {
+    "id": "űrszondák#5",
+    "question": "Melyik ország szondája szállt le elsőként a Hold déli pólusának közelében (2023)?",
+    "options": [
+      "Japán",
+      "Kína",
+      "Oroszország",
+      "India"
+    ],
+    "correct": 3,
+    "explanation": "A Csandrajáan–3 Vikram leszállóegysége 2023. augusztus 23-án ért le; néhány nappal korábban az orosz Luna–25 lezuhant.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#6",
+    "question": "Melyik szonda hozott elsőként automatikusan, ember nélkül holdkőzetmintát a Földre (1970)?",
+    "options": [
+      "Luna–9",
+      "Surveyor 3",
+      "Csang’o–5",
+      "Luna–16"
+    ],
+    "correct": 3,
+    "explanation": "Mintegy 100 gramm talajt hozott a Bőség tengeréből. A következő holdi mintát a Csang’o–5 hozta 2020-ban, 44 év szünet után.",
+    "topic": "űrszondák",
+    "accept": [
+      "Luna 16"
+    ]
+  },
+  {
+    "id": "űrszondák#7",
+    "question": "Melyik szonda alkatrészeit szerelték le és hozták vissza az Apollo–12 űrhajósai 1969-ben?",
+    "options": [
+      "Surveyor 3",
+      "Surveyor 1",
+      "Luna–9",
+      "Ranger 7"
+    ],
+    "correct": 0,
+    "explanation": "Az Apollo–12 néhány száz méterre szállt le a két és fél éve ott álló szondától. A kamerája és más alkatrészei alapján vizsgálták, hogyan hat az eszközökre a holdi környezet.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#8",
+    "question": "Melyik indiai szonda segítségével mutattak ki 2009-ben vízmolekulákat a Hold felszínén?",
+    "options": [
+      "Csandrajáan–1",
+      "Csandrajáan–3",
+      "Mangaljáan",
+      "Csang’o–1"
+    ],
+    "correct": 0,
+    "explanation": "A mérést a fedélzeten vitt amerikai M3 spektrométer végezte. A szonda becsapódó egysége a déli pólus közelében csapódott a Holdba.",
+    "topic": "űrszondák",
+    "accept": [
+      "Chandrayaan-1",
+      "Csandrajaan 1"
+    ]
+  },
+  {
+    "id": "űrszondák#9",
+    "question": "Melyik ország lett az ötödik, amelyik simán leszállt a Holdon, bár a SLIM nevű szondája az orrára billenve ért földet (2024)?",
+    "options": [
+      "Dél-Korea",
+      "Izrael",
+      "Egyesült Arab Emírségek",
+      "Japán"
+    ],
+    "correct": 3,
+    "explanation": "A SLIM 100 méteren belül landolt a kijelölt ponttól, ezért „holdi mesterlövésznek” is hívták, de egy hajtómű kiesése miatt felborult.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#10",
+    "question": "Melyik volt az első teljesen sikeres, magáncég által épített holdleszállóegység (2025)?",
+    "options": [
+      "Blue Ghost",
+      "Hakuto-R",
+      "Beresheet",
+      "Odysseus"
+    ],
+    "correct": 0,
+    "explanation": "A Firefly Aerospace egysége 2025. március 2-án szállt le a Válságok tengerén, és minden célját teljesítette. Az Odysseus egy évvel korábban leszállt, de feldőlt; a Beresheet (2019) és a Hakuto-R (2023) lezuhant.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#11",
+    "question": "Melyik volt az első sikeres bolygóközi szonda, amely 1962-ben elrepült a Vénusz mellett?",
+    "options": [
+      "Venyera–1",
+      "Mariner 2",
+      "Mariner 1",
+      "Pioneer 5"
+    ],
+    "correct": 1,
+    "explanation": "A Mariner 2 kimutatta, hogy a Vénusz felszíne rendkívül forró. Elődje, a Mariner 1 a startnál megsemmisült, a szovjet Venyera–1-gyel útközben megszakadt a kapcsolat.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#12",
+    "question": "Melyik szonda küldött elsőként adatokat egy másik bolygó felszínéről (a Vénuszról, 1970)?",
+    "options": [
+      "Venyera–7",
+      "Viking 1",
+      "Mars–3",
+      "Mariner 2"
+    ],
+    "correct": 0,
+    "explanation": "A Venyera–7 mintegy 20 percig sugárzott a 475 °C-os, 90 bar nyomású felszínről.",
+    "topic": "űrszondák",
+    "accept": [
+      "Venyera 7",
+      "Venera 7"
+    ]
+  },
+  {
+    "id": "űrszondák#13",
+    "question": "Melyik felfedezőről kapta a nevét a NASA szondája, amely 1990–1994-ben radarral feltérképezte a Vénusz felszínét?",
+    "options": [
+      "Magellán Ferdinánd",
+      "Vasco da Gama",
+      "James Cook",
+      "Kolumbusz Kristóf"
+    ],
+    "correct": 0,
+    "explanation": "A Vénusz sűrű felhőzete miatt a felszín csak radarral látható; a Magellan szonda a bolygó 98%-át térképezte fel.",
+    "topic": "űrszondák",
+    "accept": [
+      "Magellan",
+      "Fernão de Magalhães"
+    ]
+  },
+  {
+    "id": "űrszondák#14",
+    "question": "Melyik bolygóhoz küldték a Mariner 10-et, amely útközben elsőként használta egy bolygó (a Vénusz) gravitációját a pályamódosításhoz?",
+    "options": [
+      "Szaturnusz",
+      "Jupiter",
+      "Merkúr",
+      "Mars"
+    ],
+    "correct": 2,
+    "explanation": "A Mariner 10 1974–75-ben háromszor repült el a Merkúr mellett; a következő Merkúr-szonda (MESSENGER) csak 2008-ban érkezett.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#15",
+    "question": "Melyik szonda készítette az első közeli felvételeket a Marsról (1965)?",
+    "options": [
+      "Viking 1",
+      "Mariner 9",
+      "Mars–2",
+      "Mariner 4"
+    ],
+    "correct": 3,
+    "explanation": "A Mariner 4 21 képe kráterekkel borított, holdszerű tájat mutatott. A Mariner 9 1971-ben elsőként állt Mars körüli pályára.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#16",
+    "question": "Mi volt a Viking-leszállóegységek (1976) egyik fő célja a Marson?",
+    "options": [
+      "A Phobos hold feltérképezése",
+      "Egy helikopter kipróbálása",
+      "Élet nyomainak keresése a talajban",
+      "Marsminták visszahozatala a Földre"
+    ],
+    "correct": 2,
+    "explanation": "A biológiai kísérletek eredménye máig vitatott, de a többség szerint nem mutattak ki életet.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#17",
+    "question": "Mi volt a neve az első marsjárónak, amelyet a Mars Pathfinder vitt magával (1997)?",
+    "options": [
+      "Curiosity",
+      "Opportunity",
+      "Spirit",
+      "Sojourner"
+    ],
+    "correct": 3,
+    "explanation": "A mindössze 10,6 kg-os, mikrohullámú sütő méretű járgány közel három hónapig működött.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#18",
+    "question": "Melyik marsjáró működött a tervezett 90 marsi nap helyett csaknem 15 évig (2004–2018)?",
+    "options": [
+      "Spirit",
+      "Opportunity",
+      "Sojourner",
+      "Csurung"
+    ],
+    "correct": 1,
+    "explanation": "Az Opportunity több mint 45 km-t tett meg; egy bolygószintű porvihar vetett véget működésének. Ikertestvére, a Spirit 2010-ig bírta.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#19",
+    "question": "Melyik kráterben szállt le a Curiosity marsjáró 2012-ben?",
+    "options": [
+      "Jezero-kráter",
+      "Victoria-kráter",
+      "Gusev-kráter",
+      "Gale-kráter"
+    ],
+    "correct": 3,
+    "explanation": "A kráter közepén emelkedik az 5,5 km magas Aeolis Mons (Sharp-hegy), amelynek üledékrétegei a Mars vizes múltjáról árulkodnak.",
+    "topic": "űrszondák",
+    "accept": [
+      "Gale"
+    ]
+  },
+  {
+    "id": "űrszondák#20",
+    "question": "Melyik marsjáró vitte magával az Ingenuity helikoptert, amely 2021-ben elsőként repült motoros meghajtással egy másik bolygón?",
+    "options": [
+      "Perseverance",
+      "Csurung",
+      "Curiosity",
+      "Opportunity"
+    ],
+    "correct": 0,
+    "explanation": "Az Ingenuity eredetileg öt próbarepülésre készült, végül 72-szer emelkedett fel.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#21",
+    "question": "Melyik ország lett a második az Egyesült Államok után, amelynek marsjárója működött a Marson (2021)?",
+    "options": [
+      "Japán",
+      "Oroszország",
+      "India",
+      "Kína"
+    ],
+    "correct": 3,
+    "explanation": "A Tienven–1 küldetés Csurung marsjárója az Utopia Planitia síkságon szállt le.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#22",
+    "question": "Melyik híres hajóról nevezték el a brit Mars-leszállóegységet, amely 2003-ban nyomtalanul eltűnt?",
+    "options": [
+      "Endeavour",
+      "Beagle",
+      "Discovery",
+      "Resolution"
+    ],
+    "correct": 1,
+    "explanation": "A Beagle 2-t Darwin hajójáról nevezték el. 2015-ben egy NASA-szonda képein megtalálták: leszállt, de napelemei nem nyíltak ki teljesen.",
+    "topic": "űrszondák",
+    "accept": [
+      "Beagle 2"
+    ]
+  },
+  {
+    "id": "űrszondák#23",
+    "question": "Melyik szonda küldte az első fényképet egy másik bolygó felszínéről (a Vénuszról, 1975)?",
+    "options": [
+      "Venyera–7",
+      "Viking 1",
+      "Venyera–9",
+      "Mars–3"
+    ],
+    "correct": 2,
+    "explanation": "A fekete-fehér panorámán lapos kőzetlapok látszanak. Az első színes vénuszi képeket és az első hangfelvételt egy másik bolygóról a Venyera–13 készítette 1982-ben.",
+    "topic": "űrszondák",
+    "accept": [
+      "Venyera 9",
+      "Venera 9"
+    ]
+  },
+  {
+    "id": "űrszondák#24",
+    "question": "Melyik szovjet szondapáros juttatott 1985-ben léggömböket a Vénusz légkörébe, majd 1986-ban elrepült a Halley-üstökös mellett?",
+    "options": [
+      "Phobos–1 és Phobos–2",
+      "Mars–2 és Mars–3",
+      "Venyera–15 és Venyera–16",
+      "Vega–1 és Vega–2"
+    ],
+    "correct": 3,
+    "explanation": "A műszerek mintegy harmada Magyarországon készült: a KFKI-ban és a BME-n épített televíziós rendszer fényképezte le elsőként egy üstökös magját, és követte azt önállóan. A név a Vénusz és a Halley orosz nevéből (Venyera, Galley) áll össze.",
+    "topic": "űrszondák",
+    "accept": [
+      "Vega",
+      "Vega 1 és Vega 2"
+    ]
+  },
+  {
+    "id": "űrszondák#25",
+    "question": "Melyik japán szondának sikerült öt évvel a kudarcba fulladt első kísérlet után Vénusz körüli pályára állnia (2015)?",
+    "options": [
+      "Hayabusa",
+      "Nozomi",
+      "Kaguja",
+      "Akacuki"
+    ],
+    "correct": 3,
+    "explanation": "2010-ben egy szelephiba miatt elszállt a bolygó mellett. Öt év Nap körüli keringés után a kis helyzetbeállító hajtóművekkel sikerült befogni.",
+    "topic": "űrszondák",
+    "accept": [
+      "Akatsuki"
+    ]
+  },
+  {
+    "id": "űrszondák#26",
+    "question": "Melyik szonda állt elsőként a Merkúr körüli pályára (2011)?",
+    "options": [
+      "Mariner 10",
+      "BepiColombo",
+      "Magellan",
+      "MESSENGER"
+    ],
+    "correct": 3,
+    "explanation": "Négy évig térképezte a bolygót, és vízjeget talált a sarki kráterek örök árnyékában. 2015-ben, kifogyó üzemanyaggal a felszínbe csapódott.",
+    "topic": "űrszondák",
+    "accept": [
+      "Messenger"
+    ]
+  },
+  {
+    "id": "űrszondák#27",
+    "question": "Melyik európai–japán közös küldetés két külön keringőegységet visz a Merkúrhoz?",
+    "options": [
+      "MESSENGER",
+      "BepiColombo",
+      "Akacuki",
+      "JUICE"
+    ],
+    "correct": 1,
+    "explanation": "A 2018-ban indult szonda kilenc bolygó melletti elrepülés után, a tervek szerint 2026 novemberében érkezik. Nevét Giuseppe „Bepi” Colombo olasz matematikusról kapta, aki a Mariner 10 Merkúr-pályáját kidolgozta.",
+    "topic": "űrszondák",
+    "accept": [
+      "Bepi Colombo"
+    ]
+  },
+  {
+    "id": "űrszondák#28",
+    "question": "Melyik szonda hajtotta végre az első sima leszállást a Marson (1971)?",
+    "options": [
+      "Mariner 9",
+      "Mars–2",
+      "Viking 1",
+      "Mars–3"
+    ],
+    "correct": 3,
+    "explanation": "A leszállóegység mindössze kb. 20 másodpercig sugárzott, és csak egy részletek nélküli, szürke képtöredéket küldött. Testvére, a Mars–2 néhány nappal korábban lezuhant.",
+    "topic": "űrszondák",
+    "accept": [
+      "Mars 3"
+    ]
+  },
+  {
+    "id": "űrszondák#29",
+    "question": "Melyik NASA-szonda veszett oda 1999-ben, mert az egyik csapat angolszász, a másik metrikus mértékegységben számolt?",
+    "options": [
+      "Beagle 2",
+      "Mars Observer",
+      "Mars Climate Orbiter",
+      "Mars Polar Lander"
+    ],
+    "correct": 2,
+    "explanation": "A hajtóműimpulzus fontsúly-másodpercben érkezett, a navigáció newtonmásodpercet várt. A szonda emiatt túl mélyen lépett a Mars légkörébe.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#30",
+    "question": "Melyik leszállóegység ásott ki és mutatott ki közvetlenül vízjeget a Mars sarkvidéki talajában (2008)?",
+    "options": [
+      "InSight",
+      "Viking 2",
+      "Spirit",
+      "Phoenix"
+    ],
+    "correct": 3,
+    "explanation": "A robotkar által kikapart fehér darabkák néhány nap alatt elszublimáltak – ez bizonyította, hogy jég volt, nem só.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#31",
+    "question": "Mit mért elsősorban a 2018-ban leszállt InSight a Marson?",
+    "options": [
+      "A légkör metántartalmát",
+      "A sarki jégsapkák vastagságát",
+      "A marsrengéseket és a bolygó belső szerkezetét",
+      "Élet nyomait a talajban"
+    ],
+    "correct": 2,
+    "explanation": "Szeizmométere 2022-ig több mint 1300 marsrengést rögzített, ezekből határozták meg a kéreg, a köpeny és a mag méretét. Hőszondája, a „vakond” nem tudott lefúrni a laza talajba.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#32",
+    "question": "Melyik ország lett az első, amelyik már az első próbálkozásra Mars körüli pályára állította szondáját (2014)?",
+    "options": [
+      "Kína",
+      "Japán",
+      "India",
+      "Egyesült Arab Emírségek"
+    ],
+    "correct": 2,
+    "explanation": "A Mangaljáan (Mars Orbiter Mission) kb. 74 millió dollárba került – kevesebbe, mint a Gravitáció című film. Ázsiából ez volt az első sikeres Mars-szonda.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#33",
+    "question": "Melyik ország Hope (al-Amal) nevű szondája állt 2021-ben Mars körüli pályára, elsőként az arab világból?",
+    "options": [
+      "Egyiptom",
+      "Katar",
+      "Szaúd-Arábia",
+      "Egyesült Arab Emírségek"
+    ],
+    "correct": 3,
+    "explanation": "A szonda a marsi légkört és időjárást figyeli az egész bolygóra kiterjedően. Japán rakétával indult 2020 júliusában.",
+    "topic": "űrszondák",
+    "accept": [
+      "Emírségek",
+      "EAE"
+    ]
+  },
+  {
+    "id": "űrszondák#34",
+    "question": "Mi történt 2016-ban az európai Schiaparelli leszállóegységgel a Marson?",
+    "options": [
+      "Szoftverhiba miatt túl korán leválasztotta az ejtőernyőt, és lezuhant",
+      "Leszállt, és fél évig működött",
+      "Elszállt a Mars mellett",
+      "Leszállt, de napelemei nem nyíltak ki"
+    ],
+    "correct": 0,
+    "explanation": "Egy érzékelő rövid ideig túltelítődött, és a számítógép emiatt azt hitte, a szonda már a felszínen van. Az anyaszonda (TGO) ma is kering. A ki nem nyílt napelem a Beagle 2 balszerencséje volt.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#35",
+    "question": "Miből áll a NASA 2025-ben indított ESCAPADE Mars-küldetése?",
+    "options": [
+      "Egy keringőből és egy leszállóból",
+      "Egy leszállóból és egy fúróberendezésből",
+      "Két egyforma keringőszondából",
+      "Egy marsjáróból és egy helikopterből"
+    ],
+    "correct": 2,
+    "explanation": "A Blue és Gold nevű ikerpár 2025 novemberében a Blue Origin New Glenn rakétájával indult. Két pontból egyszerre mérik majd, hogyan fosztja meg a napszél a Mars légkörét.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#36",
+    "question": "Melyik szonda repült el elsőként a Jupiter mellett (1973), fedélzetén az emberiséget ábrázoló aranyozott táblával?",
+    "options": [
+      "Galileo",
+      "Ulysses",
+      "Voyager 1",
+      "Pioneer 10"
+    ],
+    "correct": 3,
+    "explanation": "A Pioneer 10 elsőként haladt át a kisbolygóövön is. Testvérszondája, a Pioneer 11 ugyanilyen táblát visz.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#37",
+    "question": "Melyik ember alkotta tárgy van a legtávolabb a Földtől?",
+    "options": [
+      "Voyager 1",
+      "Pioneer 10",
+      "Voyager 2",
+      "New Horizons"
+    ],
+    "correct": 0,
+    "explanation": "Az 1977-ben indított Voyager 1 2012-ben elsőként lépett ki a csillagközi térbe; ma már több mint 24 milliárd km-re jár.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#38",
+    "question": "Melyik az egyetlen szonda, amely meglátogatta az Uránuszt és a Neptunuszt?",
+    "options": [
+      "Voyager 1",
+      "New Horizons",
+      "Voyager 2",
+      "Cassini"
+    ],
+    "correct": 2,
+    "explanation": "A Voyager 2 1986-ban az Uránusz, 1989-ben a Neptunusz mellett repült el – a bolygók ritka együttállását kihasználva.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#39",
+    "question": "Mit visz magával mindkét Voyager-szonda üzenetként esetleges földönkívülieknek?",
+    "options": [
+      "Földi növények magjait",
+      "Egy darab holdkőzetet",
+      "Aranyozott hanglemezt a Föld hangjaival és képeivel",
+      "Emberi DNS-mintát"
+    ],
+    "correct": 2,
+    "explanation": "A lemezen 55 nyelvű köszöntés, zene (Bachtól Chuck Berryig), természeti hangok és kódolt képek vannak; az összeállítást Carl Sagan vezette.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#40",
+    "question": "Melyik szonda keringett elsőként a Jupiter körül (1995–2003)?",
+    "options": [
+      "Galileo",
+      "Pioneer 11",
+      "Cassini",
+      "Juno"
+    ],
+    "correct": 0,
+    "explanation": "A Galileo légköri szondát is ledobott a Jupiterbe, és jeget, alatta valószínűleg óceánt talált az Europa holdon.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#41",
+    "question": "Melyik szonda állt 2016-ban poláris pályára a Jupiter körül?",
+    "options": [
+      "Ulysses",
+      "Cassini",
+      "Galileo",
+      "Juno"
+    ],
+    "correct": 3,
+    "explanation": "A Juno az első napelemes szonda a Jupiternél – a valaha legmesszebb működő napelemes űreszköz.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#42",
+    "question": "Melyik hold felszínére szállt le a Huygens-szonda 2005-ben?",
+    "options": [
+      "Europa",
+      "Enceladus",
+      "Ganümédész",
+      "Titán"
+    ],
+    "correct": 3,
+    "explanation": "A Szaturnusz legnagyobb holdján ez a legtávolabbi leszállás, amit valaha végrehajtottak. A Huygens a Cassini szondával érkezett.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#43",
+    "question": "Hogyan ért véget a Cassini küldetése 2017-ben?",
+    "options": [
+      "Kirepült a Naprendszerből",
+      "Leszállt a Titánon",
+      "Szándékosan a Szaturnusz légkörébe vezették",
+      "Becsapódott az Enceladusba"
+    ],
+    "correct": 2,
+    "explanation": "Így biztosították, hogy a földi mikrobák ne fertőzhessék meg a Szaturnusz potenciálisan lakható holdjait.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#44",
+    "question": "Melyik hold körüli keringés a fő célja az ESA 2023-ban indított JUICE szondájának?",
+    "options": [
+      "Titán",
+      "Io",
+      "Ganümédész",
+      "Europa"
+    ],
+    "correct": 2,
+    "explanation": "A JUICE 2031-ben érkezik a Jupiterhez, és 2034-től elsőként áll egy másik bolygó holdja körüli pályára. Az Europát a NASA Europa Clipper szondája kutatja.",
+    "topic": "űrszondák",
+    "accept": [
+      "Ganymedes",
+      "Ganymede",
+      "Ganimédesz"
+    ]
+  },
+  {
+    "id": "űrszondák#45",
+    "question": "Melyik a NASA valaha épített legnagyobb bolygókutató szondája, amely 2024-ben indult a Jupiter egyik holdjához?",
+    "options": [
+      "Juno",
+      "Dragonfly",
+      "JUICE",
+      "Europa Clipper"
+    ],
+    "correct": 3,
+    "explanation": "Napelemszárnyainak fesztávolsága kb. 30 méter. 2030-ban érkezik, és csaknem 50 közeli elrepüléssel vizsgálja az Europa jégkérge alatti óceánt.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#46",
+    "question": "Milyen eszközzel tervezi a NASA bejárni a Titán felszínét a Dragonfly küldetésben?",
+    "options": [
+      "Hajóval a metántavakon",
+      "Nyolcrotoros repülő drónnal",
+      "Léggömbbel",
+      "Hatkerekű járművel"
+    ],
+    "correct": 1,
+    "explanation": "A Titán sűrű légköre és kis gravitációja ideális a repüléshez. Az indítást 2028-ra tervezik, a megérkezést 2034-re.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#47",
+    "question": "Mennyi idő alatt ér el a Földről egy rádióparancs a Voyager 1-hez 2026 novemberében?",
+    "options": [
+      "Kb. 24 óra",
+      "Kb. 1 óra",
+      "Kb. 1 hét",
+      "Kb. 22 perc"
+    ],
+    "correct": 0,
+    "explanation": "A szonda 2026. november 18-án kerül egy fénynapnyira (kb. 26 milliárd km-re) a Földtől. Egy parancs és a rá érkező válasz így két napig tart.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#48",
+    "question": "Melyik szonda repült el elsőként a Plútó mellett (2015)?",
+    "options": [
+      "Dawn",
+      "New Horizons",
+      "Voyager 1",
+      "Juno"
+    ],
+    "correct": 1,
+    "explanation": "A felvételeken a szív alakú, nitrogénjéggel borított Tombaugh-régió lett a küldetés jelképe.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#49",
+    "question": "Mi a neve annak a Kuiper-övbeli égitestnek, amely 2019 óta a legtávolabbi, űrszonda által meglátogatott égitest?",
+    "options": [
+      "Haumea",
+      "Arrokoth",
+      "Szedna",
+      "Eris"
+    ],
+    "correct": 1,
+    "explanation": "A hóember alakú, két összetapadt részből álló égitestet korábban Ultima Thule néven emlegették.",
+    "topic": "űrszondák",
+    "accept": [
+      "Ultima Thule"
+    ]
+  },
+  {
+    "id": "űrszondák#50",
+    "question": "Melyik európai szonda készített közeli felvételt a Halley-üstökös magjáról 1986-ban?",
+    "options": [
+      "Giotto",
+      "Rosetta",
+      "Deep Impact",
+      "Ulysses"
+    ],
+    "correct": 0,
+    "explanation": "A Giotto mintegy 600 km-re közelítette meg az üstökösmagot. A nevét Giotto di Bondone festőről kapta, aki a Halley-üstököst csillagként festette meg.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#51",
+    "question": "Melyik üstökösön szállt le a Rosetta Philae nevű leszállóegysége 2014-ben?",
+    "options": [
+      "Halley-üstökös",
+      "67P/Csurjumov–Geraszimenko",
+      "Tempel 1",
+      "Hale–Bopp"
+    ],
+    "correct": 1,
+    "explanation": "Az első üstökösleszállás volt; a Philae kétszer visszapattant, és árnyékba került. Fejlesztésében magyar kutatók és mérnökök is részt vettek.",
+    "topic": "űrszondák",
+    "accept": [
+      "Churyumov–Gerasimenko",
+      "Csurjumov-Geraszimenko"
+    ]
+  },
+  {
+    "id": "űrszondák#52",
+    "question": "Melyik két égitest körül keringett a Dawn szonda (2011–2018)?",
+    "options": [
+      "Phobos és Deimos",
+      "Itokawa és Rjugu",
+      "Io és Europa",
+      "Vesta és Ceres"
+    ],
+    "correct": 3,
+    "explanation": "A Dawn ionhajtómű segítségével elsőként keringett egymás után két különböző égitest körül.",
+    "topic": "űrszondák",
+    "accept": [
+      "Ceres és Vesta"
+    ]
+  },
+  {
+    "id": "űrszondák#53",
+    "question": "Melyik ország Hayabusa2 szondája hozott mintát a Rjugu kisbolygóról 2020-ban?",
+    "options": [
+      "Kína",
+      "Japán",
+      "Dél-Korea",
+      "India"
+    ],
+    "correct": 1,
+    "explanation": "Elődje, a Hayabusa 2010-ben hozta az első kisbolygómintát (Itokawa).",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#54",
+    "question": "Melyik kisbolygóról hozott mintát a NASA OSIRIS-REx szondája 2023-ban?",
+    "options": [
+      "Itokawa",
+      "Erósz",
+      "Rjugu",
+      "Bennu"
+    ],
+    "correct": 3,
+    "explanation": "A minta kapszulája 2023. szeptember 24-én ért földet Utah sivatagában; a legnagyobb kisbolygóminta, amelyet valaha a Földre hoztak.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#55",
+    "question": "Mi volt a NASA DART szondájának célja, amely 2022-ben szándékosan a Dimorphos kisbolygóba csapódott?",
+    "options": [
+      "Leszállás és fúrás",
+      "Víz keresése a kisbolygón",
+      "Egy kisbolygó pályájának megváltoztatása",
+      "Mintavétel a kisbolygóról"
+    ],
+    "correct": 2,
+    "explanation": "Az első bolygóvédelmi teszt sikerült: a becsapódás 32 perccel rövidítette a Dimorphos keringési idejét a Didymos körül.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#56",
+    "question": "Melyik kisbolygócsoport felé tart a 2021-ben indított Lucy szonda?",
+    "options": [
+      "Az Oort-felhő üstökösei",
+      "A Kuiper-öv égitestjei",
+      "A Jupiter trójai kisbolygói",
+      "A Mars holdjai"
+    ],
+    "correct": 2,
+    "explanation": "A trójaiak a Jupiter pályáján, előtte és mögötte keringenek. A szonda nevét a híres „Lucy” ősemberleletről kapta.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#57",
+    "question": "Hogyan helyezkedett el egymáshoz képest a NASA két, 2006-ban indított napkutató ikerszondája?",
+    "options": [
+      "A Hold körül keringtek ellentétes irányban",
+      "Az egyik a Föld előtt, a másik mögötte járt a Föld pályáján",
+      "Mindkettő a Föld–Nap L1 pontban lebegett",
+      "A Nap két pólusa fölött keringtek"
+    ],
+    "correct": 1,
+    "explanation": "A két nézőpontból térhatású képet kaptak a Napról és a napkitörésekről – innen a küldetés neve.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#58",
+    "question": "Melyik ikerszonda-páros mutatta meg 2011-ben először a teljes Napot egyszerre, mindkét oldaláról?",
+    "options": [
+      "Helios",
+      "STEREO",
+      "GRAIL",
+      "Voyager"
+    ],
+    "correct": 1,
+    "explanation": "2011 februárjában a két szonda a Nap két átellenes oldalára ért. A STEREO-B-vel 2014-ben megszakadt a kapcsolat, a STEREO-A tovább működött. A GRAIL ikerszondái a Hold gravitációs terét térképezték fel.",
+    "topic": "űrszondák",
+    "accept": [
+      "STEREO-A és STEREO-B",
+      "Stereo"
+    ]
+  },
+  {
+    "id": "űrszondák#59",
+    "question": "Melyik szonda vizsgálta elsőként a Nap pólusait (1994-től)?",
+    "options": [
+      "Parker Solar Probe",
+      "SOHO",
+      "Helios 1",
+      "Ulysses"
+    ],
+    "correct": 3,
+    "explanation": "Az Ulysses a Jupiter gravitációjával lendült ki a bolygók síkjából, hogy a Nap fölött és alatt is elhaladhasson.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#60",
+    "question": "Melyik szonda jutott a legközelebb a Naphoz (2024-ben kb. 6,1 millió km-re a felszínétől)?",
+    "options": [
+      "SOHO",
+      "Parker Solar Probe",
+      "Helios 2",
+      "Solar Orbiter"
+    ],
+    "correct": 1,
+    "explanation": "Egyúttal a valaha épített leggyorsabb tárgy: legnagyobb sebessége kb. 690 000 km/h. A korábbi rekordot a Helios 2 tartotta.",
+    "topic": "űrszondák",
+    "accept": [
+      "Parker"
+    ]
+  },
+  {
+    "id": "űrszondák#61",
+    "question": "Melyik szonda keringett elsőként kisbolygó körül, majd 2001-ben le is szállt rajta (Erósz)?",
+    "options": [
+      "Dawn",
+      "Rosetta",
+      "NEAR Shoemaker",
+      "Hayabusa"
+    ],
+    "correct": 2,
+    "explanation": "Leszállásra nem tervezték, mégis épen ért földet, és még két hétig küldött adatokat. Nevét Eugene Shoemaker geológusról kapta.",
+    "topic": "űrszondák",
+    "accept": [
+      "NEAR"
+    ]
+  },
+  {
+    "id": "űrszondák#62",
+    "question": "Melyik szonda hozott elsőként üstökösből származó port a Földre (2006)?",
+    "options": [
+      "Giotto",
+      "Deep Impact",
+      "Stardust",
+      "Genesis"
+    ],
+    "correct": 2,
+    "explanation": "A Wild 2 üstökös porát aerogélbe fogta be, a kapszula Utah-ban ért földet. A mintában a Naprendszer belsejében, magas hőmérsékleten keletkezett kristályokat is találtak.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#63",
+    "question": "Melyik szonda lőtt ki 2005-ben egy 370 kg-os becsapódó egységet egy üstökösbe, hogy megnézze, mi van a felszín alatt?",
+    "options": [
+      "Rosetta",
+      "Deep Impact",
+      "DART",
+      "Stardust"
+    ],
+    "correct": 1,
+    "explanation": "A becsapódás a Tempel 1 üstökösbe július 4-én történt. A kidobott anyagfelhőt a szonda az elrepülés közben fényképezte.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#64",
+    "question": "Melyik szonda mintakapszulája csapódott 2004-ben a sivatagba, mert egy fordítva beszerelt gyorsulásmérő miatt nem nyílt ki az ejtőernyője?",
+    "options": [
+      "Genesis",
+      "OSIRIS-REx",
+      "Hayabusa",
+      "Stardust"
+    ],
+    "correct": 0,
+    "explanation": "A kapszula napszélrészecskéket hozott. A sérült mintából így is sikerült értékes eredményeket kinyerni.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#65",
+    "question": "Mi teszi különlegessé a Psyche kisbolygót, amelyhez a NASA névadó szondája 2029-ben érkezik?",
+    "options": [
+      "Gyűrű veszi körül",
+      "Saját légköre van",
+      "Valószínűleg nagyrészt fémből áll",
+      "Ez a legnagyobb kisbolygó"
+    ],
+    "correct": 2,
+    "explanation": "Egy ősbolygó szabaddá vált fémmagja lehet. A 2023 októberében indult szonda Hall-effektusú ionhajtóművekkel halad.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#66",
+    "question": "Melyik ESA-szonda indult 2024-ben, hogy közelről megvizsgálja a DART becsapódásának nyomait a Dimorphos kisbolygón?",
+    "options": [
+      "JUICE",
+      "Rosetta",
+      "Hera",
+      "Giotto"
+    ],
+    "correct": 2,
+    "explanation": "A tervek szerint 2026 novemberében érkezik a Didymos–Dimorphos kettőshöz, két kis kísérőműholddal (Milani, Juventas). Útközben, 2025 márciusában a Mars mellett is elrepült.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#67",
+    "question": "Melyik szonda célja, hogy mintát hozzon a Föld egyik kvázi-holdjáról, a Kamoʻoalewáról?",
+    "options": [
+      "Tienven–2",
+      "OSIRIS-REx",
+      "Hayabusa2",
+      "Csang’o–6"
+    ],
+    "correct": 0,
+    "explanation": "A kínai szonda 2025 májusában indult, és 2026 júliusában érte el a mindössze kb. 20 méteres égitestet. A minta 2027 végén érkezhet a Földre, a szonda pedig egy üstököshöz (311P) indul tovább.",
+    "topic": "űrszondák",
+    "accept": [
+      "Tianwen-2",
+      "Tienven 2"
+    ]
+  },
+  {
+    "id": "űrszondák#68",
+    "question": "Melyik napkutató szonda lett a történelem legtermékenyebb üstökösfelfedezője, több mint 5000 felfedezéssel?",
+    "options": [
+      "Parker Solar Probe",
+      "Ulysses",
+      "STEREO",
+      "SOHO"
+    ],
+    "correct": 3,
+    "explanation": "Az 1995-ben indult európai–amerikai szonda koronagráfja a Nap közelébe érő üstökösöket rögzíti. A felfedezések nagy részét önkéntes amatőrök tették a nyilvános képeken. Az eredetileg kétévesre tervezett küldetés évtizedek óta működik.",
+    "topic": "űrszondák",
+    "accept": []
+  },
+  {
+    "id": "űrszondák#69",
+    "question": "Melyik szonda készítette 2025-ben az első felvételeket a Nap déli pólusáról?",
+    "options": [
+      "Ulysses",
+      "Solar Orbiter",
+      "SOHO",
+      "Parker Solar Probe"
+    ],
+    "correct": 1,
+    "explanation": "A Vénusz gravitációjával fokozatosan billenti ki pályáját a bolygók síkjából. Az Ulysses korábban átrepült a pólusok fölött, de kamera nem volt rajta.",
+    "topic": "űrszondák",
+    "accept": []
+  }
+]

@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "rock_70s#0",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lynyrd Skynyrd",
+      "The Allman Brothers Band",
+      "Creedence Clearwater Revival",
+      "ZZ Top"
+    ],
+    "correct": 0,
+    "explanation": "Lynyrd Skynyrd – Sweet Home Alabama (1974)",
+    "song_title": "Sweet Home Alabama",
+    "audio_file": "nemzetkozi_zenekarok/115_Lynyrd_Skynyrd_Sweet_Home_Alabama.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#1",
+    "question": "Ki az előadó?",
+    "options": [
+      "Foreigner",
+      "Boston",
+      "Journey",
+      "Kansas"
+    ],
+    "correct": 1,
+    "explanation": "Boston – More Than a Feeling (1976)",
+    "song_title": "More Than a Feeling",
+    "audio_file": "nemzetkozi_zenekarok/118_Boston_More_Than_a_Feeling.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#2",
+    "question": "Ki az előadó?",
+    "options": [
+      "Slade",
+      "Sweet",
+      "T. Rex",
+      "David Bowie"
+    ],
+    "correct": 2,
+    "explanation": "T. Rex – 20th Century Boy (1973)",
+    "song_title": "20th Century Boy",
+    "audio_file": "nemzetkozi_zenekarok/117_T_Rex_20th_Century_Boy.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#3",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Doors",
+      "Grateful Dead",
+      "Big Brother and the Holding Company",
+      "Jefferson Airplane"
+    ],
+    "correct": 3,
+    "explanation": "Jefferson Airplane – Somebody to Love (1967)",
+    "song_title": "Somebody to Love",
+    "audio_file": "nemzetkozi_zenekarok/105_Jefferson_Airplane.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#4",
+    "question": "Ki az előadó?",
+    "options": [
+      "Stealers Wheel",
+      "Norman Greenbaum",
+      "Blue Swede",
+      "Redbone"
+    ],
+    "correct": 2,
+    "explanation": "Blue Swede – Hooked on a Feeling (1974)",
+    "song_title": "Hooked on a Feeling",
+    "audio_file": "nemzetkozi_zenekarok/Blue Swede - Hooked On A Feeling.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#5",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Kinks",
+      "The Who",
+      "The Rolling Stones",
+      "The Animals"
+    ],
+    "correct": 2,
+    "explanation": "The Rolling Stones – Paint It Black (1966)",
+    "song_title": "Paint It Black",
+    "audio_file": "nemzetkozi_zenekarok/70. The Rolling Stones - Paint It Black Official Lyric Video.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#6",
+    "question": "Ki az előadó?",
+    "options": [
+      "Steppenwolf",
+      "Ram Jam",
+      "Thin Lizzy",
+      "Foghat"
+    ],
+    "correct": 1,
+    "explanation": "Ram Jam – Black Betty (1977)",
+    "song_title": "Black Betty",
+    "audio_file": "one_hit_wonders/66. RamJam - Black Betty.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#7",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Knack",
+      "Wild Cherry",
+      "Average White Band",
+      "KC and the Sunshine Band"
+    ],
+    "correct": 1,
+    "explanation": "Wild Cherry – Play That Funky Music (1976)",
+    "song_title": "Play That Funky Music",
+    "audio_file": "one_hit_wonders/Wild Cherry - Play That Funky Music.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#8",
+    "question": "Ki az előadó?",
+    "options": [
+      "Foreigner",
+      "REO Speedwagon",
+      "Boston",
+      "Journey"
+    ],
+    "correct": 3,
+    "explanation": "Journey – Don't Stop Believin' (1981)",
+    "song_title": "Don't Stop Believin'",
+    "audio_file": "one_hit_wonders/Journey - Dont Stop Believin.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#9",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Waterboys",
+      "Big Country",
+      "Dexys Midnight Runners",
+      "The Proclaimers"
+    ],
+    "correct": 3,
+    "explanation": "The Proclaimers – I'm Gonna Be (500 Miles) (1988)",
+    "song_title": "I'm Gonna Be (500 Miles)",
+    "audio_file": "one_hit_wonders/The Proclaimers - 500 Miles.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#10",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kiss",
+      "Iggy Pop",
+      "Alice Cooper",
+      "Ozzy Osbourne"
+    ],
+    "correct": 2,
+    "explanation": "Alice Cooper – School's Out (1972)",
+    "song_title": "School's Out",
+    "audio_file": "rock_metal/06_Alice_Cooper.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#11",
+    "question": "Ki az előadó?",
+    "options": [
+      "Black Sabbath",
+      "Deep Purple",
+      "Led Zeppelin",
+      "Uriah Heep"
+    ],
+    "correct": 0,
+    "explanation": "Black Sabbath – Iron Man (1970)",
+    "song_title": "Iron Man",
+    "audio_file": "rock_metal/07_Black_Sabbath.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#12",
+    "question": "Ki az előadó?",
+    "options": [
+      "Twisted Sister",
+      "Kiss",
+      "Quiet Riot",
+      "Mötley Crüe"
+    ],
+    "correct": 0,
+    "explanation": "Twisted Sister – We're Not Gonna Take It (1984)",
+    "song_title": "We're Not Gonna Take It",
+    "audio_file": "rock_metal/32_Twisted_Sister.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#13",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Kinks",
+      "The Zombies",
+      "The Beatles",
+      "The Hollies"
+    ],
+    "correct": 2,
+    "explanation": "The Beatles – For No One (1966)",
+    "song_title": "For No One",
+    "audio_file": "nemzetkozi_zenekarok/69. The Beatles - For No One.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#14",
+    "question": "Ki az előadó?",
+    "options": [
+      "Procol Harum",
+      "Aphrodite's Child",
+      "The Moody Blues",
+      "King Crimson"
+    ],
+    "correct": 1,
+    "explanation": "Aphrodite's Child – End of the World (1968)",
+    "song_title": "End of the World",
+    "audio_file": "nemzetkozi_zenekarok/112_Aphrodites_Child_End_of_the_World.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#15",
+    "question": "Ki az előadó?",
+    "options": [
+      "Electric Light Orchestra",
+      "10cc",
+      "Supertramp",
+      "Queen"
+    ],
+    "correct": 3,
+    "explanation": "Queen – '39 (1975)",
+    "song_title": "'39",
+    "audio_file": "nemzetkozi_zenekarok/68. Queen - 39.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#16",
+    "question": "Ki az előadó?",
+    "options": [
+      "Racey",
+      "Smokie",
+      "Mud",
+      "The Rubettes"
+    ],
+    "correct": 1,
+    "explanation": "Smokie – Living Next Door to Alice (1976)",
+    "song_title": "Living Next Door to Alice",
+    "audio_file": "one_hit_wonders/Smokie - Living Next Door to Alice.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#17",
+    "question": "Ki az előadó?",
+    "options": [
+      "Suzi Quatro",
+      "Bonnie Tyler",
+      "Pat Benatar",
+      "Joan Jett"
+    ],
+    "correct": 0,
+    "explanation": "Suzi Quatro – Stumblin' In (1978)",
+    "song_title": "Stumblin' In",
+    "audio_file": "one_hit_wonders/Suzi Quatro - Stumblin In.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#18",
+    "question": "Ki az előadó?",
+    "options": [
+      "Judas Priest",
+      "Iron Maiden",
+      "Saxon",
+      "Motörhead"
+    ],
+    "correct": 0,
+    "explanation": "Judas Priest – Breaking the Law (1980)",
+    "song_title": "Breaking the Law",
+    "audio_file": "rock_metal/09_Judas_Priest.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#19",
+    "question": "Ki az előadó?",
+    "options": [
+      "Saxon",
+      "Judas Priest",
+      "Motörhead",
+      "AC/DC"
+    ],
+    "correct": 2,
+    "explanation": "Motörhead – Ace of Spades (1980)",
+    "song_title": "Ace of Spades",
+    "audio_file": "rock_metal/10_Motorhead.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#20",
+    "question": "Ki az előadó?",
+    "options": [
+      "Alice Cooper",
+      "Rainbow",
+      "Dio",
+      "Ozzy Osbourne"
+    ],
+    "correct": 3,
+    "explanation": "Ozzy Osbourne – Crazy Train (1980)",
+    "song_title": "Crazy Train",
+    "audio_file": "rock_metal/13_Ozzy_Osbourne.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#21",
+    "question": "Ki az előadó?",
+    "options": [
+      "Iron Maiden",
+      "Judas Priest",
+      "Saxon",
+      "Def Leppard"
+    ],
+    "correct": 0,
+    "explanation": "Iron Maiden – The Trooper (1983)",
+    "song_title": "The Trooper",
+    "audio_file": "rock_metal/08_Iron_Maiden.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#22",
+    "question": "Ki az előadó?",
+    "options": [
+      "Aerosmith",
+      "AC/DC",
+      "Kiss",
+      "Cheap Trick"
+    ],
+    "correct": 1,
+    "explanation": "AC/DC – Highway to Hell (1979)",
+    "song_title": "Highway to Hell",
+    "audio_file": "rock_70s/02_ACDC_Highway_to_Hell.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#23",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lou Reed",
+      "Iggy Pop",
+      "David Bowie",
+      "The Stooges"
+    ],
+    "correct": 1,
+    "explanation": "Iggy Pop – The Passenger (1977)",
+    "song_title": "The Passenger",
+    "audio_file": "rock_70s/03_Iggy_Pop_The_Passenger.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#24",
+    "question": "Ki az előadó?",
+    "options": [
+      "Creedence Clearwater Revival",
+      "Lynyrd Skynyrd",
+      "The Byrds",
+      "Steppenwolf"
+    ],
+    "correct": 0,
+    "explanation": "Creedence Clearwater Revival – Bad Moon Rising (1969)",
+    "song_title": "Bad Moon Rising",
+    "audio_file": "rock_70s/04_CCR_Bad_Moon_Rising.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#25",
+    "question": "Ki az előadó?",
+    "options": [
+      "Supertramp",
+      "Pink Floyd",
+      "Genesis",
+      "Yes"
+    ],
+    "correct": 1,
+    "explanation": "Pink Floyd – Another Brick in the Wall, Part 2 (1979)",
+    "song_title": "Another Brick in the Wall, Part 2",
+    "audio_file": "rock_70s/05_Pink_Floyd_Another_Brick_in_the_Wall.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#26",
+    "question": "Ki az előadó?",
+    "options": [
+      "Pink Floyd",
+      "Jethro Tull",
+      "King Crimson",
+      "Electric Light Orchestra"
+    ],
+    "correct": 0,
+    "explanation": "Pink Floyd – Money (1973)",
+    "song_title": "Money",
+    "audio_file": "rock_70s/06_Pink_Floyd_Money.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#27",
+    "question": "Ki az előadó?",
+    "options": [
+      "Deep Purple",
+      "Led Zeppelin",
+      "Cream",
+      "Black Sabbath"
+    ],
+    "correct": 1,
+    "explanation": "Led Zeppelin – Whole Lotta Love (1969)",
+    "song_title": "Whole Lotta Love",
+    "audio_file": "rock_70s/07_Led_Zeppelin_Whole_Lotta_Love.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#28",
+    "question": "Ki az előadó?",
+    "options": [
+      "Pink Floyd",
+      "Jethro Tull",
+      "Led Zeppelin",
+      "Deep Purple"
+    ],
+    "correct": 2,
+    "explanation": "Led Zeppelin – Stairway to Heaven (1971)",
+    "song_title": "Stairway to Heaven",
+    "audio_file": "rock_70s/08_Led_Zeppelin_Stairway_to_Heaven.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#29",
+    "question": "Ki az előadó?",
+    "options": [
+      "Procol Harum",
+      "Uriah Heep",
+      "Jethro Tull",
+      "Genesis"
+    ],
+    "correct": 2,
+    "explanation": "Jethro Tull – Aqualung (1971)",
+    "song_title": "Aqualung",
+    "audio_file": "rock_70s/09_Jethro_Tull_Aqualung.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#30",
+    "question": "Ki az előadó?",
+    "options": [
+      "Boston",
+      "Kansas",
+      "Aerosmith",
+      "Journey"
+    ],
+    "correct": 2,
+    "explanation": "Aerosmith – Dream On (1973)",
+    "song_title": "Dream On",
+    "audio_file": "rock_70s/10_Aerosmith_Dream_On.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#31",
+    "question": "Ki az előadó?",
+    "options": [
+      "Aerosmith",
+      "The Rolling Stones",
+      "Cheap Trick",
+      "AC/DC"
+    ],
+    "correct": 0,
+    "explanation": "Aerosmith – Walk This Way (1975)",
+    "song_title": "Walk This Way",
+    "audio_file": "rock_70s/11_Aerosmith_Walk_This_Way.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#32",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Kinks",
+      "The Rolling Stones",
+      "Thin Lizzy",
+      "The Who"
+    ],
+    "correct": 3,
+    "explanation": "The Who – Who Are You (1978)",
+    "song_title": "Who Are You",
+    "audio_file": "rock_70s/12_The_Who_Who_Are_You.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#33",
+    "question": "Ki az előadó?",
+    "options": [
+      "Led Zeppelin",
+      "The Who",
+      "Pink Floyd",
+      "The Kinks"
+    ],
+    "correct": 1,
+    "explanation": "The Who – Baba O'Riley (1971)",
+    "song_title": "Baba O'Riley",
+    "audio_file": "rock_70s/13_The_Who_Baba_ORiley.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#34",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ramones",
+      "The Stooges",
+      "Sex Pistols",
+      "The Clash"
+    ],
+    "correct": 0,
+    "explanation": "Ramones – Blitzkrieg Bop (1976)",
+    "song_title": "Blitzkrieg Bop",
+    "audio_file": "rock_70s/14_Ramones_Blitzkrieg_Bop.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#35",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kiss",
+      "Alice Cooper",
+      "Aerosmith",
+      "Twisted Sister"
+    ],
+    "correct": 0,
+    "explanation": "Kiss – Rock and Roll All Nite (1975)",
+    "song_title": "Rock and Roll All Nite",
+    "audio_file": "rock_70s/15_Kiss_Rock_and_Roll_All_Nite.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#36",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cheap Trick",
+      "Foreigner",
+      "Kiss",
+      "Aerosmith"
+    ],
+    "correct": 2,
+    "explanation": "Kiss – I Was Made for Lovin' You (1979)",
+    "song_title": "I Was Made for Lovin' You",
+    "audio_file": "rock_70s/16_Kiss_I_Was_Made_for_Lovin_You.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#37",
+    "question": "Ki az előadó?",
+    "options": [
+      "Journey",
+      "Boston",
+      "Styx",
+      "Foreigner"
+    ],
+    "correct": 3,
+    "explanation": "Foreigner – Cold as Ice (1977)",
+    "song_title": "Cold as Ice",
+    "audio_file": "rock_70s/17_Foreigner_Cold_as_Ice.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#38",
+    "question": "Ki az előadó?",
+    "options": [
+      "Eagles",
+      "Creedence Clearwater Revival",
+      "Lynyrd Skynyrd",
+      "The Allman Brothers Band"
+    ],
+    "correct": 0,
+    "explanation": "Eagles – Take It Easy (1972)",
+    "song_title": "Take It Easy",
+    "audio_file": "rock_70s/19_Eagles_Take_It_Easy.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#39",
+    "question": "Ki az előadó?",
+    "options": [
+      "Steve Miller Band",
+      "Badfinger",
+      "Stealers Wheel",
+      "Blue Swede"
+    ],
+    "correct": 2,
+    "explanation": "Stealers Wheel – Stuck in the Middle with You (1972)",
+    "song_title": "Stuck in the Middle with You",
+    "audio_file": "rock_70s/20_Stealers_Wheel_Stuck_in_the_Middle_with_You.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#40",
+    "question": "Ki az előadó?",
+    "options": [
+      "Electric Light Orchestra",
+      "Supertramp",
+      "10cc",
+      "Wings"
+    ],
+    "correct": 0,
+    "explanation": "Electric Light Orchestra – Mr. Blue Sky (1977)",
+    "song_title": "Mr. Blue Sky",
+    "audio_file": "rock_70s/21_ELO_Mr_Blue_Sky.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#41",
+    "question": "Ki az előadó?",
+    "options": [
+      "Steppenwolf",
+      "Ram Jam",
+      "Norman Greenbaum",
+      "Canned Heat"
+    ],
+    "correct": 2,
+    "explanation": "Norman Greenbaum – Spirit in the Sky (1969)",
+    "song_title": "Spirit in the Sky",
+    "audio_file": "rock_70s/22_Norman_Greenbaum_Spirit_in_the_Sky.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#42",
+    "question": "Ki az előadó?",
+    "options": [
+      "Deep Purple",
+      "Led Zeppelin",
+      "Black Sabbath",
+      "Blue Öyster Cult"
+    ],
+    "correct": 2,
+    "explanation": "Black Sabbath – Paranoid (1970)",
+    "song_title": "Paranoid",
+    "audio_file": "rock_70s/23_Black_Sabbath_Paranoid.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#43",
+    "question": "Ki az előadó?",
+    "options": [
+      "Slade",
+      "Sweet",
+      "T. Rex",
+      "Mott the Hoople"
+    ],
+    "correct": 2,
+    "explanation": "T. Rex – Get It On (1971)",
+    "song_title": "Get It On",
+    "audio_file": "rock_70s/24_T_Rex_Get_It_On.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#44",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bob Seger",
+      "Bad Company",
+      "Thin Lizzy",
+      "AC/DC"
+    ],
+    "correct": 2,
+    "explanation": "Thin Lizzy – The Boys Are Back in Town (1976)",
+    "song_title": "The Boys Are Back in Town",
+    "audio_file": "rock_70s/25_Thin_Lizzy_The_Boys_Are_Back_in_Town.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#45",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cheap Trick",
+      "The Cars",
+      "The Knack",
+      "Blondie"
+    ],
+    "correct": 2,
+    "explanation": "The Knack – My Sharona (1979)",
+    "song_title": "My Sharona",
+    "audio_file": "rock_70s/26_The_Knack_My_Sharona.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#46",
+    "question": "Ki az előadó?",
+    "options": [
+      "Electric Light Orchestra",
+      "Supertramp",
+      "Kansas",
+      "Wings"
+    ],
+    "correct": 1,
+    "explanation": "Supertramp – Give a Little Bit (1977)",
+    "song_title": "Give a Little Bit",
+    "audio_file": "rock_70s/27_Supertramp_Give_a_Little_Bit.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#47",
+    "question": "Ki az előadó?",
+    "options": [
+      "Steve Miller Band",
+      "Eagles",
+      "The Doobie Brothers",
+      "Stealers Wheel"
+    ],
+    "correct": 0,
+    "explanation": "Steve Miller Band – The Joker (1973)",
+    "song_title": "The Joker",
+    "audio_file": "rock_70s/28_Steve_Miller_Band_The_Joker.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#48",
+    "question": "Ki az előadó?",
+    "options": [
+      "Steve Miller Band",
+      "The Knack",
+      "Foreigner",
+      "Chicago"
+    ],
+    "correct": 0,
+    "explanation": "Steve Miller Band – Abracadabra (1982)",
+    "song_title": "Abracadabra",
+    "audio_file": "rock_70s/29_Steve_Miller_Band_Abracadabra.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#49",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Who",
+      "The Rolling Stones",
+      "The Kinks",
+      "The Animals"
+    ],
+    "correct": 2,
+    "explanation": "The Kinks – You Really Got Me (1964)",
+    "song_title": "You Really Got Me",
+    "audio_file": "rock_70s/30_The_Kinks_You_Really_Got_Me.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#50",
+    "question": "Ki az előadó?",
+    "options": [
+      "Iggy Pop",
+      "David Bowie",
+      "Lou Reed",
+      "Bob Dylan"
+    ],
+    "correct": 2,
+    "explanation": "Lou Reed – Walk on the Wild Side (1972)",
+    "song_title": "Walk on the Wild Side",
+    "audio_file": "rock_70s/31_Lou_Reed_Walk_on_the_Wild_Side.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#51",
+    "question": "Ki az előadó?",
+    "options": [
+      "Foreigner",
+      "Journey",
+      "Toto",
+      "Chicago"
+    ],
+    "correct": 3,
+    "explanation": "Chicago – Hard to Say I'm Sorry (1982)",
+    "song_title": "Hard to Say I'm Sorry",
+    "audio_file": "rock_70s/32_Chicago_Hard_to_Say_Im_Sorry.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#52",
+    "question": "Ki az előadó?",
+    "options": [
+      "Blood, Sweat & Tears",
+      "Chicago",
+      "Steppenwolf",
+      "Santana"
+    ],
+    "correct": 1,
+    "explanation": "Chicago – 25 or 6 to 4 (1970)",
+    "song_title": "25 or 6 to 4",
+    "audio_file": "rock_70s/33_Chicago_25_or_6_to_4.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#53",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bob Dylan",
+      "Neil Young",
+      "Creedence Clearwater Revival",
+      "Bob Seger"
+    ],
+    "correct": 1,
+    "explanation": "Neil Young – Cinnamon Girl (1969)",
+    "song_title": "Cinnamon Girl",
+    "audio_file": "rock_70s/34_Neil_Young_Cinnamon_Girl.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#54",
+    "question": "Ki az előadó?",
+    "options": [
+      "Neil Young",
+      "Bob Dylan",
+      "The Allman Brothers Band",
+      "Lynyrd Skynyrd"
+    ],
+    "correct": 0,
+    "explanation": "Neil Young – Down by the River (1969)",
+    "song_title": "Down by the River",
+    "audio_file": "rock_70s/35_Neil_Young_Down_by_the_River.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#55",
+    "question": "Ki az előadó?",
+    "options": [
+      "Supertramp",
+      "Peter Frampton",
+      "Bob Seger",
+      "Kansas"
+    ],
+    "correct": 1,
+    "explanation": "Peter Frampton – Baby, I Love Your Way (1975)",
+    "song_title": "Baby, I Love Your Way",
+    "audio_file": "rock_70s/36_Peter_Frampton_Baby_I_Love_Your_Way.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#56",
+    "question": "Ki az előadó?",
+    "options": [
+      "Boston",
+      "Supertramp",
+      "Kansas",
+      "Eagles"
+    ],
+    "correct": 2,
+    "explanation": "Kansas – Dust in the Wind (1977)",
+    "song_title": "Dust in the Wind",
+    "audio_file": "rock_70s/37_Kansas_Dust_in_the_Wind.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#57",
+    "question": "Ki az előadó?",
+    "options": [
+      "Creedence Clearwater Revival",
+      "Deep Purple",
+      "The Doors",
+      "Steppenwolf"
+    ],
+    "correct": 3,
+    "explanation": "Steppenwolf – Born to Be Wild (1968)",
+    "song_title": "Born to Be Wild",
+    "audio_file": "rock_70s/38_Steppenwolf_Born_to_Be_Wild.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#58",
+    "question": "Ki az előadó?",
+    "options": [
+      "Jimi Hendrix",
+      "Cream",
+      "Stevie Ray Vaughan",
+      "Santana"
+    ],
+    "correct": 0,
+    "explanation": "Jimi Hendrix – Purple Haze (1967)",
+    "song_title": "Purple Haze",
+    "audio_file": "rock_70s/39_Jimi_Hendrix_Purple_Haze.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#59",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cream",
+      "The Doors",
+      "Steppenwolf",
+      "Jimi Hendrix"
+    ],
+    "correct": 3,
+    "explanation": "Jimi Hendrix – All Along the Watchtower (1968)",
+    "song_title": "All Along the Watchtower",
+    "audio_file": "rock_70s/40_Jimi_Hendrix_All_Along_the_Watchtower.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#60",
+    "question": "Ki az előadó?",
+    "options": [
+      "Procol Harum",
+      "The Moody Blues",
+      "The Doors",
+      "Jethro Tull"
+    ],
+    "correct": 0,
+    "explanation": "Procol Harum – A Whiter Shade of Pale (1967)",
+    "song_title": "A Whiter Shade of Pale",
+    "audio_file": "rock_70s/41_Procol_Harum_A_Whiter_Shade_of_Pale.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#61",
+    "question": "Ki az előadó?",
+    "options": [
+      "Jimi Hendrix",
+      "Led Zeppelin",
+      "Steppenwolf",
+      "Cream"
+    ],
+    "correct": 3,
+    "explanation": "Cream – Sunshine of Your Love (1967)",
+    "song_title": "Sunshine of Your Love",
+    "audio_file": "rock_70s/42_Cream_Sunshine_of_Your_Love.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#62",
+    "question": "Ki az előadó?",
+    "options": [
+      "Eagles",
+      "Heart",
+      "Fleetwood Mac",
+      "Supertramp"
+    ],
+    "correct": 2,
+    "explanation": "Fleetwood Mac – Go Your Own Way (1977)",
+    "song_title": "Go Your Own Way",
+    "audio_file": "rock_70s/43_Fleetwood_Mac_Go_Your_Own_Way.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#63",
+    "question": "Ki az előadó?",
+    "options": [
+      "Fleetwood Mac",
+      "Joni Mitchell",
+      "Eagles",
+      "Heart"
+    ],
+    "correct": 0,
+    "explanation": "Fleetwood Mac – Dreams (1977)",
+    "song_title": "Dreams",
+    "audio_file": "rock_70s/44_Fleetwood_Mac_Dreams.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#64",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Doors",
+      "Jefferson Airplane",
+      "Procol Harum",
+      "The Animals"
+    ],
+    "correct": 0,
+    "explanation": "The Doors – Light My Fire (1967)",
+    "song_title": "Light My Fire",
+    "audio_file": "rock_70s/45_The_Doors_Light_My_Fire.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#65",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Doors",
+      "Pink Floyd",
+      "Procol Harum",
+      "Jefferson Airplane"
+    ],
+    "correct": 0,
+    "explanation": "The Doors – Riders on the Storm (1971)",
+    "song_title": "Riders on the Storm",
+    "audio_file": "rock_70s/46_The_Doors_Riders_on_the_Storm.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#66",
+    "question": "Ki az előadó?",
+    "options": [
+      "Neil Young",
+      "Lou Reed",
+      "Bob Dylan",
+      "Bruce Springsteen"
+    ],
+    "correct": 2,
+    "explanation": "Bob Dylan – Like a Rolling Stone (1965)",
+    "song_title": "Like a Rolling Stone",
+    "audio_file": "rock_70s/47_Bob_Dylan_Like_a_Rolling_Stone.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#67",
+    "question": "Ki az előadó?",
+    "options": [
+      "Neil Young",
+      "Bob Seger",
+      "Bob Dylan",
+      "Lou Reed"
+    ],
+    "correct": 2,
+    "explanation": "Bob Dylan – Knockin' on Heaven's Door (1973)",
+    "song_title": "Knockin' on Heaven's Door",
+    "audio_file": "rock_70s/48_Bob_Dylan_Knockin_on_Heavens_Door.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#68",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lynyrd Skynyrd",
+      "ZZ Top",
+      "Stevie Ray Vaughan",
+      "Canned Heat"
+    ],
+    "correct": 1,
+    "explanation": "ZZ Top – La Grange (1973)",
+    "song_title": "La Grange",
+    "audio_file": "rock_70s/49_ZZ_Top_La_Grange.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#69",
+    "question": "Ki az előadó?",
+    "options": [
+      "Faces",
+      "Aerosmith",
+      "The Rolling Stones",
+      "The Who"
+    ],
+    "correct": 2,
+    "explanation": "The Rolling Stones – Brown Sugar (1971)",
+    "song_title": "Brown Sugar",
+    "audio_file": "rock_70s/50_Rolling_Stones_Brown_Sugar.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#70",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Knack",
+      "Kiss",
+      "Thin Lizzy",
+      "Cheap Trick"
+    ],
+    "correct": 3,
+    "explanation": "Cheap Trick – I Want You to Want Me (1978)",
+    "song_title": "I Want You to Want Me",
+    "audio_file": "rock_70s/51_Cheap_Trick_I_Want_You_to_Want_Me.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#71",
+    "question": "Ki az előadó?",
+    "options": [
+      "ZZ Top",
+      "Stevie Ray Vaughan",
+      "Jimi Hendrix",
+      "Eric Clapton"
+    ],
+    "correct": 1,
+    "explanation": "Stevie Ray Vaughan – Pride and Joy (1983)",
+    "song_title": "Pride and Joy",
+    "audio_file": "rock_70s/52_Stevie_Ray_Vaughan_Pride_and_Joy.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#72",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Clash",
+      "Dire Straits",
+      "The Cars",
+      "The Police"
+    ],
+    "correct": 3,
+    "explanation": "The Police – Roxanne (1978)",
+    "song_title": "Roxanne",
+    "audio_file": "rock_70s/53_The_Police_Roxanne.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#73",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dire Straits",
+      "The Knack",
+      "The Cars",
+      "The Police"
+    ],
+    "correct": 3,
+    "explanation": "The Police – Message in a Bottle (1979)",
+    "song_title": "Message in a Bottle",
+    "audio_file": "rock_70s/54_The_Police_Message_in_a_Bottle.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#74",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bruce Springsteen",
+      "Bob Seger",
+      "Thin Lizzy",
+      "Tom Petty"
+    ],
+    "correct": 1,
+    "explanation": "Bob Seger – Old Time Rock and Roll (1978)",
+    "song_title": "Old Time Rock and Roll",
+    "audio_file": "rock_70s/55_Bob_Seger_Old_Time_Rock_and_Roll.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#75",
+    "question": "Ki az előadó?",
+    "options": [
+      "Joni Mitchell",
+      "Carole King",
+      "Joan Baez",
+      "Fleetwood Mac"
+    ],
+    "correct": 0,
+    "explanation": "Joni Mitchell – Big Yellow Taxi (1970)",
+    "song_title": "Big Yellow Taxi",
+    "audio_file": "rock_70s/56_Joni_Mitchell_Big_Yellow_Taxi.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#76",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Vines",
+      "The Hives",
+      "Wolfmother",
+      "Jet"
+    ],
+    "correct": 3,
+    "explanation": "Jet – Are You Gonna Be My Girl (2003)",
+    "song_title": "Are You Gonna Be My Girl",
+    "audio_file": "rock_70s/57_Jet_Are_You_Gonna_Be_My_Girl.mp3",
+    "topic": "rock_70s"
+  },
+  {
+    "id": "rock_70s#77",
+    "question": "Ki az előadó?",
+    "options": [
+      "Glen Campbell",
+      "John Denver",
+      "James Taylor",
+      "Kenny Rogers"
+    ],
+    "correct": 1,
+    "explanation": "John Denver – Take Me Home, Country Roads (1971)",
+    "song_title": "Take Me Home, Country Roads",
+    "audio_file": "rock_70s/58_John_Denver_Take_Me_Home_Country_Roads.mp3",
+    "topic": "rock_70s"
+  }
+]

@@ -1,0 +1,2264 @@
+[
+  {
+    "id": "regények#0",
+    "question": "Melyik regény szereplői: Aljosa, Dmitrij, Ivan és Fjodor?",
+    "options": [
+      "Bűn és büntetés",
+      "A Karamazov testvérek",
+      "Ördögök",
+      "A félkegyelmű"
+    ],
+    "correct": 1,
+    "explanation": "A Karamazov testvérek (Dosztojevszkij) – Aljosa, Dmitrij, Ivan és Fjodor Karamazov a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#1",
+    "question": "Melyik regényben három testvér (Aljosa, Dmitrij, Ivan) apjuk (Fjodor) meggyilkolásával kapcsolatos bűnügyben vesz részt, és a regény a hit, a kétség és a bűn témáit vizsgálja?",
+    "options": [
+      "A félkegyelmű",
+      "A Karamazov testvérek",
+      "Bűn és büntetés",
+      "Ördögök"
+    ],
+    "correct": 1,
+    "explanation": "A Karamazov testvérek (Dosztojevszkij) – a hit, a kétség és a bűn témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#2",
+    "question": "Melyik regény szereplői: Raskolnyikov, Szonya és Porfirij?",
+    "options": [
+      "Feljegyzések az egérlyukból",
+      "A Karamazov testvérek",
+      "A félkegyelmű",
+      "Bűn és büntetés"
+    ],
+    "correct": 3,
+    "explanation": "Bűn és büntetés (Dosztojevszkij) – Raskolnyikov, Szonya Marmeladova és Porfirij Petrovics a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#3",
+    "question": "Melyik regényben egy szegény diák (Raskolnyikov) meggyilkolja egy öreg uzsorásnőt, majd bűntudatában szenved, és egy prostituált (Szonya) segít neki megbánásban?",
+    "options": [
+      "A Karamazov testvérek",
+      "Feljegyzések az egérlyukból",
+      "Bűn és büntetés",
+      "A félkegyelmű"
+    ],
+    "correct": 2,
+    "explanation": "Bűn és büntetés (Dosztojevszkij) – a bűn és a büntetés pszichológiáját vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#4",
+    "question": "Melyik regény szereplői: Vronszkij gróf, Levin és Kitty?",
+    "options": [
+      "Feltámadás",
+      "Háború és béke",
+      "Oblomov",
+      "Anna Karenina"
+    ],
+    "correct": 3,
+    "explanation": "Anna Karenina (Tolsztoj) – Anna Karenina, Vronszkij gróf és Karenin a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#5",
+    "question": "Melyik regényben egy férjnél szerelmes lesz egy fiatal grófba (Vronszkij), de a társadalmi elítélés miatt végül öngyilkos lesz, miközben a regényben párhuzamosan egy másik szerelmi történet is játszódik?",
+    "options": [
+      "Feltámadás",
+      "Oblomov",
+      "Háború és béke",
+      "Anna Karenina"
+    ],
+    "correct": 3,
+    "explanation": "Anna Karenina (Tolsztoj) – a szerelmi szenvedély és a társadalmi elítélés témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#6",
+    "question": "Melyik regény szereplői: Pierre, Andrej és Natasa?",
+    "options": [
+      "Feltámadás",
+      "Anna Karenina",
+      "Háború és béke",
+      "Csendes Don"
+    ],
+    "correct": 2,
+    "explanation": "Háború és béke (Tolsztoj) – Pierre Bezuhov, Andrej Bolkonszkij és Natasa Rosztova a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#7",
+    "question": "Melyik regényben Napóleon háborúi alatt Oroszországban három nemesi család (Bezuhov, Bolkonszkij, Rosztov) sorsa játszódik, és a regény a háború és a béke, valamint az emberi sors témáit vizsgálja?",
+    "options": [
+      "Anna Karenina",
+      "Csendes Don",
+      "Feltámadás",
+      "Háború és béke"
+    ],
+    "correct": 3,
+    "explanation": "Háború és béke (Tolsztoj) – a Napóleoni háborúk idején játszódik Oroszországban.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#8",
+    "question": "Melyik regény szereplői: Pip, Estella és Miss Havisham?",
+    "options": [
+      "Nagy remények",
+      "David Copperfield",
+      "Két város regénye",
+      "Oliver Twist"
+    ],
+    "correct": 0,
+    "explanation": "Nagy remények (Dickens) – Pip, Estella és Miss Havisham a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#9",
+    "question": "Melyik regényben egy árva fiú (Pip) titokzatos jótékonyaknak köszönhetően gentlemanné válik, de később rájön, hogy a vagyon forrása bűnös, és a regény a társadalmi mobilitás és a remények témáit vizsgálja?",
+    "options": [
+      "Oliver Twist",
+      "Két város regénye",
+      "Nagy remények",
+      "David Copperfield"
+    ],
+    "correct": 2,
+    "explanation": "Nagy remények (Dickens) – a társadalmi mobilitás és a remények témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#10",
+    "question": "Melyik regény szereplői: Mr. Rochester, Bertha Mason és St. John Rivers?",
+    "options": [
+      "Értelem és érzelem",
+      "Jane Eyre",
+      "Büszkeség és balítélet",
+      "Üvöltő szelek"
+    ],
+    "correct": 1,
+    "explanation": "Jane Eyre (Charlotte Brontë) – Jane Eyre, Mr. Rochester és Bertha Mason a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#11",
+    "question": "Melyik regényben egy árva lány nevelőnőként dolgozik egy rejtélyes kúrián, ahol beleszeret a gazdájába (Mr. Rochester), de később kiderül, hogy a férfi titokban nős?",
+    "options": [
+      "Jane Eyre",
+      "Üvöltő szelek",
+      "Értelem és érzelem",
+      "Büszkeség és balítélet"
+    ],
+    "correct": 0,
+    "explanation": "Jane Eyre (Charlotte Brontë) – a női függetlenség és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#12",
+    "question": "Melyik regény szereplői: Heathcliff, Catherine és Edgar?",
+    "options": [
+      "Üvöltő szelek",
+      "Értelem és érzelem",
+      "Büszkeség és balítélet",
+      "Jane Eyre"
+    ],
+    "correct": 0,
+    "explanation": "Üvöltő szelek (Emily Brontë) – Heathcliff, Catherine Earnshaw és Edgar Linton a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#13",
+    "question": "Melyik regényben egy árva fiú (Heathcliff) és egy lány (Catherine) szenvedélyes szerelme játszódik a yorkshire-i pusztaságon, de a lány másik férjhez megy, és a fiú bosszút esküszik mindkét család ellen?",
+    "options": [
+      "Értelem és érzelem",
+      "Jane Eyre",
+      "Üvöltő szelek",
+      "Büszkeség és balítélet"
+    ],
+    "correct": 2,
+    "explanation": "Üvöltő szelek (Emily Brontë) – a szenvedélyes szerelem és a bosszú témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#14",
+    "question": "Melyik regény szereplői: Winston, Julia és Nagy Testvér?",
+    "options": [
+      "Szép új világ",
+      "Fahrenheit 451",
+      "Állatfarm",
+      "1984"
+    ],
+    "correct": 3,
+    "explanation": "1984 (George Orwell) – Winston Smith, Julia és Nagy Testvér a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#15",
+    "question": "Melyik regényben egy totalitárius diktatúrában élő ember (Winston Smith) fellázad a rendszer ellen, szerelmes lesz egy nőbe (Julia), de végül a rendszer megtöri és agymosást végez rajta?",
+    "options": [
+      "Fahrenheit 451",
+      "Szép új világ",
+      "Állatfarm",
+      "1984"
+    ],
+    "correct": 3,
+    "explanation": "1984 (George Orwell) – a totalitarizmus és a szabadság témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#16",
+    "question": "Melyik regény szereplői: Tom, Daisy és Nick?",
+    "options": [
+      "Az ártatlanság kora",
+      "A nagy Gatsby",
+      "Zabhegyező",
+      "Az éj szelíd trónján"
+    ],
+    "correct": 1,
+    "explanation": "A nagy Gatsby (F. Scott Fitzgerald) – Jay Gatsby, Daisy Buchanan és Nick Carraway a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#17",
+    "question": "Melyik regényben a 1920-as években egy titokzatos milliomos (Gatsby) próbálja visszaszerezni régi szerelmét (Daisy), de a regény az amerikai álom és a társadalmi osztályok témáit vizsgálja?",
+    "options": [
+      "Zabhegyező",
+      "A nagy Gatsby",
+      "Az ártatlanság kora",
+      "Az éj szelíd trónján"
+    ],
+    "correct": 1,
+    "explanation": "A nagy Gatsby (F. Scott Fitzgerald) – az amerikai álom és a társadalmi osztályok témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#18",
+    "question": "Melyik regény szereplői: Jim, Tom és Pap?",
+    "options": [
+      "Tamás bátya kunyhója",
+      "Huckleberry Finn kalandjai",
+      "Tom Sawyer kalandjai",
+      "Az utolsó mohikán"
+    ],
+    "correct": 1,
+    "explanation": "Huckleberry Finn kalandjai (Mark Twain) – Huckleberry Finn, Jim és Tom Sawyer a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#19",
+    "question": "Melyik regényben egy fiú (Huck Finn) és egy szökött rabszolga (Jim) együtt utaznak a Mississippi folyón, és a regény a rabszolgaság és a szabadság témáit vizsgálja?",
+    "options": [
+      "Huckleberry Finn kalandjai",
+      "Az utolsó mohikán",
+      "Tamás bátya kunyhója",
+      "Tom Sawyer kalandjai"
+    ],
+    "correct": 0,
+    "explanation": "Huckleberry Finn kalandjai (Mark Twain) – a rabszolgaság és a szabadság témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#20",
+    "question": "Melyik regény szereplői: Scarlett, Rhett Butler és Ashley?",
+    "options": [
+      "Tamás bátya kunyhója",
+      "Ne bántsátok a feketerigót!",
+      "Kisasszonyok",
+      "Elfújta a szél"
+    ],
+    "correct": 3,
+    "explanation": "Elfújta a szél (Margaret Mitchell) – Scarlett O'Hara, Rhett Butler és Ashley Wilkes a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#21",
+    "question": "Melyik regényben az amerikai polgárháború alatt és után egy déli lány (Scarlett O'Hara) küzdelmei játszódnak, aki szerelmes egy férfiba (Ashley), de végül egy másik férfival (Rhett Butler) házasodik?",
+    "options": [
+      "Elfújta a szél",
+      "Ne bántsátok a feketerigót!",
+      "Tamás bátya kunyhója",
+      "Kisasszonyok"
+    ],
+    "correct": 0,
+    "explanation": "Elfújta a szél (Margaret Mitchell) – az amerikai polgárháború és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#22",
+    "question": "Melyik regény szereplői: Jean Valjean, Javert és Cosette?",
+    "options": [
+      "Goriot apó",
+      "Monte Cristo grófja",
+      "A párizsi Notre-Dame",
+      "A nyomorultak"
+    ],
+    "correct": 3,
+    "explanation": "A nyomorultak (Victor Hugo) – Jean Valjean, Javert és Cosette a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#23",
+    "question": "Melyik regényben egy volt rab (Jean Valjean) próbálja megváltoztatni életét, de egy rendőr (Javert) üldözi, miközben nevel egy árva lányt (Cosette), és a regény a társadalmi igazságtalanság témáit vizsgálja?",
+    "options": [
+      "Monte Cristo grófja",
+      "A nyomorultak",
+      "A párizsi Notre-Dame",
+      "Goriot apó"
+    ],
+    "correct": 1,
+    "explanation": "A nyomorultak (Victor Hugo) – a társadalmi igazságtalanság és a megbocsátás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#24",
+    "question": "Melyik regény szereplői: D'Artagnan, Athos, Porthos és Aramis?",
+    "options": [
+      "A három testőr",
+      "Húsz év múlva",
+      "Monte Cristo grófja",
+      "A párizsi Notre-Dame"
+    ],
+    "correct": 0,
+    "explanation": "A három testőr (Alexandre Dumas) – D'Artagnan, Athos, Porthos és Aramis a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#25",
+    "question": "Melyik regényben egy fiatal gascogne-i nemes (D'Artagnan) Párizsba megy, hogy a király muskétása legyen, és barátságot köt Athosszal, Porthosszal és Aramisszal?",
+    "options": [
+      "A párizsi Notre-Dame",
+      "Húsz év múlva",
+      "A három testőr",
+      "Monte Cristo grófja"
+    ],
+    "correct": 2,
+    "explanation": "A három testőr (Alexandre Dumas) – a barátság és a kaland témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#26",
+    "question": "Melyik regény szereplői: Emma, Charles és Rodolphe?",
+    "options": [
+      "Anna Karenina",
+      "A vörös és a fekete",
+      "Bovaryné",
+      "Érzelmek iskolája"
+    ],
+    "correct": 2,
+    "explanation": "Bovaryné (Gustave Flaubert) – Emma Bovary, a férje, Charles Bovary és szeretője, Rodolphe Boulanger a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#27",
+    "question": "Melyik regényben egy orvos felesége unja a vidéki életet, szerelmi kalandokba keveredik, de végül adósságba kerül és öngyilkos lesz?",
+    "options": [
+      "Érzelmek iskolája",
+      "Anna Karenina",
+      "A vörös és a fekete",
+      "Bovaryné"
+    ],
+    "correct": 3,
+    "explanation": "Bovaryné (Gustave Flaubert) – a női elégedetlenség és a romantikus illúziók témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#28",
+    "question": "Melyik mű szereplői: egy tudós, Mephistopheles és Margarete?",
+    "options": [
+      "Az ember tragédiája",
+      "Peer Gynt",
+      "Faust",
+      "Hamlet"
+    ],
+    "correct": 2,
+    "explanation": "Faust (Johann Wolfgang von Goethe) – drámai költemény; Faust doktor, Mephistopheles és Margarete (Gretchen) a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#29",
+    "question": "Melyik műben egy kiábrándult tudós egy ördöggel (Mephistopheles) szerződést köt, hogy újra fiatal legyen, és elnyerje egy lány (Margarete) szerelmét?",
+    "options": [
+      "Faust",
+      "Peer Gynt",
+      "Hamlet",
+      "Az ember tragédiája"
+    ],
+    "correct": 0,
+    "explanation": "Faust (Goethe) – a tudás, a szerelem és a lelki üdvözülés témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#30",
+    "question": "Melyik regény szereplői: José Arcadio, Úrsula és Aureliano?",
+    "options": [
+      "Száz év magány",
+      "A szellemek háza",
+      "Szerelem a kolera idején",
+      "Pedro Páramo"
+    ],
+    "correct": 0,
+    "explanation": "Száz év magány (Gabriel García Márquez) – José Arcadio Buendía, Úrsula Iguarán és Aureliano Buendía a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#31",
+    "question": "Melyik regényben a Buendía család története játszódik a képzeletbeli Macondo városában, ahol a család hét nemzedéken keresztül él, és a regény a magány és a családi sors témáit vizsgálja?",
+    "options": [
+      "Száz év magány",
+      "Szerelem a kolera idején",
+      "Pedro Páramo",
+      "A szellemek háza"
+    ],
+    "correct": 0,
+    "explanation": "Száz év magány (Gabriel García Márquez) – a magány és a családi sors témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#32",
+    "question": "Melyik mű szereplői: Ádám, Éva és Lucifer?",
+    "options": [
+      "Csongor és Tünde",
+      "Faust",
+      "Bánk bán",
+      "Az ember tragédiája"
+    ],
+    "correct": 3,
+    "explanation": "Az ember tragédiája (Madách Imre) – drámai költemény; Ádám, Éva és Lucifer a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#33",
+    "question": "Melyik műben Ádám és Éva Lucifer vezetésével az emberiség történetének különböző korszakait járja be, és a mű az emberi sors és a történelem értelmét vizsgálja?",
+    "options": [
+      "Az ember tragédiája",
+      "Faust",
+      "Csongor és Tünde",
+      "Bánk bán"
+    ],
+    "correct": 0,
+    "explanation": "Az ember tragédiája (Madách) – az emberi sors és a történelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#34",
+    "question": "Melyik regény szereplői: Jenő, Richárd és Athalie?",
+    "options": [
+      "Az aranyember",
+      "A kőszívű ember fiai",
+      "Egri csillagok",
+      "Erdély aranykora"
+    ],
+    "correct": 1,
+    "explanation": "A kőszívű ember fiai (Jókai) – Baradlay Jenő, Baradlay Richárd és Athalie a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#35",
+    "question": "Melyik regényben 1848-ban a Baradlay család története játszódik, ahol két testvér (Jenő és Richárd) különböző oldalakat választ a forradalomban, és egy gonosz nő (Athalie) próbálja tönkretenni őket?",
+    "options": [
+      "Erdély aranykora",
+      "Egri csillagok",
+      "A kőszívű ember fiai",
+      "Az aranyember"
+    ],
+    "correct": 2,
+    "explanation": "A kőszívű ember fiai (Jókai) – a forradalom és a családi hűség témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#36",
+    "question": "Melyik regény szereplői: Boka, Geréb és Nemecsek?",
+    "options": [
+      "Légy jó mindhalálig",
+      "Abigél",
+      "A Pál utcai fiúk",
+      "Tüskevár"
+    ],
+    "correct": 2,
+    "explanation": "A Pál utcai fiúk (Molnár Ferenc) – Boka, Geréb és Nemecsek a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#37",
+    "question": "Melyik regényben két fiúcsapat harcol egy telekért, ahol az egyik csapat vezetője Boka, és a legkisebb fiú (Nemecsek) hősi halált hal a csatában?",
+    "options": [
+      "A Pál utcai fiúk",
+      "Abigél",
+      "Légy jó mindhalálig",
+      "Tüskevár"
+    ],
+    "correct": 0,
+    "explanation": "A Pál utcai fiúk (Molnár Ferenc) – a gyerekkori barátság és a hősiesség témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#38",
+    "question": "Melyik Móra Ferenc-regény főhőse a kis Gergő, akinek a szűcs édesapja ködmönt varr?",
+    "options": [
+      "Vuk",
+      "Tüskevár",
+      "A kincskereső kisködmön",
+      "Légy jó mindhalálig"
+    ],
+    "correct": 2,
+    "explanation": "A kincskereső kisködmön (Móra Ferenc) – Gergő, a szűcs édesapja és a varázserejűnek hitt kisködmön a történet középpontja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#39",
+    "question": "Melyik regényben hiszi egy szegény alföldi kisfiú, hogy az édesapja által varrt ködmön szerencsét hoz, és a történet a becsületesség és a munka értékéről szól?",
+    "options": [
+      "A kincskereső kisködmön",
+      "Vuk",
+      "Tüskevár",
+      "Légy jó mindhalálig"
+    ],
+    "correct": 0,
+    "explanation": "A kincskereső kisködmön (Móra Ferenc) – a becsület, a jóság és a munka értékét tanítja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#40",
+    "question": "Melyik regény szereplői: Toru, Naoko és Midori?",
+    "options": [
+      "Kafka a tengerparton",
+      "Az alkimista",
+      "Egy gésa emlékiratai",
+      "Norvég erdő"
+    ],
+    "correct": 3,
+    "explanation": "Norvég erdő (Murakami Haruki) – Toru Watanabe, Naoko és Midori a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#41",
+    "question": "Melyik regényben egy férfi (Toru Watanabe) emlékezik vissza egyetemi éveire, öngyilkos barátja szerelmére (Naoko) és egy új szerelemre (Midori)?",
+    "options": [
+      "Egy gésa emlékiratai",
+      "Az alkimista",
+      "Norvég erdő",
+      "Kafka a tengerparton"
+    ],
+    "correct": 2,
+    "explanation": "Norvég erdő (Murakami Haruki) – a gyász, a magány és a felnőtté válás regénye.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#42",
+    "question": "Melyik regény szereplői: Anastasia, Christian Grey és Kate?",
+    "options": [
+      "Alkonyat",
+      "P.S. I Love You",
+      "A szürke ötven árnyalata",
+      "Egy gésa emlékiratai"
+    ],
+    "correct": 2,
+    "explanation": "A szürke ötven árnyalata (E.L. James) – Anastasia Steele, Christian Grey és Kate Kavanagh a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#43",
+    "question": "Melyik regényben egy egyetemi hallgató (Anastasia Steele) interjút készít egy üzletemberrel (Christian Grey), akibe beleszeret, de később kiderül, hogy a férfi speciális szexuális preferenciákkal rendelkezik?",
+    "options": [
+      "A szürke ötven árnyalata",
+      "P.S. I Love You",
+      "Alkonyat",
+      "Egy gésa emlékiratai"
+    ],
+    "correct": 0,
+    "explanation": "A szürke ötven árnyalata (E.L. James) – a szerelem és a szexuális identitás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#44",
+    "question": "Melyik regény szereplői: Santiago, Melkisédek király és Fatima?",
+    "options": [
+      "A zarándoklat",
+      "Az alkimista",
+      "Sziddhárta",
+      "A kis herceg"
+    ],
+    "correct": 1,
+    "explanation": "Az alkimista (Paulo Coelho) – Santiago, a pásztorfiú, Melkisédek, Szálem királya és az alkimista a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#45",
+    "question": "Melyik regényben egy andalúziai pásztor (Santiago) álmot lát egy kincsről, és útnak indul Egyiptomba, ahol egy alkimista tanítja meg a saját útja követésére?",
+    "options": [
+      "Sziddhárta",
+      "A kis herceg",
+      "Az alkimista",
+      "A zarándoklat"
+    ],
+    "correct": 2,
+    "explanation": "Az alkimista (Paulo Coelho) – a személyes fejlődés és a sors témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#46",
+    "question": "Melyik regény szereplői: Robert, Sophie és Silas?",
+    "options": [
+      "A Foucault-inga",
+      "Angyalok és démonok",
+      "A Da Vinci-kód",
+      "A rózsa neve"
+    ],
+    "correct": 2,
+    "explanation": "A Da Vinci-kód (Dan Brown) – Robert Langdon, Sophie Neveu és Silas a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#47",
+    "question": "Melyik regényben egy szimbológus (Robert Langdon) és egy kriptológus (Sophie Neveu) együtt dolgoznak egy rejtély megoldásán, miközben egy gyilkos (Silas) üldözi őket?",
+    "options": [
+      "A rózsa neve",
+      "A Foucault-inga",
+      "A Da Vinci-kód",
+      "Angyalok és démonok"
+    ],
+    "correct": 2,
+    "explanation": "A Da Vinci-kód (Dan Brown) – a rejtélyek és a történelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#48",
+    "question": "Melyik regény szereplői: Harry, Hermione és Ron?",
+    "options": [
+      "Harry Potter és a bölcsek köve",
+      "A végtelen történet",
+      "Az oroszlán, a boszorkány és a ruhásszekrény",
+      "A hobbit"
+    ],
+    "correct": 0,
+    "explanation": "Harry Potter és a bölcsek köve (J.K. Rowling) – Harry Potter, Hermione Granger és Ron Weasley a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#49",
+    "question": "Melyik regényben egy árva fiú megtudja, hogy varázsló, és egy varázslóiskolában tanul, ahol barátokat szerez (Hermione, Ron) és harcol a gonosz varázslóval?",
+    "options": [
+      "A hobbit",
+      "Az oroszlán, a boszorkány és a ruhásszekrény",
+      "A végtelen történet",
+      "Harry Potter és a bölcsek köve"
+    ],
+    "correct": 3,
+    "explanation": "Harry Potter és a bölcsek köve (J.K. Rowling) – a varázslat és a barátság témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#50",
+    "question": "Melyik regény szereplői: Pelageja Nyilovna, Pavel és Andrej?",
+    "options": [
+      "Csendes Don",
+      "Az anya",
+      "Feltámadás",
+      "Atyák és fiúk"
+    ],
+    "correct": 1,
+    "explanation": "Az anya (Makszim Gorkij) – Pelageja Nyilovna Vlaszova, a fia, Pavel és Andrej Nahodka a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#51",
+    "question": "Melyik regényben egy egyszerű munkásasszony (Pelageja Nyilovna) a fia letartóztatása után maga is csatlakozik a forradalmi mozgalomhoz?",
+    "options": [
+      "Atyák és fiúk",
+      "Csendes Don",
+      "Feltámadás",
+      "Az anya"
+    ],
+    "correct": 3,
+    "explanation": "Az anya (Makszim Gorkij) – a forradalom és az anyai szeretet témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#52",
+    "question": "Melyik regény szereplői: Arkadij, Bazarov és Anna?",
+    "options": [
+      "Az anya",
+      "Holt lelkek",
+      "Atyák és fiúk",
+      "Oblomov"
+    ],
+    "correct": 2,
+    "explanation": "Atyák és fiúk (Turgenev) – Arkadij Kirsanov, Bazarov és Anna Odincova a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#53",
+    "question": "Melyik regényben egy orosz nemesi család története játszódik a 19. században, ahol egy nihilista orvos (Bazarov) és egy szépséges özvegy (Anna Odincova) szerepel?",
+    "options": [
+      "Oblomov",
+      "Holt lelkek",
+      "Atyák és fiúk",
+      "Az anya"
+    ],
+    "correct": 2,
+    "explanation": "Atyák és fiúk (Turgenev) – a nihilizmus és a társadalmi változás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#54",
+    "question": "Melyik regény szereplői: Csicsikov, Manyilov és Korobocska?",
+    "options": [
+      "Holt lelkek",
+      "Bűn és büntetés",
+      "Atyák és fiúk",
+      "Oblomov"
+    ],
+    "correct": 0,
+    "explanation": "Holt lelkek (Nyikolaj Gogol) – Pavel Ivanovics Csicsikov, valamint a földbirtokos Manyilov és Korobocska a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#55",
+    "question": "Melyik regényben egy szélhámos (Csicsikov) elhalt jobbágyok papírjait vásárolja fel földbirtokosoktól, hogy elzálogosítsa őket?",
+    "options": [
+      "Oblomov",
+      "Atyák és fiúk",
+      "Bűn és büntetés",
+      "Holt lelkek"
+    ],
+    "correct": 3,
+    "explanation": "Holt lelkek (Nyikolaj Gogol) – szatirikus kép a cári Oroszország földbirtokosairól és hivatalnokairól.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#56",
+    "question": "Melyik regény szereplői: Fagin, Nancy és Bill?",
+    "options": [
+      "Nagy remények",
+      "Oliver Twist",
+      "David Copperfield",
+      "Két város regénye"
+    ],
+    "correct": 1,
+    "explanation": "Oliver Twist (Dickens) – Oliver Twist, Fagin és Nancy a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#57",
+    "question": "Melyik regényben egy árva fiú kalandjai játszódnak Londonban, ahol egy bűnöző vezető (Fagin) és egy prostituált (Nancy) szerepel?",
+    "options": [
+      "Oliver Twist",
+      "David Copperfield",
+      "Nagy remények",
+      "Két város regénye"
+    ],
+    "correct": 0,
+    "explanation": "Oliver Twist (Dickens) – a gyerekmunkát és a társadalmi igazságtalanságot vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#58",
+    "question": "Melyik regény szereplői: David, Agnes és Uriah?",
+    "options": [
+      "Oliver Twist",
+      "David Copperfield",
+      "Nagy remények",
+      "Tom Jones"
+    ],
+    "correct": 1,
+    "explanation": "David Copperfield (Dickens) – David Copperfield, Agnes Wickfield és Uriah Heep a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#59",
+    "question": "Melyik regényben egy fiú életútja játszódik gyerekkorától felnőttkorig, ahol egy gonosz karakter (Uriah Heep) és egy kedves lány (Agnes) szerepel?",
+    "options": [
+      "Tom Jones",
+      "Nagy remények",
+      "Oliver Twist",
+      "David Copperfield"
+    ],
+    "correct": 3,
+    "explanation": "David Copperfield (Dickens) – az emberi fejlődés és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#60",
+    "question": "Melyik regény szereplői: William, Adso és Jorge?",
+    "options": [
+      "A Foucault-inga",
+      "A Da Vinci-kód",
+      "A katedrális",
+      "A rózsa neve"
+    ],
+    "correct": 3,
+    "explanation": "A rózsa neve (Umberto Eco) – William, Adso és Jorge a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#61",
+    "question": "Melyik regényben középkori kolostorban rejtélyes gyilkosságok játszódnak, ahol egy szerzetes (William), a tanítványa (Adso) és egy vak szerzetes (Jorge) szerepel?",
+    "options": [
+      "A Da Vinci-kód",
+      "A rózsa neve",
+      "A katedrális",
+      "A Foucault-inga"
+    ],
+    "correct": 1,
+    "explanation": "A rózsa neve (Umberto Eco) – a tudás és a hit témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#62",
+    "question": "Melyik regény szereplői: Napóleon, Bandi és Csikasz?",
+    "options": [
+      "1984",
+      "Állatfarm",
+      "A legyek ura",
+      "Szép új világ"
+    ],
+    "correct": 1,
+    "explanation": "Állatfarm (George Orwell) – Napóleon, a disznó, Bandi, a ló és Csikasz, a propagandista disznó a főszereplők (Szíjgyártó László fordításában).",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#63",
+    "question": "Melyik regényben a háziállatok fellázadnak a gazdájuk ellen és saját társadalmat építenek, de a disznók vezetésével új zsarnokság jön létre?",
+    "options": [
+      "A legyek ura",
+      "1984",
+      "Szép új világ",
+      "Állatfarm"
+    ],
+    "correct": 3,
+    "explanation": "Állatfarm (George Orwell) – allegória a sztálini Szovjetunióról: „Minden állat egyenlő, de egyes állatok egyenlőbbek.”",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#64",
+    "question": "Melyik regény szereplői: Clarissa, Septimus és Peter Walsh?",
+    "options": [
+      "Mrs. Dalloway",
+      "Ulysses",
+      "A világítótorony",
+      "Orlando"
+    ],
+    "correct": 0,
+    "explanation": "Mrs. Dalloway (Virginia Woolf) – Clarissa Dalloway, Septimus Warren Smith és Peter Walsh a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#65",
+    "question": "Melyik regény egy előkelő londoni asszony egyetlen júniusi napját követi, aki estélyre készül, miközben egy háborús veterán (Septimus) összeomlik?",
+    "options": [
+      "A világítótorony",
+      "Ulysses",
+      "Orlando",
+      "Mrs. Dalloway"
+    ],
+    "correct": 3,
+    "explanation": "Mrs. Dalloway (Virginia Woolf) – a belső monológ és az emberi tudat regénye.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#66",
+    "question": "Melyik regény szereplői: Leopold, Molly és Stephen?",
+    "options": [
+      "A varázshegy",
+      "Ulysses",
+      "Az ifjú művész arcképe",
+      "Mrs. Dalloway"
+    ],
+    "correct": 1,
+    "explanation": "Ulysses (James Joyce) – Leopold, Molly és Stephen a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#67",
+    "question": "Melyik regényben Leopold Bloom egy napja játszódik Dublinban, ahol a felesége (Molly Bloom) és egy író (Stephen Dedalus) szerepel?",
+    "options": [
+      "A varázshegy",
+      "Mrs. Dalloway",
+      "Ulysses",
+      "Az ifjú művész arcképe"
+    ],
+    "correct": 2,
+    "explanation": "Ulysses (James Joyce) – a modern regényírás és az emberi tudat témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#68",
+    "question": "Melyik regény szereplői: Connie, Mellors és Sir Clifford?",
+    "options": [
+      "Bovaryné",
+      "Lady Chatterley szeretője",
+      "Anna Karenina",
+      "Szerelmes asszonyok"
+    ],
+    "correct": 1,
+    "explanation": "Lady Chatterley szeretője (D.H. Lawrence) – Lady Chatterley, Mellors és Sir Clifford a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#69",
+    "question": "Melyik regényben egy arisztokrata asszony és a birtok vadőre (Mellors) között bontakozik ki szerelmi viszony, miközben az asszony férje (Sir Clifford) háborús sérülése miatt tolószékbe kényszerül?",
+    "options": [
+      "Bovaryné",
+      "Lady Chatterley szeretője",
+      "Anna Karenina",
+      "Szerelmes asszonyok"
+    ],
+    "correct": 1,
+    "explanation": "Lady Chatterley szeretője (D.H. Lawrence) – a szexualitás és a társadalmi osztályok témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#70",
+    "question": "Melyik regény szereplői: Bornemissza Gergely, Cecey Éva és Dobó István?",
+    "options": [
+      "Egri csillagok",
+      "Az aranyember",
+      "A láthatatlan ember",
+      "A kőszívű ember fiai"
+    ],
+    "correct": 0,
+    "explanation": "Egri csillagok (Gárdonyi Géza) – Bornemissza Gergely, Cecey Éva és Dobó István, Eger várkapitánya a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#71",
+    "question": "Melyik regényben védik meg 1552-ben egy maroknyi védővel a várat a hatalmas török sereg ellen?",
+    "options": [
+      "A kőszívű ember fiai",
+      "A láthatatlan ember",
+      "Egri csillagok",
+      "Az aranyember"
+    ],
+    "correct": 2,
+    "explanation": "Egri csillagok (Gárdonyi Géza) – az 1552-es egri ostrom története.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#72",
+    "question": "Melyik regény szereplői: Ahab, Ishmael és Queequeg?",
+    "options": [
+      "Robinson Crusoe",
+      "Az öreg halász és a tenger",
+      "Moby Dick",
+      "A tengeri farkas"
+    ],
+    "correct": 2,
+    "explanation": "Moby Dick (Herman Melville) – Ahab, Ishmael és Queequeg a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#73",
+    "question": "Melyik regényben Ahab kapitány hajszája a fehér bálnára játszódik, ahol egy történetmesélő (Ishmael) és egy harponos (Queequeg) szerepel?",
+    "options": [
+      "A tengeri farkas",
+      "Robinson Crusoe",
+      "Moby Dick",
+      "Az öreg halász és a tenger"
+    ],
+    "correct": 2,
+    "explanation": "Moby Dick (Herman Melville) – a hajsza és a bosszú témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#74",
+    "question": "Melyik regény szereplői: Tom Joad, Ma Joad és Jim Casy?",
+    "options": [
+      "Érik a gyümölcs",
+      "Édentől keletre",
+      "Egerek és emberek",
+      "Az út"
+    ],
+    "correct": 0,
+    "explanation": "Érik a gyümölcs (John Steinbeck) – Tom Joad, az anyja és Jim Casy, a volt prédikátor a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#75",
+    "question": "Melyik regényben az oklahomai Joad család Kaliforniába vándorol a nagy gazdasági válság idején, ahol kizsákmányolt idénymunkásként próbál megélni?",
+    "options": [
+      "Édentől keletre",
+      "Érik a gyümölcs",
+      "Egerek és emberek",
+      "Az út"
+    ],
+    "correct": 1,
+    "explanation": "Érik a gyümölcs (John Steinbeck) – a gazdasági válság és a kizsákmányolás regénye; 1940-ben Pulitzer-díjat kapott.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#76",
+    "question": "Melyik regény szereplői: Jake, Brett és Robert?",
+    "options": [
+      "Búcsú a fegyverektől",
+      "Akiért a harang szól",
+      "A Nap is felkel",
+      "A nagy Gatsby"
+    ],
+    "correct": 2,
+    "explanation": "A Nap is felkel (Ernest Hemingway) – Jake, Brett és Robert a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#77",
+    "question": "Melyik regényben Jake Barnes és barátai Párizsban és Spanyolországban kalandjai játszódnak, ahol egy nő (Brett Ashley) és egy barát (Robert Cohn) szerepel?",
+    "options": [
+      "Búcsú a fegyverektől",
+      "A nagy Gatsby",
+      "Akiért a harang szól",
+      "A Nap is felkel"
+    ],
+    "correct": 3,
+    "explanation": "A Nap is felkel (Ernest Hemingway) – a háború utáni generáció és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#78",
+    "question": "Melyik regény szereplői: Quentin, Caddy és Jason?",
+    "options": [
+      "A Nap is felkel",
+      "Augusztusi fény",
+      "A hang és a téboly",
+      "Míg fekszem kiterítve"
+    ],
+    "correct": 2,
+    "explanation": "A hang és a téboly (William Faulkner) – a Compson testvérek: Quentin, Caddy, Jason és Benjy a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#79",
+    "question": "Melyik regényben a Compson család hanyatlása játszódik Mississippiben, és a történetet részben egy értelmi fogyatékos fivér (Benjy), Quentin és öccse, Jason meséli el?",
+    "options": [
+      "A hang és a téboly",
+      "Míg fekszem kiterítve",
+      "Augusztusi fény",
+      "A Nap is felkel"
+    ],
+    "correct": 0,
+    "explanation": "A hang és a téboly (William Faulkner) – a családi hanyatlás és a déli társadalom regénye.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#80",
+    "question": "Melyik regény szereplői: egy apa, a fia és az öreg Ely?",
+    "options": [
+      "Érik a gyümölcs",
+      "Vakság",
+      "Az út",
+      "A szolgálólány meséje"
+    ],
+    "correct": 2,
+    "explanation": "Az út (Cormac McCarthy) – a névtelen apa, a fia és a vándor öregember, Ely a szereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#81",
+    "question": "Melyik regényben egy apa és a kisfia vándorol a kihalt, kiégett Amerikán át egy katasztrófa után, miközben emberevő bandák elől menekülnek?",
+    "options": [
+      "Vakság",
+      "Az út",
+      "Érik a gyümölcs",
+      "A szolgálólány meséje"
+    ],
+    "correct": 1,
+    "explanation": "Az út (Cormac McCarthy) – posztapokaliptikus regény; 2007-ben Pulitzer-díjat kapott.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#82",
+    "question": "Melyik regény szereplői: Julien, Madame de Rênal és Mathilde?",
+    "options": [
+      "A pármai kolostor",
+      "Bovaryné",
+      "A vörös és a fekete",
+      "Goriot apó"
+    ],
+    "correct": 2,
+    "explanation": "A vörös és a fekete (Stendhal) – Julien, Madame de Rênal és Mathilde a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#83",
+    "question": "Melyik regényben Julien Sorel társadalmi felemelkedése játszódik, ahol egy nő (Madame de Rênal) és egy másik nő (Mathilde de la Mole) szerepel?",
+    "options": [
+      "Goriot apó",
+      "A pármai kolostor",
+      "A vörös és a fekete",
+      "Bovaryné"
+    ],
+    "correct": 2,
+    "explanation": "A vörös és a fekete (Stendhal) – a társadalmi mobilitás és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#84",
+    "question": "Melyik regény szereplői: Goriot, Eugène és Vautrin?",
+    "options": [
+      "Eugénie Grandet",
+      "Goriot apó",
+      "A vörös és a fekete",
+      "Bovaryné"
+    ],
+    "correct": 1,
+    "explanation": "Goriot apó (Balzac) – Goriot, Eugène és Vautrin a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#85",
+    "question": "Melyik regényben egy apa áldozatos szeretete lányaiért játszódik, ahol egy diák (Eugène de Rastignac) és egy bűnöző (Vautrin) szerepel?",
+    "options": [
+      "Eugénie Grandet",
+      "A vörös és a fekete",
+      "Bovaryné",
+      "Goriot apó"
+    ],
+    "correct": 3,
+    "explanation": "Goriot apó (Balzac) – az apai szeretet és a társadalmi felemelkedés témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#86",
+    "question": "Melyik regény szereplői: a róka, a pilóta és a rózsa?",
+    "options": [
+      "A végtelen történet",
+      "A kis herceg",
+      "Micimackó",
+      "Az alkimista"
+    ],
+    "correct": 1,
+    "explanation": "A kis herceg (Antoine de Saint-Exupéry) – Kis herceg, Pilóta és Rózsa a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#87",
+    "question": "Melyik regényben egy kisfiú bolygóról bolygóra utazik, majd a Szahara sivatagban egy lezuhant pilótának meséli el, mit tanult a felnőttekről?",
+    "options": [
+      "A kis herceg",
+      "A végtelen történet",
+      "Micimackó",
+      "Az alkimista"
+    ],
+    "correct": 0,
+    "explanation": "A kis herceg (Antoine de Saint-Exupéry) – a gyerekség és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#88",
+    "question": "Melyik regény szereplői: Quasimodo, Esmeralda és Frollo?",
+    "options": [
+      "A katedrális",
+      "A három testőr",
+      "A nyomorultak",
+      "A párizsi Notre-Dame"
+    ],
+    "correct": 3,
+    "explanation": "A párizsi Notre-Dame (Victor Hugo) – Quasimodo, Esmeralda és Frollo a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#89",
+    "question": "Melyik regényben egy katedrális története játszódik, ahol egy harangozó (Quasimodo), egy cigány lány (Esmeralda) és egy esperes (Frollo) szerepel?",
+    "options": [
+      "A párizsi Notre-Dame",
+      "A katedrális",
+      "A három testőr",
+      "A nyomorultak"
+    ],
+    "correct": 0,
+    "explanation": "A párizsi Notre-Dame (Victor Hugo) – a szépség és a csúfság témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#90",
+    "question": "Melyik regény szereplői: Hans, Clawdia és Settembrini?",
+    "options": [
+      "A pusztai farkas",
+      "A Buddenbrook ház",
+      "A kastély",
+      "A varázshegy"
+    ],
+    "correct": 3,
+    "explanation": "A varázshegy (Thomas Mann) – Hans, Clawdia és Settembrini a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#91",
+    "question": "Melyik regényben Hans Castorp hegyi szanatóriumban töltött idő játszódik, ahol egy nő (Clawdia Chauchat) és egy humanista (Settembrini) szerepel?",
+    "options": [
+      "A varázshegy",
+      "A Buddenbrook ház",
+      "A kastély",
+      "A pusztai farkas"
+    ],
+    "correct": 0,
+    "explanation": "A varázshegy (Thomas Mann) – a betegség és a filozófia témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#92",
+    "question": "Melyik regény szereplői: K., Frieda és Klamm?",
+    "options": [
+      "A kastély",
+      "A per",
+      "Az átváltozás",
+      "A varázshegy"
+    ],
+    "correct": 0,
+    "explanation": "A kastély (Franz Kafka) – K., Frieda és Klamm a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#93",
+    "question": "Melyik regényben K. földmérő hiába próbál bejutni a falu fölötti titokzatos hatalom székhelyére, ahol egy nő (Frieda) és egy tisztviselő (Klamm) is szerepel?",
+    "options": [
+      "Az átváltozás",
+      "A kastély",
+      "A varázshegy",
+      "A per"
+    ],
+    "correct": 1,
+    "explanation": "A kastély (Franz Kafka) – a bürokrácia és a reménytelenség témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#94",
+    "question": "Melyik regény szereplői: Gregor, Grete és a szülők?",
+    "options": [
+      "Az átváltozás",
+      "Éhség",
+      "A per",
+      "A kastély"
+    ],
+    "correct": 0,
+    "explanation": "Az átváltozás (Franz Kafka) – Gregor, Grete és a szülők a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#95",
+    "question": "Melyik műben Gregor Samsa egy reggel hatalmas féreggé változva ébred, és a családja (húga, Grete és a szülei) egyre inkább teherként kezeli?",
+    "options": [
+      "A kastély",
+      "Az átváltozás",
+      "Éhség",
+      "A per"
+    ],
+    "correct": 1,
+    "explanation": "Az átváltozás (Franz Kafka) – a különbözőség és a családi kapcsolatok témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#96",
+    "question": "Melyik regény szereplői: Timár Mihály, Tímea és Noémi?",
+    "options": [
+      "Az aranyember",
+      "Egy magyar nábob",
+      "Egri csillagok",
+      "A kőszívű ember fiai"
+    ],
+    "correct": 0,
+    "explanation": "Az aranyember (Jókai Mór) – Timár Mihály, a felesége, Tímea és Noémi, a Senki szigetének lakója a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#97",
+    "question": "Melyik regényben egy dunai hajóbiztos meggazdagszik, de kettős életet él a felesége és a Senki szigetén élő lány között?",
+    "options": [
+      "A kőszívű ember fiai",
+      "Egy magyar nábob",
+      "Egri csillagok",
+      "Az aranyember"
+    ],
+    "correct": 3,
+    "explanation": "Az aranyember (Jókai Mór) – a vagyon és a boldogság ellentétéről szól.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#98",
+    "question": "Melyik mű szereplői: Pampinea, Filomena és Dioneo?",
+    "options": [
+      "Ezeregyéjszaka meséi",
+      "Dekameron",
+      "Canterbury mesék",
+      "Isteni színjáték"
+    ],
+    "correct": 1,
+    "explanation": "Dekameron (Giovanni Boccaccio) – novellagyűjtemény; Pampinea, Filomena és Dioneo a keretelbeszélés mesélői közül valók.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#99",
+    "question": "Melyik műben tíz fiatal menekül a pestis elől egy vidéki villába, és tíz napon át mindegyikük naponta egy történetet mesél el?",
+    "options": [
+      "Dekameron",
+      "Ezeregyéjszaka meséi",
+      "Isteni színjáték",
+      "Canterbury mesék"
+    ],
+    "correct": 0,
+    "explanation": "Dekameron (Giovanni Boccaccio) – 100 novella egy keretelbeszélésben.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#100",
+    "question": "Melyik mű szereplői: Doña Inés, Don Gonzalo és Don Luis Mejía?",
+    "options": [
+      "Don Quijote",
+      "Cyrano de Bergerac",
+      "Don Juan Tenorio",
+      "Faust"
+    ],
+    "correct": 2,
+    "explanation": "Don Juan Tenorio (José Zorrilla) – romantikus dráma; Don Juan, Doña Inés és az apja, Don Gonzalo a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#101",
+    "question": "Melyik spanyol drámában egy hírhedt csábító szerelme egy novícia (Doña Inés) iránt végül megváltja a lelkét?",
+    "options": [
+      "Faust",
+      "Cyrano de Bergerac",
+      "Don Juan Tenorio",
+      "Don Quijote"
+    ],
+    "correct": 2,
+    "explanation": "Don Juan Tenorio (José Zorrilla) – a Don Juan-történet romantikus változata, amelyben a szerelem megmenti a hőst.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#102",
+    "question": "Melyik regény szereplői: Elizabeth, Mr. Darcy és Jane?",
+    "options": [
+      "Értelem és érzelem",
+      "Jane Eyre",
+      "Emma",
+      "Büszkeség és balítélet"
+    ],
+    "correct": 3,
+    "explanation": "Büszkeség és balítélet (Jane Austen) – Elizabeth, Mr. Darcy és Jane a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#103",
+    "question": "Melyik regényben Elizabeth Bennet és Mr. Darcy szerelmi története játszódik, ahol Elizabeth húga (Jane Bennet) szerepel?",
+    "options": [
+      "Büszkeség és balítélet",
+      "Emma",
+      "Jane Eyre",
+      "Értelem és érzelem"
+    ],
+    "correct": 0,
+    "explanation": "Büszkeség és balítélet (Jane Austen) – a szerelem és a társadalmi osztályok témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#104",
+    "question": "Melyik regény szereplői: Nyilas Misi, Doroghy Bella és Gimesi?",
+    "options": [
+      "Tüskevár",
+      "Abigél",
+      "Légy jó mindhalálig",
+      "A Pál utcai fiúk"
+    ],
+    "correct": 2,
+    "explanation": "Légy jó mindhalálig (Móricz Zsigmond) – Nyilas Misi, a debreceni kollégium diákja, Doroghy Bella és Gimesi a szereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#105",
+    "question": "Melyik regényben egy debreceni kollégista kisdiák egy lottószelvény körüli ügy miatt kerül igazságtalan gyanúba?",
+    "options": [
+      "Tüskevár",
+      "Légy jó mindhalálig",
+      "Abigél",
+      "A Pál utcai fiúk"
+    ],
+    "correct": 1,
+    "explanation": "Légy jó mindhalálig (Móricz Zsigmond) – a gyermeki becsületesség és a felnőttek világának ütközése.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#106",
+    "question": "Melyik regény szereplői: Jurij, Lara és Tonya?",
+    "options": [
+      "Háború és béke",
+      "Anna Karenina",
+      "Csendes Don",
+      "Doktor Zsivágó"
+    ],
+    "correct": 3,
+    "explanation": "Doktor Zsivágó (Boris Pasternak) – Jurij, Lara és Tonya a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#107",
+    "question": "Melyik regényben egy orvos és Lara szerelmi története játszódik, ahol Tonya (az orvos felesége) szerepel?",
+    "options": [
+      "Doktor Zsivágó",
+      "Csendes Don",
+      "Háború és béke",
+      "Anna Karenina"
+    ],
+    "correct": 0,
+    "explanation": "Doktor Zsivágó (Boris Pasternak) – a forradalom és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#108",
+    "question": "Melyik regény szereplői: Frodó, Gandalf és Aragorn?",
+    "options": [
+      "Dűne",
+      "Trónok harca",
+      "A hobbit",
+      "A Gyűrűk Ura"
+    ],
+    "correct": 3,
+    "explanation": "A Gyűrűk Ura (J.R.R. Tolkien) – Frodo, Gandalf és Aragorn a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#109",
+    "question": "Melyik regényben egy hobbit (Frodó) hosszú útra indul, hogy egy veszedelmes varázsékszert a Végzet Hegyének tüzébe vessen?",
+    "options": [
+      "A hobbit",
+      "A Gyűrűk Ura",
+      "Trónok harca",
+      "Dűne"
+    ],
+    "correct": 1,
+    "explanation": "A Gyűrűk Ura (J.R.R. Tolkien) – a jó és a gonosz harca témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#110",
+    "question": "Melyik regény szereplői: Paul, Lady Jessica és Baron Harkonnen?",
+    "options": [
+      "Hyperion",
+      "Alapítvány",
+      "Dűne",
+      "A Gyűrűk Ura"
+    ],
+    "correct": 2,
+    "explanation": "Dűne (Frank Herbert) – Paul, Lady Jessica és Baron Harkonnen a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#111",
+    "question": "Melyik regényben Paul Atreides útja egy sivatagos bolygón játszódik, ahol az anyja (Lady Jessica) és egy gonosz (Baron Harkonnen) szerepel?",
+    "options": [
+      "Dűne",
+      "Alapítvány",
+      "A Gyűrűk Ura",
+      "Hyperion"
+    ],
+    "correct": 0,
+    "explanation": "Dűne (Frank Herbert) – a politika és a vallás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#112",
+    "question": "Melyik regény szereplői: Yossarian, Milo Minderbinder és Cathcart ezredes?",
+    "options": [
+      "Nyugaton a helyzet változatlan",
+      "A 22-es csapdája",
+      "Meztelenek és holtak",
+      "Az ötös számú vágóhíd"
+    ],
+    "correct": 1,
+    "explanation": "A 22-es csapdája (Joseph Heller) – Yossarian, Milo Minderbinder és Cathcart ezredes a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#113",
+    "question": "Melyik regényben egy bombázótiszt (Yossarian) a második világháborúban próbálja kikerülni a harci bevetéseket, és a regény a háború abszurditását szatirikusan mutatja be?",
+    "options": [
+      "Nyugaton a helyzet változatlan",
+      "Az ötös számú vágóhíd",
+      "A 22-es csapdája",
+      "Meztelenek és holtak"
+    ],
+    "correct": 2,
+    "explanation": "A 22-es csapdája (Joseph Heller) – a háború abszurditása és a bürokrácia témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#114",
+    "question": "Melyik regény szereplői: Ivan Gyenyiszovics Suhov, Tyurin és Aljoska?",
+    "options": [
+      "Ivan Gyenyiszovics egy napja",
+      "Doktor Zsivágó",
+      "A Gulag szigetvilág",
+      "Rákosztály"
+    ],
+    "correct": 0,
+    "explanation": "Ivan Gyenyiszovics egy napja (Alekszandr Szolzsenyicin) – Suhov, a brigádvezető Tyurin és a baptista Aljoska a szereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#115",
+    "question": "Melyik kisregényben egy szovjet munkatábor foglyának egyetlen napját követjük nyomon, és a mű a sztálini táborok valóságát mutatja be?",
+    "options": [
+      "Ivan Gyenyiszovics egy napja",
+      "Rákosztály",
+      "Doktor Zsivágó",
+      "A Gulag szigetvilág"
+    ],
+    "correct": 0,
+    "explanation": "Ivan Gyenyiszovics egy napja (Alekszandr Szolzsenyicin) – a szovjet munkatáborok és a túlélés témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#116",
+    "question": "Melyik regény szereplői: Croft őrmester, Hearn hadnagy és Cummings tábornok?",
+    "options": [
+      "A 22-es csapdája",
+      "Meztelenek és holtak",
+      "Az ötös számú vágóhíd",
+      "Nyugaton a helyzet változatlan"
+    ],
+    "correct": 1,
+    "explanation": "Meztelenek és holtak (Norman Mailer) – Croft őrmester, Hearn hadnagy és Cummings tábornok a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#117",
+    "question": "Melyik regényben amerikai katonák egy csendes-óceáni sziget meghódításában vesznek részt a második világháborúban, és a regény a hatalom és a háború brutális valóságát vizsgálja?",
+    "options": [
+      "A 22-es csapdája",
+      "Meztelenek és holtak",
+      "Az ötös számú vágóhíd",
+      "Nyugaton a helyzet változatlan"
+    ],
+    "correct": 1,
+    "explanation": "Meztelenek és holtak (Norman Mailer) – a háború brutális valósága és a hatalom témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#118",
+    "question": "Melyik regény szereplői: Ernst Graeber és Elisabeth?",
+    "options": [
+      "Diadalív",
+      "Három bajtárs",
+      "Ideje az életnek, ideje a halálnak",
+      "Nyugaton a helyzet változatlan"
+    ],
+    "correct": 2,
+    "explanation": "Ideje az életnek, ideje a halálnak (Erich Maria Remarque) – Ernst Graeber és Elisabeth Kruse a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#119",
+    "question": "Melyik regényben egy német katona (Ernst Graeber) szabadságon találkozik Elisabeth-tel, és rövid idejük van a szerelemre a második világháború pusztítása közepette?",
+    "options": [
+      "Ideje az életnek, ideje a halálnak",
+      "Három bajtárs",
+      "Diadalív",
+      "Nyugaton a helyzet változatlan"
+    ],
+    "correct": 0,
+    "explanation": "Ideje az életnek, ideje a halálnak (Erich Maria Remarque) – a háború és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#120",
+    "question": "Melyik regény szereplői: Cedric, Rowena és Rebecca?",
+    "options": [
+      "Az utolsó mohikán",
+      "A három testőr",
+      "A talizmán",
+      "Ivanhoe"
+    ],
+    "correct": 3,
+    "explanation": "Ivanhoe (Sir Walter Scott) – Ivanhoe, Rowena és Rebecca a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#121",
+    "question": "Melyik regényben Rikárd Oroszlánszív uralkodása alatt egy hazatérő szász lovag kalandjai játszódnak, és a regény a normann–szász ellentétet és a keresztes lovagokat ábrázolja?",
+    "options": [
+      "A talizmán",
+      "Az utolsó mohikán",
+      "Ivanhoe",
+      "A három testőr"
+    ],
+    "correct": 2,
+    "explanation": "Ivanhoe (Sir Walter Scott) – a középkori lovagság és a nemzeti identitás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#122",
+    "question": "Melyik regény szereplői: Natty Bumppo, Uncas és Chingachgook?",
+    "options": [
+      "A vadölő",
+      "Ivanhoe",
+      "Tamás bátya kunyhója",
+      "Az utolsó mohikán"
+    ],
+    "correct": 3,
+    "explanation": "Az utolsó mohikán (James Fenimore Cooper) – Natty Bumppo (Bőrharisnya), Uncas és Chingachgook a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#123",
+    "question": "Melyik regényben a francia–indiai háború idején két lányt kell kimenteni az indiánok fogságából, és Bőrharisnya (Natty Bumppo) vezeti a mentőexpedíciót?",
+    "options": [
+      "Az utolsó mohikán",
+      "A vadölő",
+      "Tamás bátya kunyhója",
+      "Ivanhoe"
+    ],
+    "correct": 0,
+    "explanation": "Az utolsó mohikán (James Fenimore Cooper) – az amerikai frontier és az indiánok témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#124",
+    "question": "Melyik mű szereplői: Roderick Usher, Madeline és a narrátor?",
+    "options": [
+      "Az Usher-ház vége",
+      "Drakula",
+      "Dr. Jekyll és Mr. Hyde",
+      "Frankenstein"
+    ],
+    "correct": 0,
+    "explanation": "Az Usher-ház vége (Edgar Allan Poe) – elbeszélés; Roderick Usher, az ikertestvére, Madeline és a névtelen narrátor a szereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#125",
+    "question": "Melyik elbeszélésben a narrátor meglátogatja beteg barátját egy pusztuló kúriában, ahol a barát ikertestvérét élve temetik el?",
+    "options": [
+      "Az Usher-ház vége",
+      "Drakula",
+      "Dr. Jekyll és Mr. Hyde",
+      "Frankenstein"
+    ],
+    "correct": 0,
+    "explanation": "Az Usher-ház vége (Edgar Allan Poe) – a gótikus horror és a családi átok témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#126",
+    "question": "Melyik regény szereplői: Becky Sharp, Amelia Sedley és Rawdon Crawley?",
+    "options": [
+      "Hiúság vására",
+      "Büszkeség és balítélet",
+      "Jane Eyre",
+      "Bovaryné"
+    ],
+    "correct": 0,
+    "explanation": "Hiúság vására (William Makepeace Thackeray) – Becky Sharp, Amelia Sedley és Rawdon Crawley a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#127",
+    "question": "Melyik regényben Becky Sharp és Amelia Sedley élete párhuzamosan játszódik a napóleoni háborúk idején, és a regény a társadalmi karrierizmus és a hiúság témáit vizsgálja?",
+    "options": [
+      "Büszkeség és balítélet",
+      "Bovaryné",
+      "Jane Eyre",
+      "Hiúság vására"
+    ],
+    "correct": 3,
+    "explanation": "Hiúság vására (William Makepeace Thackeray) – a társadalmi felemelkedés és a hiúság témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#128",
+    "question": "Melyik regény szereplői: Hester Prynne, Arthur Dimmesdale és Roger Chillingworth?",
+    "options": [
+      "A skarlát betű",
+      "Hiúság vására",
+      "Kisasszonyok",
+      "Tamás bátya kunyhója"
+    ],
+    "correct": 0,
+    "explanation": "A skarlát betű (Nathaniel Hawthorne) – Hester Prynne, Arthur Dimmesdale és Roger Chillingworth a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#129",
+    "question": "Melyik regényben egy fiatal asszonynak (Hester Prynne) a puritán Massachusettsben házasságtörés miatt egy vörös jelet kell viselnie a ruháján?",
+    "options": [
+      "Kisasszonyok",
+      "Hiúság vására",
+      "A skarlát betű",
+      "Tamás bátya kunyhója"
+    ],
+    "correct": 2,
+    "explanation": "A skarlát betű (Nathaniel Hawthorne) – a bűn, a bűnbánat és a társadalmi elítélés témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#130",
+    "question": "Melyik regény szereplői: Jo, Meg, Beth és Amy March?",
+    "options": [
+      "Kisasszonyok",
+      "Elfújta a szél",
+      "A skarlát betű",
+      "Büszkeség és balítélet"
+    ],
+    "correct": 0,
+    "explanation": "Kisasszonyok (Louisa May Alcott) – Jo, Meg, Beth és Amy March a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#131",
+    "question": "Melyik regényben a March család négy lányának (Jo, Meg, Beth, Amy) élete játszódik az amerikai polgárháború idején, és a regény a női önállósodás témáit vizsgálja?",
+    "options": [
+      "Elfújta a szél",
+      "Kisasszonyok",
+      "Büszkeség és balítélet",
+      "A skarlát betű"
+    ],
+    "correct": 1,
+    "explanation": "Kisasszonyok (Louisa May Alcott) – a családi szeretet és a női önállósodás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#132",
+    "question": "Melyik regény szereplői: Lord Henry, Basil Hallward és Sibyl Vane?",
+    "options": [
+      "Dorian Gray arcképe",
+      "Dr. Jekyll és Mr. Hyde",
+      "Frankenstein",
+      "Drakula"
+    ],
+    "correct": 0,
+    "explanation": "Dorian Gray arcképe (Oscar Wilde) – Dorian Gray, Lord Henry Wotton és Basil Hallward a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#133",
+    "question": "Melyik regényben egy fiatal férfi helyett a portréja öregszik és torzul el, miközben ő megőrzi ifjúságát és szépségét?",
+    "options": [
+      "Dr. Jekyll és Mr. Hyde",
+      "Dorian Gray arcképe",
+      "Frankenstein",
+      "Drakula"
+    ],
+    "correct": 1,
+    "explanation": "Dorian Gray arcképe (Oscar Wilde) – a szépség, a művészet és a erkölcstelenség témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#134",
+    "question": "Melyik regény szereplői: egy névtelen fiatal író, Ylajali és a háziasszony?",
+    "options": [
+      "A pusztai farkas",
+      "Az idegen",
+      "Éhség",
+      "Az átváltozás"
+    ],
+    "correct": 2,
+    "explanation": "Éhség (Knut Hamsun) – a névtelen narrátor (éhező író), Ylajali és a bérlőnő a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#135",
+    "question": "Melyik regényben egy nincstelen fiatal író bolyong Kristianiában (Oslóban), és a regény a nélkülözés és a lelki megpróbáltatások szélsőséges állapotát ábrázolja?",
+    "options": [
+      "Az idegen",
+      "Éhség",
+      "Az átváltozás",
+      "A pusztai farkas"
+    ],
+    "correct": 1,
+    "explanation": "Éhség (Knut Hamsun) – a szegénység, a művészet és a mentális instabilitás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#136",
+    "question": "Melyik regény szereplői: Harry Haller, Hermine és Pablo?",
+    "options": [
+      "Az idegen",
+      "A pusztai farkas",
+      "Sziddhárta",
+      "A varázshegy"
+    ],
+    "correct": 1,
+    "explanation": "A pusztai farkas (Hermann Hesse) – Harry Haller, Hermine és Pablo a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#137",
+    "question": "Melyik regényben egy magányos értelmiségi (Harry Haller) küzd a polgári élet és a saját vad, kívülálló énje között, és a regény a lelki válság témáit vizsgálja?",
+    "options": [
+      "Az idegen",
+      "Sziddhárta",
+      "A varázshegy",
+      "A pusztai farkas"
+    ],
+    "correct": 3,
+    "explanation": "A pusztai farkas (Hermann Hesse) – a lelki válság és a személyiség sokrétűsége témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#138",
+    "question": "Melyik regény szereplői: Sasha, Shelmerdine és Nick Greene?",
+    "options": [
+      "Mrs. Dalloway",
+      "Orlando",
+      "A világítótorony",
+      "Dorian Gray arcképe"
+    ],
+    "correct": 1,
+    "explanation": "Orlando (Virginia Woolf) – Orlando, Sasha és Shelmerdine a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#139",
+    "question": "Melyik regényben egy főhős több évszázadon át él, és férfiként indulva nővé változik, miközben a regény a nemi identitás és az idő témáit vizsgálja?",
+    "options": [
+      "A világítótorony",
+      "Mrs. Dalloway",
+      "Orlando",
+      "Dorian Gray arcképe"
+    ],
+    "correct": 2,
+    "explanation": "Orlando (Virginia Woolf) – a nemi identitás, az idő és a művészet témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#140",
+    "question": "Melyik regény szereplői: Frederic Henry, Catherine Barkley és Rinaldi?",
+    "options": [
+      "Nyugaton a helyzet változatlan",
+      "Akiért a harang szól",
+      "Búcsú a fegyverektől",
+      "A Nap is felkel"
+    ],
+    "correct": 2,
+    "explanation": "Búcsú a fegyverektől (Ernest Hemingway) – Frederic Henry, Catherine Barkley és Rinaldi a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#141",
+    "question": "Melyik regényben egy amerikai mentőtiszt (Frederic Henry) és egy angol nővér (Catherine Barkley) szerelme játszódik az első világháború olasz frontján?",
+    "options": [
+      "Akiért a harang szól",
+      "Búcsú a fegyverektől",
+      "A Nap is felkel",
+      "Nyugaton a helyzet változatlan"
+    ],
+    "correct": 1,
+    "explanation": "Búcsú a fegyverektől (Ernest Hemingway) – a háború és a szerelem témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#142",
+    "question": "Melyik regény szereplői: George, Lennie és Candy?",
+    "options": [
+      "Érik a gyümölcs",
+      "Édentől keletre",
+      "Egerek és emberek",
+      "Ne bántsátok a feketerigót!"
+    ],
+    "correct": 2,
+    "explanation": "Egerek és emberek (John Steinbeck) – George Milton, Lennie Small és Candy a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#143",
+    "question": "Melyik regényben George és Lennie (egy erős, de gyengeelméjű férfi) álma saját farmot vásárolni a nagy gazdasági válság idején tragikus véghez jut?",
+    "options": [
+      "Egerek és emberek",
+      "Érik a gyümölcs",
+      "Ne bántsátok a feketerigót!",
+      "Édentől keletre"
+    ],
+    "correct": 0,
+    "explanation": "Egerek és emberek (John Steinbeck) – a barátság, az álmok és a szegénység témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#144",
+    "question": "Melyik regény szereplői: Robert Jordan, Maria és Pablo?",
+    "options": [
+      "Búcsú a fegyverektől",
+      "A 22-es csapdája",
+      "Az öreg halász és a tenger",
+      "Akiért a harang szól"
+    ],
+    "correct": 3,
+    "explanation": "Akiért a harang szól (Ernest Hemingway) – Robert Jordan, Maria és Pablo a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#145",
+    "question": "Melyik regényben egy amerikai robbantóspecialista (Robert Jordan) a spanyol polgárháborúban hiddal akarja felrobbantani, és szerelmes lesz Mariába?",
+    "options": [
+      "Az öreg halász és a tenger",
+      "A 22-es csapdája",
+      "Búcsú a fegyverektől",
+      "Akiért a harang szól"
+    ],
+    "correct": 3,
+    "explanation": "Akiért a harang szól (Ernest Hemingway) – a spanyol polgárháború és a hűség témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#146",
+    "question": "Melyik regény szereplői: Henrik, Konrád és Krisztina?",
+    "options": [
+      "Az ajtó",
+      "A gyertyák csonkig égnek",
+      "Egy polgár vallomásai",
+      "Sorstalanság"
+    ],
+    "correct": 1,
+    "explanation": "A gyertyák csonkig égnek (Márai Sándor) – Henrik, Konrád és Krisztina a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#147",
+    "question": "Melyik regényben két régi barát (Henrik és Konrád) 41 év után találkozik, és a múlt titka (a feleség hűtlensége) kerül napvilágra?",
+    "options": [
+      "Az ajtó",
+      "Egy polgár vallomásai",
+      "Sorstalanság",
+      "A gyertyák csonkig égnek"
+    ],
+    "correct": 3,
+    "explanation": "A gyertyák csonkig égnek (Márai Sándor) – a barátság, a hűtlenség és a múlt témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#148",
+    "question": "Melyik kötet szereplői: Susan Calvin, Powell és Donovan?",
+    "options": [
+      "Álmodnak-e az androidok elektronikus bárányokkal?",
+      "Dűne",
+      "Én, a robot",
+      "Alapítvány"
+    ],
+    "correct": 2,
+    "explanation": "Én, a robot (Isaac Asimov) – összefüggő novellák; Susan Calvin robotpszichológus, Powell és Donovan a szereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#149",
+    "question": "Melyik kötetben egy robotpszichológus (Susan Calvin) idéz fel robotokkal kapcsolatos eseteket, és itt fogalmazódik meg a robotika három törvénye?",
+    "options": [
+      "Dűne",
+      "Alapítvány",
+      "Én, a robot",
+      "Álmodnak-e az androidok elektronikus bárányokkal?"
+    ],
+    "correct": 2,
+    "explanation": "Én, a robot (Isaac Asimov) – a robotika és az ember–gép kapcsolat témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#150",
+    "question": "Melyik regény szereplői: Holden Caulfield, Phoebe és Stradlater?",
+    "options": [
+      "Egerek és emberek",
+      "A nagy Gatsby",
+      "Az üvegbura",
+      "Zabhegyező"
+    ],
+    "correct": 3,
+    "explanation": "Zabhegyező (J. D. Salinger) – Holden Caulfield, Phoebe és Stradlater a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#151",
+    "question": "Melyik regényben egy kiszakadt tinédzser (Holden Caulfield) New Yorkban kóborol, és a regény a fiatalok elidegenedését és a „álszentség” elleni lázadást ábrázolja?",
+    "options": [
+      "Az üvegbura",
+      "Egerek és emberek",
+      "A nagy Gatsby",
+      "Zabhegyező"
+    ],
+    "correct": 3,
+    "explanation": "Zabhegyező (J. D. Salinger) – a fiatalok elidegenedése és a társadalmi álszentség témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#152",
+    "question": "Melyik regény szereplői: Hari Seldon, Salvor Hardin és Hober Mallow?",
+    "options": [
+      "Én, a robot",
+      "Dűne",
+      "Alapítvány",
+      "Hyperion"
+    ],
+    "correct": 2,
+    "explanation": "Alapítvány (Isaac Asimov) – Hari Seldon, Salvor Hardin és Hober Mallow a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#153",
+    "question": "Melyik regényben Hari Seldon pszichohistóriája megjósolja a Galaktikus Birodalom összeomlását, és egy tudósközösség próbálja lerövidíteni az utána jövő sötét kort?",
+    "options": [
+      "Én, a robot",
+      "Dűne",
+      "Alapítvány",
+      "Hyperion"
+    ],
+    "correct": 2,
+    "explanation": "Alapítvány (Isaac Asimov) – a történelem, a tudomány és a civilizáció témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#154",
+    "question": "Melyik regény szereplői: Santiago, Manolin és a marlin?",
+    "options": [
+      "Akiért a harang szól",
+      "Moby Dick",
+      "A tengeri farkas",
+      "Az öreg halász és a tenger"
+    ],
+    "correct": 3,
+    "explanation": "Az öreg halász és a tenger (Ernest Hemingway) – Santiago, Manolin és a marlin a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#155",
+    "question": "Melyik regényben egy öreg kubai halász (Santiago) 84 nap sikertelen halászat után óriási marlint fog, és a regény a kitartás és a méltóság témáit vizsgálja?",
+    "options": [
+      "Az öreg halász és a tenger",
+      "Moby Dick",
+      "Akiért a harang szól",
+      "A tengeri farkas"
+    ],
+    "correct": 0,
+    "explanation": "Az öreg halász és a tenger (Ernest Hemingway) – a kitartás, a méltóság és a természet témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#156",
+    "question": "Melyik regény szereplői: Holly Golightly, Doc Golightly és José Ybarra-Jaegar?",
+    "options": [
+      "Az üvegbura",
+      "A nagy Gatsby",
+      "Hidegvérrel",
+      "Álom luxuskivitelben"
+    ],
+    "correct": 3,
+    "explanation": "Álom luxuskivitelben (Truman Capote) – Holly Golightly, volt férje, Doc Golightly és José, a brazil diplomata a szereplők; a narrátor névtelen író.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#157",
+    "question": "Melyik regényben egy titokzatos fiatal nő (Holly Golightly) New Yorkban él, a Tiffany előtt reggelizik, és a regény a szabadság és az álmok illúzióját vizsgálja?",
+    "options": [
+      "Az üvegbura",
+      "A nagy Gatsby",
+      "Hidegvérrel",
+      "Álom luxuskivitelben"
+    ],
+    "correct": 3,
+    "explanation": "Álom luxuskivitelben (Truman Capote) – a szabadság és az álmok illúziója témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#158",
+    "question": "Melyik regény szereplői: Scout, Atticus Finch és Boo Radley?",
+    "options": [
+      "Ne bántsátok a feketerigót!",
+      "Kisasszonyok",
+      "Zabhegyező",
+      "Tamás bátya kunyhója"
+    ],
+    "correct": 0,
+    "explanation": "Ne bántsátok a feketerigót! (Harper Lee) – Scout, Atticus Finch és Boo Radley a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#159",
+    "question": "Melyik regényben egy ügyvéd (Atticus Finch) védi egy hamisan vádolt fekete férfit az amerikai Dél déli városában, miközben lánya (Scout) szemszögéből láthatjuk a történteket?",
+    "options": [
+      "Ne bántsátok a feketerigót!",
+      "Zabhegyező",
+      "Kisasszonyok",
+      "Tamás bátya kunyhója"
+    ],
+    "correct": 0,
+    "explanation": "Ne bántsátok a feketerigót! (Harper Lee) – a rasszizmus, az igazság és a gyerekkor témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#160",
+    "question": "Melyik regény szereplői: Alex, a droogok és Mr. Alexander?",
+    "options": [
+      "Szép új világ",
+      "Gépnarancs",
+      "1984",
+      "Fahrenheit 451"
+    ],
+    "correct": 1,
+    "explanation": "Gépnarancs (Anthony Burgess) – Alex, a Droogok és Mr. Alexander a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#161",
+    "question": "Melyik regényben egy erőszakos tinédzser (Alex) és bandája a jövőbeli Angliában terrorizál, majd agymosásnak vetik alá, és a regény a szabad akarat és az erőszak témáit vizsgálja?",
+    "options": [
+      "Szép új világ",
+      "Fahrenheit 451",
+      "1984",
+      "Gépnarancs"
+    ],
+    "correct": 3,
+    "explanation": "Gépnarancs (Anthony Burgess) – a szabad akarat, az erőszak és a rehabilitáció témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#162",
+    "question": "Melyik regény szereplői: Esther Greenwood, Buddy Willard és Doreen?",
+    "options": [
+      "Álom luxuskivitelben",
+      "Az üvegbura",
+      "Mrs. Dalloway",
+      "Zabhegyező"
+    ],
+    "correct": 1,
+    "explanation": "Az üvegbura (Sylvia Plath) – Esther Greenwood, Buddy Willard és Doreen a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#163",
+    "question": "Melyik regényben egy fiatal nő (Esther Greenwood) New Yorkban tölt nyarat egy magazinnal, de depressziója és mentális válsága egyre mélyül, és a regény a női identitás és a társadalmi nyomás témáit vizsgálja?",
+    "options": [
+      "Álom luxuskivitelben",
+      "Mrs. Dalloway",
+      "Az üvegbura",
+      "Zabhegyező"
+    ],
+    "correct": 2,
+    "explanation": "Az üvegbura (Sylvia Plath) – a női identitás, a depresszió és a társadalmi nyomás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#164",
+    "question": "Melyik regény szereplői: Arthur Dent, Ford Prefect és Zaphod Beeblebrox?",
+    "options": [
+      "Galaxis útikalauz stopposoknak",
+      "Az ötös számú vágóhíd",
+      "Dűne",
+      "Alapítvány"
+    ],
+    "correct": 0,
+    "explanation": "Galaxis útikalauz stopposoknak (Douglas Adams) – Arthur Dent, Ford Prefect és Zaphod Beeblebrox a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#165",
+    "question": "Melyik regényben Arthur Dent a Föld lerombolása előtt egy földönkívüli barátjával (Ford Prefect) menekül meg, és egy különös elektronikus útikönyv segítségével járja a világegyetemet?",
+    "options": [
+      "Galaxis útikalauz stopposoknak",
+      "Az ötös számú vágóhíd",
+      "Dűne",
+      "Alapítvány"
+    ],
+    "correct": 0,
+    "explanation": "Galaxis útikalauz stopposoknak (Douglas Adams) – sci-fi szatíra, az abszurd és a létezés témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#166",
+    "question": "Melyik regény szereplői: Jean-Baptiste Grenouille, Giuseppe Baldini és Laure?",
+    "options": [
+      "Dorian Gray arcképe",
+      "A parfüm",
+      "A rózsa neve",
+      "A katedrális"
+    ],
+    "correct": 1,
+    "explanation": "A parfüm (Patrick Süskind) – Jean-Baptiste Grenouille, Giuseppe Baldini és Laure a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#167",
+    "question": "Melyik regényben egy szagérzékeny gyilkos (Jean-Baptiste Grenouille) a tökéletes parfüm megalkotásáért gyilkosságokat követ el, és a regény a szag és a szépség témáit vizsgálja?",
+    "options": [
+      "A katedrális",
+      "A rózsa neve",
+      "Dorian Gray arcképe",
+      "A parfüm"
+    ],
+    "correct": 3,
+    "explanation": "A parfüm (Patrick Süskind) – a szag, a szépség és a beteges vágy témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#168",
+    "question": "Melyik regény szereplői: Offred, a Parancsnok és Serena Joy?",
+    "options": [
+      "A szolgálólány meséje",
+      "Szép új világ",
+      "1984",
+      "Gépnarancs"
+    ],
+    "correct": 0,
+    "explanation": "A szolgálólány meséje (Margaret Atwood) – Offred, a Parancsnok és Serena Joy a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#169",
+    "question": "Melyik regényben egy teokratikus diktatúrában a termékeny nőket szolgálólányként használják, és Offred a regény narrátora a Gilead nevű államában?",
+    "options": [
+      "A szolgálólány meséje",
+      "Gépnarancs",
+      "1984",
+      "Szép új világ"
+    ],
+    "correct": 0,
+    "explanation": "A szolgálólány meséje (Margaret Atwood) – a női jogok, a totalitarizmus és a reprodukció témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#170",
+    "question": "Melyik regény szereplői: Florentino Ariza, Fermina Daza és Juvenal Urbino?",
+    "options": [
+      "Szerelem a kolera idején",
+      "Doktor Zsivágó",
+      "A szellemek háza",
+      "Száz év magány"
+    ],
+    "correct": 0,
+    "explanation": "Szerelem a kolera idején (Gabriel García Márquez) – Florentino Ariza, Fermina Daza és Juvenal Urbino a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#171",
+    "question": "Melyik regényben Florentino Ariza 50 évig vár Fermina Dazára, miután az férjhez ment egy orvoshoz (Juvenal Urbino), és a regény a kitartó szerelem témáit vizsgálja?",
+    "options": [
+      "Száz év magány",
+      "Szerelem a kolera idején",
+      "A szellemek háza",
+      "Doktor Zsivágó"
+    ],
+    "correct": 1,
+    "explanation": "Szerelem a kolera idején (Gabriel García Márquez) – a szerelem, az idő és a kitartás témáit vizsgálja.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#172",
+    "question": "Melyik regény szereplői: Casaubon, Belbo és Diotallevi?",
+    "options": [
+      "A Da Vinci-kód",
+      "A rózsa neve",
+      "A Foucault-inga",
+      "Angyalok és démonok"
+    ],
+    "correct": 2,
+    "explanation": "A Foucault-inga (Umberto Eco) – Casaubon, Belbo és Diotallevi a főszereplők.",
+    "topic": "regények"
+  },
+  {
+    "id": "regények#173",
+    "question": "Melyik regényben három kiadói szerkesztő (Casaubon, Belbo, Diotallevi) kitalál egy összeesküvés-elméletet a templomosokról, és a regény a tudás, a szélsőség és az önámítás témáit vizsgálja?",
+    "options": [
+      "A rózsa neve",
+      "Angyalok és démonok",
+      "A Foucault-inga",
+      "A Da Vinci-kód"
+    ],
+    "correct": 2,
+    "explanation": "A Foucault-inga (Umberto Eco) – a tudás, az összeesküvés-elméletek és az önámítás témáit vizsgálja.",
+    "topic": "regények"
+  }
+]

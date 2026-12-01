@@ -1,0 +1,273 @@
+{
+  "groups": [
+    "Zene",
+    "Kép",
+    "Történelem",
+    "Tudomány és természet",
+    "Kultúra",
+    "Kalandorok",
+    "Sport",
+    "Nyelv és emberek"
+  ],
+  "topics": [
+    {
+      "key": "komolyzene",
+      "name": "Komolyzene",
+      "group": "Zene",
+      "file": "komolyzene.json",
+      "subs": []
+    },
+    {
+      "key": "magyar_zenekarok",
+      "name": "Magyar előadók",
+      "group": "Zene",
+      "file": "magyar_zenekarok.json",
+      "subs": []
+    },
+    {
+      "key": "nemzetkozi_zenekarok",
+      "name": "Nemzetközi előadók",
+      "group": "Zene",
+      "file": "nemzetkozi_zenekarok.json",
+      "subs": []
+    },
+    {
+      "key": "one_hit_wonders",
+      "name": "One hit wonders",
+      "group": "Zene",
+      "file": "one_hit_wonders.json",
+      "subs": []
+    },
+    {
+      "key": "sorozat_focimek",
+      "name": "Sorozat-főcímek",
+      "group": "Zene",
+      "file": "sorozat_focimek.json",
+      "subs": []
+    },
+    {
+      "key": "hip_hop",
+      "name": "Hip-hop",
+      "group": "Zene",
+      "file": "hip_hop.json",
+      "subs": []
+    },
+    {
+      "key": "rock_metal",
+      "name": "Rock és metal",
+      "group": "Zene",
+      "file": "rock_metal.json",
+      "subs": []
+    },
+    {
+      "key": "dj_producer",
+      "name": "DJ-k és producerek",
+      "group": "Zene",
+      "file": "dj_producer.json",
+      "subs": []
+    },
+    {
+      "key": "almombol_felebresztve",
+      "name": "Álmomból felébresztve",
+      "group": "Zene",
+      "file": "almombol_felebresztve.json",
+      "subs": []
+    },
+    {
+      "key": "rock_70s",
+      "name": "Klasszikus rock",
+      "group": "Zene",
+      "file": "rock_70s.json",
+      "subs": []
+    },
+    {
+      "key": "festmények",
+      "name": "Festmények",
+      "group": "Kép",
+      "file": "festmenyek.json",
+      "subs": []
+    },
+    {
+      "key": "magyar_festmenyek",
+      "name": "Magyar festmények",
+      "group": "Kép",
+      "file": "magyar_festmenyek.json",
+      "subs": []
+    },
+    {
+      "key": "zászlók",
+      "name": "Zászlók",
+      "group": "Kép",
+      "file": "zaszlok.json",
+      "subs": []
+    },
+    {
+      "key": "zászlórészlet",
+      "name": "Zászlórészletek",
+      "group": "Kép",
+      "file": "zaszloreszlet.json",
+      "subs": []
+    },
+    {
+      "key": "zászlórészlet_nehéz",
+      "name": "Zászlórészletek – nehéz (hasonmások és címeres zászlók)",
+      "group": "Kép",
+      "file": "zaszloreszlet_nehez.json",
+      "subs": []
+    },
+    {
+      "key": "sport_logók",
+      "name": "Sportlogók",
+      "group": "Kép",
+      "file": "sport_logok.json",
+      "subs": []
+    },
+    {
+      "key": "magyar történelem",
+      "name": "Magyar történelem",
+      "group": "Történelem",
+      "file": "magyar_tortenelem.json",
+      "subs": []
+    },
+    {
+      "key": "világtörténelem",
+      "name": "Világtörténelem",
+      "group": "Történelem",
+      "file": "vilagtortenelem.json",
+      "subs": []
+    },
+    {
+      "key": "csaták",
+      "name": "Nagy csaták",
+      "group": "Történelem",
+      "file": "csatak.json",
+      "subs": []
+    },
+    {
+      "key": "politika",
+      "name": "Politika",
+      "group": "Történelem",
+      "file": "politika.json",
+      "subs": []
+    },
+    {
+      "key": "vallás és egyháztörténet",
+      "name": "Vallás és egyháztörténet",
+      "group": "Történelem",
+      "file": "vallas_es_egyhaztortenet.json",
+      "subs": []
+    },
+    {
+      "key": "természettudomány",
+      "name": "Természettudomány és földrajz",
+      "group": "Tudomány és természet",
+      "file": "termeszettudomany.json",
+      "subs": []
+    },
+    {
+      "key": "biológia",
+      "name": "Biológia",
+      "group": "Tudomány és természet",
+      "file": "biologia.json",
+      "subs": []
+    },
+    {
+      "key": "állatok",
+      "name": "Állatok",
+      "group": "Tudomány és természet",
+      "file": "allatok.json",
+      "subs": []
+    },
+    {
+      "key": "tudósok",
+      "name": "Tudósok",
+      "group": "Tudomány és természet",
+      "file": "tudosok.json",
+      "subs": []
+    },
+    {
+      "key": "irodalom",
+      "name": "Irodalom és drámák",
+      "group": "Kultúra",
+      "file": "irodalom.json",
+      "subs": []
+    },
+    {
+      "key": "regények",
+      "name": "Regények",
+      "group": "Kultúra",
+      "file": "regenyek.json",
+      "subs": []
+    },
+    {
+      "key": "művészet",
+      "name": "Művészet",
+      "group": "Kultúra",
+      "file": "muveszet.json",
+      "subs": []
+    },
+    {
+      "key": "mitológia",
+      "name": "Mitológia",
+      "group": "Kultúra",
+      "file": "mitologia.json",
+      "subs": []
+    },
+    {
+      "key": "építészek",
+      "name": "20–21. századi építészek",
+      "group": "Kultúra",
+      "file": "epiteszek.json",
+      "subs": []
+    },
+    {
+      "key": "felfedezők",
+      "name": "Felfedezők és híres hajók",
+      "group": "Kalandorok",
+      "file": "felfedezok.json",
+      "subs": []
+    },
+    {
+      "key": "űrszondák",
+      "name": "Űrszondák",
+      "group": "Kalandorok",
+      "file": "urszondak.json",
+      "subs": []
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "group": "Sport",
+      "file": "sport.json",
+      "subs": []
+    },
+    {
+      "key": "labdarugo_palyafutas",
+      "name": "Labdarúgó-pályafutások",
+      "group": "Sport",
+      "file": "labdarugo_palyafutas.json",
+      "subs": []
+    },
+    {
+      "key": "híres magyarok",
+      "name": "Híres magyarok",
+      "group": "Nyelv és emberek",
+      "file": "hires_magyarok.json",
+      "subs": []
+    },
+    {
+      "key": "becenevek",
+      "name": "Becenevek",
+      "group": "Nyelv és emberek",
+      "file": "becenevek.json",
+      "subs": []
+    },
+    {
+      "key": "idióta_szavak",
+      "name": "Idióta szavak",
+      "group": "Nyelv és emberek",
+      "file": "idiota_szavak.json",
+      "subs": []
+    }
+  ]
+}

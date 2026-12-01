@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "építészek#0",
+    "question": "Ki tervezte ezt az épületet? Fallingwater (Vízesésház), Pennsylvania, 1939",
+    "options": [
+      "Jørn Utzon",
+      "Otto Wagner",
+      "Frank Lloyd Wright",
+      "Walter Gropius"
+    ],
+    "correct": 2,
+    "explanation": "Fallingwater (Vízesésház), Pennsylvania, 1939 – tervező: Frank Lloyd Wright. A ház egy vízesés fölé épült, a természet és az építészet egységének jelképe.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater3.jpg?width=900",
+    "credit": "Fotó: lachrimae72 · CC0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#1",
+    "question": "Ki tervezte ezt az épületet? Solomon R. Guggenheim Múzeum, New York, 1959",
+    "options": [
+      "I. M. Pei",
+      "Norman Foster",
+      "Eero Saarinen",
+      "Frank Lloyd Wright"
+    ],
+    "correct": 3,
+    "explanation": "Solomon R. Guggenheim Múzeum, New York, 1959 – tervező: Frank Lloyd Wright. A kiállítótér egyetlen, felfelé táguló spirálrámpa.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg?width=900",
+    "credit": "Fotó: Ajay Suresh · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#2",
+    "question": "Ki tervezte ezt az épületet? Casa Milà (La Pedrera), Barcelona, 1912",
+    "options": [
+      "Erich Mendelsohn",
+      "Kenzo Tange",
+      "Antoni Gaudí",
+      "Friedensreich Hundertwasser"
+    ],
+    "correct": 2,
+    "explanation": "Casa Milà (La Pedrera), Barcelona, 1912 – tervező: Antoni Gaudí.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Mil%C3%A0%2C_general_view.jpg?width=900",
+    "credit": "Fotó: Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0%2C_general_view.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#3",
+    "question": "Ki tervezte ezt az épületet? A Bauhaus dessaui épülete, Dessau, 1926",
+    "options": [
+      "I. M. Pei",
+      "Walter Gropius",
+      "Friedensreich Hundertwasser",
+      "Otto Wagner"
+    ],
+    "correct": 1,
+    "explanation": "A Bauhaus dessaui épülete, Dessau, 1926 – tervező: Walter Gropius. Gropius alapította a Bauhaus iskolát is.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?width=900",
+    "credit": "Fotó: A. Savin · FAL · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#4",
+    "question": "Ki tervezte ezt az épületet? Villa Tugendhat, Brno, 1930",
+    "options": [
+      "Rudolf Steiner",
+      "Rem Koolhaas",
+      "Ludwig Mies van der Rohe",
+      "Richard Rogers"
+    ],
+    "correct": 2,
+    "explanation": "Villa Tugendhat, Brno, 1930 – tervező: Ludwig Mies van der Rohe.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vila_Tugendhat_exterior_Dvorak2.JPG?width=900",
+    "credit": "Fotó: Petr1987 · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Vila_Tugendhat_exterior_Dvorak2.JPG",
+    "accept": [
+      "Mies van der Rohe",
+      "Mies"
+    ]
+  },
+  {
+    "id": "építészek#5",
+    "question": "Ki tervezte ezt az épületet? Seagram Building, New York, 1958",
+    "options": [
+      "Friedensreich Hundertwasser",
+      "Philip Johnson",
+      "Renzo Piano",
+      "Ludwig Mies van der Rohe"
+    ],
+    "correct": 3,
+    "explanation": "Seagram Building, New York, 1958 – tervező: Ludwig Mies van der Rohe. A belsőépítészetben Philip Johnson működött közre.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seagram_Building_%2835098307116%29.jpg?width=900",
+    "credit": "Fotó: Ken Ohyama · CC BY-SA 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seagram_Building_%2835098307116%29.jpg",
+    "accept": [
+      "Mies van der Rohe",
+      "Mies"
+    ]
+  },
+  {
+    "id": "építészek#6",
+    "question": "Ki tervezte ezt az épületet? Sydney-i Operaház, Sydney, 1973",
+    "options": [
+      "Eero Saarinen",
+      "Norman Foster",
+      "Jørn Utzon",
+      "Richard Rogers"
+    ],
+    "correct": 2,
+    "explanation": "Sydney-i Operaház, Sydney, 1973 – tervező: Jørn Utzon.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Australia._%2821339175489%29.jpg?width=900",
+    "credit": "Fotó: Bernard Spragg · CC0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._%2821339175489%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#7",
+    "question": "Ki tervezte ezt az épületet? Brazíliavárosi katedrális, Brazíliaváros, 1970",
+    "options": [
+      "Norman Foster",
+      "Oscar Niemeyer",
+      "Ludwig Mies van der Rohe",
+      "Eero Saarinen"
+    ],
+    "correct": 1,
+    "explanation": "Brazíliavárosi katedrális, Brazíliaváros, 1970 – tervező: Oscar Niemeyer.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_Metropolitana_de_Brasilia.jpg?width=900",
+    "credit": "Fotó: Tissiana de A. de Souza · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_Brasilia.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#8",
+    "question": "Ki tervezte ezt az épületet? Guggenheim Múzeum, Bilbao, 1997",
+    "options": [
+      "Erich Mendelsohn",
+      "Philip Johnson",
+      "Jørn Utzon",
+      "Frank Gehry"
+    ],
+    "correct": 3,
+    "explanation": "Guggenheim Múzeum, Bilbao, 1997 – tervező: Frank Gehry.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?width=900",
+    "credit": "Fotó: Naotake Murayama · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#9",
+    "question": "Ki tervezte ezt az épületet? Lloyd's-székház, London, 1986",
+    "options": [
+      "Alvar Aalto",
+      "Eero Saarinen",
+      "Le Corbusier",
+      "Richard Rogers"
+    ],
+    "correct": 3,
+    "explanation": "Lloyd's-székház, London, 1986 – tervező: Richard Rogers. A gépészet és a lépcsők az épület külsejére kerültek.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lloyds_building_taken_2011.jpg?width=900",
+    "credit": "Fotó: Stephen Richards · CC BY-SA 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lloyds_building_taken_2011.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#10",
+    "question": "Ki tervezte ezt az épületet? Einstein-torony, Potsdam, 1921",
+    "options": [
+      "Adolf Loos",
+      "Philip Johnson",
+      "Jørn Utzon",
+      "Erich Mendelsohn"
+    ],
+    "correct": 3,
+    "explanation": "Einstein-torony, Potsdam, 1921 – tervező: Erich Mendelsohn.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potsdam_Telegrafenberg_asv2023-09_img4.jpg?width=900",
+    "credit": "Fotó: A. Savin · FAL · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#11",
+    "question": "Ki tervezte ezt az épületet? Finlandia-csarnok, Helsinki, 1971",
+    "options": [
+      "Alvar Aalto",
+      "Erich Mendelsohn",
+      "Renzo Piano",
+      "Otto Wagner"
+    ],
+    "correct": 0,
+    "explanation": "Finlandia-csarnok, Helsinki, 1971 – tervező: Alvar Aalto.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Finlandia_Hall-7141.jpg?width=900",
+    "credit": "Fotó: Matthias Süßen · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Finlandia_Hall-7141.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#12",
+    "question": "Ki tervezte ezt az épületet? Looshaus a Michaelerplatzon, Bécs, 1911",
+    "options": [
+      "Ludwig Mies van der Rohe",
+      "Friedensreich Hundertwasser",
+      "Frank Lloyd Wright",
+      "Adolf Loos"
+    ],
+    "correct": 3,
+    "explanation": "Looshaus a Michaelerplatzon, Bécs, 1911 – tervező: Adolf Loos. Díszítetlen homlokzata miatt a kortársak „szemöldök nélküli háznak” csúfolták.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Looshaus_Michaelerplatz.JPG?width=900",
+    "credit": "Fotó: Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Looshaus_Michaelerplatz.JPG",
+    "accept": []
+  },
+  {
+    "id": "építészek#13",
+    "question": "Ki tervezte ezt az épületet? Osztrák Postatakarékpénztár, Bécs, 1906",
+    "options": [
+      "Otto Wagner",
+      "Erich Mendelsohn",
+      "Philip Johnson",
+      "Alvar Aalto"
+    ],
+    "correct": 0,
+    "explanation": "Osztrák Postatakarékpénztár, Bécs, 1906 – tervező: Otto Wagner.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/P.S.K._Vienna_August_2006_030.jpg?width=900",
+    "credit": "Fotó: Gryffindor · CC BY 2.5 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:P.S.K._Vienna_August_2006_030.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#14",
+    "question": "Ki tervezte ezt az épületet? Hundertwasser-ház, Bécs, 1985",
+    "options": [
+      "Friedensreich Hundertwasser",
+      "Eero Saarinen",
+      "Norman Foster",
+      "Rudolf Steiner"
+    ],
+    "correct": 0,
+    "explanation": "Hundertwasser-ház, Bécs, 1985 – tervező: Friedensreich Hundertwasser. A kivitelezési terveket Joseph Krawina építész készítette.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien_-_Hundertwasserhaus_%2803%29.JPG?width=900",
+    "credit": "Fotó: C. Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_%2803%29.JPG",
+    "accept": [
+      "Hundertwasser"
+    ]
+  },
+  {
+    "id": "építészek#15",
+    "question": "Ki tervezte ezt az épületet? Vitra tűzoltóállomás, Weil am Rhein, 1993",
+    "options": [
+      "Louis Kahn",
+      "Richard Rogers",
+      "Renzo Piano",
+      "Zaha Hadid"
+    ],
+    "correct": 3,
+    "explanation": "Vitra tűzoltóállomás, Weil am Rhein, 1993 – tervező: Zaha Hadid. Hadid első megvalósult épülete.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg?width=900",
+    "credit": "Fotó: Calips · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#16",
+    "question": "Ki tervezte ezt az épületet? Bank of China Tower, Hongkong, 1990",
+    "options": [
+      "Otto Wagner",
+      "Alvar Aalto",
+      "Renzo Piano",
+      "I. M. Pei"
+    ],
+    "correct": 3,
+    "explanation": "Bank of China Tower, Hongkong, 1990 – tervező: I. M. Pei.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HK_Bank_of_China_Tower_2008_%282%29.jpg?width=900",
+    "credit": "Fotó: WiNG · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:HK_Bank_of_China_Tower_2008_%282%29.jpg",
+    "accept": [
+      "Pei",
+      "Ieoh Ming Pei"
+    ]
+  },
+  {
+    "id": "építészek#17",
+    "question": "Ki tervezte ezt az épületet? A Reichstag üvegkupolája (az épület 1999-es átépítése), Berlin, 1999",
+    "options": [
+      "Richard Rogers",
+      "Norman Foster",
+      "Louis Kahn",
+      "Frank Gehry"
+    ],
+    "correct": 1,
+    "explanation": "A Reichstag üvegkupolája (az épület 1999-es átépítése), Berlin, 1999 – tervező: Norman Foster. Az eredeti épületet Paul Wallot tervezte 1894-ben.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin_reichstag_west_panorama_2.jpg?width=900",
+    "credit": "Fotó: Matthew Field · GFDL 1.2 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#18",
+    "question": "Ki tervezte ezt az épületet? Gateway Arch, St. Louis, 1965",
+    "options": [
+      "Le Corbusier",
+      "Eero Saarinen",
+      "Frank Lloyd Wright",
+      "Otto Wagner"
+    ],
+    "correct": 1,
+    "explanation": "Gateway Arch, St. Louis, 1965 – tervező: Eero Saarinen.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/St_Louis_night_expblend_cropped.jpg?width=900",
+    "credit": "Fotó: Daniel Schwen · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#19",
+    "question": "Ki tervezte ezt az épületet? Whitney Múzeum (Breuer-épület), New York, 1966",
+    "options": [
+      "Breuer Marcell",
+      "Otto Wagner",
+      "Frank Gehry",
+      "William F. Lamb"
+    ],
+    "correct": 0,
+    "explanation": "Whitney Múzeum (Breuer-épület), New York, 1966 – tervező: Breuer Marcell. Breuer Marcell Pécsen született, a Bauhausban tanult és tanított.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MET_Breuer_%2848377070386%29.jpg?width=900",
+    "credit": "Fotó: Ajay Suresh · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:MET_Breuer_%2848377070386%29.jpg",
+    "accept": [
+      "Marcel Breuer",
+      "Breuer"
+    ]
+  },
+  {
+    "id": "építészek#20",
+    "question": "Ki tervezte ezt az épületet? Második Goetheanum, Dornach, 1928",
+    "options": [
+      "I. M. Pei",
+      "Walter Gropius",
+      "Philip Johnson",
+      "Rudolf Steiner"
+    ],
+    "correct": 3,
+    "explanation": "Második Goetheanum, Dornach, 1928 – tervező: Rudolf Steiner.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goetheanum_Dornach2.jpg?width=900",
+    "credit": "Fotó: Wladyslaw · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Goetheanum_Dornach2.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#21",
+    "question": "Ki tervezte ezt az épületet? Yoyogi Nemzeti Sportcsarnok, Tokió, 1964",
+    "options": [
+      "Kenzo Tange",
+      "Frank Gehry",
+      "Antoni Gaudí",
+      "Ludwig Mies van der Rohe"
+    ],
+    "correct": 0,
+    "explanation": "Yoyogi Nemzeti Sportcsarnok, Tokió, 1964 – tervező: Kenzo Tange. Az 1964-es tokiói olimpiára épült.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg?width=900",
+    "credit": "Fotó: Arne Müseler · CC BY-SA 3.0 de · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#22",
+    "question": "Ki tervezte ezt az épületet? Habitat 67, Montréal, 1967",
+    "options": [
+      "Adolf Loos",
+      "Richard Rogers",
+      "Louis Kahn",
+      "Moshe Safdie"
+    ],
+    "correct": 3,
+    "explanation": "Habitat 67, Montréal, 1967 – tervező: Moshe Safdie.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Habitat_67_2019_dllu_01.jpg?width=900",
+    "credit": "Fotó: Dllu · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#23",
+    "question": "Ki tervezte ezt az épületet? Empire State Building, New York, 1931",
+    "options": [
+      "Alvar Aalto",
+      "Ludwig Mies van der Rohe",
+      "William F. Lamb",
+      "Philip Johnson"
+    ],
+    "correct": 2,
+    "explanation": "Empire State Building, New York, 1931 – tervező: William F. Lamb. A Shreve, Lamb & Harmon iroda terve; a vezető tervező William F. Lamb volt.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_%28aerial_view%29.jpg?width=900",
+    "credit": "Fotó: Sam Valadi · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_%28aerial_view%29.jpg",
+    "accept": [
+      "Lamb",
+      "Shreve, Lamb & Harmon"
+    ]
+  },
+  {
+    "id": "építészek#24",
+    "question": "Ki tervezte ezt az épületet? Postatakarékpénztár, Budapest, 1901",
+    "options": [
+      "Lechner Ödön",
+      "Hültl Dezső",
+      "Csete György",
+      "Czigler Győző"
+    ],
+    "correct": 0,
+    "explanation": "Postatakarékpénztár, Budapest, 1901 – tervező: Lechner Ödön. Ma a Magyar Államkincstár épülete.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Hungarian_State_Treasury_building_%2803%29.jpg?width=900",
+    "credit": "Fotó: Vasyatka1 · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:View_of_Hungarian_State_Treasury_building_%2803%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#25",
+    "question": "Ki tervezte ezt az épületet? Gresham-palota, Budapest, 1906",
+    "options": [
+      "Magyar Ede",
+      "Medgyaszay István",
+      "Sebestyén Artúr",
+      "Quittner Zsigmond"
+    ],
+    "correct": 3,
+    "explanation": "Gresham-palota, Budapest, 1906 – tervező: Quittner Zsigmond. Quittner Zsigmond tervét a Vágó fivérek közreműködésével valósították meg.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gresham_Palace_-_Stierch_01.jpg?width=900",
+    "credit": "Fotó: Sarah Stierch · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gresham_Palace_-_Stierch_01.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#26",
+    "question": "Ki tervezte ezt az épületet? Széchenyi gyógyfürdő, Budapest, 1913",
+    "options": [
+      "Makovecz Imre",
+      "Pecz Samu",
+      "Czigler Győző",
+      "Quittner Zsigmond"
+    ],
+    "correct": 2,
+    "explanation": "Széchenyi gyógyfürdő, Budapest, 1913 – tervező: Czigler Győző. Czigler halála után Schmahl Henrik és Dvorák Ede fejezte be.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Sz%C3%A9chenyi_Baths_R01.jpg?width=900",
+    "credit": "Fotó: Marc Ryckaert · CC BY 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R01.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#27",
+    "question": "Ki tervezte ezt az épületet? Gellért gyógyfürdő, Budapest, 1918",
+    "options": [
+      "Medgyaszay István",
+      "Sebestyén Artúr",
+      "Hültl Dezső",
+      "Málnai Béla"
+    ],
+    "correct": 1,
+    "explanation": "Gellért gyógyfürdő, Budapest, 1918 – tervező: Sebestyén Artúr. Sebestyén Artúr Hegedűs Ármin és Sterk Izidor társaságában tervezte.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Gell%C3%A9rtbad_1.JPG?width=900",
+    "credit": "Fotó: Zairon · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Budapest_Gell%C3%A9rtbad_1.JPG",
+    "accept": []
+  },
+  {
+    "id": "építészek#28",
+    "question": "Ki tervezte ezt az épületet? Cifrapalota, Kecskemét, 1902",
+    "options": [
+      "Magyar Ede",
+      "Málnai Béla",
+      "Baumgarten Sándor",
+      "Márkus Géza"
+    ],
+    "correct": 3,
+    "explanation": "Cifrapalota, Kecskemét, 1902 – tervező: Márkus Géza.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cifra_Palota.jpg?width=900",
+    "credit": "Fotó: Bali22 · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Cifra_Palota.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#29",
+    "question": "Ki tervezte ezt az épületet? Reök-palota, Szeged, 1907",
+    "options": [
+      "Magyar Ede",
+      "Csete György",
+      "Márkus Géza",
+      "Quittner Zsigmond"
+    ],
+    "correct": 0,
+    "explanation": "Reök-palota, Szeged, 1907 – tervező: Magyar Ede.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Re%C3%B6k_Palace.jpg?width=900",
+    "credit": "Fotó: Kalyob · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Re%C3%B6k_Palace.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#30",
+    "question": "Ki tervezte ezt az épületet? Hagymaház, Makó, 1998",
+    "options": [
+      "Baumgarten Sándor",
+      "Lechner Ödön",
+      "Molnár Farkas",
+      "Makovecz Imre"
+    ],
+    "correct": 3,
+    "explanation": "Hagymaház, Makó, 1998 – tervező: Makovecz Imre.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagymah%C3%A1z.JPG?width=900",
+    "credit": "Fotó: Burrows · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hagymah%C3%A1z.JPG",
+    "accept": []
+  },
+  {
+    "id": "építészek#31",
+    "question": "Ki tervezte ezt az épületet? Szentlélek-templom, Paks, 1991",
+    "options": [
+      "Csete György",
+      "Makovecz Imre",
+      "Lechner Ödön",
+      "Szendrői Jenő"
+    ],
+    "correct": 1,
+    "explanation": "Szentlélek-templom, Paks, 1991 – tervező: Makovecz Imre.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Szentl%C3%A9lek_templom%2C_Makoveczpaks.jpg?width=900",
+    "credit": "Fotó: Osbi · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Szentl%C3%A9lek_templom%2C_Makoveczpaks.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#32",
+    "question": "Ki tervezte ezt az épületet? Hotel Budapest (Körszálló), Budapest, 1967",
+    "options": [
+      "Csete György",
+      "Szendrői Jenő",
+      "Márkus Géza",
+      "Kós Károly"
+    ],
+    "correct": 1,
+    "explanation": "Hotel Budapest (Körszálló), Budapest, 1967 – tervező: Szendrői Jenő.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel_Budapest_Korszallo_-_Exterior_%284%29.jpg?width=900",
+    "credit": "Fotó: Illustratedjc · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Budapest_Korszallo_-_Exterior_%284%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#33",
+    "question": "Ki tervezte ezt az épületet? Kultúrpalota, Marosvásárhely, 1913",
+    "options": [
+      "Kármán Aladár és Ullmann Gyula",
+      "Vágó László és Vágó József",
+      "Árkay Aladár és Árkay Bertalan",
+      "Komor Marcell és Jakab Dezső"
+    ],
+    "correct": 3,
+    "explanation": "Kultúrpalota, Marosvásárhely, 1913 – tervező: Komor Marcell és Jakab Dezső.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Palatul_Culturii_%28Targu_Mures%29.jpg?width=900",
+    "credit": "Fotó: Rsocol · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Palatul_Culturii_%28Targu_Mures%29.jpg",
+    "accept": [
+      "Komor és Jakab",
+      "Komor Marcell, Jakab Dezső"
+    ]
+  },
+  {
+    "id": "építészek#34",
+    "question": "Ki tervezte ezt az épületet? Városmajori Jézus Szíve-templom, Budapest, 1933",
+    "options": [
+      "Bálint Zoltán és Jámbor Lajos",
+      "Vágó László és Vágó József",
+      "Komor Marcell és Jakab Dezső",
+      "Árkay Aladár és Árkay Bertalan"
+    ],
+    "correct": 3,
+    "explanation": "Városmajori Jézus Szíve-templom, Budapest, 1933 – tervező: Árkay Aladár és Árkay Bertalan. Apa és fia közös műve; Árkay Aladár halála után Bertalan fejezte be.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Varosmajor_Church.JPG?width=900",
+    "credit": "Fotó: MOs810 · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Varosmajor_Church.JPG",
+    "accept": [
+      "Árkay",
+      "Árkay Aladár és Bertalan",
+      "Árkayak"
+    ]
+  },
+  {
+    "id": "építészek#35",
+    "question": "Ki tervezte ezt az épületet? London Aquatics Centre, London, 2011",
+    "options": [
+      "Alejandro Aravena",
+      "Zaha Hadid",
+      "Moshe Safdie",
+      "Renzo Piano"
+    ],
+    "correct": 1,
+    "explanation": "London Aquatics Centre, London, 2011 – tervező: Zaha Hadid. A 2012-es londoni olimpia úszóarénája.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%2C_England_%2815513446165%29.jpg?width=900",
+    "credit": "Fotó: Rick Ligthelm · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:London%2C_England_%2815513446165%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#36",
+    "question": "Ki tervezte ezt az épületet? 30 St Mary Axe („az Uborka”), London, 2004",
+    "options": [
+      "Kengo Kuma",
+      "Jean Nouvel",
+      "Herzog & de Meuron",
+      "Norman Foster"
+    ],
+    "correct": 3,
+    "explanation": "30 St Mary Axe („az Uborka”), London, 2004 – tervező: Norman Foster.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/30_St_Mary_Axe%2C_%27Gherkin%27.JPG?width=900",
+    "credit": "Fotó: Paste · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe%2C_%27Gherkin%27.JPG",
+    "accept": []
+  },
+  {
+    "id": "építészek#37",
+    "question": "Ki tervezte ezt az épületet? The Shard, London, 2012",
+    "options": [
+      "Bjarke Ingels",
+      "Renzo Piano",
+      "Frank Gehry",
+      "Herzog & de Meuron"
+    ],
+    "correct": 1,
+    "explanation": "The Shard, London, 2012 – tervező: Renzo Piano. Átadásakor az Európai Unió legmagasabb épülete volt.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Shard_at_sunset_2017_%28cropped%29.jpg?width=900",
+    "credit": "Fotó: Colin · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:The_Shard_at_sunset_2017_%28cropped%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#38",
+    "question": "Ki tervezte ezt az épületet? Walt Disney Concert Hall, Los Angeles, 2003",
+    "options": [
+      "David Childs",
+      "Kengo Kuma",
+      "Snøhetta",
+      "Frank Gehry"
+    ],
+    "correct": 3,
+    "explanation": "Walt Disney Concert Hall, Los Angeles, 2003 – tervező: Frank Gehry.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg?width=900",
+    "credit": "Fotó: jjron · GFDL 1.2 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#39",
+    "question": "Ki tervezte ezt az épületet? Seattle-i Központi Könyvtár, Seattle, 2004",
+    "options": [
+      "Rem Koolhaas",
+      "Norman Foster",
+      "Tadao Ando",
+      "Bjarke Ingels"
+    ],
+    "correct": 0,
+    "explanation": "Seattle-i Központi Könyvtár, Seattle, 2004 – tervező: Rem Koolhaas. Az OMA iroda terve, Joshua Prince-Ramus közreműködésével.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle_Library_01.jpg?width=900",
+    "credit": "Fotó: Ɱ · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Seattle_Library_01.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#40",
+    "question": "Ki tervezte ezt az épületet? Turning Torso, Malmö, 2005",
+    "options": [
+      "Tadao Ando",
+      "Kengo Kuma",
+      "Santiago Calatrava",
+      "Herzog & de Meuron"
+    ],
+    "correct": 2,
+    "explanation": "Turning Torso, Malmö, 2005 – tervező: Santiago Calatrava. A 90 fokban elcsavart torony Skandinávia egyik legmagasabb épülete.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turning_Torso2.jpg?width=900",
+    "credit": "Fotó: Amjad Sheikh · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Turning_Torso2.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#41",
+    "question": "Ki tervezte ezt az épületet? Torre Glòries (korábban Torre Agbar), Barcelona, 2005",
+    "options": [
+      "Renzo Piano",
+      "Moshe Safdie",
+      "Jean Nouvel",
+      "Alejandro Aravena"
+    ],
+    "correct": 2,
+    "explanation": "Torre Glòries (korábban Torre Agbar), Barcelona, 2005 – tervező: Jean Nouvel.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre_Agbar_-_Barcelona%2C_Spain_-_Jan_2007.jpg?width=900",
+    "credit": "Fotó: Diliff · CC BY 2.5 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Torre_Agbar_-_Barcelona%2C_Spain_-_Jan_2007.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#42",
+    "question": "Ki tervezte ezt az épületet? Marina Bay Sands, Szingapúr, 2010",
+    "options": [
+      "Adrian Smith",
+      "Rem Koolhaas",
+      "Moshe Safdie",
+      "Tadao Ando"
+    ],
+    "correct": 2,
+    "explanation": "Marina Bay Sands, Szingapúr, 2010 – tervező: Moshe Safdie.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina_Bay_Sands_%28I%29.jpg?width=900",
+    "credit": "Fotó: Supanut Arunoprayote · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_%28I%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#43",
+    "question": "Ki tervezte ezt az épületet? Oslói Operaház, Oslo, 2008",
+    "options": [
+      "Frank Gehry",
+      "Zaha Hadid",
+      "Adrian Smith",
+      "Snøhetta"
+    ],
+    "correct": 3,
+    "explanation": "Oslói Operaház, Oslo, 2008 – tervező: Snøhetta. A Snøhetta norvég építésziroda terve; a tetején végig lehet sétálni.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oslo_Opera_House_-_2025.jpg?width=900",
+    "credit": "Fotó: Pierre Blaché · CC0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
+    "accept": [
+      "Snohetta"
+    ]
+  },
+  {
+    "id": "építészek#44",
+    "question": "Ki tervezte ezt az épületet? Elbphilharmonie, Hamburg, 2017",
+    "options": [
+      "Kengo Kuma",
+      "Moshe Safdie",
+      "Herzog & de Meuron",
+      "Santiago Calatrava"
+    ],
+    "correct": 2,
+    "explanation": "Elbphilharmonie, Hamburg, 2017 – tervező: Herzog & de Meuron. Egy régi kikötői raktárépületre emelt üveg koncertterem.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elbphilharmonie_2025.jpg?width=900",
+    "credit": "Fotó: Evgenii Salganik · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_2025.jpg",
+    "accept": [
+      "Herzog és de Meuron",
+      "Herzog de Meuron"
+    ]
+  },
+  {
+    "id": "építészek#45",
+    "question": "Ki tervezte ezt az épületet? Pekingi Nemzeti Stadion („Madárfészek”), Peking, 2008",
+    "options": [
+      "Norman Foster",
+      "Herzog & de Meuron",
+      "Santiago Calatrava",
+      "Frank Gehry"
+    ],
+    "correct": 1,
+    "explanation": "Pekingi Nemzeti Stadion („Madárfészek”), Peking, 2008 – tervező: Herzog & de Meuron. A 2008-as olimpia stadionja; Ai Weiwei képzőművész is közreműködött.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beijing_China_Beijing-National-Stadium-01.jpg?width=900",
+    "credit": "Fotó: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Beijing_China_Beijing-National-Stadium-01.jpg",
+    "accept": [
+      "Herzog és de Meuron",
+      "Herzog de Meuron"
+    ]
+  },
+  {
+    "id": "építészek#46",
+    "question": "Ki tervezte ezt az épületet? VIA 57 West, New York, 2016",
+    "options": [
+      "Zaha Hadid",
+      "Bjarke Ingels",
+      "David Childs",
+      "Moshe Safdie"
+    ],
+    "correct": 1,
+    "explanation": "VIA 57 West, New York, 2016 – tervező: Bjarke Ingels.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/VIA_57_West_-_exterior.jpg?width=900",
+    "credit": "Fotó: Razvan Dinu · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:VIA_57_West_-_exterior.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#47",
+    "question": "Ki tervezte ezt az épületet? Japán Nemzeti Stadion, Tokió, 2019",
+    "options": [
+      "Norman Foster",
+      "Daniel Libeskind",
+      "Rem Koolhaas",
+      "Kengo Kuma"
+    ],
+    "correct": 3,
+    "explanation": "Japán Nemzeti Stadion, Tokió, 2019 – tervező: Kengo Kuma. A 2020-as (2021-ben megtartott) tokiói olimpia stadionja, sok fával.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_National_Stadium_C-gate_on_2021_July_28.jpg?width=900",
+    "credit": "Fotó: Syced · CC0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Japan_National_Stadium_C-gate_on_2021_July_28.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#48",
+    "question": "Ki tervezte ezt az épületet? Taipei 101, Tajpej, 2004",
+    "options": [
+      "David Childs",
+      "Alejandro Aravena",
+      "C. Y. Lee",
+      "Herzog & de Meuron"
+    ],
+    "correct": 2,
+    "explanation": "Taipei 101, Tajpej, 2004 – tervező: C. Y. Lee. 2004 és 2010 között a világ legmagasabb épülete.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Taipei%20Taiwan%20Taipei-101-Tower-01.jpg?width=900",
+    "credit": "Fotó: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Taipei%20Taiwan%20Taipei-101-Tower-01.jpg",
+    "accept": [
+      "Lee",
+      "C.Y. Lee",
+      "Lee Zuyuan"
+    ]
+  },
+  {
+    "id": "építészek#49",
+    "question": "Ki tervezte ezt az épületet? Zsidó Múzeum (Libeskind-épület), Berlin, 2001",
+    "options": [
+      "C. Y. Lee",
+      "Renzo Piano",
+      "Frank Gehry",
+      "Daniel Libeskind"
+    ],
+    "correct": 3,
+    "explanation": "Zsidó Múzeum (Libeskind-épület), Berlin, 2001 – tervező: Daniel Libeskind.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20J%C3%BCdisches%20Museum%20und%20der%20Libeskind-Bau%20%28cropped%29.jpg?width=900",
+    "credit": "Fotó: Marek Śliwecki · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin%20J%C3%BCdisches%20Museum%20und%20der%20Libeskind-Bau%20%28cropped%29.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#50",
+    "question": "Ki tervezte ezt az épületet? One World Trade Center, New York, 2014",
+    "options": [
+      "David Childs",
+      "Kengo Kuma",
+      "Santiago Calatrava",
+      "Renzo Piano"
+    ],
+    "correct": 0,
+    "explanation": "One World Trade Center, New York, 2014 – tervező: David Childs. A Skidmore, Owings & Merrill iroda terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/One%20World%20Trade%20Center%20from%20New%20York%20Harbor%2C%20New%20York%20City.jpg?width=900",
+    "credit": "Fotó: Christian David · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:One%20World%20Trade%20Center%20from%20New%20York%20Harbor%2C%20New%20York%20City.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#51",
+    "question": "Ki tervezte ezt az épületet? Nemzeti Színház, Budapest, 2002",
+    "options": [
+      "Zoboki Gábor",
+      "Siklós Mária",
+      "Norman Foster",
+      "Csete György"
+    ],
+    "correct": 1,
+    "explanation": "Nemzeti Színház, Budapest, 2002 – tervező: Siklós Mária.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemzeti-Szinhaz-P5120700.jpg?width=900",
+    "credit": "Fotó: Misibacsi · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Nemzeti-Szinhaz-P5120700.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#52",
+    "question": "Ki tervezte ezt az épületet? Bálna, Budapest, 2013",
+    "options": [
+      "Kas Oosterhuis",
+      "Csete György",
+      "Makovecz Imre",
+      "Fujimoto Sou"
+    ],
+    "correct": 0,
+    "explanation": "Bálna, Budapest, 2013 – tervező: Kas Oosterhuis. A holland ONL iroda a régi Közraktárakat kapcsolta össze egy üveg-acél héjjal.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Balna_Budapest_2014_2.jpg?width=900",
+    "credit": "Fotó: VargaA · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Balna_Budapest_2014_2.jpg",
+    "accept": [
+      "Oosterhuis",
+      "ONL"
+    ]
+  },
+  {
+    "id": "építészek#53",
+    "question": "Ki tervezte ezt az épületet? Néprajzi Múzeum, Budapest, 2022",
+    "options": [
+      "Makovecz Imre",
+      "Siklós Mária",
+      "Gutowski Robert",
+      "Fujimoto Sou"
+    ],
+    "correct": 2,
+    "explanation": "Néprajzi Múzeum, Budapest, 2022 – tervező: Gutowski Robert. A Napur Architect iroda terve a Városligetben.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg?width=900",
+    "credit": "Fotó: Pasztilla aka Attila Terbócs · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#54",
+    "question": "Ki tervezte ezt az épületet? Magyar Zene Háza, Budapest, 2022",
+    "options": [
+      "Fujimoto Sou",
+      "Skardelli György",
+      "Norman Foster",
+      "Kas Oosterhuis"
+    ],
+    "correct": 0,
+    "explanation": "Magyar Zene Háza, Budapest, 2022 – tervező: Fujimoto Sou. A japán építész lombkoronát idéző, lyukacsos tetőt tervezett.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magyar_Zene_h%C3%A1za_2021_12_27.jpg?width=900",
+    "credit": "Fotó: Pan Peter12 · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Magyar_Zene_h%C3%A1za_2021_12_27.jpg",
+    "accept": [
+      "Fujimoto",
+      "Sou Fujimoto"
+    ]
+  },
+  {
+    "id": "építészek#55",
+    "question": "Ki tervezte ezt az épületet? Puskás Aréna, Budapest, 2019",
+    "options": [
+      "Csete György",
+      "Gutowski Robert",
+      "Skardelli György",
+      "Zoboki Gábor"
+    ],
+    "correct": 2,
+    "explanation": "Puskás Aréna, Budapest, 2019 – tervező: Skardelli György.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pusk%C3%A1s_Ar%C3%A9na_05.jpg?width=900",
+    "credit": "Fotó: OD Pictures · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Pusk%C3%A1s_Ar%C3%A9na_05.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#56",
+    "question": "Ki tervezte ezt az épületet? MOL Campus, Budapest, 2022",
+    "options": [
+      "Makovecz Imre",
+      "Siklós Mária",
+      "Kas Oosterhuis",
+      "Norman Foster"
+    ],
+    "correct": 3,
+    "explanation": "MOL Campus, Budapest, 2022 – tervező: Norman Foster. A Foster + Partners és a Finta Stúdió terve; Magyarország legmagasabb épülete.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mol_Campus.jpg?width=900",
+    "credit": "Fotó: Levairichard · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Mol_Campus.jpg",
+    "accept": []
+  },
+  {
+    "id": "építészek#57",
+    "question": "Melyik építész nevéhez fűződik a „kevesebb több” (less is more) jelmondat?",
+    "options": [
+      "Ludwig Mies van der Rohe",
+      "Renzo Piano",
+      "Rem Koolhaas",
+      "Eero Saarinen"
+    ],
+    "correct": 0,
+    "explanation": "Ludwig Mies van der Rohe, a Bauhaus utolsó igazgatója.",
+    "topic": "építészek",
+    "accept": [
+      "Mies van der Rohe",
+      "Mies"
+    ]
+  },
+  {
+    "id": "építészek#58",
+    "question": "Ki alapította 1919-ben Weimarban a Bauhaus iskolát?",
+    "options": [
+      "Adolf Loos",
+      "Breuer Marcell",
+      "Walter Gropius",
+      "I. M. Pei"
+    ],
+    "correct": 2,
+    "explanation": "Walter Gropius alapította; az iskola 1925-ben Dessauba, 1932-ben Berlinbe költözött.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#59",
+    "question": "Melyik építész valódi neve Charles-Édouard Jeanneret?",
+    "options": [
+      "Norman Foster",
+      "Le Corbusier",
+      "Oscar Niemeyer",
+      "Frank Lloyd Wright"
+    ],
+    "correct": 1,
+    "explanation": "Le Corbusier svájci születésű francia építész, a modern építészet egyik atyja.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#60",
+    "question": "Ki tervezte az indiai Chandigarh város fő középületeit és városrendezési tervét?",
+    "options": [
+      "Oscar Niemeyer",
+      "Eero Saarinen",
+      "Ludwig Mies van der Rohe",
+      "Le Corbusier"
+    ],
+    "correct": 3,
+    "explanation": "Le Corbusier az 1950-es években dolgozott Chandigarh-on.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#61",
+    "question": "Melyik építész tervezte Brazíliaváros legfontosabb középületeit?",
+    "options": [
+      "Rudolf Steiner",
+      "Moshe Safdie",
+      "Otto Wagner",
+      "Oscar Niemeyer"
+    ],
+    "correct": 3,
+    "explanation": "Oscar Niemeyer; a város alaprajzát Lúcio Costa készítette.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#62",
+    "question": "Ki kapta 1979-ben elsőként a Pritzker-díjat, az építészet „Nobel-díját”?",
+    "options": [
+      "Friedensreich Hundertwasser",
+      "Norman Foster",
+      "Philip Johnson",
+      "Renzo Piano"
+    ],
+    "correct": 2,
+    "explanation": "Philip Johnson, a New Canaan-i Üvegház tervezője.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#63",
+    "question": "Ki volt az első nő, aki megkapta a Pritzker-díjat (2004)?",
+    "options": [
+      "Breuer Marcell",
+      "Frank Gehry",
+      "Adolf Loos",
+      "Zaha Hadid"
+    ],
+    "correct": 3,
+    "explanation": "Zaha Hadid iraki születésű brit építész.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#64",
+    "question": "Melyik építészt gázolta el egy villamos Barcelonában 1926-ban?",
+    "options": [
+      "Renzo Piano",
+      "Zaha Hadid",
+      "Kenzo Tange",
+      "Antoni Gaudí"
+    ],
+    "correct": 3,
+    "explanation": "Gaudít ruházata miatt csavargónak nézték, és csak napokkal később azonosították.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#65",
+    "question": "Ki dolgozta ki a „Modulor” nevű, az emberi test arányain alapuló méretrendszert?",
+    "options": [
+      "Richard Rogers",
+      "Renzo Piano",
+      "Le Corbusier",
+      "I. M. Pei"
+    ],
+    "correct": 2,
+    "explanation": "Le Corbusier 1948-ban tette közzé a Modulort.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#66",
+    "question": "Melyik Pécsen született építész lett a Bauhaus tanára, majd az Egyesült Államokban dolgozott?",
+    "options": [
+      "Breuer Marcell",
+      "Philip Johnson",
+      "Kenzo Tange",
+      "Le Corbusier"
+    ],
+    "correct": 0,
+    "explanation": "Breuer Marcell (Marcel Breuer) – a csővázas Vaszilij-szék is az ő terve.",
+    "topic": "építészek",
+    "accept": [
+      "Marcel Breuer",
+      "Breuer"
+    ]
+  },
+  {
+    "id": "építészek#67",
+    "question": "Kit tartanak a magyaros szecessziós formanyelv megteremtőjének?",
+    "options": [
+      "Lajta Béla",
+      "Sebestyén Artúr",
+      "Lechner Ödön",
+      "Makovecz Imre"
+    ],
+    "correct": 2,
+    "explanation": "Lechner Ödön – „a magyar formanyelv” megalkotója, a Zsolnay-kerámia építészeti használatának úttörője.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#68",
+    "question": "Melyik építész nevéhez fűződik a magyar organikus építészet?",
+    "options": [
+      "Hültl Dezső",
+      "Makovecz Imre",
+      "Magyar Ede",
+      "Baumgarten Sándor"
+    ],
+    "correct": 1,
+    "explanation": "Makovecz Imre; legismertebb művei a paksi templom, a makói Hagymaház és a piliscsabai Stephaneum.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#69",
+    "question": "Melyik építész házát hívják Varjúvárnak az erdélyi Sztánán?",
+    "options": [
+      "Kós Károly",
+      "Pecz Samu",
+      "Málnai Béla",
+      "Czigler Győző"
+    ],
+    "correct": 0,
+    "explanation": "Kós Károly 1910-ben építette Sztánán saját házát, a Varjúvárat.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#70",
+    "question": "Ki tervezte a Fővárosi Állatkert madárházát és több pavilonját 1909–1912 között?",
+    "options": [
+      "Makovecz Imre",
+      "Márkus Géza",
+      "Kós Károly",
+      "Baumgarten Sándor"
+    ],
+    "correct": 2,
+    "explanation": "Kós Károly és Zrumeczky Dezső tervezte az állatkert népies stílusú épületeit.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#71",
+    "question": "Melyik Bauhausban tanult magyar építész vezette a CIAM magyar csoportját?",
+    "options": [
+      "Szendrői Jenő",
+      "Lajta Béla",
+      "Czigler Győző",
+      "Molnár Farkas"
+    ],
+    "correct": 3,
+    "explanation": "Molnár Farkas a magyar modernizmus egyik vezéralakja volt.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#72",
+    "question": "Ki tervezte a veszprémi Petőfi Színházat (1908), Magyarország egyik első vasbeton színházát?",
+    "options": [
+      "Molnár Farkas",
+      "Medgyaszay István",
+      "Pecz Samu",
+      "Hültl Dezső"
+    ],
+    "correct": 1,
+    "explanation": "Medgyaszay István a vasbeton és a népi formakincs ötvözésének úttörője.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#73",
+    "question": "Ki tervezte a bakui Heydar Aliyev Centert (2012)?",
+    "options": [
+      "Renzo Piano",
+      "Zaha Hadid",
+      "Santiago Calatrava",
+      "David Childs"
+    ],
+    "correct": 1,
+    "explanation": "Zaha Hadid; az épületen egyetlen hullámzó felület fut végig, egyenes vonalak nélkül.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#74",
+    "question": "Ki tervezte a római MAXXI – 21. századi művészetek nemzeti múzeumát (2010)?",
+    "options": [
+      "Alejandro Aravena",
+      "Frank Gehry",
+      "C. Y. Lee",
+      "Zaha Hadid"
+    ],
+    "correct": 3,
+    "explanation": "Zaha Hadid; a MAXXI-ért 2010-ben Stirling-díjat kapott.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#75",
+    "question": "Melyik építész volt a dubaji Burj Khalifa, a világ legmagasabb épületének vezető tervezője?",
+    "options": [
+      "Adrian Smith",
+      "Moshe Safdie",
+      "Daniel Libeskind",
+      "Zaha Hadid"
+    ],
+    "correct": 0,
+    "explanation": "Adrian Smith, a Skidmore, Owings & Merrill munkatársaként (átadás: 2010).",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#76",
+    "question": "Melyik londoni felhőkarcolót becézik „Uborkának” (Gherkin)?",
+    "options": [
+      "30 St Mary Axe",
+      "Burj Khalifa",
+      "One World Trade Center",
+      "Turning Torso"
+    ],
+    "correct": 0,
+    "explanation": "A 30 St Mary Axe Norman Foster terve (2004).",
+    "topic": "építészek",
+    "accept": [
+      "Gherkin",
+      "Uborka"
+    ]
+  },
+  {
+    "id": "építészek#77",
+    "question": "Ki kapta 2016-ban a Pritzker-díjat a chilei szociális lakásprogramjaiért?",
+    "options": [
+      "Norman Foster",
+      "Adrian Smith",
+      "Alejandro Aravena",
+      "Bjarke Ingels"
+    ],
+    "correct": 2,
+    "explanation": "Alejandro Aravena „félkész házai” a lakók által bővíthetők.",
+    "topic": "építészek",
+    "accept": []
+  },
+  {
+    "id": "építészek#78",
+    "question": "Ki tervezte a budapesti Müpát (Művészetek Palotája, 2005)?",
+    "options": [
+      "Zoboki Gábor",
+      "Gutowski Robert",
+      "Kas Oosterhuis",
+      "Csete György"
+    ],
+    "correct": 0,
+    "explanation": "Zoboki Gábor; a Bartók Béla Nemzeti Hangversenyterem akusztikája nemzetközi hírű.",
+    "topic": "építészek",
+    "accept": []
+  }
+]
