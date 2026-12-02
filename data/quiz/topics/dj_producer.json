@@ -1,0 +1,767 @@
+[
+  {
+    "id": "dj_producer#0",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "David Guetta",
+      "Martin Garrix",
+      "Tiësto",
+      "Calvin Harris"
+    ],
+    "correct": 0,
+    "explanation": "David Guetta – Titanium ft. Sia",
+    "audio_file": "01_David_Guetta.mp3",
+    "topic": "dj_producer",
+    "song_title": "Titanium"
+  },
+  {
+    "id": "dj_producer#1",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Martin Garrix",
+      "Hardwell",
+      "Afrojack",
+      "W&W"
+    ],
+    "correct": 0,
+    "explanation": "Martin Garrix – Animals",
+    "audio_file": "02_Martin_Garrix.mp3",
+    "topic": "dj_producer",
+    "song_title": "Animals"
+  },
+  {
+    "id": "dj_producer#2",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Armin van Buuren",
+      "Above & Beyond",
+      "Paul van Dyk",
+      "Tiësto"
+    ],
+    "correct": 0,
+    "explanation": "Armin van Buuren – Blah Blah Blah",
+    "audio_file": "03_Armin_van_Buuren.mp3",
+    "topic": "dj_producer",
+    "song_title": "Blah Blah Blah"
+  },
+  {
+    "id": "dj_producer#3",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Tiësto",
+      "David Guetta",
+      "Skrillex",
+      "Diplo"
+    ],
+    "correct": 0,
+    "explanation": "Tiësto – Red Lights",
+    "audio_file": "04_Tiesto.mp3",
+    "topic": "dj_producer",
+    "song_title": "Red Lights"
+  },
+  {
+    "id": "dj_producer#4",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Calvin Harris",
+      "The Chainsmokers",
+      "Marshmello",
+      "David Guetta"
+    ],
+    "correct": 0,
+    "explanation": "Calvin Harris – Summer",
+    "audio_file": "05_Calvin_Harris.mp3",
+    "topic": "dj_producer",
+    "song_title": "Summer"
+  },
+  {
+    "id": "dj_producer#5",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Skrillex",
+      "Deadmau5",
+      "Diplo",
+      "Steve Aoki"
+    ],
+    "correct": 0,
+    "explanation": "Skrillex – Bangarang",
+    "audio_file": "06_Skrillex.mp3",
+    "topic": "dj_producer",
+    "song_title": "Bangarang"
+  },
+  {
+    "id": "dj_producer#6",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Charlotte de Witte",
+      "Amelie Lens",
+      "Miss Monique",
+      "Adam Beyer"
+    ],
+    "correct": 0,
+    "explanation": "Charlotte de Witte – Doppler",
+    "audio_file": "07_Charlotte_de_Witte.mp3",
+    "topic": "dj_producer",
+    "song_title": "Doppler"
+  },
+  {
+    "id": "dj_producer#7",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Dimitri Vegas & Like Mike",
+      "W&W",
+      "Hardwell",
+      "Afrojack"
+    ],
+    "correct": 0,
+    "explanation": "Dimitri Vegas & Like Mike – Tremor ft. Martin Garrix",
+    "audio_file": "08_Dimitri_Vegas.mp3",
+    "topic": "dj_producer",
+    "song_title": "Tremor"
+  },
+  {
+    "id": "dj_producer#8",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Alok",
+      "Vintage Culture",
+      "Dom Dolla",
+      "Fred again"
+    ],
+    "correct": 0,
+    "explanation": "Alok – Never Let Me Go",
+    "audio_file": "09_Alok.mp3",
+    "topic": "dj_producer",
+    "song_title": "Never Let Me Go"
+  },
+  {
+    "id": "dj_producer#9",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Peggy Gou",
+      "Keinemusik",
+      "Black Coffee",
+      "Solomun"
+    ],
+    "correct": 0,
+    "explanation": "Peggy Gou – (It Goes Like) Nanana",
+    "audio_file": "10_Peggy_Gou.mp3",
+    "topic": "dj_producer",
+    "song_title": "Nanana"
+  },
+  {
+    "id": "dj_producer#10",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Anyma",
+      "Tale of Us",
+      "Solomun",
+      "Fred again"
+    ],
+    "correct": 0,
+    "explanation": "Anyma – Explore Your Future",
+    "audio_file": "11_Anyma.mp3",
+    "topic": "dj_producer",
+    "song_title": "Explore Your Future"
+  },
+  {
+    "id": "dj_producer#11",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Vintage Culture",
+      "Alok",
+      "Dom Dolla",
+      "James Hype"
+    ],
+    "correct": 0,
+    "explanation": "Vintage Culture – Spaceman",
+    "audio_file": "12_Vintage_Culture.mp3",
+    "topic": "dj_producer",
+    "song_title": "Spaceman"
+  },
+  {
+    "id": "dj_producer#12",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Hardwell",
+      "W&W",
+      "Afrojack",
+      "Dimitri Vegas & Like Mike"
+    ],
+    "correct": 0,
+    "explanation": "Hardwell – Dare You",
+    "audio_file": "13_Hardwell.mp3",
+    "topic": "dj_producer",
+    "song_title": "Dare You"
+  },
+  {
+    "id": "dj_producer#13",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Swedish House Mafia",
+      "The Chainsmokers",
+      "Avicii",
+      "Calvin Harris"
+    ],
+    "correct": 0,
+    "explanation": "Swedish House Mafia – Don't You Worry Child",
+    "audio_file": "14_Swedish_House_Mafia.mp3",
+    "topic": "dj_producer",
+    "song_title": "Don't You Worry Child"
+  },
+  {
+    "id": "dj_producer#14",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Fred again",
+      "Anyma",
+      "James Hype",
+      "Dom Dolla"
+    ],
+    "correct": 0,
+    "explanation": "Fred again.. – Delilah (Pull Me Out of This)",
+    "audio_file": "15_Fred_again.mp3",
+    "topic": "dj_producer",
+    "song_title": "Delilah"
+  },
+  {
+    "id": "dj_producer#15",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Dom Dolla",
+      "Vintage Culture",
+      "James Hype",
+      "Gordo"
+    ],
+    "correct": 0,
+    "explanation": "Dom Dolla – Eat Your Man",
+    "audio_file": "16_Dom_Dolla.mp3",
+    "topic": "dj_producer",
+    "song_title": "Eat Your Man"
+  },
+  {
+    "id": "dj_producer#16",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Black Coffee",
+      "Solomun",
+      "Carl Cox",
+      "Richie Hawtin"
+    ],
+    "correct": 0,
+    "explanation": "Black Coffee – We Dance Again",
+    "audio_file": "17_Black_Coffee.mp3",
+    "topic": "dj_producer",
+    "song_title": "We Dance Again"
+  },
+  {
+    "id": "dj_producer#17",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Carl Cox",
+      "Richie Hawtin",
+      "Solomun",
+      "Black Coffee"
+    ],
+    "correct": 0,
+    "explanation": "Carl Cox – I Want You (Forever)",
+    "audio_file": "18_Carl_Cox.mp3",
+    "topic": "dj_producer",
+    "song_title": "I Want You"
+  },
+  {
+    "id": "dj_producer#18",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "John Summit",
+      "Dom Dolla",
+      "James Hype",
+      "Michael Bibi"
+    ],
+    "correct": 0,
+    "explanation": "John Summit – La Danza",
+    "audio_file": "19_John_Summit.mp3",
+    "topic": "dj_producer",
+    "song_title": "La Danza"
+  },
+  {
+    "id": "dj_producer#19",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Diplo",
+      "Skrillex",
+      "Steve Aoki",
+      "David Guetta"
+    ],
+    "correct": 0,
+    "explanation": "Diplo – Revolution ft. Faustix & Imanos",
+    "audio_file": "20_Diplo.mp3",
+    "topic": "dj_producer",
+    "song_title": "Revolution"
+  },
+  {
+    "id": "dj_producer#20",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Avicii",
+      "Swedish House Mafia",
+      "Calvin Harris",
+      "Martin Garrix"
+    ],
+    "correct": 0,
+    "explanation": "Avicii – Wake Me Up",
+    "audio_file": "21_Avicii.mp3",
+    "topic": "dj_producer",
+    "song_title": "Wake Me Up"
+  },
+  {
+    "id": "dj_producer#21",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Keinemusik",
+      "Peggy Gou",
+      "Black Coffee",
+      "Solomun"
+    ],
+    "correct": 0,
+    "explanation": "Keinemusik – Momma's Boy",
+    "audio_file": "22_Keinemusik.mp3",
+    "topic": "dj_producer",
+    "song_title": "Momma's Boy"
+  },
+  {
+    "id": "dj_producer#22",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "DJ Snake",
+      "Diplo",
+      "Skrillex",
+      "Steve Aoki"
+    ],
+    "correct": 0,
+    "explanation": "DJ Snake – Turn Down for What",
+    "audio_file": "23_DJ_Snake.mp3",
+    "topic": "dj_producer",
+    "song_title": "Turn Down for What"
+  },
+  {
+    "id": "dj_producer#23",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Deadmau5",
+      "Skrillex",
+      "Eric Prydz",
+      "Richie Hawtin"
+    ],
+    "correct": 0,
+    "explanation": "Deadmau5 – Strobe",
+    "audio_file": "24_Deadmau5.mp3",
+    "topic": "dj_producer",
+    "song_title": "Strobe"
+  },
+  {
+    "id": "dj_producer#24",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Marshmello",
+      "The Chainsmokers",
+      "Alan Walker",
+      "Avicii"
+    ],
+    "correct": 0,
+    "explanation": "Marshmello – Alone",
+    "audio_file": "25_Marshmello.mp3",
+    "topic": "dj_producer",
+    "song_title": "Alone"
+  },
+  {
+    "id": "dj_producer#25",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "The Chainsmokers",
+      "Marshmello",
+      "Calvin Harris",
+      "Swedish House Mafia"
+    ],
+    "correct": 0,
+    "explanation": "The Chainsmokers – Closer ft. Halsey",
+    "audio_file": "26_The_Chainsmokers.mp3",
+    "topic": "dj_producer",
+    "song_title": "Closer"
+  },
+  {
+    "id": "dj_producer#26",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Eric Prydz",
+      "Deadmau5",
+      "Richie Hawtin",
+      "Adam Beyer"
+    ],
+    "correct": 0,
+    "explanation": "Eric Prydz – Pjanoo",
+    "audio_file": "27_Eric_Prydz.mp3",
+    "topic": "dj_producer",
+    "song_title": "Pjanoo"
+  },
+  {
+    "id": "dj_producer#27",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Amelie Lens",
+      "Charlotte de Witte",
+      "Miss Monique",
+      "Adam Beyer"
+    ],
+    "correct": 0,
+    "explanation": "Amelie Lens – Exhale",
+    "audio_file": "28_Amelie_Lens.mp3",
+    "topic": "dj_producer",
+    "song_title": "Exhale"
+  },
+  {
+    "id": "dj_producer#28",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Adam Beyer",
+      "Richie Hawtin",
+      "Carl Cox",
+      "Amelie Lens"
+    ],
+    "correct": 0,
+    "explanation": "Adam Beyer – Your Mind Is a Box",
+    "audio_file": "29_Adam_Beyer.mp3",
+    "topic": "dj_producer",
+    "song_title": "Your Mind Is a Box"
+  },
+  {
+    "id": "dj_producer#29",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Afrojack",
+      "Hardwell",
+      "W&W",
+      "Martin Garrix"
+    ],
+    "correct": 0,
+    "explanation": "Afrojack – Take Over Control",
+    "audio_file": "30_Afrojack.mp3",
+    "topic": "dj_producer",
+    "song_title": "Take Over Control"
+  },
+  {
+    "id": "dj_producer#30",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Don Diablo",
+      "Oliver Heldens",
+      "Lost Frequencies",
+      "Alan Walker"
+    ],
+    "correct": 0,
+    "explanation": "Don Diablo – Tonight",
+    "audio_file": "31_Don_Diablo.mp3",
+    "topic": "dj_producer",
+    "song_title": "Tonight"
+  },
+  {
+    "id": "dj_producer#31",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Steve Aoki",
+      "Diplo",
+      "Skrillex",
+      "DJ Snake"
+    ],
+    "correct": 0,
+    "explanation": "Steve Aoki – Turbulence ft. Weezer",
+    "audio_file": "32_Steve_Aoki.mp3",
+    "topic": "dj_producer",
+    "song_title": "Turbulence"
+  },
+  {
+    "id": "dj_producer#32",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "CamelPhat",
+      "Dom Dolla",
+      "Michael Bibi",
+      "James Hype"
+    ],
+    "correct": 0,
+    "explanation": "CamelPhat – Cola",
+    "audio_file": "33_CamelPhat.mp3",
+    "topic": "dj_producer",
+    "song_title": "Cola"
+  },
+  {
+    "id": "dj_producer#33",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Alan Walker",
+      "Marshmello",
+      "Lost Frequencies",
+      "Avicii"
+    ],
+    "correct": 0,
+    "explanation": "Alan Walker – Faded",
+    "audio_file": "34_Alan_Walker.mp3",
+    "topic": "dj_producer",
+    "song_title": "Faded"
+  },
+  {
+    "id": "dj_producer#34",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Oliver Heldens",
+      "Don Diablo",
+      "Lost Frequencies",
+      "James Hype"
+    ],
+    "correct": 0,
+    "explanation": "Oliver Heldens – Gecko (Overdrive)",
+    "audio_file": "35_Oliver_Heldens.mp3",
+    "topic": "dj_producer",
+    "song_title": "Gecko"
+  },
+  {
+    "id": "dj_producer#35",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Richie Hawtin",
+      "Carl Cox",
+      "Adam Beyer",
+      "Deadmau5"
+    ],
+    "correct": 0,
+    "explanation": "Richie Hawtin – Close Combined",
+    "audio_file": "36_Richie_Hawtin.mp3",
+    "topic": "dj_producer",
+    "song_title": "Close Combined"
+  },
+  {
+    "id": "dj_producer#36",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Above & Beyond",
+      "Armin van Buuren",
+      "Paul van Dyk",
+      "Kaskade"
+    ],
+    "correct": 0,
+    "explanation": "Above & Beyond – Sun & Moon",
+    "audio_file": "37_Above_and_Beyond.mp3",
+    "topic": "dj_producer",
+    "song_title": "Sun and Moon"
+  },
+  {
+    "id": "dj_producer#37",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Miss Monique",
+      "Charlotte de Witte",
+      "Amelie Lens",
+      "Tale of Us"
+    ],
+    "correct": 0,
+    "explanation": "Miss Monique – Mind Travel",
+    "audio_file": "38_Miss_Monique.mp3",
+    "topic": "dj_producer",
+    "song_title": "Mind Travel"
+  },
+  {
+    "id": "dj_producer#38",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Tale of Us",
+      "Anyma",
+      "Solomun",
+      "Black Coffee"
+    ],
+    "correct": 0,
+    "explanation": "Tale of Us – Astral",
+    "audio_file": "39_Tale_of_Us.mp3",
+    "topic": "dj_producer",
+    "song_title": "Astral"
+  },
+  {
+    "id": "dj_producer#39",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Solomun",
+      "Black Coffee",
+      "Carl Cox",
+      "Tale of Us"
+    ],
+    "correct": 0,
+    "explanation": "Solomun – Nobody Is Not Loved",
+    "audio_file": "40_Solomun.mp3",
+    "topic": "dj_producer",
+    "song_title": "Nobody Is Not Loved"
+  },
+  {
+    "id": "dj_producer#40",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Kaskade",
+      "Above & Beyond",
+      "Paul van Dyk",
+      "Armin van Buuren"
+    ],
+    "correct": 0,
+    "explanation": "Kaskade – I Remember",
+    "audio_file": "41_Kaskade.mp3",
+    "topic": "dj_producer",
+    "song_title": "I Remember"
+  },
+  {
+    "id": "dj_producer#41",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Lost Frequencies",
+      "Don Diablo",
+      "Oliver Heldens",
+      "Alan Walker"
+    ],
+    "correct": 0,
+    "explanation": "Lost Frequencies – Are You With Me",
+    "audio_file": "42_Lost_Frequencies.mp3",
+    "topic": "dj_producer",
+    "song_title": "Are You With Me"
+  },
+  {
+    "id": "dj_producer#42",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "W&W",
+      "Hardwell",
+      "Afrojack",
+      "Dimitri Vegas & Like Mike"
+    ],
+    "correct": 0,
+    "explanation": "W&W – Bigfoot",
+    "audio_file": "43_W&W.mp3",
+    "topic": "dj_producer",
+    "song_title": "Bigfoot"
+  },
+  {
+    "id": "dj_producer#43",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Michael Bibi",
+      "James Hype",
+      "Dom Dolla",
+      "CamelPhat"
+    ],
+    "correct": 0,
+    "explanation": "Michael Bibi – Clap Your Hands",
+    "audio_file": "44_Michael_Bibi.mp3",
+    "topic": "dj_producer",
+    "song_title": "Clap Your Hands"
+  },
+  {
+    "id": "dj_producer#44",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "James Hype",
+      "Dom Dolla",
+      "Michael Bibi",
+      "Fred again"
+    ],
+    "correct": 0,
+    "explanation": "James Hype – Ferrari",
+    "audio_file": "45_James_Hype.mp3",
+    "topic": "dj_producer",
+    "song_title": "Ferrari"
+  },
+  {
+    "id": "dj_producer#45",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Boris Brejcha",
+      "Reinier Zonneveld",
+      "Richie Hawtin",
+      "Deadmau5"
+    ],
+    "correct": 0,
+    "explanation": "Boris Brejcha – Purple Noise",
+    "audio_file": "46_Boris_Brejcha.mp3",
+    "topic": "dj_producer",
+    "song_title": "Purple Noise"
+  },
+  {
+    "id": "dj_producer#46",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Reinier Zonneveld",
+      "Boris Brejcha",
+      "Richie Hawtin",
+      "Adam Beyer"
+    ],
+    "correct": 0,
+    "explanation": "Reinier Zonneveld – How Long",
+    "audio_file": "47_Reinier_Zonneveld.mp3",
+    "topic": "dj_producer",
+    "song_title": "How Long"
+  },
+  {
+    "id": "dj_producer#47",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Gordo",
+      "Dom Dolla",
+      "James Hype",
+      "Michael Bibi"
+    ],
+    "correct": 0,
+    "explanation": "Gordo – Buff Riff",
+    "audio_file": "48_Gordo.mp3",
+    "topic": "dj_producer",
+    "song_title": "Buff Riff"
+  },
+  {
+    "id": "dj_producer#48",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Paul van Dyk",
+      "Armin van Buuren",
+      "Above & Beyond",
+      "Kaskade"
+    ],
+    "correct": 0,
+    "explanation": "Paul van Dyk – For an Angel",
+    "audio_file": "49_Paul_van_Dyk.mp3",
+    "topic": "dj_producer",
+    "song_title": "For an Angel"
+  },
+  {
+    "id": "dj_producer#49",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Burak Yeter",
+      "Kungs",
+      "Robin Schulz",
+      "Felix Jaehn"
+    ],
+    "correct": 0,
+    "explanation": "Burak Yeter – Tuesday ft. Danelle Sandoval",
+    "audio_file": "50_Burak_Yeter.mp3",
+    "topic": "dj_producer",
+    "song_title": "Tuesday"
+  },
+  {
+    "id": "dj_producer#50",
+    "question": "Ki az előadó / DJ?",
+    "options": [
+      "Bob Sinclair",
+      "David Guetta",
+      "Martin Solveig",
+      "Fedde Le Grand"
+    ],
+    "correct": 0,
+    "explanation": "Bob Sinclair – Open Up Your Heart",
+    "audio_file": "51_Bob_Sinclair.mp3",
+    "topic": "dj_producer",
+    "song_title": "Open Up Your Heart"
+  }
+]

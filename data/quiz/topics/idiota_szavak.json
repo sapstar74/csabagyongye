@@ -1,0 +1,847 @@
+[
+  {
+    "id": "idióta_szavak#0",
+    "question": "Hogy hívják a **dán életfelfogást, kellemes, otthonos hangulatot**?",
+    "options": [
+      "Hygge",
+      "Lagom",
+      "Sisu",
+      "Friluftsliv"
+    ],
+    "correct": 0,
+    "explanation": "A dán életfelfogást, kellemes, otthonos hangulatot hygge-nek hívják. Ez a dán kultúra egyik alapvető fogalma, amely a kellemes, otthonos pillanatokat jelenti.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#1",
+    "question": "Hogy hívják a **japán életcél fogalmat, az élet értelmét**?",
+    "options": [
+      "Ikigai",
+      "Wabi-sabi",
+      "Zen",
+      "Kintsugi"
+    ],
+    "correct": 0,
+    "explanation": "A japán életcél fogalmat, az élet értelmét ikigai-nak hívják. Ez a japán filozófia egyik alapvető fogalma, amely az élet értelmét és célját jelenti.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#2",
+    "question": "Hogy hívják a **japán termálfürdőt**?",
+    "options": [
+      "Onsen",
+      "Sento",
+      "Ramen",
+      "Sake"
+    ],
+    "correct": 0,
+    "explanation": "A japán termálfürdőt onsennak hívják. Ezek a természetes forróvizes forrásokból táplálkozó fürdők, amelyek a japán kultúra fontos részei.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#3",
+    "question": "Mit jelent az alábbi idióta szó: **appaloosa**?",
+    "options": [
+      "Amerikai indián lovasfajta, pettyes szőrrel",
+      "Spanyol tánc",
+      "Afrikai törzsi maszk",
+      "Ókori görög fegyver"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'appaloosa' jelentése: Amerikai indián lovasfajta, pettyes szőrrel",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#4",
+    "question": "Mit jelent az alábbi idióta szó: **apszis**?",
+    "options": [
+      "apszis",
+      "axis",
+      "alkóv",
+      "apcisz"
+    ],
+    "correct": 0,
+    "explanation": "Az apszis építészeti elem: a templomokban a szentély vagy főoltár mögötti félkör (vagy sokszögű) fülke. A görög 'ápsis' (ἁψίς) szóból ered, a klasszikus római építészetből származik. A keresztény templomokban gyakran itt található a főoltár.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#5",
+    "question": "Hogy hívják a **sefárd zsidók nyelvét**?",
+    "options": [
+      "Ladino",
+      "Jiddis",
+      "Hebrea",
+      "Aramita"
+    ],
+    "correct": 0,
+    "explanation": "A sefárd zsidók nyelvét ladinonak hívják. Ez egy spanyol nyelvjárás, amelyet a 1492-es kiűzetés után a sefárd zsidók őriztek meg és használtak.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#6",
+    "question": "Mit jelent az alábbi idióta szó: **sinobi-kunoicsi**?",
+    "options": [
+      "Nindzsa harcosok",
+      "Szamurájok",
+      "Kamikaze pilóták",
+      "Ronin harcosok"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'sinobi-kunoicsi' jelentése: Nindzsa harcosok",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#7",
+    "question": "Mit jelent az alábbi idióta szó: **talkum**?",
+    "options": [
+      "Por, amit a bőrre szórnak",
+      "Fűszer",
+      "Gyógyszer",
+      "Festék"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'talkum' jelentése: Por, amit a bőrre szórnak",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#8",
+    "question": "Hogy hívják a **dominikai táncot és zenei stílust**?",
+    "options": [
+      "Merengue",
+      "Salsa",
+      "Bachata",
+      "Reggaeton"
+    ],
+    "correct": 0,
+    "explanation": "A dominikai táncot és zenei stílust merengue-nek hívják. Ez a Dominikai Köztársaság nemzeti tánca, amely gyors tempójú és ritmikus.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#9",
+    "question": "Hogy hívják a fiktív bárt a **From Dusk Till Dawn** filmből?",
+    "options": [
+      "Titty Twister",
+      "The Vampire Bar",
+      "El Diablo",
+      "Satan's Hideout"
+    ],
+    "correct": 0,
+    "explanation": "A From Dusk Till Dawn filmben a fiktív bár neve Titty Twister. Ez egy vampírok által lakott bár, ahol a film főbb cselekménye játszódik.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#10",
+    "question": "Mit jelent az alábbi idióta szó: **homo florensis**?",
+    "options": [
+      "Kihalt emberfaj, 'hobbit' ember",
+      "Neandervölgyi ember",
+      "Homo erectus",
+      "Australopithecus"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'homo florensis' jelentése: Kihalt emberfaj, 'hobbit' ember",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#11",
+    "question": "Mit jelent az alábbi idióta szó: **endoplazmatikus retikulum**?",
+    "options": [
+      "Sejtszervecske, fehérje szintézis",
+      "Mitokondrium",
+      "Golgi-készülék",
+      "Lizoszóma"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'endoplazmatikus retikulum' jelentése: Sejtszervecske, fehérje szintézis",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#12",
+    "question": "Mit jelent az alábbi idióta szó: **marengo csirke**?",
+    "options": [
+      "Olasz étel, csirke szósszal",
+      "Francia pác",
+      "Spanyol tapas",
+      "Görög saláta"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'marengo csirke' jelentése: Olasz étel, csirke szósszal",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#13",
+    "question": "Mit jelent az alábbi idióta szó: **kallisztenix**?",
+    "options": [
+      "Ókori görög pankráció bajnok",
+      "Római gladiátor",
+      "Görög filozófus",
+      "Olimpiai bíró"
+    ],
+    "correct": 0,
+    "explanation": "A kallisztenix egy ókori görög pankráció bajnok volt. A pankráció egy kevert harcművészet volt, amely bokszot és birkózást ötvözött. Kallisztenix a Kr.e. 2. században élt és többszörös olimpiai bajnok volt.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#14",
+    "question": "Hogy hívják a **pápai hivatalnokot**?",
+    "options": [
+      "Kamerlengo",
+      "Kardinális",
+      "Nuncius",
+      "Prefektus"
+    ],
+    "correct": 0,
+    "explanation": "A pápai hivatalnokot kamerlengonek hívják. Ez a Vatikán egyik legmagasabb rangú hivatalnoka, aki a pápai kamara vezetője.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#15",
+    "question": "Mit jelent az alábbi idióta szó: **guanakó**?",
+    "options": [
+      "Dél-amerikai lámafaj",
+      "Alpaka",
+      "Vikunya",
+      "Andoki kondor"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'guanakó' jelentése: Dél-amerikai lámafaj",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#16",
+    "question": "Mi az az eszköz, ami nyomás és magas hőmérséklet mellett fertőtlenítésre használunk?",
+    "options": [
+      "Autókláv",
+      "Sztúra",
+      "Inkubátor",
+      "Centrifuga"
+    ],
+    "correct": 0,
+    "explanation": "Az autókláv egy nyomás és magas hőmérséklet mellett működő fertőtlenítő készülék. Laboratóriumokban, kórházakban és ipari környezetben használják a sterilizálásra. A magas hőmérséklet és nyomás kombinációja biztosítja a mikroorganizmusok teljes elpusztítását.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#17",
+    "question": "Milyen pénznem **K** betűvel?",
+    "options": [
+      "Kwanza",
+      "Kina",
+      "Forint",
+      "Korona"
+    ],
+    "correct": 0,
+    "explanation": "A K betűvel kezdődő pénznem a Kwanza, amely Angola hivatalos pénzneme. A kwanza 1977-ben váltotta fel az angolai escudót.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#18",
+    "question": "Hogy hívják a **video szerkesztő alkalmazást**?",
+    "options": [
+      "CapCut",
+      "iMovie",
+      "DaVinci Resolve",
+      "Adobe Premiere"
+    ],
+    "correct": 0,
+    "explanation": "A video szerkesztő alkalmazást CapCut-nak hívják. Ez a ByteDance által fejlesztett ingyenes video szerkesztő alkalmazás, amely TikTok videók készítésére is használható.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#19",
+    "question": "Hogy hívják a **brit média céget**?",
+    "options": [
+      "Unilad",
+      "Ladbible",
+      "BuzzFeed",
+      "Vice"
+    ],
+    "correct": 0,
+    "explanation": "A brit média céget Unilad-nak hívják. Ez egy digitális média cég, amely fiatal férfiaknak szóló tartalmakat készít.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#20",
+    "question": "Hogy hívják a **lengyel játékfejlesztő céget**?",
+    "options": [
+      "CD Projekt RED",
+      "Ubisoft",
+      "Electronic Arts",
+      "Paradox Interactive"
+    ],
+    "correct": 0,
+    "explanation": "A lengyel játékfejlesztő céget CD Projekt RED-nek hívják. Ez a cég a Witcher sorozat és a Cyberpunk 2077 fejlesztője.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#21",
+    "question": "Hogy hívják az **égbolt legalsó pontját**?",
+    "options": [
+      "Nadír",
+      "Zenit",
+      "Horizont",
+      "Meridián"
+    ],
+    "correct": 0,
+    "explanation": "Az égbolt legalsó pontját nadírnak hívják. Ez a zenit ellentéte - míg a zenit a fejünk feletti pont, addig a nadír a lábunk alatti pont az égbolton.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#22",
+    "question": "Hogy hívják a **fekete lyuk határát**?",
+    "options": [
+      "Eseményhorizont",
+      "Singularitás",
+      "Akkréciós korong",
+      "Foton gömb"
+    ],
+    "correct": 0,
+    "explanation": "A fekete lyuk határát eseményhorizontnak hívják. Ez az a pont, ahonnan már semmi, még a fény sem tud kiszabadulni a fekete lyuk gravitációs teréből.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#23",
+    "question": "Hogy hívják a **keresztes lovagot Tasso művéből**?",
+    "options": [
+      "Tankréd lovag",
+      "Rinaldo",
+      "Goffredo",
+      "Baudolino"
+    ],
+    "correct": 0,
+    "explanation": "A keresztes lovagot Tasso művéből Tankréd lovagnak hívják. Ez Torquato Tasso 'A megszabadított Jeruzsálem' című eposzából származó karakter, aki a keresztes lovagok egyik vezetője.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#24",
+    "question": "Jamaikai vallás **R** betűvel",
+    "options": [
+      "Rasztafári",
+      "Voodoo",
+      "Szufizmus",
+      "Santeria"
+    ],
+    "correct": 0,
+    "explanation": "A Jamaikai vallás R betűvel a Rasztafári vallás. Ez egy monoteista vallási mozgalom, amely Etiópia volt császárát, Hailé Szelassziét tekinti Isten megtestesülésének.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#25",
+    "question": "Melyik történetíróhoz fűződik a **Párhuzamos életrajzok**?",
+    "options": [
+      "Plutharkosz",
+      "Hérodotosz",
+      "Thuküdidész",
+      "Xenophón"
+    ],
+    "correct": 0,
+    "explanation": "A 'Párhuzamos életrajzok' Plutharkosz (kb. 46-120) ókori görög történetíró, filozófus és biográfus műve. Ebben a műben görög és római híres személyek életét hasonlította össze.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#26",
+    "question": "Mit jelent az alábbi idióta szó: **Takla-Makán**?",
+    "options": [
+      "Kína sivataga",
+      "Gobi sivatag",
+      "Szahara",
+      "Karakum"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'Takla-Makán' jelentése: Kína sivataga",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#27",
+    "question": "Mit jelent az alábbi idióta szó: **Dahomey**?",
+    "options": [
+      "Afrikai királyság Benin területén 16-19. században",
+      "Kongó királyság",
+      "Mali birodalom",
+      "Szonghai birodalom"
+    ],
+    "correct": 0,
+    "explanation": "A(z) 'Dahomey' jelentése: Afrikai királyság Benin területén 16-19. században",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#28",
+    "question": "Amerikai rajzfilmsorozat 1999-től **F** betűvel",
+    "options": [
+      "Futurama",
+      "Simpson család",
+      "Family Guy",
+      "South Park"
+    ],
+    "correct": 0,
+    "explanation": "Az Amerikai rajzfilmsorozat 1999-től F betűvel a Futurama. Ez egy sci-fi animációs sorozat, amelyet Matt Groening készített, és egy pizzafutár, Fry kalandjait követi a 31. században.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#29",
+    "question": "Ki írta le a Lagrange mechanikát?\n\n**Lagrange pontok:** Egymás körül keringő tömeg (pl. Föld és Nap) gravitációs terében, ahol egy harmadik, sokkal kisebb test (pl. űrszonda) viszonylagos mozdulatlanságban maradhat. Ezen pontok segítségével azonosíthatók az asztrodinamikai szempontból stabil vagy instabil pályák, különösen a Hold, a Föld és a Nap rendszerében, valamint más bolygórendszerekben.",
+    "options": [
+      "Joseph-Louis Lagrange",
+      "Isaac Newton",
+      "Leonhard Euler",
+      "Pierre-Simon Laplace"
+    ],
+    "correct": 0,
+    "explanation": "A Lagrange mechanikát Joseph-Louis Lagrange (1736-1813) olasz-francia matematikus és fizikus írta le. A Lagrange pontok az űrhajózásban fontos szerepet játszanak, mivel ezeken a pontokon az űreszközök minimális energia felhasználással stabil pályán maradhatnak.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#30",
+    "question": "Mit neveztek **cserépszavazás**nak az ókori Athénban?",
+    "options": [
+      "Osztrakiszmosz",
+      "Peti",
+      "Ekkleszia",
+      "Bule"
+    ],
+    "correct": 0,
+    "explanation": "A cserépszavazást ókori görögül 'osztrákiszmosz'-nak nevezték. Az ókori Athénban használt eljárás, ahol a polgárok cseréptöredékekre (osztrákákra) írták fel a számukra kellemetlen személyek nevét, és aki a legtöbb szavazatot kapta, azt száműzték a városból 10 évre.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#31",
+    "question": "Mit jelent az alábbi idióta szó: **Auxológia**?",
+    "options": [
+      "Növekedéskutatás",
+      "Gerinctan",
+      "Bőrgyógyászat",
+      "Gyermekgyógyászat"
+    ],
+    "correct": 0,
+    "explanation": "Az 'Auxológia' jelentése: Növekedéskutatás. A gyermekek és fiatalok fizikai fejlődésének, növekedésének tudományos vizsgálata. A szó a görög 'auxein' (növekedni) és 'logos' (tudomány) szavakból származik.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#32",
+    "question": "Hogy hívják a **május 6-i roma ünnepet a Balkánon**? Ez a roma kultúra egyik legfontosabb ünnepe, amely a tavasz érkezését és a természet újjászületését ünnepli. Az ünnep során a roma közösségek összegyűlnek, énekelnek, táncolnak és hagyományos ételeket készítenek.",
+    "options": [
+      "Éderlezi / Ederlezi",
+      "Vasárnap",
+      "Khamoro",
+      "Roma nap"
+    ],
+    "correct": 0,
+    "explanation": "A május 6-i roma ünnepet a Balkánon Éderlezi-nek hívják. Ez a roma kultúra egyik legfontosabb ünnepe, amely a tavasz érkezését és a természet újjászületését ünnepli. Az ünnep során a roma közösségek összegyűlnek, énekelnek, táncolnak és hagyományos ételeket készítenek.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#33",
+    "question": "A hegy, ahonnan Mózes megpillantotta a Kánaánt és ahol is Mózes meghalt.",
+    "options": [
+      "Nébó hegy",
+      "Sínai hegy",
+      "Olajfák hegye",
+      "Karmel hegy"
+    ],
+    "correct": 0,
+    "explanation": "A Nébó hegy (hebraiul: הַר נְבוֹ, Har Nevo) a Jordán folyótól keletre, a mai Jordánia területén található hegy. A Biblia szerint itt halt meg Mózes, miután megpillantotta a Kánaán földjét, ahová az Izraeliták be akartak vonulni. A hegy a Mózes 5. könyvében szerepel, ahol Mózes a hegy tetejéről láthatja a Kánaán földjét, de nem lépheti át a Jordán folyót.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#34",
+    "question": "Melyik az a hagyományos, keményítőtartalmú étel Nyugat- és Közép-Afrikából, amelyet keményítőtartalmú hozzávalók, például manióka, jamszgyökér vagy főzőbanán főzésével, pürésítésével és sima, rugalmas tésztalabdává formálással készítenek? (F)",
+    "options": [
+      "Fufu",
+      "Injera",
+      "Jollof",
+      "Suya"
+    ],
+    "correct": 0,
+    "explanation": "A fufu egy hagyományos afrikai étel, amelyet Nyugat- és Közép-Afrikában készítenek. Keményítőtartalmú hozzávalókból (manióka, jamszgyökér, főzőbanán, taro vagy kukorica) készül. A hozzávalókat megfőzik, pürésítik, majd sima, rugalmas tésztalabdává formálják. A fufu általában szósszal vagy levesekkel együtt fogyasztják, és kézzel eszik. Ez az egyik legfontosabb alapétel sok afrikai országban.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#35",
+    "question": "Melyik az a rendkívül egészséges, temérdek pozitív egészségügyi hatással rendelkező, a barna algák fajához tartozó alga fajta, melyet a világ számos országában fogyasztanak. Legnagyobb felhasználói a japánok, akik több mint másfél évezrede használják, és úgy tekintenek rá, mint az egészség és a hosszú élettartam zálogára.",
+    "options": [
+      "Kombu",
+      "Nori",
+      "Wakame",
+      "Spirulina"
+    ],
+    "correct": 0,
+    "explanation": "A kombu egy barna alga fajta (Laminaria japonica), amelyet a világ számos országában fogyasztanak, de leginkább Japánban. A japánok több mint 1500 éve használják, és az egészség és hosszú élettartam szimbólumának tekintik. A kombu rendkívül gazdag jódban, vitaminokban és ásványi anyagokban. Gyakran használják dashi (japán alaplé) készítésére, és számos pozitív egészségügyi hatással rendelkezik, köztük a pajzsmirigy működés javításával és az immunrendszer erősítésével.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#36",
+    "question": "Egy horvát technológiai vállalat, amely egy azonos nevű népszerű sportstatisztikai és élő eredményalkalmazást fejleszt és tart karban. A 2010-ben indított alkalmazás körülbelül 20 sportág adatait szolgáltatja több ezer ligában világszerte. (S)",
+    "options": [
+      "Sofascore",
+      "Flashscore",
+      "FotMob",
+      "OneFootball"
+    ],
+    "correct": 0,
+    "explanation": "A Sofascore egy horvát technológiai vállalat és azonos nevű alkalmazás, amely élő eredményeket és sportstatisztikákat kínál közel 20 sportághoz, több ezer ligában világszerte. 2010-ben indult, és széles körben használják a sportkedvelők.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#37",
+    "question": "Theodore John „Ted” Kaczynski amerikai anarchista, terrorista, aki levélbombáiról híresült el. Több egyetemnek és légitársaságnak küldött levélbombát a kései 1970-es évektől az 1990-es évek elejéig. Robbanószerkezetei három embert megöltek, 23-at megsebesítettek. (U)",
+    "options": [
+      "Unabomber",
+      "Zodiac",
+      "BTK",
+      "Son of Sam"
+    ],
+    "correct": 0,
+    "explanation": "Ted Kaczynski, ismertebb nevén Unabomber.\n\n![Ted Kaczynski](https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Ted_Kaczynski.jpg/220px-Ted_Kaczynski.jpg)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#38",
+    "question": "Milyen becenéven vált ismertté az ausztrál breaktáncos, aki részt vett a 2024-es párizsi olimpián?\n\nElőadását szokatlan padlómozgás és „rúgásos” stílus jellemezte, ami egyszerre váltott ki gúnyt és csodálatot a nézőkből. (R)",
+    "options": [
+      "Raygun",
+      "B-Boy",
+      "Breakmaster",
+      "Footwork"
+    ],
+    "correct": 0,
+    "explanation": "Az ausztrál breaktáncos, aki a 2024-es párizsi olimpián vett részt, Raygun becenéven vált ismertté. Szokatlan padlómozgása és „rúgásos” stílusa egyszerre váltott ki gúnyt és csodálatot a nézőkből.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#39",
+    "question": "Középkori vallási mozgalom tagjai, akik bűneik vezekléséül testüket naponta ostorozták – hogy hívják őket?",
+    "options": [
+      "Flagellánsok",
+      "Aszkéták",
+      "Koldulórendek",
+      "Pénitensek"
+    ],
+    "correct": 0,
+    "explanation": "A flagellánsok középkori mozgalom tagjai voltak, akik önkéntes testi önfenyítéssel (ostorozással) kívánták bűneiket vezekelni. A szó a latin 'flagello' (ostoroz) szóból ered. A mozgalom a 14. századi pestisjárvány idején érte el legnagyobb felfutását.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#40",
+    "question": "Ki volt az az akkád király, aki Kr. e. 2254–2218 között uralkodott, az Akkád Birodalom csúcspontján, és akit az első isteni királyok egyikeként tartottak számon? A válasz **N** betűvel kezdődik.",
+    "options": [
+      "Naram-Szin",
+      "Nebukadneccar",
+      "Narmer",
+      "Ninurta"
+    ],
+    "correct": 0,
+    "explanation": "Naram-Szin (Kr. e. 2254–2218) az Akkád Birodalom egyik legnagyobb királya volt, Szargon unokája. Ő volt az első mezopotámiai uralkodó, aki istenkirálynak (a négy égtáj istene) nyilváníttatta magát. Győzelmeit a híres Naram-Szin sztélén örökítette meg, amely ma a párizsi Louvre-ban látható.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#41",
+    "question": "Ki volt az a babilóniai király, aki Kr. e. 605–562 között uralkodott, és aki Jeruzsálemet lerombolva a zsidókat Babilonba hurcolta fogságba? A válasz **N** betűvel kezdődik.",
+    "options": [
+      "Nabukadneccar",
+      "Naram-Szin",
+      "Narmer",
+      "Nebuchadnezzar I."
+    ],
+    "correct": 0,
+    "explanation": "Nabukadneccar II. (Kr. e. 605–562) az Újbabiloni Birodalom legnagyobb királya volt. Kr. e. 587-ben lerombolta Jeruzsálemet és Salamon templomát, a zsidó népet pedig babiloni fogságba hurcolta. Nevéhez fűződik Babilon felvirágoztatása és a legendás Függő Kertek megépítése is.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#42",
+    "question": "Mit jelent a genetikában az **ortológ gén**?",
+    "options": [
+      "Különböző fajokban, közös ős génből származó, leszármazott gén",
+      "Csak klónozott gén",
+      "Csak mitokondriális DNS",
+      "Vírus által bevitt idegen gén"
+    ],
+    "correct": 0,
+    "explanation": "Az **ortológ gének** olyan gének különböző fajokban, amelyek egy közös ős génből származnak szpeciáció (fajkeletkezés) révén, és általában hasonló funkciót töltenek be. Az „ortológ” a görög orthos (helyes, igazi) és logos (viszony) szavakból ered.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#43",
+    "question": "Ki volt az akkád király, akit magyar forrásokban gyakran **Narám szín** (akkádul: Naram-Sîn) néven emlegetnek, és aki az első mezopotámiai „istenkirályok” egyike volt?",
+    "options": [
+      "Naram-Szin",
+      "III. Ur",
+      "Hammurapi",
+      "Assur-bán-apli"
+    ],
+    "correct": 0,
+    "explanation": "A **Narám szín** a Naram-Szin (Naram-Sîn) király nevének magyaros írásmódja. Kr. e. 2254–2218 között uralkodott; az Akkád Birodalom csúcsán, Szargon unokája volt; a neve az első istenkirályi titulusok egyikéhez kötődik.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#44",
+    "question": "Melyik állítás jellemző leginkább a **kadesi csata**ra (Kr. e. 1274 körül)?",
+    "options": [
+      "II. Ramszesz egyiptomi fáraó és a hettiták Muwatalli II. királya csaptak össze Kádesznél; a későbbi egyetértés az első ismert írásos békeszerződések egyike lett",
+      "Perzsia lerombolta Ninivét",
+      "Alexandrosz Nagy győzött Isszosnál",
+      "A pun háborúk vége"
+    ],
+    "correct": 0,
+    "explanation": "A **kadesi csata** a történelem egyik legkorábbi részletesen dokumentált nagy ütközete volt: az egyiptomi (II. Ramszesz) és a hettita (Muwatalli II.) seregek Kádesz (Kadesh) mellett vívtak döntetlennek mondott csatát. Később a két birodalom békét kötött (Kr. e. 1258 körüli egyezmény – az egyik legrégebbi fennmaradt békeszerződés).",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#45",
+    "question": "Mit jelent az ökológiában az **abundancia** (gazdagság)?",
+    "options": [
+      "Egy faj egyedeinek száma vagy sűrűsége egy adott területen vagy mintában",
+      "Csak a biomassza tömeg",
+      "Csak a fajok száma (fajgazdagság)",
+      "A környezeti stressz mértéke"
+    ],
+    "correct": 0,
+    "explanation": "Az **abundancia** (gazdagság) ökológiában egy populáció vagy faj egyedeinek mennyiségét jelenti (pl. egyedszám vagy sűrűség adott területen vagy mintában). Ne keverjük össze a „fajgazdagsággal” (species richness), amely a fajok számát méri.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#46",
+    "question": "Mit jelent a matematikában az **Erdős-szám** (köznyelvben: egy matematikus „Erdős-foka”)?",
+    "options": [
+      "Paul Erdőshöz vezető legkisebb közös publikációs lánc hossza (Erdős = 0)",
+      "Egy gráf csúcsának fokszáma",
+      "Egy prímszám Erdős szerinti definíciója",
+      "A Fibonacci-sorozat egy tagja"
+    ],
+    "correct": 0,
+    "explanation": "Az **Erdős-szám** egy matematikus (vagy közös szerző) távolsága Paul Erdőstől: Erdős saját száma 0, azoké 1, akik vele közös cikket írtak, stb. A „fok” szó itt nem gráfelméleti fokszám, hanem köznyelvi hasonlat a „távolságra”.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#47",
+    "question": "Mit jelent az alábbi idióta szó: **éceszgéber**?",
+    "options": [
+      "(Kéretlenül) tanácsokat, ötleteket adó személy; ötletgyártó (bizalmas, gúnyos is)",
+      "Színházi súgó",
+      "Hivatalos közvetítő diplomáciai ügyekben",
+      "Közvélemény-kutató"
+    ],
+    "correct": 0,
+    "explanation": "Az **éceszgéber** jiddis eredetű szlengszó: olyan személy, aki (gyakran kéretlenül) tanácsokat, ötleteket osztogat; bizalmas vagy gúnyos értelemben a „mindent jobban tudó” ötletadó is.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#48",
+    "question": "Mit jelent az alábbi idióta szó: **Ceres**?",
+    "options": [
+      "Törpebolygó az aszteroidaövben; a római mezőgazdaság és termés istennője, Démétér megfelelője",
+      "Törpebolygó a Kuiper-övben; Perszephone anyja a görög mitológiában (Démétér)",
+      "A Jupiter legnagyobb holdja; a római bölcsesség istennője Minerva (Pallasz Athéné)",
+      "Kisbolygó a Trójai csoportban; a római holdistennő Diana (Artemisz)"
+    ],
+    "correct": 0,
+    "explanation": "A **Ceres** (1 Ceres) a Naprendszer egyetlen törpebolygója az aszteroidaövben. Római istennőként Cerés a vetés, termés és anyai gondoskodás védője, a görög Démétér megfelelője; róla nevezték el a kisbolygót.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#49",
+    "question": "Mit jelent az alábbi idióta szó: **Aiolosz**?",
+    "options": [
+      "A szelek ura a görög mitológiában (Aiolia sziget királya, Odüsszeusz vendéglátója is)",
+      "A tengerek és földrengések istene a görög mitológiában",
+      "A Nap hajnalban kelő istene, aki napi útját szekeren teszi meg",
+      "Az alvilág bírája, a holtak birodalmának ura"
+    ],
+    "correct": 0,
+    "explanation": "Az **Aiolosz** (görögül Aiölosz, latinul Aeolus) a görög mitológiában a szelek ura és Aiolia (a Lipari-szigetek) királya; Homérosznál Odüsszeusz vendéglátója, aki befogja vagy elengedi a szeleket.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#50",
+    "question": "Mit jelent az alábbi idióta szó: **zikkurat**?",
+    "options": [
+      "Mezopotámiai lépcsőzetes templomtorony, tetején szentéllyel",
+      "Indiai buddhista kupolás ereklyetartó építmény",
+      "Egyiptomi lapos, trapéz alakú sírépítmény",
+      "Perzsa szélcsapdás hűtőtorony"
+    ],
+    "correct": 0,
+    "explanation": "A **zikkurat** az ókori Mezopotámia (sumer, akkád, babiloni, asszír) jellegzetes, egymásra rakott, egyre kisebb teraszokból álló templomtornya; a csúcsán szentély állt. A legismertebb az uri zikkurat, a bibliai Bábel tornyát is egy babiloni zikkurat ihlethette.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#51",
+    "question": "Mit jelent az alábbi idióta szó: **surströmming**?",
+    "options": [
+      "Svéd erjesztett balti hering, híresen átható szagú, konzervdobozban",
+      "Norvég lúgban áztatott szárított tőkehal",
+      "Finn halas-szalonnás rozskenyérben sült pástétom",
+      "Dán ropogós bőrű sült sertéshús"
+    ],
+    "correct": 0,
+    "explanation": "A **surströmming** (svédül 'savanyú hering') észak-svédországi specialitás: sóban erjesztett balti hering, amely a dobozban tovább erjed, ezért a doboz kidomborodhat. Rendkívül erős szaga miatt gyakran a szabadban bontják ki. (A lúgos tőkehal a norvég lutefisk.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#52",
+    "question": "Mit jelent az alábbi idióta szó: **hákarl**?",
+    "options": [
+      "Izlandi erjesztett, majd hónapokig szárított cápahús",
+      "Feröeri szélszárított bálnahús",
+      "Izlandi perzselt, főtt birkafej",
+      "Norvég füstölt lazac"
+    ],
+    "correct": 0,
+    "explanation": "A **hákarl** izlandi nemzeti étel: grönlandi (vagy óriás-) cápa húsa, amelyet hetekig erjesztenek, majd hónapokig szárítanak. Nyersen mérgező a magas karbamid- és trimetil-amin-oxid-tartalom miatt; erős ammóniaszagú, hagyományosan brennivínnel fogyasztják.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#53",
+    "question": "Mit jelent az alábbi idióta szó: **ruszalka**?",
+    "options": [
+      "Szláv mitológiai vízitündér, gyakran vízbe fúlt lány szelleme",
+      "Szláv házi szellem, a ház és a család őrzője",
+      "Csontlábú erdei boszorkány a szláv mesékben",
+      "Déli órában a mezőn kísértő szláv női szellem"
+    ],
+    "correct": 0,
+    "explanation": "A **ruszalka** a szláv néphitben folyókban, tavakban élő női vízi lény, gyakran fiatalon (vízbe fúlva) meghalt lány szelleme, aki elcsábítja és a vízbe húzza a férfiakat. Dvořák azonos című operája (1901) róla szól. (A házi szellem a domovoj, a csontlábú boszorkány Baba Jaga, a déli mezei szellem a poludnyica.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#54",
+    "question": "Mit jelent az alábbi idióta szó: **korund**?",
+    "options": [
+      "Alumínium-oxid ásvány, a Mohs-skálán 9-es keménységű; drágakő-változatai a rubin és a zafír",
+      "Szilícium-dioxid ásvány, a hegyikristály és az ametiszt anyaga",
+      "Kalcium-karbonát ásvány, a mészkő és a márvány fő alkotója",
+      "Vas-oxid ásvány, a legfontosabb vasérc, vörös porszínnel"
+    ],
+    "correct": 0,
+    "explanation": "A **korund** kristályos alumínium-oxid (Al₂O₃). A Mohs-féle keménységi skálán 9-es, közvetlenül a gyémánt (10) alatt áll. Vörös drágakő-változata a rubin, a kék és a többi színes változata a zafír; szemcsés, szennyezett formája a smirgli, amelyet csiszolóanyagként használnak.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#55",
+    "question": "Mit jelent az alábbi idióta szó: **indzsera**?",
+    "options": [
+      "Etióp és eritreai savanykás, szivacsos lepénykenyér teffből, amely tányérként is szolgál",
+      "Indiai erjesztett rizs- és lencselisztből sütött vékony, ropogós palacsinta",
+      "Mexikói kukoricalisztből készült vékony, kerek lepény",
+      "Örmény kemencében sült, papírvékony lapos kenyér"
+    ],
+    "correct": 0,
+    "explanation": "Az **indzsera** (amharául injera) Etiópia és Eritrea alapétele: teffliszt több napig erjesztett tésztájából sütött nagy, puha, lyukacsos felületű, savanykás lepény. Erre halmozzák a ragukat (wat), és a letépett darabjaival, kézzel eszik az ételt – egyszerre kenyér, tányér és evőeszköz.",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#56",
+    "question": "Mit jelent az alábbi idióta szó: **Vine**?",
+    "options": [
+      "Megszűnt amerikai közösségi alkalmazás, amelyen legfeljebb 6 másodperces, ismétlődő videókat lehetett megosztani",
+      "Kínai rövidvideós alkalmazás, amelyen zenére készült klipeket osztanak meg",
+      "Élő videós közvetítésre szolgáló, szintén megszűnt Twitter-alkalmazás",
+      "Alkalmazás, amelyben a küldött fotók és videók megnézés után eltűnnek"
+    ],
+    "correct": 0,
+    "explanation": "A **Vine** amerikai rövidvideós szolgáltatás volt: legfeljebb 6 másodperces, végtelenítve ismétlődő klipeket lehetett rajta megosztani. 2012-ben alapították, a Twitter még az indulás előtt felvásárolta; 2013. január 24-én indult, és 2017 januárjában megszűnt. A rövidvideós formát a TikTok és az Instagram Reels vitte tovább. (A kínai zenés klipes app a TikTok, az élő közvetítős Twitter-app a Periscope, az eltűnő képes a Snapchat.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#57",
+    "question": "Mit jelent az alábbi idióta szó: **Ishihara**?",
+    "options": [
+      "Színlátásvizsgáló teszt: színes pöttyökből álló táblák, amelyeken a vörös-zöld színtévesztő nem vagy másként látja a rejtett számot",
+      "Betűsoros tábla, amelyről a látásélességet olvastatják le",
+      "Négyzethálós rács, amellyel az éleslátás helyének (makula) torzulásait szűrik",
+      "Tintafoltos személyiségteszt, amelyben a foltok értelmezését elemzik"
+    ],
+    "correct": 0,
+    "explanation": "Az **Ishihara-teszt** a vörös-zöld színtévesztés szűrésére szolgál. Nevét tervezőjéről, Isihara Sinobu japán szemorvosról, a Tokiói Egyetem professzoráról kapta, aki 1917-ben adta ki. A táblák véletlenszerű színű és méretű pöttyökből állnak, a köztük megbújó számot a színtévesztő nem vagy más számként látja; a teljes változat 38 táblás. (A betűs tábla a Snellen-tábla, a rács az Amsler-rács, a tintafolt-teszt a Rorschach-teszt.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#58",
+    "question": "Mit jelent az alábbi idióta szó: **merkaptán**?",
+    "options": [
+      "Kénhidrogén-csoportot (–SH) tartalmazó, rendkívül büdös szerves kénvegyület; a szagtalan földgázt ilyennel szagosítják",
+      "Színtelen, szagtalan, mérgező gáz, amely tökéletlen égéskor keletkezik",
+      "Higanytartalmú fertőtlenítőszer, régen sebkezelésre használták",
+      "Kellemes illatú észter, amelyet gyümölcsaromaként adnak az élelmiszerekhez"
+    ],
+    "correct": 0,
+    "explanation": "A **merkaptán** (más néven tiol) olyan szerves kénvegyület, amelyben az alkoholok –OH csoportja helyén –SH csoport áll. Már milliárdnyi részecskényi töménységben is érezni; ilyen anyagok adják a borz (szkunk) váladékának és a rothadó húsnak a bűzét. Mivel a földgáz szagtalan, merkaptánt (főleg terc-butil-merkaptánt) kevernek hozzá, így a gázszivárgás érezhető – amit „gázszagnak” érzünk, az valójában ez. A nevet William Zeise adta 1832-ben a latin mercurium captans ('higanyt megkötő') kifejezésből. (A szagtalan mérgező égéstermék a szén-monoxid.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#59",
+    "question": "Mit jelent az alábbi idióta szó: **Rochester**?",
+    "options": [
+      "New York állami város az Ontario-tó partján, a Kodak és a Xerox szülővárosa",
+      "New York állam fővárosa a Hudson folyó partján",
+      "New York állami város az Erie-tó partján, a Niagara-vízesés közelében",
+      "Pennsylvaniai „acélváros” három folyó találkozásánál"
+    ],
+    "correct": 0,
+    "explanation": "A **Rochester** New York állam nyugati részén, az Ontario-tó déli partján, a Genesee folyó mentén fekvő város. Itt alapította George Eastman a Kodakot (1888), itt indult a Xerox elődje, a Haloid, és itt működik a Bausch & Lomb optikai cég is; ezért a fényképezés és a képalkotás fővárosaként emlegetik. Itt élt Susan B. Anthony és Frederick Douglass is. (New York fővárosa Albany, a Niagara melletti város Buffalo, az acélváros Pittsburgh. A minnesotai Rochester a Mayo Clinic városa.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#60",
+    "question": "Mit jelent az alábbi idióta szó: **Twickenham**?",
+    "options": [
+      "London délnyugati részén álló stadion, az angol rögbi-válogatott otthona, a világ legnagyobb rögbistadionja",
+      "London északi részén álló stadion, az angol labdarúgó-válogatott otthona",
+      "London délnyugati részén álló teniszkomplexum, a legrégebbi Grand Slam-torna helyszíne",
+      "Cardiffi stadion, a walesi rögbi-válogatott otthona"
+    ],
+    "correct": 0,
+    "explanation": "A **Twickenham Stadium** London délnyugati részén, Richmond kerületben áll. 1909 óta az angol rögbi-válogatott otthona és az angol rögbiszövetség (RFU) székhelye. Kb. 82 000 férőhelyes, ezzel a világ legnagyobb rögbi union stadionja; 2024 óta szponzori nevén Allianz Stadium, Twickenham. (A futballválogatott otthona a Wembley, a teniszé Wimbledon, a walesi rögbisoké a cardiffi Principality Stadium.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#61",
+    "question": "Mit jelent az alábbi idióta szó: **Springfield**?",
+    "options": [
+      "Több amerikai város neve: Illinois fővárosa (Lincoln városa), Massachusettsben a kosárlabda szülőhelye; a Simpson család kitalált lakóhelye is",
+      "Kitalált coloradói kisváros, a South Park című rajzfilmsorozat helyszíne",
+      "Kitalált Rhode Island-i város, a Family Guy című rajzfilmsorozat helyszíne",
+      "Kitalált washingtoni kisváros, a Twin Peaks című sorozat helyszíne"
+    ],
+    "correct": 0,
+    "explanation": "A **Springfield** az USA egyik leggyakoribb városneve. A legismertebbek: Illinois fővárosa, ahol Abraham Lincoln élt és ahol eltemették, valamint a massachusettsi Springfield, ahol James Naismith 1891-ben feltalálta a kosárlabdát, és ahol ma a Kosárlabda Hírességek Csarnoka áll. A Simpson család kitalált városa is ez; az alkotók szándékosan nem árulják el, melyik államban van. (A South Park Coloradóban, a Family Guy városa, Quahog, Rhode Islanden, a Twin Peaks Washington államban játszódik.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#62",
+    "question": "Mit jelent az alábbi idióta szó: **Tanami**?",
+    "options": [
+      "Észak-ausztráliai sziklás sivatag az Északi terület és Nyugat-Ausztrália határán, aranybányáiról ismert",
+      "Közép-ausztráliai sivatag párhuzamos vörös homokdűnékkel, a Föld egyik leghosszabb dűnesorával",
+      "Délnyugat-afrikai part menti sivatag, ahol a homokdűnék az óceánig érnek",
+      "Dél-amerikai sivatag a Csendes-óceán partján, a Föld legszárazabb nem sarkvidéki tája"
+    ],
+    "correct": 0,
+    "explanation": "A **Tanami-sivatag** (warlpiri nyelven Jarnami) Ausztrália északi részén, az Északi terület és Nyugat-Ausztrália területén fekvő, kb. 260 000 km²-es sziklás, dombos sivatag, a warlpiri és a kukatja őslakók földje. Nevét Alan Davidson aranykutató vette át a helyi őslakóktól (1898–1901); itt működik Ausztrália egyik legnagyobb föld alatti aranybányája (Newmont Tanami). 2012-ben a terület kb. 38%-át őslakos védett területté nyilvánították. (A dűnesoros sivatag a Simpson, az óceánparti afrikai a Namib, a dél-amerikai az Atacama.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#63",
+    "question": "Mit jelent az alábbi idióta szó: **Nerva**?",
+    "options": [
+      "Római császár (96–98), az öt „jó császár” közül az első; Traianust fogadta örökbe utódjául",
+      "Római császár (81–96), a Flavius-dinasztia utolsó tagja, akit összeesküvők gyilkoltak meg",
+      "Római császár (117–138), akiről a Britanniát átszelő határfalat elnevezték",
+      "Római császár (161–180), sztoikus filozófus, az Elmélkedések szerzője"
+    ],
+    "correct": 0,
+    "explanation": "A **Nerva** (Marcus Cocceius Nerva, Narni, 30 – Róma, 98) római császár 96. szeptember 18-tól 98 januárjáig. Domitianus meggyilkolása után a szenátus emelte trónra, idős, katonai múlt nélküli szenátorként. 97 októberében a praetorianus gárda lázadása után örökbe fogadta a népszerű hadvezért, Traianust; ezzel indult a Nerva–Antoninus-dinasztia és az örökbefogadásos utódlás, amely Rómának mintegy száz év virágzást hozott. (Az utolsó Flavius Domitianus, a fal névadója Hadrianus, a filozófus császár Marcus Aurelius.)",
+    "topic": "idiota_szavak"
+  },
+  {
+    "id": "idióta_szavak#64",
+    "question": "Mit jelent az alábbi idióta szó: **ohana**?",
+    "options": [
+      "Hawaii szó: család, tágabb értelemben – a vér szerinti, örökbe fogadott és választott rokonokkal együtt",
+      "Hawaii köszönés, amely üdvözlést, búcsút és szeretetet is jelent",
+      "Hawaii szó: köszönöm",
+      "Hawaii szó: gyermek, gyerekek"
+    ],
+    "correct": 0,
+    "explanation": "Az **ohana** (hawaii írással ʻohana) hawaii szó, jelentése család, tágabb értelemben: a rokonokon túl az örökbe fogadottak, a barátok és a közösség is beletartoznak. A szó az ʻohā, a taró gyökérhajtása szóból ered: ahogy a tő hajtásokat hoz, úgy ágazik szét a család is. Világszerte a Disney Lilo és Stitch (2002) című rajzfilmje tette ismertté, amelynek mottója szerint a családban senkit sem hagynak hátra. (A köszönés az aloha, a köszönöm a mahalo, a gyermek a keiki.)",
+    "topic": "idiota_szavak"
+  }
+]

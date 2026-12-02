@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "magyar_zenekarok#0",
+    "question": "Ki az előadó?",
+    "options": [
+      "Alvin és a Mókusok",
+      "Hétköznapi Csalódások",
+      "Tudósok",
+      "Tankcsapda"
+    ],
+    "correct": 0,
+    "explanation": "Alvin és a Mókusok magyar punk zenekar",
+    "audio_file": "01. Alvin és a Mókusok - .mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#1",
+    "question": "Ki az előadó?",
+    "options": [
+      "Hétköznapi Csalódások",
+      "Alvin és a Mókusok",
+      "Tudósok",
+      "Tankcsapda"
+    ],
+    "correct": 0,
+    "explanation": "Hétköznapi Csalódások magyar punk zenekar",
+    "audio_file": "55_Hétköznapi_Csalódások.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#2",
+    "question": "Ki az előadó?",
+    "options": [
+      "Tudósok",
+      "Alvin és a Mókusok",
+      "Hétköznapi Csalódások",
+      "Tankcsapda"
+    ],
+    "correct": 0,
+    "explanation": "Tudósok magyar alternatív zenekar",
+    "audio_file": "31_Tudósok.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#3",
+    "question": "Ki az előadó?",
+    "options": [
+      "Tankcsapda",
+      "Pokolgép",
+      "Ossian",
+      "Dalriada"
+    ],
+    "correct": 0,
+    "explanation": "Tankcsapda magyar metal zenekar",
+    "audio_file": "54_Tankcsapda.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#4",
+    "question": "Ki az előadó?",
+    "options": [
+      "Pokolgép",
+      "Tankcsapda",
+      "Ossian",
+      "Dalriada"
+    ],
+    "correct": 0,
+    "explanation": "Pokolgép magyar metal zenekar",
+    "audio_file": "37_Pokolgép.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#5",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ossian",
+      "Tankcsapda",
+      "Pokolgép",
+      "Dalriada"
+    ],
+    "correct": 0,
+    "explanation": "Ossian magyar metal zenekar",
+    "audio_file": "60_Ossian.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#6",
+    "question": "Ki az előadó?",
+    "options": [
+      "Magashegyi Underground",
+      "Blahalouisiana",
+      "Biorobot",
+      "P. Box"
+    ],
+    "correct": 0,
+    "explanation": "Magashegyi Underground magyar alternatív zenekar",
+    "audio_file": "61_Magashegyi_Underground.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#7",
+    "question": "Ki az előadó?",
+    "options": [
+      "Biorobot",
+      "Hiperkarma",
+      "Supernem",
+      "Carson Coma"
+    ],
+    "correct": 0,
+    "explanation": "Biorobot magyar elektronikus zenekar",
+    "audio_file": "58_Biorobot.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#8",
+    "question": "Ki az előadó?",
+    "options": [
+      "Blahalouisiana",
+      "Honeybeast",
+      "Odett",
+      "Magashegyi Underground"
+    ],
+    "correct": 0,
+    "explanation": "Blahalouisiana magyar metal zenekar",
+    "audio_file": "57_Blahalouisiana.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#9",
+    "question": "Ki az előadó?",
+    "options": [
+      "Republic",
+      "Bon-Bon",
+      "Neoton Família",
+      "Omega"
+    ],
+    "correct": 0,
+    "explanation": "Republic magyar mainstream zenekar",
+    "audio_file": "44_Republic.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#10",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bon-Bon",
+      "Republic",
+      "Neoton Família",
+      "Omega"
+    ],
+    "correct": 0,
+    "explanation": "Bon-Bon magyar mainstream zenekar",
+    "audio_file": "53_Bon-Bon.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#11",
+    "question": "Ki az előadó?",
+    "options": [
+      "Neoton Família",
+      "Republic",
+      "Bon-Bon",
+      "Omega"
+    ],
+    "correct": 0,
+    "explanation": "Neoton Família magyar mainstream zenekar",
+    "audio_file": "36_Neoton_Família.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#12",
+    "question": "Ki az előadó?",
+    "options": [
+      "Omega",
+      "Republic",
+      "Bon-Bon",
+      "Neoton Família"
+    ],
+    "correct": 0,
+    "explanation": "Omega magyar mainstream zenekar",
+    "audio_file": "34_Omega.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#13",
+    "question": "Ki az előadó?",
+    "options": [
+      "Illés",
+      "LGT",
+      "Piramis",
+      "Korai Öröm"
+    ],
+    "correct": 0,
+    "explanation": "Illés magyar mainstream zenekar",
+    "audio_file": "32_Illés.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#14",
+    "question": "Ki az előadó?",
+    "options": [
+      "LGT",
+      "Illés",
+      "Piramis",
+      "Korai Öröm"
+    ],
+    "correct": 0,
+    "explanation": "LGT magyar mainstream zenekar",
+    "audio_file": "59_LGT.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#15",
+    "question": "Ki az előadó?",
+    "options": [
+      "Piramis",
+      "Illés",
+      "LGT",
+      "Korai Öröm"
+    ],
+    "correct": 0,
+    "explanation": "Piramis magyar mainstream zenekar",
+    "audio_file": "45_Piramis.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#16",
+    "question": "Ki az előadó?",
+    "options": [
+      "Korai Öröm",
+      "Illés",
+      "LGT",
+      "Piramis"
+    ],
+    "correct": 0,
+    "explanation": "Korai Öröm magyar mainstream zenekar",
+    "audio_file": "39_Korai_Öröm.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#17",
+    "question": "Ki az előadó?",
+    "options": [
+      "P. Mobil",
+      "P. Box",
+      "Republic",
+      "Omega"
+    ],
+    "correct": 0,
+    "explanation": "P. Mobil magyar mainstream zenekar",
+    "audio_file": "47_P_Mobil.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#18",
+    "question": "Ki az előadó?",
+    "options": [
+      "Caramel",
+      "Bon-Bon",
+      "Republic",
+      "Omega"
+    ],
+    "correct": 0,
+    "explanation": "Caramel magyar trash-mainstream zenekar",
+    "audio_file": "48_Caramel.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#19",
+    "question": "Ki az előadó?",
+    "options": [
+      "A Maci",
+      "Moriones",
+      "Manuel",
+      "Desh"
+    ],
+    "correct": 0,
+    "explanation": "A Maci magyar hip-hop előadó",
+    "audio_file": "28_A_Maci.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#20",
+    "question": "Ki az előadó?",
+    "options": [
+      "Moriones",
+      "A Maci",
+      "Manuel",
+      "Desh"
+    ],
+    "correct": 0,
+    "explanation": "Moriones magyar hip-hop előadó",
+    "audio_file": "23. Moriones - Ez az ára.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#21",
+    "question": "Ki az előadó?",
+    "options": [
+      "Manuel",
+      "A Maci",
+      "Moriones",
+      "Desh"
+    ],
+    "correct": 0,
+    "explanation": "Manuel magyar hip-hop előadó",
+    "audio_file": "27_Manuel.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#22",
+    "question": "Ki az előadó?",
+    "options": [
+      "Desh",
+      "Betonhofi",
+      "T.Danny",
+      "K.Kevin"
+    ],
+    "correct": 0,
+    "explanation": "Desh magyar hip-hop előadó",
+    "audio_file": "33_Desh.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#23",
+    "question": "Ki az előadó?",
+    "options": [
+      "Betonhofi",
+      "Desh",
+      "T.Danny",
+      "K.Kevin"
+    ],
+    "correct": 0,
+    "explanation": "Betonhofi magyar hip-hop előadó",
+    "audio_file": "25_Betonhofi.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#24",
+    "question": "Ki az előadó?",
+    "options": [
+      "T.Danny",
+      "Desh",
+      "Betonhofi",
+      "K.Kevin"
+    ],
+    "correct": 0,
+    "explanation": "T.Danny magyar hip-hop előadó",
+    "audio_file": "42_T_Danny.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#25",
+    "question": "Ki az előadó?",
+    "options": [
+      "K.Kevin",
+      "Desh",
+      "Betonhofi",
+      "T.Danny"
+    ],
+    "correct": 0,
+    "explanation": "K.Kevin magyar hip-hop előadó",
+    "audio_file": "26_K_Kevin.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#26",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dzsúdló",
+      "Azariah",
+      "Alee",
+      "Krúbi"
+    ],
+    "correct": 0,
+    "explanation": "Dzsúdló magyar hip-hop előadó",
+    "audio_file": "30_Dzsúdló.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#27",
+    "question": "Ki az előadó?",
+    "options": [
+      "Azariah",
+      "Dzsúdló",
+      "Alee",
+      "Krúbi"
+    ],
+    "correct": 0,
+    "explanation": "Azariah magyar hip-hop előadó",
+    "audio_file": "35_Azariah.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#28",
+    "question": "Ki az előadó?",
+    "options": [
+      "Alee",
+      "Dzsúdló",
+      "Azariah",
+      "Krúbi"
+    ],
+    "correct": 0,
+    "explanation": "Alee magyar hip-hop előadó",
+    "audio_file": "40_Alee.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#29",
+    "question": "Ki az előadó?",
+    "options": [
+      "Krúbi",
+      "Dzsúdló",
+      "Azariah",
+      "Alee"
+    ],
+    "correct": 0,
+    "explanation": "Krúbi magyar hip-hop előadó",
+    "audio_file": "52_Krúbi.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#30",
+    "question": "Ki az előadó?",
+    "options": [
+      "Carson Coma",
+      "A Maci",
+      "Ómen",
+      "Sing Sing"
+    ],
+    "correct": 0,
+    "explanation": "Carson Coma magyar hip-hop előadó",
+    "audio_file": "23_Carson_Coma.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#31",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ómen",
+      "Sing Sing",
+      "Leander Kills",
+      "Ossian"
+    ],
+    "correct": 0,
+    "explanation": "Ómen magyar zenekar",
+    "audio_file": "62_Ómen.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#32",
+    "question": "Ki az előadó?",
+    "options": [
+      "Sing Sing",
+      "Ómen",
+      "Leander Kills",
+      "Ossian"
+    ],
+    "correct": 0,
+    "explanation": "Sing Sing magyar zenekar",
+    "audio_file": "50_Sing_Sing.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#33",
+    "question": "Ki az előadó?",
+    "options": [
+      "Leander Kills",
+      "Ómen",
+      "Sing Sing",
+      "Ossian"
+    ],
+    "correct": 0,
+    "explanation": "Leander Kills magyar zenekar",
+    "audio_file": "51_Leander_Kills.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#34",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ossian",
+      "Ómen",
+      "Sing Sing",
+      "Leander Kills"
+    ],
+    "correct": 0,
+    "explanation": "Ossian magyar zenekar",
+    "audio_file": "46_Ossián.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#35",
+    "question": "Ki az előadó?",
+    "options": [
+      "Zana Zoltán",
+      "Széki Attila",
+      "Wolf Kati",
+      "Republic"
+    ],
+    "correct": 0,
+    "explanation": "Zana Zoltán magyar előadó",
+    "audio_file": "22_Zana_Zoltán.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#36",
+    "question": "Ki az előadó?",
+    "options": [
+      "Széki Attila",
+      "Zana Zoltán",
+      "Wolf Kati",
+      "Republic"
+    ],
+    "correct": 0,
+    "explanation": "Széki Attila magyar előadó",
+    "audio_file": "38_Széki_Attila.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#37",
+    "question": "Ki az előadó?",
+    "options": [
+      "Wolf Kati",
+      "Zana Zoltán",
+      "Széki Attila",
+      "Republic"
+    ],
+    "correct": 0,
+    "explanation": "Wolf Kati magyar előadó",
+    "audio_file": "29_Wolf_Kati.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#38",
+    "question": "Ki az előadó?",
+    "options": [
+      "Intim Torna Illegál",
+      "Magashegyi Underground",
+      "Blahalouisiana",
+      "Biorobot"
+    ],
+    "correct": 0,
+    "explanation": "Intim Torna Illegál magyar alternatív zenekar",
+    "audio_file": "63_Intim_Torna_Illegal.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#39",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kistehén",
+      "Intim Torna Illegál",
+      "Tudósok",
+      "dr BRS"
+    ],
+    "correct": 0,
+    "explanation": "Kistehén magyar alternatív zenekar",
+    "audio_file": "64_Kistehen.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#40",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kistehén",
+      "Intim Torna Illegál",
+      "Kollár Klemencz László",
+      "Kardos Horváth János"
+    ],
+    "correct": 2,
+    "explanation": "Kollár Klemencz László magyar előadó",
+    "audio_file": "65_Kollar_Klemencz_Laszlo.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#41",
+    "question": "Ki az előadó?",
+    "options": [
+      "Honeybeast",
+      "Blahalouisiana",
+      "Margaret Island",
+      "Paulina"
+    ],
+    "correct": 0,
+    "explanation": "Honeybeast magyar zenekar",
+    "audio_file": "66_Honeybeast.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#42",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kaukázus",
+      "Honeybeast",
+      "Kollár Klemencz László",
+      "Kistehén"
+    ],
+    "correct": 0,
+    "explanation": "Kaukázus magyar zenekar",
+    "audio_file": "67_Kaukazus.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#43",
+    "question": "Ki az előadó?",
+    "options": [
+      "30Y",
+      "Kaukázus",
+      "Honeybeast",
+      "Kollár Klemencz László"
+    ],
+    "correct": 0,
+    "explanation": "30Y magyar zenekar",
+    "audio_file": "46. 30Y - 30Y.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#44",
+    "question": "Ki az előadó?",
+    "options": [
+      "Máté Péter",
+      "30Y",
+      "Kaukázus",
+      "Honeybeast"
+    ],
+    "correct": 0,
+    "explanation": "Máté Péter magyar énekes",
+    "audio_file": "69_Mate_Peter.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#45",
+    "question": "Ki az előadó?",
+    "options": [
+      "Aradszky László",
+      "Máté Péter",
+      "30Y",
+      "Kaukázus"
+    ],
+    "correct": 0,
+    "explanation": "Aradszky László magyar énekes",
+    "audio_file": "70_Aradszky_Laszlo.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#46",
+    "question": "Ki az előadó?",
+    "options": [
+      "Follow the Flow",
+      "4Street",
+      "Bagossy Brothers",
+      "Lóci játszik"
+    ],
+    "correct": 0,
+    "explanation": "Follow the Flow magyar zenekar",
+    "audio_file": "00_Follow_the_flow.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#47",
+    "question": "Ki az előadó?",
+    "options": [
+      "4Street",
+      "Follow the Flow",
+      "Bagossy Brothers",
+      "Csaknekedkislány"
+    ],
+    "correct": 0,
+    "explanation": "4Street magyar zenekar",
+    "audio_file": "01_4Street.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#48",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bagossy Brothers",
+      "4Street",
+      "Follow the Flow",
+      "Csaknekedkislány"
+    ],
+    "correct": 0,
+    "explanation": "Bagossy Brothers magyar zenekar",
+    "audio_file": "02_Bagossy_Brothers.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#49",
+    "question": "Ki az előadó?",
+    "options": [
+      "Csaknekedkislány",
+      "Bagossy Brothers",
+      "4Street",
+      "Follow the Flow"
+    ],
+    "correct": 0,
+    "explanation": "Csaknekedkislány magyar zenekar",
+    "audio_file": "03_Csaknekedkislány.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#50",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lóci játszik",
+      "Csaknekedkislány",
+      "Bagossy Brothers",
+      "4Street"
+    ],
+    "correct": 0,
+    "explanation": "Lóci játszik magyar zenekar",
+    "audio_file": "04_Lóci_játszik.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#51",
+    "question": "Ki az előadó?",
+    "options": [
+      "Galaxisok",
+      "Lóci játszik",
+      "Csaknekedkislány",
+      "Bagossy Brothers"
+    ],
+    "correct": 0,
+    "explanation": "Galaxisok magyar zenekar",
+    "audio_file": "05_Galaxisok.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#52",
+    "question": "Ki az előadó?",
+    "options": [
+      "Parno Graszt",
+      "Galaxisok",
+      "Lóci játszik",
+      "Csaknekedkislány"
+    ],
+    "correct": 0,
+    "explanation": "Parno Graszt magyar zenekar",
+    "audio_file": "06_Parno_Graszt.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#53",
+    "question": "Ki az előadó?",
+    "options": [
+      "Palya Bea",
+      "Parno Graszt",
+      "Galaxisok",
+      "Lóci játszik"
+    ],
+    "correct": 0,
+    "explanation": "Palya Bea magyar énekesnő",
+    "audio_file": "07_Palya_Bea.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#54",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bohemian Betyars",
+      "Palya Bea",
+      "Parno Graszt",
+      "Galaxisok"
+    ],
+    "correct": 0,
+    "explanation": "Bohemian Betyars magyar zenekar",
+    "audio_file": "08_Bohemian_Betyars.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#55",
+    "question": "Ki az előadó?",
+    "options": [
+      "Aurevoir",
+      "Bohemian Betyars",
+      "Palya Bea",
+      "Parno Graszt"
+    ],
+    "correct": 0,
+    "explanation": "Aurevoir magyar zenekar",
+    "audio_file": "09_Aurevoir.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#56",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dánielffy",
+      "Aurevoir",
+      "Bohemian Betyars",
+      "Palya Bea"
+    ],
+    "correct": 0,
+    "explanation": "Dánielffy magyar zenekar",
+    "audio_file": "10_Dánielffy.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#57",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ham Ko Ham",
+      "Dánielffy",
+      "Aurevoir",
+      "Bohemian Betyars"
+    ],
+    "correct": 0,
+    "explanation": "Ham Ko Ham magyar zenekar",
+    "audio_file": "11_Ham_Ko_Ham.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#58",
+    "question": "Ki az előadó?",
+    "options": [
+      "Carbonfools",
+      "Ham Ko Ham",
+      "Dánielffy",
+      "Aurevoir"
+    ],
+    "correct": 0,
+    "explanation": "Carbonfools magyar zenekar",
+    "audio_file": "12_Carbonfools.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#59",
+    "question": "Ki az előadó?",
+    "options": [
+      "Zagar",
+      "Carbonfools",
+      "Ham Ko Ham",
+      "Dánielffy"
+    ],
+    "correct": 0,
+    "explanation": "Zagar magyar zenekar",
+    "audio_file": "13_Zagar.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#60",
+    "question": "Ki az előadó?",
+    "options": [
+      "Soulwave",
+      "Neo",
+      "Zagar",
+      "Carbonfools"
+    ],
+    "correct": 0,
+    "explanation": "Soulwave magyar zenekar",
+    "audio_file": "15_Soulwave.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#61",
+    "question": "Ki az előadó?",
+    "options": [
+      "Quimby",
+      "Soulwave",
+      "Neo",
+      "Zagar"
+    ],
+    "correct": 0,
+    "explanation": "Quimby magyar zenekar",
+    "audio_file": "16_Quimby.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#62",
+    "question": "Ki az előadó?",
+    "options": [
+      "P. Mobil",
+      "Quimby",
+      "Soulwave",
+      "Neo"
+    ],
+    "correct": 0,
+    "explanation": "P. Mobil magyar zenekar",
+    "audio_file": "18_P._Mobil.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#63",
+    "question": "Ki az előadó?",
+    "options": [
+      "Republic",
+      "P. Mobil",
+      "Quimby",
+      "Soulwave"
+    ],
+    "correct": 0,
+    "explanation": "Republic magyar zenekar",
+    "audio_file": "19_Republic.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#64",
+    "question": "Ki az előadó?",
+    "options": [
+      "Korai Öröm",
+      "Republic",
+      "P. Mobil",
+      "Quimby"
+    ],
+    "correct": 0,
+    "explanation": "Korai Öröm magyar zenekar",
+    "audio_file": "21_Korai_Öröm.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#65",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bagossy Brothers Company",
+      "Quimby",
+      "Republic",
+      "Korai Öröm"
+    ],
+    "correct": 0,
+    "explanation": "Bagossy Brothers Company magyar zenekar",
+    "audio_file": "71_Bagossy_Brothers_Company.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#66",
+    "question": "Ki az előadó?",
+    "options": [
+      "Neoton Família",
+      "Bagossy Brothers Company",
+      "Tankcsapda",
+      "Republic"
+    ],
+    "correct": 0,
+    "explanation": "Neoton Família magyar zenekar",
+    "audio_file": "72_Neoton_Família.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#67",
+    "question": "Ki az előadó?",
+    "options": [
+      "Follow the Flow",
+      "Neoton Família",
+      "Bagossy Brothers Company",
+      "P. Mobil"
+    ],
+    "correct": 0,
+    "explanation": "Follow the Flow magyar zenekar",
+    "audio_file": "73_Follow_the_flow.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#68",
+    "question": "Ki az előadó?",
+    "options": [
+      "4Street",
+      "Follow the Flow",
+      "Neoton Família",
+      "Bagossy Brothers Company"
+    ],
+    "correct": 0,
+    "explanation": "4Street magyar zenekar",
+    "audio_file": "74_4Street.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#69",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bagossy Brothers",
+      "4Street",
+      "Follow the Flow",
+      "Neoton Família"
+    ],
+    "correct": 0,
+    "explanation": "Bagossy Brothers magyar zenekar",
+    "audio_file": "75_Bagossy_Brothers.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#70",
+    "question": "Ki az előadó?",
+    "options": [
+      "Csaknekedkislány",
+      "Bagossy Brothers",
+      "4Street",
+      "Follow the Flow"
+    ],
+    "correct": 0,
+    "explanation": "Csaknekedkislány magyar zenekar",
+    "audio_file": "76_Csaknekedkislány.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#71",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lóci játszik",
+      "Csaknekedkislány",
+      "Bagossy Brothers",
+      "4Street"
+    ],
+    "correct": 0,
+    "explanation": "Lóci játszik magyar zenekar",
+    "audio_file": "77_Lóci_játszik.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#72",
+    "question": "Ki az előadó?",
+    "options": [
+      "Galaxisok",
+      "Lóci játszik",
+      "Csaknekedkislány",
+      "Bagossy Brothers"
+    ],
+    "correct": 0,
+    "explanation": "Galaxisok magyar zenekar",
+    "audio_file": "78_Galaxisok.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#73",
+    "question": "Ki az előadó?",
+    "options": [
+      "Parno Graszt",
+      "Galaxisok",
+      "Lóci játszik",
+      "Csaknekedkislány"
+    ],
+    "correct": 0,
+    "explanation": "Parno Graszt magyar zenekar",
+    "audio_file": "79_Parno_Graszt.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#74",
+    "question": "Ki az előadó?",
+    "options": [
+      "Palya Bea",
+      "Parno Graszt",
+      "Galaxisok",
+      "Lóci játszik"
+    ],
+    "correct": 0,
+    "explanation": "Palya Bea magyar zenekar",
+    "audio_file": "80_Palya_Bea.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#75",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bohemian Betyars",
+      "Palya Bea",
+      "Parno Graszt",
+      "Galaxisok"
+    ],
+    "correct": 0,
+    "explanation": "Bohemian Betyars magyar zenekar",
+    "audio_file": "81_Bohemian_Betyars.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#76",
+    "question": "Ki az előadó?",
+    "options": [
+      "Aurevoir",
+      "Bohemian Betyars",
+      "Palya Bea",
+      "Parno Graszt"
+    ],
+    "correct": 0,
+    "explanation": "Aurevoir magyar zenekar",
+    "audio_file": "82_Aurevoir.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#77",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dánielffy",
+      "Aurevoir",
+      "Bohemian Betyars",
+      "Palya Bea"
+    ],
+    "correct": 0,
+    "explanation": "Dánielffy magyar zenekar",
+    "audio_file": "83_Dánielffy.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#78",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ham Ko Ham",
+      "Dánielffy",
+      "Aurevoir",
+      "Bohemian Betyars"
+    ],
+    "correct": 0,
+    "explanation": "Ham Ko Ham magyar zenekar",
+    "audio_file": "84_Ham_Ko_Ham.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#79",
+    "question": "Ki az előadó?",
+    "options": [
+      "Carbonfools",
+      "Ham Ko Ham",
+      "Dánielffy",
+      "Aurevoir"
+    ],
+    "correct": 0,
+    "explanation": "Carbonfools magyar zenekar",
+    "audio_file": "85_Carbonfools.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#80",
+    "question": "Ki az előadó?",
+    "options": [
+      "Zagar",
+      "Carbonfools",
+      "Ham Ko Ham",
+      "Dánielffy"
+    ],
+    "correct": 0,
+    "explanation": "Zagar magyar zenekar",
+    "audio_file": "86_Zagar.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#81",
+    "question": "Ki az előadó?",
+    "options": [
+      "Neo",
+      "Zagar",
+      "Carbonfools",
+      "Ham Ko Ham"
+    ],
+    "correct": 0,
+    "explanation": "Neo magyar zenekar",
+    "audio_file": "87_Neo.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#82",
+    "question": "Ki az előadó?",
+    "options": [
+      "Soulwave",
+      "Neo",
+      "Zagar",
+      "Carbonfools"
+    ],
+    "correct": 0,
+    "explanation": "Soulwave magyar zenekar",
+    "audio_file": "88_Soulwave.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#83",
+    "question": "Ki az előadó?",
+    "options": [
+      "Quimby",
+      "Soulwave",
+      "Neo",
+      "Zagar"
+    ],
+    "correct": 0,
+    "explanation": "Quimby magyar zenekar",
+    "audio_file": "89_Quimby.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#84",
+    "question": "Ki az előadó?",
+    "options": [
+      "Tankcsapda",
+      "Quimby",
+      "Soulwave",
+      "Neo"
+    ],
+    "correct": 0,
+    "explanation": "Tankcsapda magyar zenekar",
+    "audio_file": "90_Tankcsapda.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#85",
+    "question": "Ki az előadó?",
+    "options": [
+      "P. Mobil",
+      "Tankcsapda",
+      "Quimby",
+      "Soulwave"
+    ],
+    "correct": 0,
+    "explanation": "P. Mobil magyar zenekar",
+    "audio_file": "91_P._Mobil.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#86",
+    "question": "Ki az előadó?",
+    "options": [
+      "Republic",
+      "P. Mobil",
+      "Tankcsapda",
+      "Quimby"
+    ],
+    "correct": 0,
+    "explanation": "Republic magyar zenekar",
+    "audio_file": "92_Republic.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#87",
+    "question": "Ki az előadó?",
+    "options": [
+      "Korai Öröm",
+      "Bonanza Banzai",
+      "Republic",
+      "P. Mobil"
+    ],
+    "correct": 0,
+    "explanation": "Korai Öröm magyar zenekar",
+    "audio_file": "94_Korai_Öröm.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#88",
+    "question": "Ki az előadó?",
+    "options": [
+      "4F Club",
+      "Betty Blue",
+      "Emergency House",
+      "Kozmix"
+    ],
+    "correct": 0,
+    "explanation": "4F Club - Magyar Zenekarok",
+    "audio_file": "93. 4F Club - Balatoni Láz.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#89",
+    "question": "Ki az előadó?",
+    "options": [
+      "A Kutya Vacsorája",
+      "Pál utcai fiúk",
+      "Kiscsillag",
+      "Lovasi András"
+    ],
+    "correct": 0,
+    "explanation": "A Kutya Vacsorája - Magyar Zenekarok",
+    "audio_file": "94. A Kutya Vacsorája - Ez a mese.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#90",
+    "question": "Ki az előadó?",
+    "options": [
+      "Kaukázus",
+      "30Y",
+      "Kiscsillag",
+      "Kistehén"
+    ],
+    "correct": 0,
+    "explanation": "Kaukázus - Magyar Zenekarok",
+    "audio_file": "95. Kaukázus - Honvéd.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#91",
+    "question": "Ki az előadó?",
+    "options": [
+      "P. Box",
+      "P. Mobile",
+      "Beatrice",
+      "Vikidál Gyula"
+    ],
+    "correct": 0,
+    "explanation": "P. Box - Magyar Zenekarok",
+    "audio_file": "96. P Box - Zöld csillag.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#92",
+    "question": "Ki az előadó?",
+    "options": [
+      "P. Box",
+      "P. Mobile",
+      "Vikidál Gyula",
+      "Deák Bill Gyula"
+    ],
+    "correct": 0,
+    "explanation": "P. Box - Magyar Zenekarok",
+    "audio_file": "97. PBox - A zöld a bibor és a fekete.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#93",
+    "question": "Ki az előadó?",
+    "options": [
+      "4F Club",
+      "Ámokfutók",
+      "Shyguys",
+      "Soho Party"
+    ],
+    "correct": 0,
+    "explanation": "4F Club - Magyar Zenekarok",
+    "audio_file": "audio_files/magyar_zenekarok/4F-Club - Balatoni Láz.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#94",
+    "question": "Ki az előadó?",
+    "options": [
+      "cserihanna",
+      "Odett",
+      "Parno Graszt",
+      "Palya Bea"
+    ],
+    "correct": 0,
+    "explanation": "cserihanna - Magyar Zenekarok",
+    "audio_file": "99. cserihanna - Akinek én sok vagyok.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#95",
+    "question": "Ki az előadó?",
+    "options": [
+      "Sisi",
+      "Odet",
+      "cserihanna",
+      "Detto"
+    ],
+    "correct": 0,
+    "explanation": "Sisi - Magyar Zenekarok",
+    "audio_file": "Sisi_Yalla_Official_Music_Vi.mp3",
+    "topic": "magyar_zenekarok_uj"
+  },
+  {
+    "id": "magyar_zenekarok#96",
+    "question": "Ki az előadó?",
+    "options": [
+      "Irie Maffia",
+      "Hiperkarma",
+      "Magna Cum Laude",
+      "Punnany Massif"
+    ],
+    "correct": 0,
+    "explanation": "Irie Maffia - Magyar Zenekarok",
+    "audio_file": "102. Irie Maffia -  VOLT EGY ÁLMOM.mp3",
+    "topic": "magyar_zenekarok_uj"
+  }
+]

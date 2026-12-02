@@ -13,9 +13,11 @@
 
   var app = document.getElementById('app');
   var data = null;                   // { groups, topics, questions }
-  var byTopic = {};                  // témakulcs → kérdések
+  var byUnit = {};                   // választható egység (témakör vagy „témakör::altéma”) → kérdések
   var topicName = {};
-  var sel = new Set();               // kiválasztott témakulcsok
+  var unitName = {};                 // egységkulcs → megjelenített név (altémánál „Témakör · Altéma”)
+  var sel = new Set();               // kiválasztott egységkulcsok
+  var open = new Set();              // kibontott (altémákat mutató) témakörök
   var wantN = 10;
   var round = null;                  // { items, idx, results, off }
   var npData = null;                 // 9+1 játékok: { games } (ha a fájl hiányzik, a kártya nem jelenik meg)
@@ -127,7 +129,15 @@
   }
 
   /* ---------- témaválasztó ---------- */
-  function pool(k) { return (byTopic[k] || []).filter(function (q) { return !free || freeFits(q); }); }
+  // Egy témakör altémák nélkül egyetlen választható egység; altémákkal minden altéma külön egység.
+  var SUB_SEP = '::';
+  function unitKey(t, sub) { return t.subs ? t.key + SUB_SEP + sub : t.key; }
+  function units(t) { return t.subs ? t.subs.map(function (s) { return unitKey(t, s.key); }) : [t.key]; }
+  function topicState(t) {
+    var us = units(t), n = us.filter(function (u) { return sel.has(u); }).length;
+    return n === 0 ? 'false' : n === us.length ? 'true' : 'mixed';
+  }
+  function pool(k) { return (byUnit[k] || []).filter(function (q) { return !free || freeFits(q); }); }
   function available() {
     var n = 0;
     sel.forEach(function (k) { n += pool(k).length; });
@@ -145,10 +155,7 @@
       var ts = data.topics.filter(function (t) { return t.group === g; });
       if (!ts.length) return '';
       return '<section><div class="group-head"><h2>' + esc(g) + '</h2><button class="group-all" data-group="' + esc(g) + '">Mind</button></div>' +
-        ts.map(function (t) {
-          return '<button class="topic" data-key="' + esc(t.key) + '" aria-pressed="' + sel.has(t.key) + '">' + ICON.mark +
-            '<span class="name disp' + (t.name.length > 26 ? ' long' : '') + '">' + esc(t.name) + '</span><span class="count">' + t.count + '</span></button>';
-        }).join('') + '</section>';
+        ts.map(topicHTML).join('') + '</section>';
     }).join('');
     app.innerHTML =
       '<div class="topbar">' + palsHTML() + '</div>' +
@@ -165,6 +172,33 @@
     window.scrollTo(0, 0);
   }
 
+  function topicHTML(t) {
+    var btn = '<button class="topic" data-key="' + esc(t.key) + '" aria-pressed="' + topicState(t) + '">' + ICON.mark +
+      '<span class="name disp' + (t.name.length > 26 ? ' long' : '') + '">' + esc(t.name) + '</span><span class="count">' + t.count + '</span></button>';
+    if (!t.subs) return btn;
+    var isOpen = open.has(t.key), id = 'subs-' + t.key.replace(/[^\w-]/g, '_');
+    return '<div class="trow">' + btn +
+      '<button class="chev" data-key="' + esc(t.key) + '" aria-expanded="' + isOpen + '" aria-controls="' + esc(id) + '" aria-label="' + esc(t.name) + ': altémák">' +
+      '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></div>' +
+      '<div class="subs" id="' + esc(id) + '"' + (isOpen ? '' : ' hidden') + '>' + t.subs.map(function (s) {
+        var u = unitKey(t, s.key);
+        return '<button class="sub" data-unit="' + esc(u) + '" aria-pressed="' + sel.has(u) + '">' + ICON.mark +
+          '<span class="name">' + esc(s.name) + '</span><span class="count">' + s.count + '</span></button>';
+      }).join('') + '</div>';
+  }
+
+  // A témakör- és altéma-gombok állapotát a kiválasztáshoz igazítja.
+  function syncPressed() {
+    data.topics.forEach(function (t) {
+      var b = app.querySelector('.topic[data-key="' + CSS.escape(t.key) + '"]');
+      if (b) b.setAttribute('aria-pressed', topicState(t));
+      if (t.subs) t.subs.forEach(function (s) {
+        var u = unitKey(t, s.key), sb = app.querySelector('.sub[data-unit="' + CSS.escape(u) + '"]');
+        if (sb) sb.setAttribute('aria-pressed', sel.has(u));
+      });
+    });
+  }
+
   function updateBar() {
     var avail = available();
     var slider = document.getElementById('n');
@@ -176,15 +210,21 @@
     slider.value = n;
     document.getElementById('nout').textContent = avail ? n : '–';
     document.getElementById('hint').textContent = avail
-      ? sel.size + ' témakör, ' + avail + (free ? ' beírós' : '') + ' kérdés közül sorsolunk.'
+      ? selLabel() + ', ' + avail + (free ? ' beírós' : '') + ' kérdés közül sorsolunk.'
       : sel.size && free ? 'A kiválasztott témákban nincs beírós kérdés.' : 'Válassz legalább egy témakört.';
     document.getElementById('start').disabled = avail === 0;
     var heads = document.querySelectorAll('.group-all');
     for (var i = 0; i < heads.length; i++) {
       var g = heads[i].getAttribute('data-group');
-      var all = data.topics.filter(function (t) { return t.group === g; }).every(function (t) { return sel.has(t.key); });
+      var all = data.topics.filter(function (t) { return t.group === g; }).every(function (t) { return topicState(t) === 'true'; });
       heads[i].textContent = all ? 'Egyik sem' : 'Mind';
     }
+  }
+
+  function selLabel() {
+    var full = 0, part = 0;
+    data.topics.forEach(function (t) { var st = topicState(t); if (st === 'true') full++; else if (st === 'mixed') part++; });
+    return full + part + ' témakör' + (part ? ' (' + part + ' részben)' : '');
   }
 
   /* ---------- kör ---------- */
@@ -251,7 +291,7 @@
     app.innerHTML =
       '<div class="qhead"><div class="qhead-left"><div class="qhead-row">' +
       '<button class="close" id="quit" aria-label="Kilépés a körből">' + ICON.x + '</button>' +
-      '<span class="topic-label">' + esc(topicName[q.t] || q.t) + '</span></div>' + palsHTML() + '</div>' + cl.html + '</div>' +
+      '<span class="topic-label">' + esc(unitName[q.u] || topicName[q.t] || q.t) + '</span></div>' + palsHTML() + '</div>' + cl.html + '</div>' +
       '<div class="qline' + (tclass === ' long' ? ' stack' : '') + '"><div class="qnum disp" aria-hidden="true">' + pad2(round.idx + 1) + '<small>/' + n + '</small></div>' +
       '<h1 class="qtext disp' + tclass + '"><span class="sr">' + (round.idx + 1) + '. kérdés a ' + n + '-ből: </span>' + rich(q.q) + '</h1></div>' +
       media + answerBox +
@@ -366,7 +406,7 @@
       W: 240, H: 250, top: 44, rmax: 27, roll: false, cur: 0, anim: 'fall',
       label: 'A kör fürtje: ' + okN + ' helyes, ' + bad + ' hibás válasz'
     });
-    var topics = Array.from(new Set(round.items.map(function (it) { return topicName[it.q.t] || it.q.t; })));
+    var topics = Array.from(new Set(round.items.map(function (it) { return unitName[it.q.u] || topicName[it.q.t] || it.q.t; })));
     var review = round.items.filter(function (it, i) { return !round.results[i]; }).map(function (it) {
       var q = it.q;
       return '<li><p class="rq">' + rich(q.q) + (q.cap ? ' (' + esc(q.cap) + ')' : '') + '</p>' +
@@ -632,21 +672,35 @@
     if (!t) return;
     if (t.classList.contains('pal')) return setPal(t.getAttribute('data-id'));
     if (t.classList.contains('topic')) {
-      var key = t.getAttribute('data-key');
-      if (sel.has(key)) sel.delete(key); else sel.add(key);
-      t.setAttribute('aria-pressed', sel.has(key));
+      // Altémás témakör: ha minden altémája ki van választva, mindet leveszi, különben mindet kiválasztja.
+      var tp = data.topics.filter(function (x) { return x.key === t.getAttribute('data-key'); })[0];
+      var on = topicState(tp) !== 'true';
+      units(tp).forEach(function (u) { if (on) sel.add(u); else sel.delete(u); });
+      syncPressed();
       store('sel', Array.from(sel));
       return updateBar();
+    }
+    if (t.classList.contains('sub')) {
+      var u = t.getAttribute('data-unit');
+      if (sel.has(u)) sel.delete(u); else sel.add(u);
+      syncPressed();
+      store('sel', Array.from(sel));
+      return updateBar();
+    }
+    if (t.classList.contains('chev')) {
+      var ck = t.getAttribute('data-key'), box = document.getElementById(t.getAttribute('aria-controls'));
+      if (open.has(ck)) open.delete(ck); else open.add(ck);
+      t.setAttribute('aria-expanded', open.has(ck));
+      if (box) box.hidden = !open.has(ck);
+      store('open', Array.from(open));
+      return;
     }
     if (t.classList.contains('group-all')) {
       var g = t.getAttribute('data-group');
       var ts = data.topics.filter(function (x) { return x.group === g; });
-      var all = ts.every(function (x) { return sel.has(x.key); });
-      ts.forEach(function (x) {
-        if (all) sel.delete(x.key); else sel.add(x.key);
-        var b = app.querySelector('.topic[data-key="' + CSS.escape(x.key) + '"]');
-        if (b) b.setAttribute('aria-pressed', sel.has(x.key));
-      });
+      var all = ts.every(function (x) { return topicState(x) === 'true'; });
+      ts.forEach(function (x) { units(x).forEach(function (u) { if (all) sel.delete(u); else sel.add(u); }); });
+      syncPressed();
       store('sel', Array.from(sel));
       return updateBar();
     }
@@ -740,9 +794,24 @@
     return npReady.then(function () { return d; });
   }).then(function (d) {
     data = d;
-    d.questions.forEach(function (q) { (byTopic[q.t] = byTopic[q.t] || []).push(q); });
-    d.topics.forEach(function (t) { topicName[t.key] = t.name; });
-    (load('sel', []) || []).forEach(function (k) { if (byTopic[k]) sel.add(k); });
+    var tByKey = {};
+    d.topics.forEach(function (t) {
+      tByKey[t.key] = t;
+      topicName[t.key] = t.name;
+      unitName[t.key] = t.name;
+      if (t.subs) t.subs.forEach(function (s) { unitName[unitKey(t, s.key)] = t.name + ' · ' + s.name; });
+    });
+    d.questions.forEach(function (q) {
+      var t = tByKey[q.t];
+      q.u = t && t.subs ? unitKey(t, q.s || '') : q.t;
+      (byUnit[q.u] = byUnit[q.u] || []).push(q);
+    });
+    // A korábban elmentett témakulcs altémás témakörnél az összes altémát jelenti.
+    (load('sel', []) || []).forEach(function (k) {
+      if (byUnit[k]) sel.add(k);
+      else if (tByKey[k] && tByKey[k].subs) units(tByKey[k]).forEach(function (u) { sel.add(u); });
+    });
+    (load('open', []) || []).forEach(function (k) { if (tByKey[k] && tByKey[k].subs) open.add(k); });
     renderHome();
   }).catch(function () {
     app.innerHTML = '<p class="loading">A kérdések nem tölthetők be. A felületet webszerverről kell megnyitni ' +

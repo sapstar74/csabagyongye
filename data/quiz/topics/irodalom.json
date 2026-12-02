@@ -1,0 +1,873 @@
+[
+  {
+    "id": "irodalom#0",
+    "question": "Feltételezhetően 1944. november 9-én hunyt el Radnóti Miklós költő, a modern magyar líra kiemelkedő képviselője. Ki volt az a francia költő, aki 1918-ban szintén november 9-én hunyt el és akinek Radnóti sok versét magyarra fordította?",
+    "options": [
+      "Charles Baudelaire",
+      "Paul Éluard",
+      "Guillaume Apollinaire",
+      "Jean Cocteau"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Guillaume Apollinaire",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#1",
+    "question": "1791. november 11-én született Katona József drámaíró, a magyar drámairodalom kiemelkedő alakja. Legismertebb műve a Bánk bán, amelyből 1861-ben Erkel Ferenc írt háromfelvonásos operát Egressy Béni szövegkönyvére. Mikor játszódik a Bánk bán története?",
+    "options": [
+      "1113-ban",
+      "1213-ban",
+      "1313-ban",
+      "1413-ban"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1213-ban",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#2",
+    "question": "1773. november 17-én született Csokonai Vitéz Mihály, a magyar felvilágosodáskori irodalom egyik legjelentősebb költője. Mi volt múzsájának, nagy szerelmének neve?",
+    "options": [
+      "Anna",
+      "Lilla",
+      "Léda",
+      "Berta"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Lilla",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#3",
+    "question": "1939. november 18-án született Margaret Atwood kanadai író, költő, irodalomkritikus és feminista aktivista. Leghíresebb műve A szolgálólány meséje, amelyből sorozat is készült. Melyik mai ország területén fekszik Gileád, ahol a termékeny nőknek szolgálólányként kell dolgozniuk és egyetlen feladatuk minél több gyermeket szülni a ház urának?",
+    "options": [
+      "Franciaország",
+      "Amerikai Egyesült Államok",
+      "Kanada",
+      "Oroszország"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Amerikai Egyesült Államok",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#4",
+    "question": "1855. november 19-én hunyt el Vörösmarty Mihály magyar költő, író, ügyvéd, táblabíró, a Magyar Tudományos Akadémia és a Kisfaludy Társaság rendes tagja, a magyar romantika egyik legnagyobb alakja. Melyik művét szokták hattyúdalának nevezni, mivel nem sokkal halála előtt írta?",
+    "options": [
+      "Szózat",
+      "Gondolatok a könyvtárban",
+      "A vén cigány",
+      "Csongor és Tünde"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: A vén cigány",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#5",
+    "question": "1858. november 20-án született Selma Lagerlöf svéd írónő, akinek Nils Holgerson kalandjait köszönhetjük. Ő volt az első nő, aki irodalmi Nobel-díjat kapott. Milyen céllal írta meg a törpévé változtatott kisfiú történetét?",
+    "options": [
+      "azért, hogy a gyerekek jobban megismerjék a háziállatok életét",
+      "azért, hogy a gyerekek az élvezetes történetek segítségével megszeressék az olvasást",
+      "azért, hogy a gyerekek jobban megismerjék Svédország földrajzát",
+      "azért, hogy erőszakmentes meséket tudjon olvasni a gyermekeinek"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: azért, hogy a gyerekek jobban megismerjék Svédország földrajzát",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#6",
+    "question": "1877. november 22-én született Ady Endre, a huszadik század egyik legjelentősebb magyar költője. Hogy nevezte verseiben feleségét, Boncza Bertát?",
+    "options": [
+      "Léda",
+      "Bertuska",
+      "Bella",
+      "Csinszka"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Csinszka",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#7",
+    "question": "1802. november 25-én alapította Gróf Széchényi Ferenc az Országos Széchényi Könyvtárat. Melyik állítás NEM igaz?",
+    "options": [
+      "Kossuth Lajos és Madách Imre könyvtárai a gyűjtemény értékes részévé váltak",
+      "A könyvtár üzemelteti a Magyar Elektronikus Könyvtárat, ami jelenleg kb. 21500 letölthető dokumentumot tartalmaz",
+      "A könyvtár minden nyomtatott kiadványból 2 kötelespéldányt kap, de nem nyomtatott kiadványokat nem gyűjt",
+      "A könyvtár őrzi a legrégebbi magyar összefüggő szöveget, a Halotti beszédet"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: A könyvtár minden nyomtatott kiadványból 2 kötelespéldányt kap, de nem nyomtatott kiadványokat nem gyűjt",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#8",
+    "question": "1800. december 1-jén született Vörösmarty Mihály magyar költő, író, ügyvéd, táblabíró, a Magyar Tudományos Akadémia és a Kisfaludy Társaság rendes tagja, a magyar romantika egyik legnagyobb alakja. Melyik művét szokták hattyúdalának nevezni, mivel nem sokkal halála előtt írta?",
+    "options": [
+      "Gondolatok a könyvtárban",
+      "Csongor és Tünde",
+      "A vén cigány",
+      "Szózat"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: A vén cigány",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#9",
+    "question": "1937. december 3-án hunyt el József Attila. Melyik verse miatt tanácsolta el a tanári pályától Horger Antal szegedi professzor?",
+    "options": [
+      "Nem én kiáltok",
+      "Levegőt!",
+      "Tiszta szívvel",
+      "Születésnapomra"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Tiszta szívvel",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#10",
+    "question": "1892. december 18-án mutatták be először A diótörő című művet Szentpéterváron, amely Csajkovszkij utolsó balettje és egyben utolsó színpadi műve volt. Kinek a műve A diótörő és az egérkirály, amely alapján a balett született?",
+    "options": [
+      "Hans Christian Andersen",
+      "Alekszandr Szergejevics Puskin",
+      "Grimm fivérek",
+      "E. T. A. Hoffmann"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: E. T. A. Hoffmann",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#11",
+    "question": "1865. december 26-án született Róth Miksa magyar üvegfestő és mozaikművész. Művei révén az üvegfestészet iparművészetből újra képzőművészetté vált a századforduló környékén. 1898-ban elsőként neki ítélték az Iparművészeti Állami Aranyérmet, majd több világkiállításon díjazták műveit, először 1900-ban. Hol volt ebben az évben a világkiállítás?",
+    "options": [
+      "Torinó",
+      "Berlin",
+      "Párizs",
+      "St. Louis"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Párizs",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#12",
+    "question": "1828. december 29-én született Szendrey Júlia, akinek első férje Petőfi Sándor volt. Melyik állítás NEM igaz?",
+    "options": [
+      "második férje Horvát Árpád történész volt, akitől azután költözött el, hogy pornóújságokat talált nála",
+      "1848. március 15-én ő varrta és tűzte Petőfi mellére a később ismertté vált kokárda első példányát",
+      "Hans Christian Andersen meséi először az ő fordításában jelentek meg nyomtatásban Magyarországon",
+      "Petőfivel egy év ismeretség után házasodott össze, kevesebb mint két évig tartott a házasságuk, gyermekük nem született"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Petőfivel egy év ismeretség után házasodott össze, kevesebb mint két évig tartott a házasságuk, gyermekük nem született",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#13",
+    "question": "1909. december 30-án nyílt meg a Nyolcak, a legjelentősebb magyar avantgárd művészcsoport első kiállítása Új Képek címmel. A cím utalás az 1906-ban megjelent Új versek című kötetre: a festők ezzel azt sugallták, hogy ők is a korszerű párizsi szellemet jelenítik meg. Kinek a verseskötetére utaltak?",
+    "options": [
+      "Ady Endre",
+      "Juhász Gyula",
+      "Babits Mihály",
+      "Áprily Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Ady Endre",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#14",
+    "question": "Melyik költőnk született január 1-jén?",
+    "options": [
+      "Csokonai Vitéz Mihály",
+      "Petőfi Sándor",
+      "Arany János",
+      "Babits Mihály"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Petőfi Sándor",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#15",
+    "question": "1943. január 1-jén hunyt el az a magyar író, aki többek között P. Howard álnéven adta ki műveit. Ki ő?",
+    "options": [
+      "Karinthy Frigyes",
+      "Örkény István",
+      "Márai Sándor",
+      "Rejtő Jenő"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Rejtő Jenő",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#16",
+    "question": "1878. január 12-én született Molnár Ferenc, akinek legismertebb műve A Pál utcai fiúk. 1939-ben, a nemzetiszocializmus elől elmenekült Magyarországról. Melyik országban élt élete végéig?",
+    "options": [
+      "Írország",
+      "Kanada",
+      "Egyesült Államok",
+      "Argentína"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Egyesült Államok",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#17",
+    "question": "1971-ben ezen a napon volt a Macskajáték című dráma ősbemutatója Szolnokon, a Szigligeti Színházban. Ki a mű szerzője?",
+    "options": [
+      "Örkény István",
+      "Bródy Sándor",
+      "Karinthy Ferenc",
+      "Márai Sándor"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Örkény István",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#18",
+    "question": "1622. január 15-én született Molière, francia drámaíró, színész. Milyen tulajdonságú emberről írta egyik leghíresebb művét?",
+    "options": [
+      "fösvény",
+      "hazug",
+      "iszákos",
+      "tolvaj"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: fösvény",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#19",
+    "question": "1847-ben ezen a napon született Mikszáth Kálmán író, újságíró, országgyűlési képviselő. Melyik NEM az ő műve?",
+    "options": [
+      "A jó palócok",
+      "Rokonok",
+      "Két választás Magyarországon",
+      "A Noszty fiú esete Tóth Marival"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Rokonok",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#20",
+    "question": "1882. január 18-án született Alan Alexander Milne, a Micimackó és a Micimackó kuckója szerzője. Kinek a műfordításában ismerjük ezeket a műveket?",
+    "options": [
+      "Kosztolányi Dezső",
+      "Örkény István",
+      "Karinthy Frigyes",
+      "Móricz Zsigmond"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Karinthy Frigyes",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#21",
+    "question": "1823. január 23-án született Madách Imre, akinek legismertebb műve Az ember tragédiája. Mikor volt betiltva ez a mű?",
+    "options": [
+      "1867–72 között, a kiegyezés után",
+      "1920–26 között, a trinanoni békeszerződés aláírását követően",
+      "1947–55 között, az épülő kommunizmus idején",
+      "1956–62 között, az 56-os forradalom következményeként"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 1947–55 között, az épülő kommunizmus idején",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#22",
+    "question": "1950-ben ezen a napon hunyt el George Orwell, az 1984 és az Állatfarm írója. Milyen műfajba sorolható az 1984?",
+    "options": [
+      "disztópia",
+      "emlékirat",
+      "sci-fi",
+      "dráma"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: disztópia",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#23",
+    "question": "Január 22-e a magyar kultúra napja, mert ezen a napon született meg egy igen jelentős magyar irodalmi mű. Melyik?",
+    "options": [
+      "Madách Imre: Az ember tragédiája",
+      "Kölcsey Ferenc: Himnusz",
+      "Vörösmarty Mihály: Szózat",
+      "Katona József: Bánk bán"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Kölcsey Ferenc: Himnusz",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#24",
+    "question": "1919. január 27-én hunyt el Ady Endre. Mi volt az oka a halálának?",
+    "options": [
+      "spanyolnátha",
+      "vérmérgezés",
+      "baleset",
+      "öngyilkosság"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: spanyolnátha",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#25",
+    "question": "1805. január 28-án hunyt el Csokonai Vitéz Mihály, a magyar felvilágosodáskori irodalom egyik legjelentősebb költője. Mi volt múzsájának, nagy szerelmének neve?",
+    "options": [
+      "Berta",
+      "Lilla",
+      "Léda",
+      "Anna"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Lilla",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#26",
+    "question": "1837. január 29-én hunyt el Alekszandr Szergejevics Puskin orosz költő, író, drámaíró. Melyik állítás NEM igaz vele kapcsolatban?",
+    "options": [
+      "21 éves korában a cár száműzte lázító hangú költeményei miatt",
+      "soha nem házasodott meg",
+      "afrikai vér is csörgedezett ereiben",
+      "párbaj következtében hunyt el"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: soha nem házasodott meg",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#27",
+    "question": "1556. január 16-án ért véget Tinódi Lantos Sebestyén élete. Melyik állítás NEM igaz vele kapcsolatban?",
+    "options": [
+      "30 éves kora előtt megsebesült, további hadi szolgálatra nem volt alkalmas",
+      "Énekeihez dallamokat is szerzett lantkísérettel, és amikor tehette, elő is adta őket",
+      "Eger diadalmas megvédése után rögtön a várba ment, hogy megismerje a harc részleteit",
+      "Híre eljutott Ferdinánd király udvarába is aki 1553. augusztus 23-án börtönbe záratta, itt is halt meg 1555-ben"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Híre eljutott Ferdinánd király udvarába is aki 1553. augusztus 23-án börtönbe záratta, itt is halt meg 1555-ben",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#28",
+    "question": "2012. február 4-én hunyt el Csurka István kétszeres József Attila-díjas magyar író, dramaturg, politikus. Mi volt a neve az általa alapított pártnak, amelynek haláláig elnöke volt?",
+    "options": [
+      "Három a Magyar Igazság",
+      "Magyar Igazság és Élet Pártja",
+      "Harmadik Út",
+      "Magyar Demokrata Fórum"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Magyar Igazság és Élet Pártja",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#29",
+    "question": "1828. február 8-án született Jules Verne francia író, akinek segítségével megszületett a tudományos-fantasztikus (sci-fi) irodalom. Több műve is kapcsolódik Magyarországhoz. Az alábbiak közül melyik?",
+    "options": [
+      "Kétévi vakáció",
+      "Utazás a Föld középpontja felé",
+      "Sztrogof Mihály",
+      "Mathias Sandorf (Sándor Mátyás)"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Mathias Sandorf (Sándor Mátyás)",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#30",
+    "question": "1881. február 9-én hunyt el Fjodor Mihajlovics Dosztojevszkij orosz író, az orosz irodalom és az egész világirodalom mindmáig legnevesebb képviselőinek egyike, a 19. századi orosz irodalom felemelkedésének kulcsfigurája. Melyik NEM az ő műve?",
+    "options": [
+      "Bűn és bűnhődés",
+      "A félkegyelmű",
+      "Háború és béke",
+      "A Karamazov testvérek"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Háború és béke",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#31",
+    "question": "1942. február 11-én adták át az első aranylemezt, mégpedig Glenn Millernek, a Chattanooga Choo Choo című dalért. Hány eladott példányért járt aranylemez abban az időben?",
+    "options": [
+      "100.000",
+      "300.000",
+      "500.000",
+      "1.000.000"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1.000.000",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#32",
+    "question": "1945. február 16-án hunyt el Ditrói Mór magyar színigazgató, rendező, az Országos Színészegyesület örökös díszelnöke. Melyik budapesti színháznak volt alapító igazgatója?",
+    "options": [
+      "Vígszínház",
+      "Erkel Színház",
+      "Nemzeti Színház",
+      "Madách Színház"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Vígszínház",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#33",
+    "question": "Február 18-a a Magyar Széppróza Napja – 2018 óta egy meghatározó jelentőségű magyar író születésnapján ünnepeljük. Ki az író?",
+    "options": [
+      "Gárdonyi Géza",
+      "Jókai Mór",
+      "Móricz Zsigmond",
+      "Mikszáth Kálmán"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Jókai Mór",
+    "topic": "irodalom"
+  },
+  {
+    "id": "irodalom#34",
+    "question": "Melyik drámában szerepel egy dán herceg, aki bosszút áll apja haláláért? (Hamlet, Ophelia, Polonius, Gertrude)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 0,
+    "explanation": "Hamlet - a dán herceg, aki bosszút áll apja haláláért, miután apja szelleme elmondja, hogy bátyja mérgezte meg.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#35",
+    "question": "Melyik drámában szerepel egy skót tábornok, aki király akar lenni? (Macbeth, Lady Macbeth, Banquo, Macduff)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 1,
+    "explanation": "Macbeth - a skót tábornok, aki a három boszorkány jóslata miatt meggyilkolja a királyt, hogy király legyen.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#36",
+    "question": "Melyik drámában szerepel egy mór tábornok, aki féltékeny feleségére? (Othello, Desdemona, Iago, Cassio)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 2,
+    "explanation": "Othello - a mór tábornok, aki Iago manipulálására féltékeny lesz és megfojtja feleségét, Desdemonát.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#37",
+    "question": "Melyik drámában szerepel egy király, aki három lányának osztja országát? (King Lear, Goneril, Regan, Cordelia)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 3,
+    "explanation": "King Lear - a király, aki három lányának osztja országát, de csak a legkisebb, Cordelia mondja meg az igazat.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#38",
+    "question": "Melyik drámában szerepel két szerelmes, akik családjuk ellenségeskedése miatt nem lehetnek együtt? (Romeo, Júlia, Mercutio, Tybalt)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 0,
+    "explanation": "Romeo és Júlia - a két szerelmes, akik a Capulet és Montague családok ellenségeskedése miatt nem lehetnek együtt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#39",
+    "question": "Melyik drámában szerepel egy nő, aki férfi ruhában menekül az erdőbe? (Rosalind, Orlando, Celia, Jacques)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 2,
+    "explanation": "Ahogy tetszik - Rosalind, aki férfi ruhában menekül az erdőbe, miután elűzték a udvarból.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#40",
+    "question": "Melyik drámában szerepel egy nő, aki férfi ruhában szolgál egy hercegnél? (Viola, Orsino, Olivia, Sebastian)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 3,
+    "explanation": "Vízkereszt - Viola, aki férfi ruhában szolgál Orsino hercegnél, miután hajótörést szenvedett.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#41",
+    "question": "Melyik drámában szerepel egy nő, aki férfi ruhában védi barátját a bíróságon? (Portia, Bassanio, Antonio, Shylock)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 1,
+    "explanation": "A velencei kalmár - Portia, aki férfi ruhában védi Bassanio barátját a bíróságon.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#42",
+    "question": "Melyik drámában szerepel egy király, aki három boszorkánytól kap jóslatot? (Macbeth, Lady Macbeth, Banquo, Macduff)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 1,
+    "explanation": "Macbeth - a király, aki a három boszorkánytól kap jóslatot, hogy király lesz.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#43",
+    "question": "Melyik drámában szerepel egy herceg, aki 'Lenni vagy nem lenni' monológot mond? (Hamlet, Ophelia, Polonius, Gertrude)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 0,
+    "explanation": "Hamlet - a herceg, aki a híres 'Lenni vagy nem lenni' monológot mondja a halálról és a cselekvésről.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#44",
+    "question": "Melyik drámában szerepel egy nő, aki álomba hullatja magát, hogy meghaljon? (Júlia, Romeo, Mercutio, Tybalt)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 0,
+    "explanation": "Romeo és Júlia - Júlia álomba hullatja magát, hogy meghaljon, de Romeo nem tudja és megmérgezi magát.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#45",
+    "question": "Melyik drámában szerepel egy nő, aki három ládikából választ? (Portia, Bassanio, Antonio, Shylock)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 1,
+    "explanation": "A velencei kalmár - Portia, aki három ládikából választ: arany, ezüst, ólom, és csak az ólomban van a kép.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#46",
+    "question": "Melyik drámában szerepel egy nő, aki ikerhúga után kutat? (Viola, Sebastian, Orsino, Olivia)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 3,
+    "explanation": "Vízkereszt - Viola, aki ikerhúga, Sebastian után kutat, miután hajótörést szenvedett.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#47",
+    "question": "Melyik drámában szerepel egy férfi, aki 'A világ egy színház' monológot mond? (Jacques, Rosalind, Orlando, Celia)",
+    "options": [
+      "Romeo és Júlia",
+      "A velencei kalmár",
+      "Ahogy tetszik",
+      "Vízkereszt"
+    ],
+    "correct": 2,
+    "explanation": "Ahogy tetszik - Jacques, aki a híres 'A világ egy színház' monológot mondja.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#48",
+    "question": "Melyik drámában szerepel egy nő, aki 'Minden világos' monológot mond? (Cordelia, King Lear, Goneril, Regan)",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "Othello",
+      "King Lear"
+    ],
+    "correct": 3,
+    "explanation": "King Lear - Cordelia, aki a 'Minden világos' monológot mondja apjának.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#49",
+    "question": "Melyik drámában szerepel egy család, aki a cseresznyéskert eladását tervezi? (Ranevszkaja, Lopahin, Trofimov, Várya)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 0,
+    "explanation": "A cseresznyéskert - a Ranevszkaja család, aki a cseresznyéskert eladását tervezi, mert nincs pénzük.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#50",
+    "question": "Melyik drámában szerepel egy fiatal író, aki szerelmes egy nőbe? (Treplev, Nina Zarecsnaja, Trigorin, Arkagyina)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 3,
+    "explanation": "A sirály - Treplev, aki szerelmes Nina Zarecsnajába, de Nina Trigorin íróba szerelmes.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#51",
+    "question": "Melyik drámában szerepel három nővér, akik Moszkvába akarnak költözni? (Olga, Mása, Irina, Versinyin)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 2,
+    "explanation": "Három nővér - Olga, Mása és Irina, akik Moszkvába akarnak költözni, de soha nem jutnak el oda.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#52",
+    "question": "Melyik drámában szerepel egy férfi, aki szerelmes sógorába? (Ványa bácsi, Jelena, Asztrov, Szonya)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 1,
+    "explanation": "Ványa bácsi - Ványa bácsi, aki szerelmes Jelena sógorába, de Jelena nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#53",
+    "question": "Melyik drámában szerepel egy fiatal színésznő, aki szerelmes egy íróba? (Nina Zarecsnaja, Trigorin, Treplev, Arkagyina)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 3,
+    "explanation": "A sirály - Nina Zarecsnaja, aki szerelmes Trigorin íróba, de Trigorin nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#54",
+    "question": "Melyik drámában szerepel egy nő, aki szerelmes egy orvosba? (Mása, Versinyin, Olga, Irina)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 2,
+    "explanation": "Három nővér - Mása, aki szerelmes Versinyin orvosba, de Versinyin feleségével él.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#55",
+    "question": "Melyik drámában szerepel egy üzletember, aki szerelmes egy nőbe? (Lopahin, Várya, Ranevszkaja, Trofimov)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 0,
+    "explanation": "A cseresznyéskert - Lopahin, aki szerelmes Váryába, de Várya nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#56",
+    "question": "Melyik drámában szerepel egy lány, aki szerelmes egy orvosba? (Szonya, Asztrov, Ványa bácsi, Jelena)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 1,
+    "explanation": "Ványa bácsi - Szonya, aki szerelmes Asztrov orvosba, de Asztrov nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#57",
+    "question": "Melyik drámában szerepel egy nő, aki szerelmes egy báróba? (Irina, Tusenbach, Mása, Olga)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 2,
+    "explanation": "Három nővér - Irina, aki szerelmes Tusenbach báróba, de Tusenbach meghal a párbajban.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#58",
+    "question": "Melyik drámában szerepel egy színésznő, aki szerelmes egy íróba? (Arkagyina, Trigorin, Nina Zarecsnaja, Treplev)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 3,
+    "explanation": "A sirály - Arkagyina, aki szerelmes Trigorin íróba, de Trigorin Nina Zarecsnajába szerelmes.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#59",
+    "question": "Melyik drámában szerepel egy diák, aki szerelmes egy lányba? (Trofimov, Anja, Ranevszkaja, Lopahin)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 0,
+    "explanation": "A cseresznyéskert - Trofimov, aki szerelmes Anjába, de Anja nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#60",
+    "question": "Melyik drámában szerepel egy orvos, aki szerelmes egy nőbe? (Asztrov, Jelena, Ványa bácsi, Szonya)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 1,
+    "explanation": "Ványa bácsi - Asztrov, aki szerelmes Jelena sógorába, de Jelena nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#61",
+    "question": "Melyik drámában szerepel egy katonatiszt, aki szerelmes egy nőbe? (Versinyin, Mása, Olga, Irina)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 2,
+    "explanation": "Három nővér - Versinyin, aki szerelmes Mása nővérébe, de Mása férjével él.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#62",
+    "question": "Melyik drámában szerepel egy író, aki szerelmes egy fiatal nőbe? (Trigorin, Nina Zarecsnaja, Arkagyina, Treplev)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 3,
+    "explanation": "A sirály - Trigorin, aki szerelmes Nina Zarecsnajába, de Nina nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#63",
+    "question": "Melyik drámában szerepel egy lány, aki szerelmes egy üzletemberbe? (Várya, Lopahin, Ranevszkaja, Trofimov)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 0,
+    "explanation": "A cseresznyéskert - Várya, aki szerelmes Lopahinba, de Lopahin nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#64",
+    "question": "Melyik drámában szerepel egy nő, aki szerelmes egy orvosba? (Jelena, Asztrov, Ványa bácsi, Szonya)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 1,
+    "explanation": "Ványa bácsi - Jelena, aki szerelmes Asztrov orvosba, de Asztrov nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#65",
+    "question": "Melyik drámában szerepel egy nő, aki szerelmes egy tanárba? (Olga, Kuligin, Mása, Irina)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 2,
+    "explanation": "Három nővér - Olga, aki szerelmes Kuliginba, de Kuligin nem szereti őt.",
+    "topic": "drámák"
+  },
+  {
+    "id": "irodalom#66",
+    "question": "Melyik drámában szerepel egy fiatal nő, aki szerelmes egy íróba? (Nina Zarecsnaja, Treplev, Trigorin, Arkagyina)",
+    "options": [
+      "A cseresznyéskert",
+      "Ványa bácsi",
+      "Három nővér",
+      "A sirály"
+    ],
+    "correct": 3,
+    "explanation": "A sirály - Nina Zarecsnaja, aki szerelmes Trigorin íróba, de Trigorin nem szereti őt.",
+    "topic": "drámák"
+  }
+]

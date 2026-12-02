@@ -188,6 +188,11 @@ audio_files_backup/
 !web/data/questions.json
 !web/data/kilenc_plusz_egy.json
 
+# A kérdésbank forrása (az admin felület szerkeszti)
+!data/quiz/*.json
+!data/quiz/topics/*.json
+!topics/README.md
+
 # GitHub Pages összeállítás (scripts/build_site.py)
 _site/
 .cache/

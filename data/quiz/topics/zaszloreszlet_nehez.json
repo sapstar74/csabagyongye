@@ -1,0 +1,2354 @@
+[
+  {
+    "id": "zászlórészlet_nehéz#0",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ml_nehez.png",
+    "options": [
+      "Mali",
+      "Senegal",
+      "Guinea",
+      "Cameroon"
+    ],
+    "correct": 0,
+    "explanation": "Ez Mali zászlójának egy részlete. Zöld a bal oldalon, a sárga sáv közepe üres – Szenegálnál ott zöld csillag lenne, Guineánál balra piros áll.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Mali"
+  },
+  {
+    "id": "zászlórészlet_nehéz#1",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gn_nehez.png",
+    "options": [
+      "Senegal",
+      "Mali",
+      "Cameroon",
+      "Guinea"
+    ],
+    "correct": 3,
+    "explanation": "Ez Guinea zászlójának egy részlete. Piros balra, sárga jobbra, a piros sáv közepén nincs csillag – Kamerunnál a piros középső sávban sárga csillag van, Malinál fordított a sorrend.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Guinea"
+  },
+  {
+    "id": "zászlórészlet_nehéz#2",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sn_nehez.png",
+    "options": [
+      "Cameroon",
+      "Guinea",
+      "Senegal",
+      "Mali"
+    ],
+    "correct": 2,
+    "explanation": "Ez Senegal zászlójának egy részlete. Zöld csillag a sárga sávon – Kamerun csillaga sárga a piros sávon.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Senegal"
+  },
+  {
+    "id": "zászlórészlet_nehéz#3",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cm_nehez.png",
+    "options": [
+      "Cameroon",
+      "Mali",
+      "Guinea",
+      "Senegal"
+    ],
+    "correct": 0,
+    "explanation": "Ez Cameroon zászlójának egy részlete. Sárga csillag a piros középső sávon, balra zöld – Szenegálnál a csillag zöld a sárgán.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Cameroon"
+  },
+  {
+    "id": "zászlórészlet_nehéz#4",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gh_nehez.png",
+    "options": [
+      "Togo",
+      "São Tomé and Príncipe",
+      "Ghana",
+      "Guinea-Bissau"
+    ],
+    "correct": 2,
+    "explanation": "Ez Ghana zászlójának egy részlete. Vízszintes piros sáv a sárga fölött, rajta fekete csillag – São Tomén felül zöld van, Bissau-Guineában a piros függőleges.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Ghana"
+  },
+  {
+    "id": "zászlórészlet_nehéz#5",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gw_nehez.png",
+    "options": [
+      "Guinea-Bissau",
+      "Benin",
+      "Ghana",
+      "São Tomé and Príncipe"
+    ],
+    "correct": 0,
+    "explanation": "Ez Guinea-Bissau zászlójának egy részlete. Függőleges piros sáv fekete csillaggal, mellette sárga a zöld fölött – Beninnél a függőleges sáv zöld, alul piros.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Guinea-Bissau"
+  },
+  {
+    "id": "zászlórészlet_nehéz#6",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/st_nehez.png",
+    "options": [
+      "Guinea-Bissau",
+      "Togo",
+      "Ghana",
+      "São Tomé and Príncipe"
+    ],
+    "correct": 3,
+    "explanation": "Ez São Tomé and Príncipe zászlójának egy részlete. Két fekete csillag a sárga sávon, felül és alul zöld – Ghánán egy csillag van, felül piros.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "São Tomé and Príncipe"
+  },
+  {
+    "id": "zászlórészlet_nehéz#7",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tg_nehez.png",
+    "options": [
+      "São Tomé and Príncipe",
+      "Guinea-Bissau",
+      "Ghana",
+      "Togo"
+    ],
+    "correct": 3,
+    "explanation": "Ez Togo zászlójának egy részlete. Piros négyzet fehér csillaggal, mellette zöld–sárga csíkok – a többi hasonmásnál a csillag fekete.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Togo"
+  },
+  {
+    "id": "zászlórészlet_nehéz#8",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bj_nehez.png",
+    "options": [
+      "Benin",
+      "Guinea-Bissau",
+      "Togo",
+      "Madagascar"
+    ],
+    "correct": 0,
+    "explanation": "Ez Benin zászlójának egy részlete. Függőleges zöld sáv, mellette sárga a piros fölött – Madagaszkárnál fehér a függőleges sáv, és piros van felül.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Benin"
+  },
+  {
+    "id": "zászlórészlet_nehéz#9",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ci_nehez.png",
+    "options": [
+      "India",
+      "Côte d'Ivoire (Ivory Coast)",
+      "Niger",
+      "Ireland"
+    ],
+    "correct": 1,
+    "explanation": "Ez Côte d'Ivoire (Ivory Coast) zászlójának egy részlete. Narancs balra, fehér jobbra – Írországnál a narancs a jobb oldalon van.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Côte d'Ivoire (Ivory Coast)"
+  },
+  {
+    "id": "zászlórészlet_nehéz#10",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ne_nehez.png",
+    "options": [
+      "Ireland",
+      "India",
+      "Niger",
+      "Côte d'Ivoire (Ivory Coast)"
+    ],
+    "correct": 2,
+    "explanation": "Ez Niger zászlójának egy részlete. Narancs korong a fehér sávban – Indiánál ott kék kerék van.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Niger"
+  },
+  {
+    "id": "zászlórészlet_nehéz#11",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ng_nehez.png",
+    "options": [
+      "Ireland",
+      "Norfolk Island",
+      "Côte d'Ivoire (Ivory Coast)",
+      "Nigeria"
+    ],
+    "correct": 3,
+    "explanation": "Ez Nigeria zászlójának egy részlete. Zöld–fehér–zöld, a fehér sáv üres – a Norfolk-szigeteknél ott fenyő áll.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Nigeria"
+  },
+  {
+    "id": "zászlórészlet_nehéz#12",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cg_nehez.png",
+    "options": [
+      "DR Congo",
+      "Republic of the Congo",
+      "Namibia",
+      "Tanzania"
+    ],
+    "correct": 1,
+    "explanation": "Ez Republic of the Congo zászlójának egy részlete. Sárga átló zöld és piros között, szegély nélkül – Tanzániánál és a KDK-nál szegélyezett sáv fut.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Republic of the Congo"
+  },
+  {
+    "id": "zászlórészlet_nehéz#13",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cd_nehez.png",
+    "options": [
+      "Namibia",
+      "Republic of the Congo",
+      "DR Congo",
+      "Tanzania"
+    ],
+    "correct": 2,
+    "explanation": "Ez DR Congo zászlójának egy részlete. Sárga szegélyű piros átló világoskék mezőn – Namíbiánál a szegély fehér.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "DR Congo"
+  },
+  {
+    "id": "zászlórészlet_nehéz#14",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tz_nehez.png",
+    "options": [
+      "DR Congo",
+      "Tanzania",
+      "Trinidad and Tobago",
+      "Namibia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Tanzania zászlójának egy részlete. Sárga szegélyű fekete átló zöld és kék között – Trinidad és Tobagónál fehér szegélyű fekete sáv fut pirosban.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Tanzania"
+  },
+  {
+    "id": "zászlórészlet_nehéz#15",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/na_nehez.png",
+    "options": [
+      "DR Congo",
+      "Trinidad and Tobago",
+      "Namibia",
+      "Tanzania"
+    ],
+    "correct": 2,
+    "explanation": "Ez Namibia zászlójának egy részlete. Fehér szegélyű piros átló kék és zöld között – Tanzániánál sárga szegélyű fekete.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Namibia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#16",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/et_nehez.png",
+    "options": [
+      "Ethiopia",
+      "Lithuania",
+      "Bolivia",
+      "Ghana"
+    ],
+    "correct": 0,
+    "explanation": "Ez Ethiopia zászlójának egy részlete. Zöld felül, sárga középen és a kék korong széle – Litvániánál sárga van felül.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Ethiopia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#17",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ga_nehez.png",
+    "options": [
+      "Ethiopia",
+      "Gabon",
+      "Sierra Leone",
+      "Rwanda"
+    ],
+    "correct": 1,
+    "explanation": "Ez Gabon zászlójának egy részlete. Zöld–sárga–kék fentről lefelé – Sierra Leonénál a középső sáv fehér, Ruandánál fordított a sorrend.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Gabon"
+  },
+  {
+    "id": "zászlórészlet_nehéz#18",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sl_nehez.png",
+    "options": [
+      "Rwanda",
+      "Ethiopia",
+      "Sierra Leone",
+      "Gabon"
+    ],
+    "correct": 2,
+    "explanation": "Ez Sierra Leone zászlójának egy részlete. Zöld–fehér–kék – Gabonnál a középső sáv sárga.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Sierra Leone"
+  },
+  {
+    "id": "zászlórészlet_nehéz#19",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/rw_nehez.png",
+    "options": [
+      "Rwanda",
+      "Lithuania",
+      "Gabon",
+      "Sierra Leone"
+    ],
+    "correct": 0,
+    "explanation": "Ez Rwanda zászlójának egy részlete. Kék felül, alatta keskeny sárga, alul zöld – Litvániánál nincs kék, Gabonnál a kék alul van.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Rwanda"
+  },
+  {
+    "id": "zászlórészlet_nehéz#20",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bf_nehez.png",
+    "options": [
+      "Burkina Faso",
+      "Senegal",
+      "Cameroon",
+      "Ghana"
+    ],
+    "correct": 0,
+    "explanation": "Ez Burkina Faso zászlójának egy részlete. Vízszintes piros a zöld fölött, a határon sárga csillag – a többi hasonmás csíkjai függőlegesek vagy hármasak.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Burkina Faso"
+  },
+  {
+    "id": "zászlórészlet_nehéz#21",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mr_nehez.png",
+    "options": [
+      "Algeria",
+      "Comoros",
+      "Mauritania",
+      "Tunisia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Mauritania zászlójának egy részlete. Zöld mező, arany félhold és csillag, felül piros csík – Algériánál a félhold piros.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Mauritania"
+  },
+  {
+    "id": "zászlórészlet_nehéz#22",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/jo_nehez.png",
+    "options": [
+      "Western Sahara",
+      "Sudan",
+      "Palestine",
+      "Jordan"
+    ],
+    "correct": 3,
+    "explanation": "Ez Jordan zászlójának egy részlete. Fehér hétágú csillag a piros háromszögben – Palesztina háromszöge üres.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Jordan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#23",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ps_nehez.png",
+    "options": [
+      "Palestine",
+      "Jordan",
+      "Sudan",
+      "Western Sahara"
+    ],
+    "correct": 0,
+    "explanation": "Ez Palestine zászlójának egy részlete. Piros háromszög csillag nélkül, a fehér sáv is üres – Jordániánál csillag, Nyugat-Szaharánál piros félhold lenne.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Palestine"
+  },
+  {
+    "id": "zászlórészlet_nehéz#24",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sd_nehez.png",
+    "options": [
+      "Sudan",
+      "Western Sahara",
+      "Palestine",
+      "Jordan"
+    ],
+    "correct": 0,
+    "explanation": "Ez Sudan zászlójának egy részlete. Zöld háromszög, felül piros sáv – a hasonmásoknál a háromszög piros, felül fekete.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Sudan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#25",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/eh_nehez.png",
+    "options": [
+      "Palestine",
+      "Western Sahara",
+      "Sudan",
+      "Jordan"
+    ],
+    "correct": 1,
+    "explanation": "Ez Western Sahara zászlójának egy részlete. Piros félhold és csillag a fehér sáv közepén.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Western Sahara"
+  },
+  {
+    "id": "zászlórészlet_nehéz#26",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ae_nehez.png",
+    "options": [
+      "Kuwait",
+      "United Arab Emirates",
+      "Palestine",
+      "Oman"
+    ],
+    "correct": 1,
+    "explanation": "Ez United Arab Emirates zászlójának egy részlete. Egyenes szélű függőleges piros sáv, mellette zöld a fehér fölött – Kuvaitnál fekete trapéz, Ománnál fehér a felső sáv.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "United Arab Emirates"
+  },
+  {
+    "id": "zászlórészlet_nehéz#27",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/kw_nehez.png",
+    "options": [
+      "Palestine",
+      "United Arab Emirates",
+      "Jordan",
+      "Kuwait"
+    ],
+    "correct": 3,
+    "explanation": "Ez Kuwait zászlójának egy részlete. Ferde szélű fekete trapéz a rúdnál – az Emírségeknél egyenes piros sáv.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Kuwait"
+  },
+  {
+    "id": "zászlórészlet_nehéz#28",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/om_nehez.png",
+    "options": [
+      "United Arab Emirates",
+      "Kuwait",
+      "Bahrain",
+      "Oman"
+    ],
+    "correct": 3,
+    "explanation": "Ez Oman zászlójának egy részlete. Piros függőleges sáv, mellette fehér–piros–zöld – az Emírségeknél zöld–fehér–fekete.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Oman"
+  },
+  {
+    "id": "zászlórészlet_nehéz#29",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/eg_nehez.png",
+    "options": [
+      "Yemen",
+      "Sudan",
+      "Egypt",
+      "Iraq"
+    ],
+    "correct": 2,
+    "explanation": "Ez Egypt zászlójának egy részlete. Arany sas a fehér sávban – Iraknál zöld írás, Jemennél üres.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Egypt"
+  },
+  {
+    "id": "zászlórészlet_nehéz#30",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/iq_nehez.png",
+    "options": [
+      "Yemen",
+      "Egypt",
+      "Iraq",
+      "Saudi Arabia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Iraq zászlójának egy részlete. Zöld kúfi írás a fehér sávban – Szaúd-Arábiánál fehér írás zöld mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Iraq"
+  },
+  {
+    "id": "zászlórészlet_nehéz#31",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/qa_nehez.png",
+    "options": [
+      "Bahrain",
+      "United Arab Emirates",
+      "Oman",
+      "Qatar"
+    ],
+    "correct": 3,
+    "explanation": "Ez Qatar zászlójának egy részlete. Fűrészfogas fehér szél gesztenyebarna mezőn – Bahrein élénkpiros, és csak öt foga van.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Qatar"
+  },
+  {
+    "id": "zászlórészlet_nehéz#32",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bh_nehez.png",
+    "options": [
+      "Qatar",
+      "Oman",
+      "Bahrain",
+      "Tunisia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Bahrain zászlójának egy részlete. Széles fogak élénkpiros mezőn – Katar sötét gesztenyebarna, sűrűbb fogakkal.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Bahrain"
+  },
+  {
+    "id": "zászlórészlet_nehéz#33",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/dz_nehez.png",
+    "options": [
+      "Turkey",
+      "Mauritania",
+      "Tunisia",
+      "Algeria"
+    ],
+    "correct": 3,
+    "explanation": "Ez Algeria zászlójának egy részlete. Piros félhold a zöld–fehér határon – Tunéziánál fehér korongban, piros mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Algeria"
+  },
+  {
+    "id": "zászlórészlet_nehéz#34",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tn_nehez.png",
+    "options": [
+      "Tunisia",
+      "Morocco",
+      "Turkey",
+      "Algeria"
+    ],
+    "correct": 0,
+    "explanation": "Ez Tunisia zászlójának egy részlete. Fehér korong, benne piros félhold – Törökországnál a félhold maga fehér.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Tunisia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#35",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ma_nehez.png",
+    "options": [
+      "Algeria",
+      "Turkey",
+      "Morocco",
+      "Tunisia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Morocco zászlójának egy részlete. Zöld körvonalas ötágú csillag piros mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Morocco"
+  },
+  {
+    "id": "zászlórészlet_nehéz#36",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sa_nehez.png",
+    "options": [
+      "Algeria",
+      "Mauritania",
+      "Iraq",
+      "Saudi Arabia"
+    ],
+    "correct": 3,
+    "explanation": "Ez Saudi Arabia zászlójának egy részlete. Fehér kard zöld mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Saudi Arabia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#37",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ly_nehez.png",
+    "options": [
+      "Turkey",
+      "Algeria",
+      "Tunisia",
+      "Libya"
+    ],
+    "correct": 3,
+    "explanation": "Ez Libya zászlójának egy részlete. Fehér félhold és csillag fekete sávban, felül piros.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Arab világ",
+    "_country_name": "Libya"
+  },
+  {
+    "id": "zászlórészlet_nehéz#38",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sv_nehez.png",
+    "options": [
+      "El Salvador",
+      "Nicaragua",
+      "Honduras",
+      "Guatemala"
+    ],
+    "correct": 0,
+    "explanation": "Ez El Salvador zászlójának egy részlete. A háromszög mögött kék-fehér zászlók, alatta babérág és szalag – Nicaraguánál a háromszög üresen áll, benne szivárvány.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "El Salvador"
+  },
+  {
+    "id": "zászlórészlet_nehéz#39",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ni_nehez.png",
+    "options": [
+      "Honduras",
+      "Nicaragua",
+      "Argentina",
+      "El Salvador"
+    ],
+    "correct": 1,
+    "explanation": "Ez Nicaragua zászlójának egy részlete. Háromszög öt vulkánnal és szivárvánnyal, körülötte semmi – Salvadornál zászlók és babérág övezi.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Nicaragua"
+  },
+  {
+    "id": "zászlórészlet_nehéz#40",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/hn_nehez.png",
+    "options": [
+      "Argentina",
+      "Nicaragua",
+      "Honduras",
+      "El Salvador"
+    ],
+    "correct": 2,
+    "explanation": "Ez Honduras zászlójának egy részlete. Türkizkék csillagok a fehér sávban, címer nélkül – a többi kék-fehér-kék zászló közepén címer vagy nap van.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Honduras"
+  },
+  {
+    "id": "zászlórészlet_nehéz#41",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gt_nehez.png",
+    "options": [
+      "Argentina",
+      "El Salvador",
+      "Guatemala",
+      "Nicaragua"
+    ],
+    "correct": 2,
+    "explanation": "Ez Guatemala zászlójának egy részlete. Függőleges égszínkék sáv, mellette a címer széle – a hasonmások kék-fehér sávjai vízszintesek.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Guatemala"
+  },
+  {
+    "id": "zászlórészlet_nehéz#42",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cr_nehez.png",
+    "options": [
+      "Haiti",
+      "Thailand",
+      "Costa Rica",
+      "North Korea"
+    ],
+    "correct": 2,
+    "explanation": "Ez Costa Rica zászlójának egy részlete. Kék kívül, széles piros középen, fehér csíkokkal – Thaiföldnél fordítva: piros kívül, kék középen.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Costa Rica"
+  },
+  {
+    "id": "zászlórészlet_nehéz#43",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pa_nehez.png",
+    "options": [
+      "Chile",
+      "Puerto Rico",
+      "Panama",
+      "Cuba"
+    ],
+    "correct": 2,
+    "explanation": "Ez Panama zászlójának egy részlete. Fehér mező kék csillaggal, mellette piros, alatta kék negyed – Chilénél fehér csillag a kék négyzetben.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Panama"
+  },
+  {
+    "id": "zászlórészlet_nehéz#44",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bz_nehez.png",
+    "options": [
+      "Belize",
+      "Haiti",
+      "Costa Rica",
+      "North Korea"
+    ],
+    "correct": 0,
+    "explanation": "Ez Belize zászlójának egy részlete. Keskeny piros csík felül, sötétkék mező és zöld lombkoszorú – Haitinél fehér négyzetben van a címer.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Belize"
+  },
+  {
+    "id": "zászlórészlet_nehéz#45",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mx_nehez.png",
+    "options": [
+      "Italy",
+      "Mexico",
+      "Hungary",
+      "Iran"
+    ],
+    "correct": 1,
+    "explanation": "Ez Mexico zászlójának egy részlete. Kaktuszon ülő sas a fehér sávban, balra zöld – Olaszországnál a fehér üres.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Mexico"
+  },
+  {
+    "id": "zászlórészlet_nehéz#46",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cu_nehez.png",
+    "options": [
+      "Philippines",
+      "Czechia",
+      "Puerto Rico",
+      "Cuba"
+    ],
+    "correct": 3,
+    "explanation": "Ez Cuba zászlójának egy részlete. Piros háromszög, kék csíkok – Puerto Ricónál pont fordítva: kék háromszög, piros csíkok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Cuba"
+  },
+  {
+    "id": "zászlórészlet_nehéz#47",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pr_nehez.png",
+    "options": [
+      "Philippines",
+      "Puerto Rico",
+      "Czechia",
+      "Cuba"
+    ],
+    "correct": 1,
+    "explanation": "Ez Puerto Rico zászlójának egy részlete. Kék háromszög, piros csíkok – Kubánál piros háromszög, kék csíkok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Puerto Rico"
+  },
+  {
+    "id": "zászlórészlet_nehéz#48",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/do_nehez.png",
+    "options": [
+      "Dominican Republic",
+      "Panama",
+      "Haiti",
+      "Dominica"
+    ],
+    "correct": 0,
+    "explanation": "Ez Dominican Republic zászlójának egy részlete. Fehér kereszt, kék és piros negyedek, középen címer – a Dominikai Közösség (Dominika) egészen más: zöld mező papagájjal.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Dominican Republic"
+  },
+  {
+    "id": "zászlórészlet_nehéz#49",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/dm_nehez.png",
+    "options": [
+      "Grenada",
+      "Dominica",
+      "Jamaica",
+      "Dominican Republic"
+    ],
+    "correct": 1,
+    "explanation": "Ez Dominica zászlójának egy részlete. Piros korongban császáramazon (papagáj), körülötte zöld csillagok, sárga-fekete-fehér kereszt.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Dominica"
+  },
+  {
+    "id": "zászlórészlet_nehéz#50",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ht_nehez.png",
+    "options": [
+      "Haiti",
+      "Dominican Republic",
+      "Liechtenstein",
+      "Belize"
+    ],
+    "correct": 0,
+    "explanation": "Ez Haiti zászlójának egy részlete. Fehér négyzetben pálmafa és ágyúk, felül kék, alul piros – Liechtensteinnél korona van a felső sarokban.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Haiti"
+  },
+  {
+    "id": "zászlórészlet_nehéz#51",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/jm_nehez.png",
+    "options": [
+      "Jamaica",
+      "Saint Kitts and Nevis",
+      "Tanzania",
+      "Bahamas"
+    ],
+    "correct": 0,
+    "explanation": "Ez Jamaica zászlójának egy részlete. Sárga átlós kereszt, a rúdnál fekete, felül zöld.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Jamaica"
+  },
+  {
+    "id": "zászlórészlet_nehéz#52",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bs_nehez.png",
+    "options": [
+      "Jamaica",
+      "Saint Lucia",
+      "Bahamas",
+      "Saint Kitts and Nevis"
+    ],
+    "correct": 2,
+    "explanation": "Ez Bahamas zászlójának egy részlete. Fekete háromszög a rúdnál, akvamarin–arany–akvamarin sávok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Bahamas"
+  },
+  {
+    "id": "zászlórészlet_nehéz#53",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bb_nehez.png",
+    "options": [
+      "Ukraine",
+      "Barbados",
+      "Grenada",
+      "Saint Vincent and the Grenadines"
+    ],
+    "correct": 1,
+    "explanation": "Ez Barbados zászlójának egy részlete. Fekete háromágú szigony a sárga sávban, két oldalt kék – Saint Vincentnél jobbra zöld, középen zöld rombuszok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Barbados"
+  },
+  {
+    "id": "zászlórészlet_nehéz#54",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/vc_nehez.png",
+    "options": [
+      "Grenada",
+      "Barbados",
+      "Saint Vincent and the Grenadines",
+      "Saint Lucia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Saint Vincent and the Grenadines zászlójának egy részlete. Három zöld rombusz V alakban a sárga sávon, balra kék, jobbra zöld.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Saint Vincent and the Grenadines"
+  },
+  {
+    "id": "zászlórészlet_nehéz#55",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/lc_nehez.png",
+    "options": [
+      "Saint Lucia",
+      "Bahamas",
+      "Antigua and Barbuda",
+      "Saint Vincent and the Grenadines"
+    ],
+    "correct": 0,
+    "explanation": "Ez Saint Lucia zászlójának egy részlete. Fekete és sárga háromszög fehér szegéllyel, világoskék mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Saint Lucia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#56",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ag_nehez.png",
+    "options": [
+      "Saint Lucia",
+      "Saint Kitts and Nevis",
+      "Grenada",
+      "Antigua and Barbuda"
+    ],
+    "correct": 3,
+    "explanation": "Ez Antigua and Barbuda zászlójának egy részlete. Felkelő arany nap fekete sávon, alatta kék és fehér, két oldalt piros ék.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Antigua and Barbuda"
+  },
+  {
+    "id": "zászlórészlet_nehéz#57",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/kn_nehez.png",
+    "options": [
+      "Trinidad and Tobago",
+      "Saint Kitts and Nevis",
+      "Tanzania",
+      "Jamaica"
+    ],
+    "correct": 1,
+    "explanation": "Ez Saint Kitts and Nevis zászlójának egy részlete. Sárga szegélyű fekete átló két fehér csillaggal, zöld és piros között – Tanzániánál nincs csillag, alul kék.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Saint Kitts and Nevis"
+  },
+  {
+    "id": "zászlórészlet_nehéz#58",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gd_nehez.png",
+    "options": [
+      "Grenada",
+      "Dominica",
+      "Saint Vincent and the Grenadines",
+      "Antigua and Barbuda"
+    ],
+    "correct": 0,
+    "explanation": "Ez Grenada zászlójának egy részlete. Piros keret sárga csillagokkal, középen piros korongban sárga csillag, sárga-zöld háromszögek.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Grenada"
+  },
+  {
+    "id": "zászlórészlet_nehéz#59",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tt_nehez.png",
+    "options": [
+      "Tanzania",
+      "Namibia",
+      "Saint Kitts and Nevis",
+      "Trinidad and Tobago"
+    ],
+    "correct": 3,
+    "explanation": "Ez Trinidad and Tobago zászlójának egy részlete. Fehér szegélyű fekete átló piros mezőn – Tanzániánál sárga szegély, zöld és kék mező.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Közép-Amerika",
+    "_country_name": "Trinidad and Tobago"
+  },
+  {
+    "id": "zászlórészlet_nehéz#60",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tv_nehez.png",
+    "options": [
+      "Niue",
+      "Cook Islands",
+      "Tuvalu",
+      "Fiji"
+    ],
+    "correct": 2,
+    "explanation": "Ez Tuvalu zászlójának egy részlete. Sárga csillagok világoskék mezőn – a Cook-szigetek csillagai fehérek, sötétkéken.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Tuvalu"
+  },
+  {
+    "id": "zászlórészlet_nehéz#61",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/fj_nehez.png",
+    "options": [
+      "Cook Islands",
+      "Tuvalu",
+      "Fiji",
+      "Niue"
+    ],
+    "correct": 2,
+    "explanation": "Ez Fiji zászlójának egy részlete. Címerpajzs teteje világoskék mezőn – Tuvalunál csillagok lennének.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Fiji"
+  },
+  {
+    "id": "zászlórészlet_nehéz#62",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ck_nehez.png",
+    "options": [
+      "Cook Islands",
+      "Nauru",
+      "Tuvalu",
+      "Micronesia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Cook Islands zászlójának egy részlete. Fehér csillagok körben, sötétkék mezőn – Mikronéziánál világoskék a mező.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Cook Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#63",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/fm_nehez.png",
+    "options": [
+      "Somalia",
+      "Micronesia",
+      "Tuvalu",
+      "Cook Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Micronesia zászlójának egy részlete. Több kisebb fehér csillag világoskéken – Szomáliánál egyetlen nagy csillag van.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Micronesia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#64",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/nu_nehez.png",
+    "options": [
+      "Niue",
+      "Fiji",
+      "Cook Islands",
+      "Tuvalu"
+    ],
+    "correct": 0,
+    "explanation": "Ez Niue zászlójának egy részlete. Sárga csillagok a Union Jackben és sárga mező – egyedül Niue ilyen.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Niue"
+  },
+  {
+    "id": "zászlórészlet_nehéz#65",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/nr_nehez.png",
+    "options": [
+      "Solomon Islands",
+      "Nauru",
+      "Micronesia",
+      "Marshall Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Nauru zászlójának egy részlete. Keskeny sárga vízszintes csík, alatta fehér tizenkétágú csillag sötétkéken.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Nauru"
+  },
+  {
+    "id": "zászlórészlet_nehéz#66",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mh_nehez.png",
+    "options": [
+      "Micronesia",
+      "Marshall Islands",
+      "Nauru",
+      "Solomon Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Marshall Islands zászlójának egy részlete. Narancs és fehér, szélesedő átlós sugár kéken.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Marshall Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#67",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sb_nehez.png",
+    "options": [
+      "Solomon Islands",
+      "Tanzania",
+      "Marshall Islands",
+      "Republic of the Congo"
+    ],
+    "correct": 0,
+    "explanation": "Ez Solomon Islands zászlójának egy részlete. Keskeny sárga átló, felette kék, alatta zöld – Tanzániánál a sárga egy fekete sávot szegélyez.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Solomon Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#68",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pw_nehez.png",
+    "options": [
+      "Bangladesh",
+      "Japan",
+      "Laos",
+      "Palau"
+    ],
+    "correct": 3,
+    "explanation": "Ez Palau zászlójának egy részlete. Sárga korong világoskék mezőn, kissé a rúd felé tolva.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Palau"
+  },
+  {
+    "id": "zászlórészlet_nehéz#69",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ki_nehez.png",
+    "options": [
+      "Kiribati",
+      "French Polynesia",
+      "Tuvalu",
+      "Tokelau"
+    ],
+    "correct": 0,
+    "explanation": "Ez Kiribati zászlójának egy részlete. Kék–fehér hullámok, felettük a lemenő nap sugarai.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Kiribati"
+  },
+  {
+    "id": "zászlórészlet_nehéz#70",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pf_nehez.png",
+    "options": [
+      "French Polynesia",
+      "Kiribati",
+      "Tokelau",
+      "Wallis and Futuna"
+    ],
+    "correct": 0,
+    "explanation": "Ez French Polynesia zászlójának egy részlete. Piros–fehér–piros sávok, középen a kenus, napos jelvény széle.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "French Polynesia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#71",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tk_nehez.png",
+    "options": [
+      "Kiribati",
+      "Tokelau",
+      "French Polynesia",
+      "Micronesia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Tokelau zászlójának egy részlete. Sárga kenu vitorlája sötétkék mezőn, fehér csillagokkal.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Tokelau"
+  },
+  {
+    "id": "zászlórészlet_nehéz#72",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/wf_nehez.png",
+    "options": [
+      "Switzerland",
+      "Tonga",
+      "Wallis and Futuna",
+      "Georgia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Wallis and Futuna zászlójának egy részlete. Fehér négyzet piros X-szel, piros mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Wallis and Futuna"
+  },
+  {
+    "id": "zászlórészlet_nehéz#73",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/to_nehez.png",
+    "options": [
+      "Wallis and Futuna",
+      "Tonga",
+      "Switzerland",
+      "Georgia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Tonga zászlójának egy részlete. Fehér négyzet piros kereszttel, körülötte piros mező – Grúziánál a mező fehér.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Tonga"
+  },
+  {
+    "id": "zászlórészlet_nehéz#74",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ws_nehez.png",
+    "options": [
+      "Taiwan",
+      "Cook Islands",
+      "Samoa",
+      "Chile"
+    ],
+    "correct": 2,
+    "explanation": "Ez Samoa zászlójának egy részlete. Kék sarok több fehér csillaggal (Dél Keresztje), piros mező – Tajvannál nap, Chilénél egy csillag.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Samoa"
+  },
+  {
+    "id": "zászlórészlet_nehéz#75",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/vu_nehez.png",
+    "options": [
+      "Solomon Islands",
+      "Vanuatu",
+      "Guyana",
+      "South Africa"
+    ],
+    "correct": 1,
+    "explanation": "Ez Vanuatu zászlójának egy részlete. Fekete szegélyű sárga sáv piros és zöld között – a Dél-afrikai Köztársaságnál fehér szegély és zöld Y.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Vanuatu"
+  },
+  {
+    "id": "zászlórészlet_nehéz#76",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pg_nehez.png",
+    "options": [
+      "Vanuatu",
+      "Papua New Guinea",
+      "Solomon Islands",
+      "Trinidad and Tobago"
+    ],
+    "correct": 1,
+    "explanation": "Ez Papua New Guinea zászlójának egy részlete. Fekete–piros átlós határ, fehér csillagok és a paradicsommadár részlete.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Papua New Guinea"
+  },
+  {
+    "id": "zászlórészlet_nehéz#77",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/nf_nehez.png",
+    "options": [
+      "Côte d'Ivoire (Ivory Coast)",
+      "Norfolk Island",
+      "Nigeria",
+      "Lebanon"
+    ],
+    "correct": 1,
+    "explanation": "Ez Norfolk Island zászlójának egy részlete. Fenyő a fehér sávban, két oldalt zöld – Libanonnál a cédrus vízszintes piros sávok között áll.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "Norfolk Island"
+  },
+  {
+    "id": "zászlórészlet_nehéz#78",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/nc_nehez.png",
+    "options": [
+      "New Caledonia",
+      "Kiribati",
+      "Palau",
+      "French Polynesia"
+    ],
+    "correct": 0,
+    "explanation": "Ez New Caledonia zászlójának egy részlete. Kék–piros–zöld sávok és sárga korong – a kanak zászló.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Óceánia",
+    "_country_name": "New Caledonia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#79",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ad_nehez.png",
+    "options": [
+      "Chad",
+      "Romania",
+      "Moldova",
+      "Andorra"
+    ],
+    "correct": 3,
+    "explanation": "Ez Andorra zászlójának egy részlete. Négyrészes pajzs püspöksüveggel, két tehénnel és piros-sárga pólyákkal – Moldovánál sas tartja a pajzsot.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Andorra"
+  },
+  {
+    "id": "zászlórészlet_nehéz#80",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/md_nehez.png",
+    "options": [
+      "Andorra",
+      "Albania",
+      "Romania",
+      "Moldova"
+    ],
+    "correct": 3,
+    "explanation": "Ez Moldova zászlójának egy részlete. Barna sas, csőrében kereszt, mellén bölényfejes pajzs – Andorránál két tehén és püspöksüveg.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Moldova"
+  },
+  {
+    "id": "zászlórészlet_nehéz#81",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/al_nehez.png",
+    "options": [
+      "Albania",
+      "Montenegro",
+      "Moldova",
+      "Serbia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Albania zászlójának egy részlete. Fekete kétfejű sas vörös mezőn, pajzs és korona nélkül – Montenegró sasa arany, Szerbiáé fehér.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Albania"
+  },
+  {
+    "id": "zászlórészlet_nehéz#82",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/me_nehez.png",
+    "options": [
+      "Moldova",
+      "Montenegro",
+      "Albania",
+      "Serbia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Montenegro zászlójának egy részlete. Arany koronás kétfejű sas, mellén oroszlános pajzs, a zászló szélén arany keret.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Montenegro"
+  },
+  {
+    "id": "zászlórészlet_nehéz#83",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/rs_nehez.png",
+    "options": [
+      "Albania",
+      "Serbia",
+      "Montenegro",
+      "Slovakia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Serbia zászlójának egy részlete. Vörös pajzson fehér kétfejű sas, mellén kereszt négy tűzacéllal, felette korona – Albánia sasa fekete, Montenegróé arany.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Serbia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#84",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/hr_nehez.png",
+    "options": [
+      "Slovakia",
+      "Serbia",
+      "Slovenia",
+      "Croatia"
+    ],
+    "correct": 3,
+    "explanation": "Ez Croatia zászlójának egy részlete. Piros-fehér sakktábla, felette öt kis pajzsból álló korona – Szlovákiánál kettős kereszt, Szerbiánál sas.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Croatia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#85",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sk_nehez.png",
+    "options": [
+      "Croatia",
+      "Serbia",
+      "Slovenia",
+      "Slovakia"
+    ],
+    "correct": 3,
+    "explanation": "Ez Slovakia zászlójának egy részlete. Fehér kettős kereszt piros pajzson, alatta három kék halom – Szlovéniánál a Triglav csúcsai és csillagok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Slovakia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#86",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/si_nehez.png",
+    "options": [
+      "Croatia",
+      "Serbia",
+      "Slovenia",
+      "Slovakia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Slovenia zászlójának egy részlete. Kék pajzson a Triglav fehér hármas csúcsa, felette három sárga csillag, piros szegély – Szlovákiánál kettős kereszt.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Slovenia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#87",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/es_nehez.png",
+    "options": [
+      "Portugal",
+      "Spain",
+      "San Marino",
+      "Andorra"
+    ],
+    "correct": 1,
+    "explanation": "Ez Spain zászlójának egy részlete. Herkules oszlopai, koronás pajzs Kasztília várával és León oroszlánjával – Portugáliánál armilláris gömb.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Spain"
+  },
+  {
+    "id": "zászlórészlet_nehéz#88",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pt_nehez.png",
+    "options": [
+      "Portugal",
+      "Brazil",
+      "Andorra",
+      "Spain"
+    ],
+    "correct": 0,
+    "explanation": "Ez Portugal zászlójának egy részlete. Sárga armilláris gömb, rajta fehér pajzs öt kék kis pajzzsal és hét várral – Spanyolországnál Herkules oszlopai.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Portugal"
+  },
+  {
+    "id": "zászlórészlet_nehéz#89",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sm_nehez.png",
+    "options": [
+      "Monaco",
+      "Andorra",
+      "San Marino",
+      "Vatican City"
+    ],
+    "correct": 2,
+    "explanation": "Ez San Marino zászlójának egy részlete. Három tornyos hegy (Titano) koronás pajzson, babér- és tölgyág, LIBERTAS szalag, fehér és világoskék mező.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "San Marino"
+  },
+  {
+    "id": "zászlórészlet_nehéz#90",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/va_nehez.png",
+    "options": [
+      "Liechtenstein",
+      "San Marino",
+      "Andorra",
+      "Vatican City"
+    ],
+    "correct": 3,
+    "explanation": "Ez Vatican City zászlójának egy részlete. Keresztbe tett arany és ezüst kulcs, felettük pápai tiara a fehér mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Vatican City"
+  },
+  {
+    "id": "zászlórészlet_nehéz#91",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/li_nehez.png",
+    "options": [
+      "Monaco",
+      "Haiti",
+      "Liechtenstein",
+      "Andorra"
+    ],
+    "correct": 2,
+    "explanation": "Ez Liechtenstein zászlójának egy részlete. Arany fejedelmi korona a kék felső sávban – Haitinél fehér négyzetben címer van középen.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Liechtenstein"
+  },
+  {
+    "id": "zászlórészlet_nehéz#92",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mt_nehez.png",
+    "options": [
+      "Georgia",
+      "Malta",
+      "Tonga",
+      "Switzerland"
+    ],
+    "correct": 1,
+    "explanation": "Ez Malta zászlójának egy részlete. Ezüst György-kereszt piros szegéllyel a fehér mező sarkában.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Malta"
+  },
+  {
+    "id": "zászlórészlet_nehéz#93",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cy_nehez.png",
+    "options": [
+      "Cyprus",
+      "Eritrea",
+      "Lebanon",
+      "Greece"
+    ],
+    "correct": 0,
+    "explanation": "Ez Cyprus zászlójának egy részlete. Rézszínű szigettérkép, alatta két zöld olajág fehér mezőn – Eritreánál az olajág arany, piros háromszögön.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Európa",
+    "_country_name": "Cyprus"
+  },
+  {
+    "id": "zászlórészlet_nehéz#94",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/af_nehez.png",
+    "options": [
+      "Cambodia",
+      "Brunei",
+      "Iran",
+      "Afghanistan"
+    ],
+    "correct": 3,
+    "explanation": "Ez Afghanistan zászlójának egy részlete. Fehér mecset mihrábbal és minbarral, búzakoszorú, fekete-piros-zöld függőleges sávok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Afghanistan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#95",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bt_nehez.png",
+    "options": [
+      "China",
+      "Bhutan",
+      "Sri Lanka",
+      "Cambodia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Bhutan zászlójának egy részlete. Fehér sárkány drágakövekkel a karmában, sárga-narancs átlós mező.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Bhutan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#96",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/kh_nehez.png",
+    "options": [
+      "Thailand",
+      "Cambodia",
+      "Myanmar",
+      "Laos"
+    ],
+    "correct": 1,
+    "explanation": "Ez Cambodia zászlójának egy részlete. Fehér, háromtornyos templom (Angkor Wat) a piros sávban – Thaiföldnél és Laosznál nincs épület.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Cambodia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#97",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/lk_nehez.png",
+    "options": [
+      "India",
+      "Bhutan",
+      "Sri Lanka",
+      "Brunei"
+    ],
+    "correct": 2,
+    "explanation": "Ez Sri Lanka zászlójának egy részlete. Arany oroszlán karddal gesztenyebarna mezőn, a sarkokban bódhifa-levelek.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Sri Lanka"
+  },
+  {
+    "id": "zászlórészlet_nehéz#98",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ir_nehez.png",
+    "options": [
+      "Iran",
+      "Tajikistan",
+      "India",
+      "Afghanistan"
+    ],
+    "correct": 0,
+    "explanation": "Ez Iran zászlójának egy részlete. Piros stilizált jelvény a fehér sávban, a sávhatárokon fehér kúfi írás – Tádzsikisztánnál korona és csillagok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Iran"
+  },
+  {
+    "id": "zászlórészlet_nehéz#99",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/in_nehez.png",
+    "options": [
+      "Côte d'Ivoire (Ivory Coast)",
+      "Niger",
+      "India",
+      "Ireland"
+    ],
+    "correct": 2,
+    "explanation": "Ez India zászlójának egy részlete. Sötétkék, 24 küllős kerék (Asóka-csakra) a fehér sávban – Nigernél narancs korong.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "India"
+  },
+  {
+    "id": "zászlórészlet_nehéz#100",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/kg_nehez.png",
+    "options": [
+      "China",
+      "North Macedonia",
+      "Kazakhstan",
+      "Kyrgyzstan"
+    ],
+    "correct": 3,
+    "explanation": "Ez Kyrgyzstan zászlójának egy részlete. Sárga nap 40 sugárral, közepén a jurta tetőkoszorúja (tündük) piros mezőn – Észak-Macedóniánál nyolc egyenes sugár.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Kyrgyzstan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#101",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/kz_nehez.png",
+    "options": [
+      "Kyrgyzstan",
+      "Palau",
+      "Kazakhstan",
+      "Ukraine"
+    ],
+    "correct": 2,
+    "explanation": "Ez Kazakhstan zászlójának egy részlete. Arany nap alatt szárnyaló sztyeppei sas égkék mezőn, a rúdnál arany díszítősáv.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Kazakhstan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#102",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mn_nehez.png",
+    "options": [
+      "Bhutan",
+      "Mongolia",
+      "Kyrgyzstan",
+      "China"
+    ],
+    "correct": 1,
+    "explanation": "Ez Mongolia zászlójának egy részlete. Sárga szojombó jel (láng, nap, hold, háromszögek, jin-jang) a piros rúdsávon.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Mongolia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#103",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tj_nehez.png",
+    "options": [
+      "Iran",
+      "Bulgaria",
+      "Hungary",
+      "Tajikistan"
+    ],
+    "correct": 3,
+    "explanation": "Ez Tajikistan zászlójának egy részlete. Arany korona, fölötte félkörben hét csillag a fehér sávban – Iránnál piros jelvény és kúfi írás.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Tajikistan"
+  },
+  {
+    "id": "zászlórészlet_nehéz#104",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bn_nehez.png",
+    "options": [
+      "Brunei",
+      "Malaysia",
+      "Bhutan",
+      "Cambodia"
+    ],
+    "correct": 0,
+    "explanation": "Ez Brunei zászlójának egy részlete. Piros állami jelvény (napernyő, szárnyak, félhold, kezek) a fekete-fehér átlós sávon, sárga mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Brunei"
+  },
+  {
+    "id": "zászlórészlet_nehéz#105",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/lb_nehez.png",
+    "options": [
+      "Lebanon",
+      "Norfolk Island",
+      "Cyprus",
+      "Canada"
+    ],
+    "correct": 0,
+    "explanation": "Ez Lebanon zászlójának egy részlete. Zöld libanoni cédrus csúcsa a fehér sávban, felette piros – a Norfolk-szigetnél fenyő, két oldalt zöld.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Lebanon"
+  },
+  {
+    "id": "zászlórészlet_nehéz#106",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/hk_nehez.png",
+    "options": [
+      "Hong Kong",
+      "Macao",
+      "China",
+      "Vietnam"
+    ],
+    "correct": 0,
+    "explanation": "Ez Hong Kong zászlójának egy részlete. Fehér ötszirmú bauhínia, minden szirmon piros csillag, piros mezőn – Makaónál lótusz zöld mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Hong Kong"
+  },
+  {
+    "id": "zászlórészlet_nehéz#107",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mo_nehez.png",
+    "options": [
+      "Portugal",
+      "Hong Kong",
+      "China",
+      "Macao"
+    ],
+    "correct": 3,
+    "explanation": "Ez Macao zászlójának egy részlete. Fehér lótusz híd és víz felett, öt sárga csillag ívben, zöld mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Ázsia",
+    "_country_name": "Macao"
+  },
+  {
+    "id": "zászlórészlet_nehéz#108",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ao_nehez.png",
+    "options": [
+      "Mozambique",
+      "Angola",
+      "Zambia",
+      "Zimbabwe"
+    ],
+    "correct": 1,
+    "explanation": "Ez Angola zászlójának egy részlete. Sárga fogaskerék-fél, bozótvágó kés és csillag piros-fekete mezőn – Mozambiknál Kalasnyikov és kapa.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Angola"
+  },
+  {
+    "id": "zászlórészlet_nehéz#109",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/mz_nehez.png",
+    "options": [
+      "Zimbabwe",
+      "Angola",
+      "Kenya",
+      "Mozambique"
+    ],
+    "correct": 3,
+    "explanation": "Ez Mozambique zászlójának egy részlete. Kalasnyikov, kapa és nyitott könyv sárga csillagon, piros háromszögben.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Mozambique"
+  },
+  {
+    "id": "zászlórészlet_nehéz#110",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ke_nehez.png",
+    "options": [
+      "Eswatini (Swaziland)",
+      "Uganda",
+      "Malawi",
+      "Kenya"
+    ],
+    "correct": 3,
+    "explanation": "Ez Kenya zászlójának egy részlete. Álló piros-fekete-fehér maszáj pajzs két keresztbe tett lándzsával – Szváziföld pajzsa vízszintesen fekszik.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Kenya"
+  },
+  {
+    "id": "zászlórészlet_nehéz#111",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sz_nehez.png",
+    "options": [
+      "Lesotho",
+      "Kenya",
+      "Uganda",
+      "Eswatini (Swaziland)"
+    ],
+    "correct": 3,
+    "explanation": "Ez Eswatini (Swaziland) zászlójának egy részlete. Fekvő fekete-fehér nguni pajzs, lándzsák és tollbojtok, kék-sárga-piros sávok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Eswatini (Swaziland)"
+  },
+  {
+    "id": "zászlórészlet_nehéz#112",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ls_nehez.png",
+    "options": [
+      "Sierra Leone",
+      "Botswana",
+      "Eswatini (Swaziland)",
+      "Lesotho"
+    ],
+    "correct": 3,
+    "explanation": "Ez Lesotho zászlójának egy részlete. Fekete basotho kalap (mokorotlo) a fehér sávban, kék és zöld között.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Lesotho"
+  },
+  {
+    "id": "zászlórészlet_nehéz#113",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ug_nehez.png",
+    "options": [
+      "Kenya",
+      "Malawi",
+      "Uganda",
+      "Zambia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Uganda zászlójának egy részlete. Koronás daru fehér korongban, fekete-sárga-piros sávokon.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Uganda"
+  },
+  {
+    "id": "zászlórészlet_nehéz#114",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/zm_nehez.png",
+    "options": [
+      "Uganda",
+      "Zimbabwe",
+      "Angola",
+      "Zambia"
+    ],
+    "correct": 3,
+    "explanation": "Ez Zambia zászlójának egy részlete. Narancs halászsas kiterjesztett szárnnyal a zöld mező jobb felső részén, alatta piros-fekete-narancs sávok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Zambia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#115",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/zw_nehez.png",
+    "options": [
+      "Uganda",
+      "Mozambique",
+      "Zambia",
+      "Zimbabwe"
+    ],
+    "correct": 3,
+    "explanation": "Ez Zimbabwe zászlójának egy részlete. Sárga zimbabwei kőmadár piros csillagon, fehér háromszögben.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Zimbabwe"
+  },
+  {
+    "id": "zászlórészlet_nehéz#116",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gq_nehez.png",
+    "options": [
+      "Czechia",
+      "Djibouti",
+      "Equatorial Guinea",
+      "Bahamas"
+    ],
+    "correct": 2,
+    "explanation": "Ez Equatorial Guinea zászlójának egy részlete. Ezüst pajzs selyemgyapotfával, felette hat sárga csillag, a fehér sávban.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Equatorial Guinea"
+  },
+  {
+    "id": "zászlórészlet_nehéz#117",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/er_nehez.png",
+    "options": [
+      "Eritrea",
+      "South Sudan",
+      "Cyprus",
+      "Guyana"
+    ],
+    "correct": 0,
+    "explanation": "Ez Eritrea zászlójának egy részlete. Arany olajág, körülötte olajág-koszorú, piros háromszögön.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Afrika",
+    "_country_name": "Eritrea"
+  },
+  {
+    "id": "zászlórészlet_nehéz#118",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ar_nehez.png",
+    "options": [
+      "Nicaragua",
+      "Argentina",
+      "Uruguay",
+      "El Salvador"
+    ],
+    "correct": 1,
+    "explanation": "Ez Argentina zászlójának egy részlete. Arcos Május-nap a fehér sáv közepén, égkék sávok fent-lent – Uruguaynál a nap a bal felső sarokban áll.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Argentina"
+  },
+  {
+    "id": "zászlórészlet_nehéz#119",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/uy_nehez.png",
+    "options": [
+      "Argentina",
+      "Greece",
+      "Kazakhstan",
+      "Uruguay"
+    ],
+    "correct": 3,
+    "explanation": "Ez Uruguay zászlójának egy részlete. Arcos nap a bal felső fehér négyzetben, mellette kék-fehér csíkok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Uruguay"
+  },
+  {
+    "id": "zászlórészlet_nehéz#120",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/br_nehez.png",
+    "options": [
+      "Paraguay",
+      "Portugal",
+      "Brazil",
+      "Bolivia"
+    ],
+    "correct": 2,
+    "explanation": "Ez Brazil zászlójának egy részlete. Sötétkék égi gömb fehér csillagképekkel, sárga rombusz és zöld mező széle.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Brazil"
+  },
+  {
+    "id": "zászlórészlet_nehéz#121",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ca_nehez.png",
+    "options": [
+      "Canada",
+      "Austria",
+      "Peru",
+      "Lebanon"
+    ],
+    "correct": 0,
+    "explanation": "Ez Canada zászlójának egy részlete. Piros juharlevél csúcsai a fehér négyzetben – Perunál a fehér sáv üres.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Canada"
+  },
+  {
+    "id": "zászlórészlet_nehéz#122",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ec_nehez.png",
+    "options": [
+      "Venezuela",
+      "Ecuador",
+      "Bolivia",
+      "Colombia"
+    ],
+    "correct": 1,
+    "explanation": "Ez Ecuador zászlójának egy részlete. Kondor a címer tetején, alatta Chimborazo és gőzhajó – Kolumbia zászlaján nincs címer.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Ecuador"
+  },
+  {
+    "id": "zászlórészlet_nehéz#123",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bo_nehez.png",
+    "options": [
+      "Lithuania",
+      "Bolivia",
+      "Ghana",
+      "Ecuador"
+    ],
+    "correct": 1,
+    "explanation": "Ez Bolivia zászlójának egy részlete. Címer a sárga sávban: Potosí-hegy, alpaka, kenyérfa, fölötte kondor – Ecuadornál sárga-kék-piros a sávok rendje.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Bolivia"
+  },
+  {
+    "id": "zászlórészlet_nehéz#124",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/py_nehez.png",
+    "options": [
+      "Croatia",
+      "Netherlands",
+      "Luxembourg",
+      "Paraguay"
+    ],
+    "correct": 3,
+    "explanation": "Ez Paraguay zászlójának egy részlete. Sárga csillag pálma- és olajág-koszorúban, a pecsét közepén – Hollandiánál nincs jelvény.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Amerika",
+    "_country_name": "Paraguay"
+  },
+  {
+    "id": "zászlórészlet_nehéz#125",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ky_nehez.png",
+    "options": [
+      "Montserrat",
+      "Cayman Islands",
+      "British Virgin Islands",
+      "Turks and Caicos Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Cayman Islands zászlójának egy részlete. Zöld teknős a sisakdíszen, alatta oroszlán, hullámok és három zöld csillag.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Cayman Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#126",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bm_nehez.png",
+    "options": [
+      "Falkland Islands",
+      "Bermuda",
+      "Cayman Islands",
+      "Montserrat"
+    ],
+    "correct": 1,
+    "explanation": "Ez Bermuda zászlójának egy részlete. Piros mezőn vörös oroszlán, kezében a Sea Venture hajótörésének képe.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Bermuda"
+  },
+  {
+    "id": "zászlórészlet_nehéz#127",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ms_nehez.png",
+    "options": [
+      "Cayman Islands",
+      "Montserrat",
+      "Saint Helena",
+      "British Virgin Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Montserrat zászlójának egy részlete. Zöld ruhás nő hárfával, keresztet ölelve, kék-barna pajzson.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Montserrat"
+  },
+  {
+    "id": "zászlórészlet_nehéz#128",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/vg_nehez.png",
+    "options": [
+      "Montserrat",
+      "Cayman Islands",
+      "British Virgin Islands",
+      "Turks and Caicos Islands"
+    ],
+    "correct": 2,
+    "explanation": "Ez British Virgin Islands zászlójának egy részlete. Fehér ruhás Szent Orsolya lámpásokkal zöld pajzson, alatta VIGILATE szalag.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "British Virgin Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#129",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/tc_nehez.png",
+    "options": [
+      "Turks and Caicos Islands",
+      "Cayman Islands",
+      "Anguilla",
+      "Montserrat"
+    ],
+    "correct": 0,
+    "explanation": "Ez Turks and Caicos Islands zászlójának egy részlete. Sárga pajzs kagylóval, homárral és kaktusszal.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Turks and Caicos Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#130",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/ai_nehez.png",
+    "options": [
+      "Falkland Islands",
+      "Turks and Caicos Islands",
+      "Bermuda",
+      "Anguilla"
+    ],
+    "correct": 3,
+    "explanation": "Ez Anguilla zászlójának egy részlete. Három narancssárga delfin körben fehér pajzson, alul kék sáv.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Anguilla"
+  },
+  {
+    "id": "zászlórészlet_nehéz#131",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/fk_nehez.png",
+    "options": [
+      "South Georgia and the South Sandwich Islands",
+      "Falkland Islands",
+      "Saint Helena",
+      "Pitcairn Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Falkland Islands zászlójának egy részlete. Kos a pajzs felső részén, alatta a Desire vitorlás és hullámok.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Falkland Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#132",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gs_nehez.png",
+    "options": [
+      "Pitcairn Islands",
+      "Falkland Islands",
+      "South Georgia and the South Sandwich Islands",
+      "Saint Helena"
+    ],
+    "correct": 2,
+    "explanation": "Ez South Georgia and the South Sandwich Islands zászlójának egy részlete. Fóka és pingvin tartja a pajzsot, tetején rénszarvas.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "South Georgia and the South Sandwich Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#133",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pn_nehez.png",
+    "options": [
+      "Saint Helena",
+      "Pitcairn Islands",
+      "South Georgia and the South Sandwich Islands",
+      "Falkland Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez Pitcairn Islands zászlójának egy részlete. Zöld pajzs horgonnyal és Bibliával, felette talicska és miro-ág.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Pitcairn Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#134",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sh_nehez.png",
+    "options": [
+      "Pitcairn Islands",
+      "Montserrat",
+      "Saint Helena",
+      "Falkland Islands"
+    ],
+    "correct": 2,
+    "explanation": "Ez Saint Helena zászlójának egy részlete. A pajzs felső részén lilemadár sárga mezőn, alatta vitorlás és sziklás part.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Saint Helena"
+  },
+  {
+    "id": "zászlórészlet_nehéz#135",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/io_nehez.png",
+    "options": [
+      "Kiribati",
+      "Fiji",
+      "Tuvalu",
+      "British Indian Ocean Territory"
+    ],
+    "correct": 3,
+    "explanation": "Ez British Indian Ocean Territory zászlójának egy részlete. Pálmafa és korona hullámzó kék-fehér csíkokon.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "British Indian Ocean Territory"
+  },
+  {
+    "id": "zászlórészlet_nehéz#136",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/vi_nehez.png",
+    "options": [
+      "American Samoa",
+      "U.S. Virgin Islands",
+      "Puerto Rico",
+      "United States"
+    ],
+    "correct": 1,
+    "explanation": "Ez U.S. Virgin Islands zászlójának egy részlete. Sárga sas csillagsávos pajzzsal, karmában olajág és nyilak, két oldalt V és I betű.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "U.S. Virgin Islands"
+  },
+  {
+    "id": "zászlórészlet_nehéz#137",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/as_nehez.png",
+    "options": [
+      "Guam",
+      "American Samoa",
+      "United States",
+      "U.S. Virgin Islands"
+    ],
+    "correct": 1,
+    "explanation": "Ez American Samoa zászlójának egy részlete. Fehérfejű rétisas, karmában szamoai harci bot és légycsapó, fehér háromszögben.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "American Samoa"
+  },
+  {
+    "id": "zászlórészlet_nehéz#138",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gu_nehez.png",
+    "options": [
+      "Guam",
+      "U.S. Virgin Islands",
+      "Puerto Rico",
+      "American Samoa"
+    ],
+    "correct": 0,
+    "explanation": "Ez Guam zászlójának egy részlete. Pecsét alja: kenu vitorlával, pálmatörzs és homokos part, piros keret kék mezőn.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Guam"
+  },
+  {
+    "id": "zászlórészlet_nehéz#139",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/sx_nehez.png",
+    "options": [
+      "Bonaire, Sint Eustatius and Saba",
+      "Sint Maarten",
+      "Aruba",
+      "Curaçao"
+    ],
+    "correct": 1,
+    "explanation": "Ez Sint Maarten zászlójának egy részlete. Pajzs a philipsburgi bírósági épülettel, mögötte nap és pelikán, fehér háromszögben.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Sint Maarten"
+  },
+  {
+    "id": "zászlórészlet_nehéz#140",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/pm_nehez.png",
+    "options": [
+      "Saint Pierre and Miquelon",
+      "Martinique",
+      "Guadeloupe",
+      "Réunion"
+    ],
+    "correct": 0,
+    "explanation": "Ez Saint Pierre and Miquelon zászlójának egy részlete. Sárga vitorlás hajó kék hullámokon, a rúdnál baszk, breton és normann jelvény.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Saint Pierre and Miquelon"
+  },
+  {
+    "id": "zászlórészlet_nehéz#141",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gp_nehez.png",
+    "options": [
+      "Guadeloupe",
+      "Saint Barthélemy",
+      "Saint Pierre and Miquelon",
+      "Martinique"
+    ],
+    "correct": 0,
+    "explanation": "Ez Guadeloupe zászlójának egy részlete. Sárga nap cukornáddal fekete mezőn, felette kék sáv arany liliomokkal.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Guadeloupe"
+  },
+  {
+    "id": "zászlórészlet_nehéz#142",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/bl_nehez.png",
+    "options": [
+      "Saint Pierre and Miquelon",
+      "Guadeloupe",
+      "Saint Barthélemy",
+      "Mayotte"
+    ],
+    "correct": 2,
+    "explanation": "Ez Saint Barthélemy zászlójának egy részlete. Liliomok, máltai kereszt és koronák a pajzson, fölötte várkorona, két pelikán, OUANALAO szalag.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Saint Barthélemy"
+  },
+  {
+    "id": "zászlórészlet_nehéz#143",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/yt_nehez.png",
+    "options": [
+      "Réunion",
+      "Saint Barthélemy",
+      "Saint Pierre and Miquelon",
+      "Mayotte"
+    ],
+    "correct": 3,
+    "explanation": "Ez Mayotte zászlójának egy részlete. Két csikóhal tartja a pajzsot holdsarlóval és piros virágokkal.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Mayotte"
+  },
+  {
+    "id": "zászlórészlet_nehéz#144",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/cx_nehez.png",
+    "options": [
+      "Christmas Island",
+      "Cook Islands",
+      "Nauru",
+      "Solomon Islands"
+    ],
+    "correct": 0,
+    "explanation": "Ez Christmas Island zászlójának egy részlete. Arany fregattmadár zöld mezőn, a sárga korongban a sziget zöld térképe.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Christmas Island"
+  },
+  {
+    "id": "zászlórészlet_nehéz#145",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/gi_nehez.png",
+    "options": [
+      "Canada",
+      "Jersey",
+      "Gibraltar",
+      "Malta"
+    ],
+    "correct": 2,
+    "explanation": "Ez Gibraltar zászlójának egy részlete. Piros háromtornyú vár fehér mezőn, alatta lógó arany kulcs.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Gibraltar"
+  },
+  {
+    "id": "zászlórészlet_nehéz#146",
+    "question": "Melyik ország zászlajából származik a részlet? (nehéz)",
+    "logo_path": "data/flags/crop_nehez/je_nehez.png",
+    "options": [
+      "Jersey",
+      "Denmark",
+      "United Kingdom",
+      "Guernsey"
+    ],
+    "correct": 0,
+    "explanation": "Ez Jersey zászlójának egy részlete. Piros pajzs három arany leopárddal, felette korona, a piros András-kereszt tetején.",
+    "topic": "zászlórészlet_nehéz",
+    "region": "Területek",
+    "_country_name": "Jersey"
+  }
+]

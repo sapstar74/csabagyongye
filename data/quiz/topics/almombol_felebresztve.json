@@ -1,0 +1,786 @@
+[
+  {
+    "id": "almombol_felebresztve#0",
+    "question": "Ki az előadó?",
+    "options": [
+      "Green Day",
+      "Blink-182",
+      "Sum 41",
+      "Good Charlotte"
+    ],
+    "correct": 0,
+    "explanation": "Green Day – Basket Case",
+    "audio_file": "nemzetkozi_zenekarok/114_Green_Day_Basket_Case.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#1",
+    "question": "Ki az előadó?",
+    "options": [
+      "Green Day",
+      "Blink-182",
+      "Sum 41",
+      "The Offspring"
+    ],
+    "correct": 0,
+    "explanation": "Green Day – Boulevard of Broken Dreams",
+    "audio_file": "nemzetkozi_zenekarok/107_Green_Day.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#2",
+    "question": "Ki az előadó?",
+    "options": [
+      "Journey",
+      "Foreigner",
+      "Boston",
+      "REO Speedwagon"
+    ],
+    "correct": 0,
+    "explanation": "Journey – Don't Stop Believin'",
+    "audio_file": "one_hit_wonders/Journey - Dont Stop Believin.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#3",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lynyrd Skynyrd",
+      "ZZ Top",
+      "The Allman Brothers Band",
+      "Creedence Clearwater Revival"
+    ],
+    "correct": 0,
+    "explanation": "Lynyrd Skynyrd – Sweet Home Alabama",
+    "audio_file": "nemzetkozi_zenekarok/115_Lynyrd_Skynyrd_Sweet_Home_Alabama.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#4",
+    "question": "Ki az előadó?",
+    "options": [
+      "Goo Goo Dolls",
+      "Third Eye Blind",
+      "Matchbox Twenty",
+      "Counting Crows"
+    ],
+    "correct": 0,
+    "explanation": "Goo Goo Dolls – Iris",
+    "audio_file": "nemzetkozi_zenekarok/116_Goo_Goo_Dolls_Iris.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#5",
+    "question": "Ki az előadó?",
+    "options": [
+      "Jefferson Airplane",
+      "The Doors",
+      "Janis Joplin",
+      "Grateful Dead"
+    ],
+    "correct": 0,
+    "explanation": "Jefferson Airplane – Somebody to Love",
+    "audio_file": "nemzetkozi_zenekarok/105_Jefferson_Airplane.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#6",
+    "question": "Ki az előadó?",
+    "options": [
+      "WALK THE MOON",
+      "Imagine Dragons",
+      "OneRepublic",
+      "Fun."
+    ],
+    "correct": 0,
+    "explanation": "WALK THE MOON – Shut Up and Dance",
+    "audio_file": "one_hit_wonders/49_WALK THE MOON_Shut Up and Dance.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#7",
+    "question": "Ki az előadó?",
+    "options": [
+      "Big Mountain",
+      "UB40",
+      "Inner Circle",
+      "Shaggy"
+    ],
+    "correct": 0,
+    "explanation": "Big Mountain – Baby, I Love Your Way",
+    "audio_file": "one_hit_wonders/Big Mountain - Baby I Love Your Way.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#8",
+    "question": "Ki az előadó?",
+    "options": [
+      "Plain White T's",
+      "The Fray",
+      "Augustana",
+      "Secondhand Serenade"
+    ],
+    "correct": 0,
+    "explanation": "Plain White T's – Hey There Delilah",
+    "audio_file": "one_hit_wonders/Plain White Ts - Hey There Delilah.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#9",
+    "question": "Ki az előadó?",
+    "options": [
+      "Taco",
+      "Falco",
+      "Peter Schilling",
+      "Nena"
+    ],
+    "correct": 0,
+    "explanation": "Taco – Puttin' on the Ritz",
+    "audio_file": "one_hit_wonders/Taco - Puttin on the Ritz.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#10",
+    "question": "Ki az előadó?",
+    "options": [
+      "Jimmy Cliff",
+      "Johnny Nash",
+      "Bob Marley",
+      "Toots and the Maytals"
+    ],
+    "correct": 0,
+    "explanation": "Jimmy Cliff – I Can See Clearly Now",
+    "audio_file": "one_hit_wonders/Jimmy Cliff - I Can See Clearly Now.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#11",
+    "question": "Ki az előadó?",
+    "options": [
+      "fun.",
+      "Imagine Dragons",
+      "Foster the People",
+      "Walk the Moon"
+    ],
+    "correct": 0,
+    "explanation": "fun. – Some Nights",
+    "audio_file": "one_hit_wonders/37_fun._Some Nights.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#12",
+    "question": "Ki az előadó?",
+    "options": [
+      "fun.",
+      "The Lumineers",
+      "Of Monsters and Men",
+      "Passion Pit"
+    ],
+    "correct": 0,
+    "explanation": "fun. – We Are Young",
+    "audio_file": "one_hit_wonders/38_fun._We Are Young.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#13",
+    "question": "Ki az előadó?",
+    "options": [
+      "Wheatus",
+      "Bowling for Soup",
+      "Sum 41",
+      "Good Charlotte"
+    ],
+    "correct": 0,
+    "explanation": "Wheatus – Teenage Dirtbag",
+    "audio_file": "one_hit_wonders/01_Wheatus_Teenage Dirtbag.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#14",
+    "question": "Ki az előadó?",
+    "options": [
+      "Inner Circle",
+      "Shaggy",
+      "Sean Paul",
+      "Bob Marley"
+    ],
+    "correct": 0,
+    "explanation": "Inner Circle – Bad Boys",
+    "audio_file": "one_hit_wonders/Inner Circle - Bad Boys.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#15",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ram Jam",
+      "Led Zeppelin",
+      "CCR",
+      "Steppenwolf"
+    ],
+    "correct": 0,
+    "explanation": "Ram Jam – Black Betty",
+    "audio_file": "one_hit_wonders/66. RamJam - Black Betty.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#16",
+    "question": "Ki az előadó?",
+    "options": [
+      "Billy Paul",
+      "Barry White",
+      "Marvin Gaye",
+      "Bill Withers"
+    ],
+    "correct": 0,
+    "explanation": "Billy Paul – Me and Mrs. Jones",
+    "audio_file": "one_hit_wonders/Billy Paul - Me And Mrs. Jones.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#17",
+    "question": "Ki az előadó?",
+    "options": [
+      "Marc Cohn",
+      "Bruce Springsteen",
+      "Billy Joel",
+      "Elton John"
+    ],
+    "correct": 0,
+    "explanation": "Marc Cohn – Walking in Memphis",
+    "audio_file": "one_hit_wonders/Marc Cohn - Walking in Memphis.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#18",
+    "question": "Ki az előadó?",
+    "options": [
+      "T. Rex",
+      "Slade",
+      "Sweet",
+      "Mott the Hoople"
+    ],
+    "correct": 0,
+    "explanation": "T. Rex – 20th Century Boy",
+    "audio_file": "nemzetkozi_zenekarok/117_T_Rex_20th_Century_Boy.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#19",
+    "question": "Ki az előadó?",
+    "options": [
+      "Carl Douglas",
+      "Boney M.",
+      "Village People",
+      "KC and the Sunshine Band"
+    ],
+    "correct": 0,
+    "explanation": "Carl Douglas – Kung Fu Fighting",
+    "audio_file": "one_hit_wonders/Carl Douglas - Kung Fu Fighting.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#20",
+    "question": "Ki az előadó?",
+    "options": [
+      "London Beat",
+      "Swing Out Sister",
+      "Lisa Stansfield",
+      "Soul II Soul"
+    ],
+    "correct": 0,
+    "explanation": "London Beat – I've Been Thinking About You",
+    "audio_file": "one_hit_wonders/London Beat - Ive Been Thinking About You.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#21",
+    "question": "Ki az előadó?",
+    "options": [
+      "Fools Garden",
+      "The Cranberries",
+      "Sixpence None the Richer",
+      "Savage Garden"
+    ],
+    "correct": 0,
+    "explanation": "Fools Garden – Lemon Tree",
+    "audio_file": "one_hit_wonders/70_Fools Garden_Lemon Tree.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#22",
+    "question": "Ki az előadó?",
+    "options": [
+      "Technotronic",
+      "Black Box",
+      "C+C Music Factory",
+      "Snap!"
+    ],
+    "correct": 0,
+    "explanation": "Technotronic – Pump Up the Jam",
+    "audio_file": "one_hit_wonders/Technotronic - Pump Up the Jam.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#23",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Proclaimers",
+      "Dexys Midnight Runners",
+      "The Waterboys",
+      "Simple Minds"
+    ],
+    "correct": 0,
+    "explanation": "The Proclaimers – I'm Gonna Be (500 Miles)",
+    "audio_file": "one_hit_wonders/The Proclaimers - 500 Miles.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#24",
+    "question": "Ki az előadó?",
+    "options": [
+      "Sir Mix-A-Lot",
+      "Vanilla Ice",
+      "MC Hammer",
+      "Tone Lōc"
+    ],
+    "correct": 0,
+    "explanation": "Sir Mix-A-Lot – Baby Got Back",
+    "audio_file": "one_hit_wonders/Sir Mix-A-Lot - Baby Got Back.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#25",
+    "question": "Ki az előadó?",
+    "options": [
+      "New Radicals",
+      "Counting Crows",
+      "Third Eye Blind",
+      "Semisonic"
+    ],
+    "correct": 0,
+    "explanation": "New Radicals – You Get What You Give",
+    "audio_file": "one_hit_wonders/New Radicals - You Get What You Give.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#26",
+    "question": "Ki az előadó?",
+    "options": [
+      "Bow Wow Wow",
+      "The B-52's",
+      "Devo",
+      "Talking Heads"
+    ],
+    "correct": 0,
+    "explanation": "Bow Wow Wow – I Want Candy",
+    "audio_file": "one_hit_wonders/Bow Wow Wow - I Want Candy.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#27",
+    "question": "Ki az előadó?",
+    "options": [
+      "The Buggles",
+      "Gary Numan",
+      "Kraftwerk",
+      "Human League"
+    ],
+    "correct": 0,
+    "explanation": "The Buggles – Video Killed the Radio Star",
+    "audio_file": "one_hit_wonders/16_The Buggles_Video Killed The Radio Star.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#28",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cascada",
+      "ATB",
+      "Scooter",
+      "Groove Coverage"
+    ],
+    "correct": 0,
+    "explanation": "Cascada – Everytime We Touch",
+    "audio_file": "one_hit_wonders/Cascada - Everytime We Touch.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#29",
+    "question": "Ki az előadó?",
+    "options": [
+      "Daniel Powter",
+      "James Blunt",
+      "Jason Mraz",
+      "John Mayer"
+    ],
+    "correct": 0,
+    "explanation": "Daniel Powter – Bad Day",
+    "audio_file": "one_hit_wonders/08_Daniel Powter_Bad Day.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#30",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cheryl Lynn",
+      "Chaka Khan",
+      "Donna Summer",
+      "Gloria Gaynor"
+    ],
+    "correct": 0,
+    "explanation": "Cheryl Lynn – Got to Be Real",
+    "audio_file": "one_hit_wonders/Cheryl Lynn - Got to Be Real.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#31",
+    "question": "Ki az előadó?",
+    "options": [
+      "Robin Thicke",
+      "Pharrell Williams",
+      "Justin Timberlake",
+      "Bruno Mars"
+    ],
+    "correct": 0,
+    "explanation": "Robin Thicke – Blurred Lines",
+    "audio_file": "one_hit_wonders/45_Robin Thicke_Blurred Lines.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#32",
+    "question": "Ki az előadó?",
+    "options": [
+      "Lil Nas X",
+      "Post Malone",
+      "Travis Scott",
+      "Drake"
+    ],
+    "correct": 0,
+    "explanation": "Lil Nas X – Old Town Road",
+    "audio_file": "one_hit_wonders/59_Lil Nas X_Old Town Road.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#33",
+    "question": "Ki az előadó?",
+    "options": [
+      "Luis Fonsi",
+      "Daddy Yankee",
+      "Maluma",
+      "J Balvin"
+    ],
+    "correct": 0,
+    "explanation": "Luis Fonsi ft. Daddy Yankee – Despacito",
+    "audio_file": "one_hit_wonders/54_Luis Fonsi ft. Daddy Yankee_Despacito.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#34",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dexys Midnight Runners",
+      "The Pogues",
+      "The Smiths",
+      "The Cure"
+    ],
+    "correct": 0,
+    "explanation": "Dexys Midnight Runners – Come On Eileen",
+    "audio_file": "one_hit_wonders/Dexys Midnight Runners - Come On Eileen.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#35",
+    "question": "Ki az előadó?",
+    "options": [
+      "Men Without Hats",
+      "A Flock of Seagulls",
+      "Soft Cell",
+      "Tears for Fears"
+    ],
+    "correct": 0,
+    "explanation": "Men Without Hats – The Safety Dance",
+    "audio_file": "one_hit_wonders/28_Men Without Hats_Safety Dance.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#36",
+    "question": "Ki az előadó?",
+    "options": [
+      "Van McCoy",
+      "KC and the Sunshine Band",
+      "Chic",
+      "Earth, Wind & Fire"
+    ],
+    "correct": 0,
+    "explanation": "Van McCoy – The Hustle",
+    "audio_file": "one_hit_wonders/Van McCoy - The Hustle.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#37",
+    "question": "Ki az előadó?",
+    "options": [
+      "José González",
+      "Iron & Wine",
+      "Bon Iver",
+      "Sufjan Stevens"
+    ],
+    "correct": 0,
+    "explanation": "José González – Heartbeats",
+    "audio_file": "one_hit_wonders/23_José González_Heartbeats.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#38",
+    "question": "Ki az előadó?",
+    "options": [
+      "Anita Ward",
+      "Gloria Gaynor",
+      "Donna Summer",
+      "Sister Sledge"
+    ],
+    "correct": 0,
+    "explanation": "Anita Ward – Ring My Bell",
+    "audio_file": "one_hit_wonders/26_Anita Ward_Ring My Bell.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#39",
+    "question": "Ki az előadó?",
+    "options": [
+      "Boston",
+      "Journey",
+      "REO Speedwagon",
+      "Styx"
+    ],
+    "correct": 0,
+    "explanation": "Boston – More Than a Feeling",
+    "audio_file": "nemzetkozi_zenekarok/118_Boston_More_Than_a_Feeling.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#40",
+    "question": "Ki az előadó?",
+    "options": [
+      "MAGIC!",
+      "Maroon 5",
+      "Train",
+      "Jason Mraz"
+    ],
+    "correct": 0,
+    "explanation": "MAGIC! – Rude",
+    "audio_file": "one_hit_wonders/24_MAGIC!_Rude.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#41",
+    "question": "Ki az előadó?",
+    "options": [
+      "OMI",
+      "Sean Paul",
+      "Shaggy",
+      "Major Lazer"
+    ],
+    "correct": 0,
+    "explanation": "OMI – Cheerleader",
+    "audio_file": "one_hit_wonders/50_OMI_Cheerleader.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#42",
+    "question": "Ki az előadó?",
+    "options": [
+      "Murray Head",
+      "ABBA",
+      "Elton John",
+      "Andrew Lloyd Webber"
+    ],
+    "correct": 0,
+    "explanation": "Murray Head – One Night in Bangkok",
+    "audio_file": "one_hit_wonders/09_Murray Head_One Night in Bangkok.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#43",
+    "question": "Ki az előadó?",
+    "options": [
+      "Tom Cochrane",
+      "John Mellencamp",
+      "Bryan Adams",
+      "Bob Seger"
+    ],
+    "correct": 0,
+    "explanation": "Tom Cochrane – Life Is a Highway",
+    "audio_file": "one_hit_wonders/Tom Cochrane - Life Is a Highway.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#44",
+    "question": "Ki az előadó?",
+    "options": [
+      "Terry Jacks",
+      "Cat Stevens",
+      "Rod Stewart",
+      "Elton John"
+    ],
+    "correct": 0,
+    "explanation": "Terry Jacks – Seasons in the Sun",
+    "audio_file": "one_hit_wonders/Terry Jacks - Seasons in the Sun.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#45",
+    "question": "Ki az előadó?",
+    "options": [
+      "John Denver",
+      "Willie Nelson",
+      "Glen Campbell",
+      "Kenny Rogers"
+    ],
+    "correct": 0,
+    "explanation": "John Denver – Take Me Home, Country Roads",
+    "audio_file": "one_hit_wonders/John Denver - Take Me Home Country Roads.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#46",
+    "question": "Ki az előadó?",
+    "options": [
+      "Michael Sembello",
+      "Kenny Loggins",
+      "Irene Cara",
+      "Donna Summer"
+    ],
+    "correct": 0,
+    "explanation": "Michael Sembello – Maniac",
+    "audio_file": "one_hit_wonders/Michael Sembello - Maniac.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#47",
+    "question": "Ki az előadó?",
+    "options": [
+      "Smash Mouth",
+      "Third Eye Blind",
+      "Sugar Ray",
+      "Barenaked Ladies"
+    ],
+    "correct": 0,
+    "explanation": "Smash Mouth – Walking on the Sun",
+    "audio_file": "nemzetkozi_zenekarok/119_Smash_Mouth_Walking_on_the_Sun.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#48",
+    "question": "Ki az előadó?",
+    "options": [
+      "Caesars",
+      "The Hives",
+      "The Vines",
+      "Jet"
+    ],
+    "correct": 0,
+    "explanation": "Caesars – Jerk It Out",
+    "audio_file": "one_hit_wonders/22_Caesars_Jerk It Out.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#49",
+    "question": "Ki az előadó?",
+    "options": [
+      "Wild Cherry",
+      "Kool & the Gang",
+      "Earth, Wind & Fire",
+      "Commodores"
+    ],
+    "correct": 0,
+    "explanation": "Wild Cherry – Play That Funky Music",
+    "audio_file": "one_hit_wonders/Wild Cherry - Play That Funky Music.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#50",
+    "question": "Ki az előadó?",
+    "options": [
+      "Deep Blue Something",
+      "Toad the Wet Sprocket",
+      "Gin Blossoms",
+      "Dishwalla"
+    ],
+    "correct": 0,
+    "explanation": "Deep Blue Something – Breakfast at Tiffany's",
+    "audio_file": "one_hit_wonders/Deep Blue Something - Breakfast at Tiffanys.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#51",
+    "question": "Ki az előadó?",
+    "options": [
+      "Foster the People",
+      "MGMT",
+      "Two Door Cinema Club",
+      "Passion Pit"
+    ],
+    "correct": 0,
+    "explanation": "Foster the People – Pumped Up Kicks",
+    "audio_file": "one_hit_wonders/36_Foster the People_Pumped Up Kicks.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#52",
+    "question": "Ki az előadó?",
+    "options": [
+      "Counting Crows",
+      "Gin Blossoms",
+      "Matchbox Twenty",
+      "Third Eye Blind"
+    ],
+    "correct": 0,
+    "explanation": "Counting Crows – Mr. Jones",
+    "audio_file": "nemzetkozi_zenekarok/120_Counting_Crows_Mr_Jones.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#53",
+    "question": "Ki az előadó?",
+    "options": [
+      "Counting Crows",
+      "Joni Mitchell",
+      "Sheryl Crow",
+      "Alanis Morissette"
+    ],
+    "correct": 0,
+    "explanation": "Counting Crows – Big Yellow Taxi",
+    "audio_file": "nemzetkozi_zenekarok/121_Counting_Crows_Big_Yellow_Taxi.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#54",
+    "question": "Ki az előadó?",
+    "options": [
+      "Goodboys",
+      "Vize",
+      "Felix Jaehn",
+      "Topic"
+    ],
+    "correct": 0,
+    "explanation": "Goodboys – Bongo Cha Cha Cha",
+    "audio_file": "one_hit_wonders/Goodboys - Bongo Cha Cha Cha.mp3",
+    "topic": "almombol_felebresztve"
+  },
+  {
+    "id": "almombol_felebresztve#55",
+    "question": "Ki az előadó?",
+    "options": [
+      "Louis Prima",
+      "Dean Martin",
+      "Frank Sinatra",
+      "Bobby Darin"
+    ],
+    "correct": 0,
+    "explanation": "Louis Prima – Just a Gigolo",
+    "audio_file": "one_hit_wonders/Louis Prima - Just a Gigolo.mp3",
+    "topic": "almombol_felebresztve"
+  }
+]

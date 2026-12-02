@@ -1,0 +1,527 @@
+[
+  {
+    "id": "rock_metal#0",
+    "question": "Ki az előadó?",
+    "options": [
+      "Slipknot",
+      "Korn",
+      "Disturbed",
+      "Pantera"
+    ],
+    "correct": 0,
+    "explanation": "Slipknot – Duality",
+    "audio_file": "01_Slipknot.mp3",
+    "topic": "rock_metal",
+    "song_title": "Duality"
+  },
+  {
+    "id": "rock_metal#1",
+    "question": "Ki az előadó?",
+    "options": [
+      "Pantera",
+      "Slayer",
+      "Megadeth",
+      "Sepultura"
+    ],
+    "correct": 0,
+    "explanation": "Pantera – Walk",
+    "audio_file": "02_Pantera.mp3",
+    "topic": "rock_metal",
+    "song_title": "Walk"
+  },
+  {
+    "id": "rock_metal#2",
+    "question": "Ki az előadó?",
+    "options": [
+      "Megadeth",
+      "Metallica",
+      "Slayer",
+      "Anthrax"
+    ],
+    "correct": 0,
+    "explanation": "Megadeth – Symphony of Destruction",
+    "audio_file": "03_Megadeth.mp3",
+    "topic": "rock_metal",
+    "song_title": "Symphony of Destruction"
+  },
+  {
+    "id": "rock_metal#3",
+    "question": "Ki az előadó?",
+    "options": [
+      "Disturbed",
+      "Slipknot",
+      "Korn",
+      "Machine Head"
+    ],
+    "correct": 0,
+    "explanation": "Disturbed – Down with the Sickness",
+    "audio_file": "04_Disturbed.mp3",
+    "topic": "rock_metal",
+    "song_title": "Down with the Sickness"
+  },
+  {
+    "id": "rock_metal#4",
+    "question": "Ki az előadó?",
+    "options": [
+      "Metallica",
+      "Megadeth",
+      "Black Sabbath",
+      "Iron Maiden"
+    ],
+    "correct": 0,
+    "explanation": "Metallica – Enter Sandman",
+    "audio_file": "05_Metallica.mp3",
+    "topic": "rock_metal",
+    "song_title": "Enter Sandman"
+  },
+  {
+    "id": "rock_metal#5",
+    "question": "Ki az előadó?",
+    "options": [
+      "Alice Cooper",
+      "Ozzy Osbourne",
+      "W.A.S.P.",
+      "Twisted Sister"
+    ],
+    "correct": 0,
+    "explanation": "Alice Cooper – School's Out",
+    "audio_file": "06_Alice_Cooper.mp3",
+    "topic": "rock_metal",
+    "song_title": "School's Out"
+  },
+  {
+    "id": "rock_metal#6",
+    "question": "Ki az előadó?",
+    "options": [
+      "Black Sabbath",
+      "Iron Maiden",
+      "Judas Priest",
+      "Metallica"
+    ],
+    "correct": 0,
+    "explanation": "Black Sabbath – Iron Man",
+    "audio_file": "07_Black_Sabbath.mp3",
+    "topic": "rock_metal",
+    "song_title": "Iron Man"
+  },
+  {
+    "id": "rock_metal#7",
+    "question": "Ki az előadó?",
+    "options": [
+      "Iron Maiden",
+      "Black Sabbath",
+      "Judas Priest",
+      "Helloween"
+    ],
+    "correct": 0,
+    "explanation": "Iron Maiden – The Trooper",
+    "audio_file": "08_Iron_Maiden.mp3",
+    "topic": "rock_metal",
+    "song_title": "The Trooper"
+  },
+  {
+    "id": "rock_metal#8",
+    "question": "Ki az előadó?",
+    "options": [
+      "Judas Priest",
+      "Iron Maiden",
+      "Black Sabbath",
+      "Motörhead"
+    ],
+    "correct": 0,
+    "explanation": "Judas Priest – Breaking the Law",
+    "audio_file": "09_Judas_Priest.mp3",
+    "topic": "rock_metal",
+    "song_title": "Breaking the Law"
+  },
+  {
+    "id": "rock_metal#9",
+    "question": "Ki az előadó?",
+    "options": [
+      "Motörhead",
+      "Venom",
+      "Judas Priest",
+      "Slayer"
+    ],
+    "correct": 0,
+    "explanation": "Motörhead – Ace of Spades",
+    "audio_file": "10_Motorhead.mp3",
+    "topic": "rock_metal",
+    "song_title": "Ace of Spades"
+  },
+  {
+    "id": "rock_metal#10",
+    "question": "Ki az előadó?",
+    "options": [
+      "Slayer",
+      "Megadeth",
+      "Pantera",
+      "Venom"
+    ],
+    "correct": 0,
+    "explanation": "Slayer – Raining Blood",
+    "audio_file": "11_Slayer.mp3",
+    "topic": "rock_metal",
+    "song_title": "Raining Blood"
+  },
+  {
+    "id": "rock_metal#11",
+    "question": "Ki az előadó?",
+    "options": [
+      "Venom",
+      "Mayhem",
+      "Slayer",
+      "Motörhead"
+    ],
+    "correct": 0,
+    "explanation": "Venom – Black Metal",
+    "audio_file": "12_Venom.mp3",
+    "topic": "rock_metal",
+    "song_title": "Black Metal"
+  },
+  {
+    "id": "rock_metal#12",
+    "question": "Ki az előadó?",
+    "options": [
+      "Ozzy Osbourne",
+      "Alice Cooper",
+      "Black Sabbath",
+      "W.A.S.P."
+    ],
+    "correct": 0,
+    "explanation": "Ozzy Osbourne – Crazy Train",
+    "audio_file": "13_Ozzy_Osbourne.mp3",
+    "topic": "rock_metal",
+    "song_title": "Crazy Train"
+  },
+  {
+    "id": "rock_metal#13",
+    "question": "Ki az előadó?",
+    "options": [
+      "Queensrÿche",
+      "Dream Theater",
+      "Helloween",
+      "Iron Maiden"
+    ],
+    "correct": 0,
+    "explanation": "Queensrÿche – Silent Lucidity",
+    "audio_file": "14_Queensryche.mp3",
+    "topic": "rock_metal",
+    "song_title": "Silent Lucidity"
+  },
+  {
+    "id": "rock_metal#14",
+    "question": "Ki az előadó?",
+    "options": [
+      "Dream Theater",
+      "Queensrÿche",
+      "Tool",
+      "Mastodon"
+    ],
+    "correct": 0,
+    "explanation": "Dream Theater – Pull Me Under",
+    "audio_file": "15_Dream_Theater.mp3",
+    "topic": "rock_metal",
+    "song_title": "Pull Me Under"
+  },
+  {
+    "id": "rock_metal#15",
+    "question": "Ki az előadó?",
+    "options": [
+      "Manowar",
+      "Helloween",
+      "Iron Maiden",
+      "Judas Priest"
+    ],
+    "correct": 0,
+    "explanation": "Manowar – Warriors of the World United",
+    "audio_file": "16_Manowar.mp3",
+    "topic": "rock_metal",
+    "song_title": "Warriors of the World"
+  },
+  {
+    "id": "rock_metal#16",
+    "question": "Ki az előadó?",
+    "options": [
+      "Helloween",
+      "Iron Maiden",
+      "Manowar",
+      "Queensrÿche"
+    ],
+    "correct": 0,
+    "explanation": "Helloween – I Want Out",
+    "audio_file": "17_Helloween.mp3",
+    "topic": "rock_metal",
+    "song_title": "I Want Out"
+  },
+  {
+    "id": "rock_metal#17",
+    "question": "Ki az előadó?",
+    "options": [
+      "Anthrax",
+      "Megadeth",
+      "Slayer",
+      "Overkill"
+    ],
+    "correct": 0,
+    "explanation": "Anthrax – I Am the Law",
+    "audio_file": "18_Anthrax.mp3",
+    "topic": "rock_metal",
+    "song_title": "I Am the Law"
+  },
+  {
+    "id": "rock_metal#18",
+    "question": "Ki az előadó?",
+    "options": [
+      "Alice in Chains",
+      "Soundgarden",
+      "Korn",
+      "Faith No More"
+    ],
+    "correct": 0,
+    "explanation": "Alice in Chains – Would?",
+    "audio_file": "19_Alice_in_Chains.mp3",
+    "topic": "rock_metal",
+    "song_title": "Would?"
+  },
+  {
+    "id": "rock_metal#19",
+    "question": "Ki az előadó?",
+    "options": [
+      "Sepultura",
+      "Machine Head",
+      "Pantera",
+      "Slayer"
+    ],
+    "correct": 0,
+    "explanation": "Sepultura – Roots Bloody Roots",
+    "audio_file": "20_Sepultura.mp3",
+    "topic": "rock_metal",
+    "song_title": "Roots Bloody Roots"
+  },
+  {
+    "id": "rock_metal#20",
+    "question": "Ki az előadó?",
+    "options": [
+      "Mötley Crüe",
+      "Scorpions",
+      "Twisted Sister",
+      "Skid Row"
+    ],
+    "correct": 0,
+    "explanation": "Mötley Crüe – Girls, Girls, Girls",
+    "audio_file": "21_Motley_Crue.mp3",
+    "topic": "rock_metal",
+    "song_title": "Girls, Girls, Girls"
+  },
+  {
+    "id": "rock_metal#21",
+    "question": "Ki az előadó?",
+    "options": [
+      "Scorpions",
+      "Mötley Crüe",
+      "Judas Priest",
+      "Skid Row"
+    ],
+    "correct": 0,
+    "explanation": "Scorpions – Rock You Like a Hurricane",
+    "audio_file": "22_Scorpions.mp3",
+    "topic": "rock_metal",
+    "song_title": "Rock You Like a Hurricane"
+  },
+  {
+    "id": "rock_metal#22",
+    "question": "Ki az előadó?",
+    "options": [
+      "Tool",
+      "Korn",
+      "Mastodon",
+      "Alice in Chains"
+    ],
+    "correct": 0,
+    "explanation": "Tool – Sober",
+    "audio_file": "23_Tool.mp3",
+    "topic": "rock_metal",
+    "song_title": "Sober"
+  },
+  {
+    "id": "rock_metal#23",
+    "question": "Ki az előadó?",
+    "options": [
+      "Mayhem",
+      "Venom",
+      "Cannibal Corpse",
+      "Slayer"
+    ],
+    "correct": 0,
+    "explanation": "Mayhem – Freezing Moon",
+    "audio_file": "24_Mayhem.mp3",
+    "topic": "rock_metal",
+    "song_title": "Freezing Moon"
+  },
+  {
+    "id": "rock_metal#24",
+    "question": "Ki az előadó?",
+    "options": [
+      "Korn",
+      "Slipknot",
+      "Disturbed",
+      "Tool"
+    ],
+    "correct": 0,
+    "explanation": "Korn – Freak on a Leash",
+    "audio_file": "25_Korn.mp3",
+    "topic": "rock_metal",
+    "song_title": "Freak on a Leash"
+  },
+  {
+    "id": "rock_metal#25",
+    "question": "Ki az előadó?",
+    "options": [
+      "Cannibal Corpse",
+      "Mayhem",
+      "Slayer",
+      "Venom"
+    ],
+    "correct": 0,
+    "explanation": "Cannibal Corpse – Hammer Smashed Face",
+    "audio_file": "26_Cannibal_Corpse.mp3",
+    "topic": "rock_metal",
+    "song_title": "Hammer Smashed Face"
+  },
+  {
+    "id": "rock_metal#26",
+    "question": "Ki az előadó?",
+    "options": [
+      "Faith No More",
+      "Alice in Chains",
+      "Korn",
+      "Pantera"
+    ],
+    "correct": 0,
+    "explanation": "Faith No More – Epic",
+    "audio_file": "27_Faith_No_More.mp3",
+    "topic": "rock_metal",
+    "song_title": "Epic"
+  },
+  {
+    "id": "rock_metal#27",
+    "question": "Ki az előadó?",
+    "options": [
+      "Overkill",
+      "Anthrax",
+      "Megadeth",
+      "Machine Head"
+    ],
+    "correct": 0,
+    "explanation": "Overkill – Elimination",
+    "audio_file": "28_Overkill.mp3",
+    "topic": "rock_metal",
+    "song_title": "Elimination"
+  },
+  {
+    "id": "rock_metal#28",
+    "question": "Ki az előadó?",
+    "options": [
+      "Machine Head",
+      "Sepultura",
+      "Pantera",
+      "Overkill"
+    ],
+    "correct": 0,
+    "explanation": "Machine Head – Davidian",
+    "audio_file": "29_Machine_Head.mp3",
+    "topic": "rock_metal",
+    "song_title": "Davidian"
+  },
+  {
+    "id": "rock_metal#29",
+    "question": "Ki az előadó?",
+    "options": [
+      "Type O Negative",
+      "Mayhem",
+      "Black Sabbath",
+      "Venom"
+    ],
+    "correct": 0,
+    "explanation": "Type O Negative – Black No. 1",
+    "audio_file": "30_Type_O_Negative.mp3",
+    "topic": "rock_metal",
+    "song_title": "Black No. 1"
+  },
+  {
+    "id": "rock_metal#30",
+    "question": "Ki az előadó?",
+    "options": [
+      "W.A.S.P.",
+      "Alice Cooper",
+      "Twisted Sister",
+      "Mötley Crüe"
+    ],
+    "correct": 0,
+    "explanation": "W.A.S.P. – I Wanna Be Somebody",
+    "audio_file": "31_WASP.mp3",
+    "topic": "rock_metal",
+    "song_title": "I Wanna Be Somebody"
+  },
+  {
+    "id": "rock_metal#31",
+    "question": "Ki az előadó?",
+    "options": [
+      "Twisted Sister",
+      "W.A.S.P.",
+      "Mötley Crüe",
+      "Skid Row"
+    ],
+    "correct": 0,
+    "explanation": "Twisted Sister – We're Not Gonna Take It",
+    "audio_file": "32_Twisted_Sister.mp3",
+    "topic": "rock_metal",
+    "song_title": "We're Not Gonna Take It"
+  },
+  {
+    "id": "rock_metal#32",
+    "question": "Ki az előadó?",
+    "options": [
+      "Mastodon",
+      "Tool",
+      "Machine Head",
+      "Alice in Chains"
+    ],
+    "correct": 0,
+    "explanation": "Mastodon – Blood and Thunder",
+    "audio_file": "33_Mastodon.mp3",
+    "topic": "rock_metal",
+    "song_title": "Blood and Thunder"
+  },
+  {
+    "id": "rock_metal#33",
+    "question": "Ki az előadó?",
+    "options": [
+      "Skid Row",
+      "Mötley Crüe",
+      "Twisted Sister",
+      "Scorpions"
+    ],
+    "correct": 0,
+    "explanation": "Skid Row – 18 and Life",
+    "audio_file": "34_Skid_Row.mp3",
+    "topic": "rock_metal",
+    "song_title": "18 and Life"
+  },
+  {
+    "id": "rock_metal#34",
+    "question": "Ki az előadó?",
+    "options": [
+      "System of a Down",
+      "Korn",
+      "Slipknot",
+      "Disturbed"
+    ],
+    "correct": 0,
+    "explanation": "System of a Down – Chop Suey!",
+    "audio_file": "35_System_of_a_Down.mp3",
+    "topic": "rock_metal",
+    "song_title": "Chop Suey!"
+  }
+]

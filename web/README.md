@@ -17,8 +17,31 @@ A szervert a repó **gyökeréből** kell indítani, mert a képek és hangok a 
 képest vannak megadva (`audio_files/…`, `data/flags/…`). Fájlként megnyitva
 (`file://`) nem működik.
 
-Új vagy módosított kérdés után futtasd újra az exportot, és a `questions.json`-t
-is commitold. Ugyanez igaz a 9+1 játékokra és a `kilenc_plusz_egy.json`-ra.
+A kérdések forrása a `data/quiz/` mappa (lásd lent: Admin). A közzétételkor a Pages
+build maga futtatja az exportot; helyi kipróbáláshoz futtasd újra. Ugyanez igaz a 9+1
+játékokra és a `kilenc_plusz_egy.json`-ra.
+
+## Admin (kérdések és témakörök szerkesztése)
+
+Cím: `https://sapstar74.github.io/csabagyongye/web/admin.html`
+
+- **Adatok:** `data/quiz/catalog.json` (csoportok sorrendje, témakörök: kulcs, név,
+  csoport, fájl, altémák) és `data/quiz/topics/<fájl>.json` (a témakör kérdései; minden
+  kérdésnek stabil `id`-je van, altémás kérdésnél `sub` mező).
+- **Belépés:** egy fine-grained GitHub-token, csak erre a repóra, *Contents: Read and
+  write* joggal. A token csak abban a böngészőben tárolódik, ahol megadtad.
+- **Tudja:** csoport létrehozása, átnevezése, sorrendje, törlése (ha üres); témakör
+  létrehozása, átnevezése, csoportváltása, sorrendje, törlése (ha üres), beolvasztása egy
+  másik témakörbe altémaként; altéma létrehozása, átnevezése, sorrendje, törlése, önálló
+  témakörré alakítása; kérdés hozzáadása, szerkesztése, törlése; kérdések kijelölése és
+  áthelyezése másik témakörbe/altémába (akár újonnan létrehozottba); kép- és hangfeltöltés
+  (`data/uploads/…`, `audio_files/uploads/…`).
+- **Mentés:** minden változás egyetlen commitként kerül a `main` ágra (Git Data API), a
+  Pages build kb. 5 perc múlva közzéteszi. A mentetlen változások piszkozatként a
+  böngészőben maradnak (a feltöltött fájlok kivételével). Ha mentés előtt valaki más is
+  módosította ugyanazt a témakörfájlt, a mentés leáll és szól.
+- **A kvízben:** az altémás témakör sorában egy nyíl kibontja az altémákat, ezek külön is
+  választhatók; ami egyik altémába sem tartozik, az „Egyéb”.
 
 ## Közzététel (GitHub Pages)
 

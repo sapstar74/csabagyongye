@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "becenevek#0",
+    "question": "Kit neveztek 'Isten Ostorá'-nak? Hun uralkodó, akit a magyarok népi hagyomány szerint őseikként tartottak számon.",
+    "options": [
+      "Attila",
+      "Alarik",
+      "Genserik",
+      "Theodorik"
+    ],
+    "correct": 0,
+    "explanation": "Attila (406–453) hun király, 'Isten Ostora' (Flagellum Dei). A hunokat a magyar népi hagyomány a magyarok őseiként tartotta számon.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#1",
+    "question": "Kit neveztek 'Világverő'-nek, más néven az 'Isteni Büntetés'-nek? Mongol uralkodó, akinek utódai 1241-ben pusztították Magyarországot.",
+    "options": [
+      "Dzsingisz kán",
+      "Batu kán",
+      "Kublaj kán",
+      "Timur Lenk"
+    ],
+    "correct": 0,
+    "explanation": "Dzsingisz kán (1162–1227) a Mongol Birodalom alapítója, a 'Világverő'. Unokája, Batu kán vezette a tatárjárást Magyarország ellen.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#2",
+    "question": "Kit neveztek 'Nyugat Pusztítójá'-nak? Mongol hadvezér, a tatárjárás (1241–42) közvetlen vezére Magyarországon.",
+    "options": [
+      "Batu kán",
+      "Dzsingisz kán",
+      "Ögödej kán",
+      "Möngke kán"
+    ],
+    "correct": 0,
+    "explanation": "Batu kán (1207–1255) Dzsingisz kán unokája, az Arany Horda alapítója. Ő vezette a mongol hadjáratot Kelet-Európa és Magyarország ellen.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#3",
+    "question": "Kit neveztek a 'Győzhetetlen Hadvezér'-nek? Mongol tábornok, a muhi csata (1241) valódi stratégája.",
+    "options": [
+      "Szübotaj",
+      "Batu kán",
+      "Dzsebe",
+      "Dzsingisz kán"
+    ],
+    "correct": 0,
+    "explanation": "Szübotaj (1175–1248) Dzsingisz kán és Batu kán legtehetségesebb hadvezére. A muhi csatában ő tervezte meg a magyar sereg bekerítését.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#4",
+    "question": "Kit neveztek 'a Nagyszerű'-nek és 'a Hódító'-nak? Oszmán szultán, aki 1526-ban Mohácsnál legyőzte a magyar sereget, majd 1541-ben elfoglalta Budát.",
+    "options": [
+      "I. (Hódító) Szulejmán",
+      "II. Mehmed",
+      "I. Szelim",
+      "II. Bajezid"
+    ],
+    "correct": 0,
+    "explanation": "I. Szulejmán (1494–1566) az Oszmán Birodalom leghatalmasabb szultánja. Mohács 1526 és Buda elfoglalása 1541 a nevéhez fűződik.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#5",
+    "question": "Kit neveztek 'a Hódító'-nak (Fatih)? Oszmán szultán, akit Nándorfehérvárnál Hunyadi János megvert 1456-ban.",
+    "options": [
+      "II. Mehmed",
+      "I. Szulejmán",
+      "I. Bajezid",
+      "II. Murád"
+    ],
+    "correct": 0,
+    "explanation": "II. Mehmed (1432–1481) 'Fatih' (a Hódító), Konstantinápoly meghódítója 1453-ban. Nándorfehérvárnál (1456) Hunyadi János és Kapisztrán János verte meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#6",
+    "question": "Kit neveztek 'a Bosszúálló'-nak? Oszmán szultán, aki a várnai csatában (1444) legyőzte I. Ulászló magyar királyt.",
+    "options": [
+      "II. Murád szultán",
+      "II. Mehmed",
+      "I. Bajezid",
+      "I. Szelim"
+    ],
+    "correct": 0,
+    "explanation": "II. Murád (1404–1451) oszmán szultán. A várnai csatában (1444) legyőzte és megölte I. Ulászló magyar és lengyel királyt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#7",
+    "question": "Kit neveztek 'Bécs Ostromlójá'-nak? Oszmán nagyvezír, aki 1683-ban ostromolta Bécset, de vereséget szenvedett és kivégezték.",
+    "options": [
+      "Kara Musztafa",
+      "Köprülü Mehmed",
+      "Szokollú Mehmed",
+      "Ibrahim pasa"
+    ],
+    "correct": 0,
+    "explanation": "Kara Musztafa (1634–1683) oszmán nagyvezír. 1683-ban ostromolta Bécset, de Jan Sobieski és a szövetségesek felmentették. Kudarcáért a szultán kivégeztette.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#8",
+    "question": "Kit neveztek 'a Kegyetlen Pasá'-nak? Oszmán-albán hadvezér, Eger vidékének rettegett rablója.",
+    "options": [
+      "Ali pasa (Arnaut)",
+      "Ibrahim pasa",
+      "Kara Musztafa",
+      "Szinán pasa"
+    ],
+    "correct": 0,
+    "explanation": "Arnaut Ali pasa oszmán-albán hadvezér, akit kegyetlenségéről ismertek. Eger és környéke rettegett rablója volt a török hódoltság idején.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#9",
+    "question": "Kit neveztek 'Buda Felszabadítójá'-nak? Lotaringiai herceg, aki 1686-ban visszafoglalta Budát a törököktől.",
+    "options": [
+      "Lotaringiai Károly",
+      "Savoyai Jenő herceg",
+      "Jan Sobieski",
+      "Rüdiger von Starhemberg"
+    ],
+    "correct": 0,
+    "explanation": "Lotaringiai Károly (1643–1690) a Szent Liga hadvezére, aki 1686-ban visszafoglalta Budát 145 év török uralom után.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#10",
+    "question": "Kit neveztek 'a Nemes Lovag'-nak és 'a Törökverő herceg'-nek? Savoyai származású hadvezér, aki a zentai csatában (1697) döntő győzelmet aratott.",
+    "options": [
+      "Savoyai Jenő herceg",
+      "Lotaringiai Károly",
+      "Jan Sobieski",
+      "Rüdiger von Starhemberg"
+    ],
+    "correct": 0,
+    "explanation": "Savoyai Jenő herceg (1663–1736) a Habsburg Birodalom legnagyobb hadvezére. A zentai csata (1697) és a törökök kiűzése az ő nevéhez fűződik.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#11",
+    "question": "Kit neveztek 'Bécs Megmentőjé'-nek és 'a Kereszténység Pajzsá'-nak? Lengyel király, aki 1683-ban felmentette Bécset a török ostrom alól.",
+    "options": [
+      "Jan Sobieski",
+      "Lotaringiai Károly",
+      "Savoyai Jenő herceg",
+      "Rüdiger von Starhemberg"
+    ],
+    "correct": 0,
+    "explanation": "III. (Jan) Sobieski (1629–1696) lengyel király. 1683-ban a bécsi felmentő csata vezetőjeként döntő győzelmet aratott Kara Musztafa felett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#12",
+    "question": "Kit neveztek 'Bécs Védőjé'-nek? Osztrák katonai parancsnok, aki 1683-ban tartotta Bécs ostromát a felmentő sereg megérkezéséig.",
+    "options": [
+      "Rüdiger von Starhemberg",
+      "Jan Sobieski",
+      "Lotaringiai Károly",
+      "Savoyai Jenő herceg"
+    ],
+    "correct": 0,
+    "explanation": "Rüdiger von Starhemberg (1638–1701) osztrák tábornok. 1683-ban Bécs katonai parancsnoka, aki két hónapig tartotta a várost Kara Musztafa ostroma ellen.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#13",
+    "question": "Kit neveztek 'a Törökverő Ispán'-nak, más néven 'Pipo da Ozorá'-nak? Firenzei származású hadvezér, Zsigmond király temesi ispánja, a déli végvárvonal kiépítője.",
+    "options": [
+      "Ozorai Pipo (Filippo Scolari)",
+      "Hunyadi János",
+      "Kinizsi Pál",
+      "Szilágyi Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Ozorai Pipo (Filippo Scolari, 1369–1426) firenzei születésű, Zsigmond király hadvezére és temesi ispán. A déli végvárvonal kiépítésében kulcsfontosságú szerepet játszott.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#14",
+    "question": "Kit neveztek 'a Törökverő Császár'-nak és 'a Visszafoglaló'-nak? Osztrák uralkodó, akinek idején foglalták vissza Budát a törököktől.",
+    "options": [
+      "I. Lipót",
+      "I. Ferenc József",
+      "II. József",
+      "Mária Terézia"
+    ],
+    "correct": 0,
+    "explanation": "I. Lipót (1640–1705) Habsburg császár és magyar király. Az ő uralkodása alatt zajlott Buda visszafoglalása (1686) és a törökök kiűzése Magyarországról.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#15",
+    "question": "Kit neveztek 'a Jó Királynéasszony'-nak? Osztrák uralkodónő, akihez a 'Vitam et sanguinem!' felkiáltás kötődik – a magyar nemesség mögé állt a poroszok ellen.",
+    "options": [
+      "Mária Terézia",
+      "I. Lipót",
+      "II. József",
+      "I. Ferenc József"
+    ],
+    "correct": 0,
+    "explanation": "Mária Terézia (1717–1780) Habsburg királynő. 1741-ben Pozsonyban a magyar rendek 'Vitam et sanguinem!' (Életünket és vérünket!) felkiáltással ajánlották fel támogatásukat.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#16",
+    "question": "Kit neveztek 'a Kalapos király'-nak? Osztrák uralkodó, aki nem koronáztatta meg magát, de sok reformot hozott.",
+    "options": [
+      "II. József",
+      "I. Lipót",
+      "Mária Terézia",
+      "I. Ferenc József"
+    ],
+    "correct": 0,
+    "explanation": "II. József (1741–1790) 'a Kalapos király', mert nem koronáztatta meg magát a Szent Koronával. Felvilágosult abszolutista reformokat vezetett be.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#17",
+    "question": "Kit neveztek 'az Öreg Császár'-nak? Osztrák uralkodó, aki 68 évig uralkodott, és az 1867-es kiegyezés kötődik a nevéhez.",
+    "options": [
+      "I. Ferenc József",
+      "II. József",
+      "I. Lipót",
+      "Mária Terézia"
+    ],
+    "correct": 0,
+    "explanation": "I. Ferenc József (1830–1916) 68 évig uralkodott. Az 1867-es kiegyezéssel létrehozta az Osztrák–Magyar Monarchiát.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#18",
+    "question": "Kit neveztek 'Európa Kocsisá'-nak és 'a Reakció Mesteré'-nek? Rajnai-osztrák herceg, a magyar reformmozgalmak elnyomója.",
+    "options": [
+      "Metternich herceg",
+      "Haynau tábornok",
+      "Windisch-Grätz herceg",
+      "Bismarck"
+    ],
+    "correct": 0,
+    "explanation": "Klemens von Metternich (1773–1859) osztrák kancellár, a bécsi kongresszus szervezője. A restauráció és a cenzúra jelképe, a magyar reformmozgalmak legfőbb akadálya.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#19",
+    "question": "Kit neveztek 'a Bresciai Hiéná'-nak? Osztrák tábornok, az 1849 utáni megtorlás végrehajtója, az aradi vértanúk kivégzésének elrendelője.",
+    "options": [
+      "Haynau tábornok",
+      "Windisch-Grätz herceg",
+      "Metternich herceg",
+      "Jelacic bán"
+    ],
+    "correct": 0,
+    "explanation": "Julius Jacob von Haynau (1786–1853) osztrák tábornok. A szabadságharc leverése után a megtorlás végrehajtója, az aradi vértanúk kivégzését 1849. október 6-án rendelte el.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#20",
+    "question": "Kit neveztek 'a Reakciós Herceg'-nek? Osztrák hadvezér, aki 1848-ban visszafoglalta Pest-Budát.",
+    "options": [
+      "Windisch-Grätz herceg",
+      "Haynau tábornok",
+      "Metternich herceg",
+      "Jelacic bán"
+    ],
+    "correct": 0,
+    "explanation": "Alfred Windisch-Grätz herceg (1787–1862) osztrák tábornagy. 1848 decemberében foglalta el Pest-Budát, de 1849 tavaszán a magyar honvédsereg visszaverte.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#21",
+    "question": "Kit neveztek 'az Eperjesi Mészáros'-nak? Olasz-nápolyi tábornok, aki az 1687-es eperjesi vértörvényszéken protestáns polgárokat és nemeseket végeztetett ki koholt vádak alapján.",
+    "options": [
+      "Caraffa Antonio",
+      "Haynau tábornok",
+      "Windisch-Grätz herceg",
+      "Metternich herceg"
+    ],
+    "correct": 0,
+    "explanation": "Antonio Caraffa (1646–1693) nápolyi származású Habsburg tábornok. Az 1687-es eperjesi vértörvényszéken 24 protestáns nemest és polgárt végeztetett ki.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#22",
+    "question": "Kit neveztek 'az Első Esztergomi Érsek'-nek? Cseh-bencés szerzetes, aki István király koronáját Rómából hozta.",
+    "options": [
+      "Astrik (Anastasius) érsek",
+      "Szent Adalbert",
+      "Szent Gellért",
+      "Pilgrim passaui püspök"
+    ],
+    "correct": 0,
+    "explanation": "Astrik (Anastasius) érsek (?–1036 k.) bencés szerzetes, az első esztergomi érsek. Ő hozta el Rómából a pápai koronát István király számára 1000/1001-ben.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#23",
+    "question": "Kit neveztek 'a Keresztesek Apostolá'-nak és 'Nándorfehérvár Hősé'-nek? Olasz ferences szerzetes, az 1456-os nándorfehérvári diadal mozgatója.",
+    "options": [
+      "Kapisztrán János",
+      "Astrik érsek",
+      "Szent Gellért",
+      "Ozorai Pipo"
+    ],
+    "correct": 0,
+    "explanation": "Kapisztrán (Giovanni da Capestrano) Szent János (1386–1456) olasz ferences szerzetes. A nándorfehérvári csatában (1456) a keresztes seregét vezette Hunyadi János oldalán.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#24",
+    "question": "Kit neveztek 'a Renegát Pasá'-nak? Szláv származású, keresztény születésű hadvezér, aki oszmán tábornok lett.",
+    "options": [
+      "Palkovics (Palkowitsch) Ibrahim",
+      "Ali pasa (Arnaut)",
+      "Szinán pasa",
+      "Kara Musztafa"
+    ],
+    "correct": 0,
+    "explanation": "Palkovics Ibrahim pasa szláv származású renegát, aki felvette az iszlámot és oszmán tábornok lett. Keresztény születése ellenére a szultán szolgálatába állt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#25",
+    "question": "Kit neveztek 'a Kegyetlen'-nek? Albán származású oszmán hadvezér, Észak-Magyarország rettegett fosztogatója.",
+    "options": [
+      "Jahja pasa",
+      "Ali pasa (Arnaut)",
+      "Kara Musztafa",
+      "Szinán pasa"
+    ],
+    "correct": 0,
+    "explanation": "Jahja pasa albán származású oszmán hadvezér. Kegyetlenségéről és Észak-Magyarország fosztogatásáról volt hírhedt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#26",
+    "question": "Kit neveztek 'Európa Csendőré'-nek? Orosz cár, aki 1849-ben sereget küldött a magyar szabadságharc leverésére.",
+    "options": [
+      "I. Miklós cár",
+      "II. Sándor cár",
+      "Paszkevics tábornagy",
+      "Sztálin"
+    ],
+    "correct": 0,
+    "explanation": "I. Miklós cár (1796–1855) orosz uralkodó. 1849-ben 200 000 fős orosz sereget küldött Magyarországra a szabadságharc leverésére Ferenc József kérésére.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#27",
+    "question": "Kit neveztek 'a Varsó Hősé'-nek és 'Magyarország Legyőzőjé'-nek? Orosz tábornagy, az 1849-es orosz intervenció parancsnoka.",
+    "options": [
+      "Paszkevics tábornagy",
+      "I. Miklós cár",
+      "Haynau tábornok",
+      "Zsukov marsall"
+    ],
+    "correct": 0,
+    "explanation": "Ivan Fjodorovics Paszkevics (1782–1856) orosz tábornagy. Korábban Varsót foglalta vissza (1831), majd 1849-ben a magyarországi orosz intervenció parancsnoka volt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#28",
+    "question": "Kit neveztek 'a Népek Atyja' (propaganda) és 'a Vörös Cár' néven? Grúz származású szovjet diktátor, Rákosi legjobb tanítványa példaképe, a szovjet befolyás forrása.",
+    "options": [
+      "Sztálin",
+      "I. Miklós cár",
+      "Zsukov marsall",
+      "Mikojan"
+    ],
+    "correct": 0,
+    "explanation": "Joszif Visszarionovics Sztálin (1878–1953) a Szovjetunió diktátora. Rákosi Mátyás 'Sztálin legjobb magyar tanítványa' volt, Magyarország szovjet befolyása Sztálin nevéhez fűződik.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#29",
+    "question": "Kit neveztek 'a Győzelem Marsalljá'-nak? Orosz marsall, aki Budapest ostromát irányította 1944–45-ben.",
+    "options": [
+      "Zsukov marsall",
+      "Paszkevics tábornagy",
+      "Sztálin",
+      "Mikojan"
+    ],
+    "correct": 0,
+    "explanation": "Georgij Konsztantyinovics Zsukov (1896–1974) szovjet marsall, a II. világháború legnagyobb szovjet hadvezére. Budapest ostromát (1944–45) az ő irányítása alatt vívták.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#30",
+    "question": "Kit neveztek 'a Túlélő'-nek és 'a Kereskedő'-nek? Örmény származású szovjet politikus, aki 1956-ban Budapestre érkezett a szovjet döntés meghozatalára.",
+    "options": [
+      "Mikojan",
+      "Szuszlov",
+      "Zsukov marsall",
+      "Sztálin"
+    ],
+    "correct": 0,
+    "explanation": "Anasztasz Mikojan (1895–1978) örmény származású szovjet politikus. 1956 októberében Budapestre érkezett, és részt vett a szovjet beavatkozásról szóló döntésben.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#31",
+    "question": "Kit neveztek 'a Szürke Eminenciás'-nak és 'az Ideológus'-nak? Orosz szovjet politikus, az 1956-os beavatkozás fő szorgalmazója.",
+    "options": [
+      "Szuszlov",
+      "Mikojan",
+      "Zsukov marsall",
+      "Sztálin"
+    ],
+    "correct": 0,
+    "explanation": "Mihail Szuszlov (1902–1982) a Szovjetunió vezető ideológusa. 1956-ban ő volt a magyarországi katonai beavatkozás egyik fő szorgalmazója a Politbüróban.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#32",
+    "question": "Kit neveztek 'a Holokauszt Logisztikusá'-nak és 'az Irodai Gyilkos'-nak? Osztrák-német SS-tiszt, a magyar zsidók deportálásának szervezője 1944-ben.",
+    "options": [
+      "Eichmann Adolf",
+      "Sztálin",
+      "Haynau tábornok",
+      "Caraffa Antonio"
+    ],
+    "correct": 0,
+    "explanation": "Adolf Eichmann (1906–1962) SS-Obersturmbannführer. 1944-ben Budapestre érkezett és megszervezte a magyar zsidók deportálását Auschwitzba. Izraelben elfogták és kivégezték.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#33",
+    "question": "Kit neveztek 'a Vaskancellár'-nak? Porosz államférfi, akinek korában alakult ki az Osztrák–Magyar Monarchia politikai kerete.",
+    "options": [
+      "Bismarck",
+      "Metternich herceg",
+      "Moltke idősebb",
+      "I. Ferenc József"
+    ],
+    "correct": 0,
+    "explanation": "Otto von Bismarck (1815–1898) a Német Birodalom első kancellárja. Az 1866-os königgrätzi csata következtében Ausztria kiszorult Németországból, ami az 1867-es kiegyezéshez vezetett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#34",
+    "question": "Kit neveztek 'a Hallgatag Stratégá'-nak? Porosz tábornok, a königgrätzi csata (1866) győztese, ami az osztrák–magyar kiegyezés előzménye lett.",
+    "options": [
+      "Moltke idősebb",
+      "Bismarck",
+      "Metternich herceg",
+      "Windisch-Grätz herceg"
+    ],
+    "correct": 0,
+    "explanation": "Helmuth von Moltke idősebb (1800–1891) porosz vezérkari főnök. A königgrätzi csatában (1866) legyőzte Ausztriát, ami kiszorította Németországból és a kiegyezéshez vezetett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#35",
+    "question": "Kit neveztek 'a Kis Káplár'-nak és 'Európa Urá'-nak? Korzikai-francia hadvezér és császár, aki a győri csatát (1809) és a schönbrunni békét is érinti Magyarország szempontjából.",
+    "options": [
+      "Napóleon Bonaparte",
+      "Wellington herceg",
+      "I. Sándor cár",
+      "Metternich herceg"
+    ],
+    "correct": 0,
+    "explanation": "Napóleon Bonaparte (1769–1821) francia császár. 1809-ben a győri csata és a schönbrunni béke közvetlenül érintette Magyarországot, kiáltványt is intézett a magyarokhoz.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#36",
+    "question": "Kit neveztek 'a Raguzai herceg'-nek? Francia marsall, az Illír tartományok kormányzója, akinek szomszédos hatása érintette Magyarországot.",
+    "options": [
+      "Marmont marsall",
+      "Napóleon Bonaparte",
+      "Ney marsall",
+      "Murat"
+    ],
+    "correct": 0,
+    "explanation": "Auguste de Marmont (1774–1852) francia marsall, Raguza (Dubrovnik) hercege. Az Illír tartományok kormányzójaként Magyarország szomszédságában működött.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#37",
+    "question": "Kit neveztek 'II. Rákóczi Ferenc festőjé'-nek? Szász származású portréfestő, aki a fejedelem híres portréját festette.",
+    "options": [
+      "Mányoki Ádám",
+      "Kupeczky János",
+      "Bercsényi Miklós",
+      "Maulbertsch"
+    ],
+    "correct": 0,
+    "explanation": "Mányoki Ádám (1673–1757) szász származású portréfestő. II. Rákóczi Ferenc ikonikus portréja az ő alkotása, a magyar portréfestészet egyik első jelentős képe.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#38",
+    "question": "Kit neveztek 'a Zongorakirály'-nak és 'a Virtuóz'-nak? Magyar-német kettős identitású zeneszerző, a zongorajáték legnagyobb mestere.",
+    "options": [
+      "Franz Liszt (Liszt Ferenc)",
+      "Chopin",
+      "Wagner",
+      "Brahms"
+    ],
+    "correct": 0,
+    "explanation": "Liszt Ferenc (1811–1886) a romantika legnagyobb zongoravirtuóza. Magyar identitású, de német anyanyelvű zseni, a szimfonikus költemény megteremtője.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#39",
+    "question": "Kit neveztek 'a Budapesti Schindler'-nek és 'a Mentő Konzul'-nak? Svájci diplomata, aki tízezer zsidót mentett meg 1944–45-ben Budapesten.",
+    "options": [
+      "Carl Lutz",
+      "Raoul Wallenberg",
+      "Giorgio Perlasca",
+      "Angelo Rotta"
+    ],
+    "correct": 0,
+    "explanation": "Carl Lutz (1895–1975) svájci alkonzul Budapesten. Schutzpass (védlevél) rendszerével mintegy 62 000 magyar zsidó életét mentette meg a Holokauszt idején.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#40",
+    "question": "Kit neveztek 'a Svéd Angyal'-nak és 'a Mártír Diplomata'-nak? Svéd diplomata, aki tízezreket mentett Budapesten, majd eltűnt a szovjeteknél.",
+    "options": [
+      "Raoul Wallenberg",
+      "Carl Lutz",
+      "Giorgio Perlasca",
+      "Oskar Schindler"
+    ],
+    "correct": 0,
+    "explanation": "Raoul Wallenberg (1912–1947?) svéd diplomata. 1944-ben Budapesten svéd védlevelekkel tízezrek életét mentette meg. A szovjetek letartóztatták, sorsa máig tisztázatlan.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#41",
+    "question": "Kit neveztek 'az Olasz Schindler'-nek? Olasz üzletember, aki spanyol konzulnak adta ki magát, és zsidókat mentett Budapesten.",
+    "options": [
+      "Giorgio Perlasca",
+      "Carl Lutz",
+      "Raoul Wallenberg",
+      "Angelo Rotta"
+    ],
+    "correct": 0,
+    "explanation": "Giorgio Perlasca (1910–1992) olasz üzletember. 1944–45-ben a spanyol követség munkatársaként adta ki magát Budapesten, és mintegy 5200 magyar zsidó életét mentette meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#42",
+    "question": "Kit neveztek 'a Fekete-erdei Forradalmár'-nak? Német politikus, akinek 1848-as forradalmi tevékenysége az európai forradalmak összefüggésébe illeszkedik.",
+    "options": [
+      "Friedrich Hecker",
+      "Garibaldi",
+      "Mazzini",
+      "Kossuth Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Friedrich Hecker (1811–1881) német forradalmár. Az 1848-as badeni felkelés vezetője, az európai forradalmak hulláma részeként a magyar szabadságharccal párhuzamosan küzdött.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#43",
+    "question": "Kit neveztek 'a Cionizmus Atyjá'-nak? Galíciai zsidó származású újságíró, aki Budapesten született, és a zsidó-magyar identitás határán állt.",
+    "options": [
+      "Theodor Herzl",
+      "Max Nordau",
+      "Chaim Weizmann",
+      "Jabotinszkij"
+    ],
+    "correct": 0,
+    "explanation": "Theodor Herzl (1860–1904) Budapesten született újságíró és politikus. A modern politikai cionizmus megalapítója, Der Judenstaat című művével indította el a mozgalmat.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#44",
+    "question": "Kit neveztek 'a Leghíresebb Hadifotós'-nak? Magyar születésű fotográfus, aki külföldön vált világhírűvé, eredeti neve Friedmann Endre.",
+    "options": [
+      "Robert Capa",
+      "André Kertész",
+      "Cartier-Bresson",
+      "David Seymour"
+    ],
+    "correct": 0,
+    "explanation": "Robert Capa (Friedmann Endre, 1913–1954) magyar születésű hadifotós. A D-Day partraszállás és a spanyol polgárháború ikonikus fotóinak készítője. Indokínában aknára lépve halt meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#45",
+    "question": "Kit neveztek 'a Menekülő Kán'-nak és 'a Kunok Fejedelmé'-nek? Kun vezér, akit IV. Béla befogadott a tatárjárás előestéjén.",
+    "options": [
+      "Kötöny (Kotyan) kán",
+      "Batu kán",
+      "Dzsingisz kán",
+      "IV. Béla"
+    ],
+    "correct": 0,
+    "explanation": "Kötöny kán a kunok fejedelme volt. IV. Béla befogadta a kunokat Magyarországra, de magyar urak meggyilkolták Kötönyt, ami a kunok elvonulásához vezetett a tatárjárás előtt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#46",
+    "question": "Kit neveztek 'a Maros-vidék Urá'-nak? Bolgár-török törzsfő, az utolsó törzsi vezér, akit Szent István legyőzött.",
+    "options": [
+      "Ajtony (Achtum)",
+      "Koppány",
+      "Gyula",
+      "Glad"
+    ],
+    "correct": 0,
+    "explanation": "Ajtony (Achtum) bolgár-török eredetű törzsfő a Maros vidékén. Szent István Csanád vezérrel győzte le, ő volt az utolsó független törzsi vezér Magyarországon.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#47",
+    "question": "Kit neveztek 'a Bánság Urá'-nak? Bolgár törzsfő, aki Anonymus szerint a honfoglalók ellen harcolt.",
+    "options": [
+      "Glad",
+      "Ajtony",
+      "Menumorut",
+      "Zalán"
+    ],
+    "correct": 0,
+    "explanation": "Glad bolgár törzsfő, aki Anonymus Gesta Hungaroruma szerint a Bánságot uralta és a honfoglaló magyarok ellen harcolt. Történelmi létezése vitatott.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#48",
+    "question": "Kit neveztek 'a Háromnyelvű'-nek és 'Bihar Urá'-nak? Anonymus szerint Bihar várának ura volt, akinek származása vitatott.",
+    "options": [
+      "Menumorut",
+      "Glad",
+      "Ajtony",
+      "Zalán"
+    ],
+    "correct": 0,
+    "explanation": "Menumorut Anonymus szerint Bihar várának és környékének ura, aki a honfoglaló magyaroknak ellenállt. Származása (vlach/kazár/bolgár) és történelmi léte vitatott.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#49",
+    "question": "Kit neveztek 'a Lovagkirály'-nak és 'a Szent'-nek? Magyar király, a lovagi eszmény megtestesítője, akit 1192-ben avattak szentté.",
+    "options": [
+      "I. (Szent) László király",
+      "Kálmán (Könyves)",
+      "Szent István",
+      "I. Géza"
+    ],
+    "correct": 0,
+    "explanation": "I. (Szent) László (1077–1095) a lovagi erények megtestesítője. Kunok elleni győzelmeiről és igazságosságáról ismert, 1192-ben avatták szentté.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#50",
+    "question": "Kit neveztek 'a Jeruzsálemi'-nek és 'az Aranybullás'-nak? Magyar király, aki keresztes hadjáratot vezetett és 1222-ben kiadta az Aranybullát.",
+    "options": [
+      "II. András",
+      "IV. Béla",
+      "III. Béla",
+      "I. (Szent) László"
+    ],
+    "correct": 0,
+    "explanation": "II. András (1205–1235) keresztes hadjáratot vezetett a Szentföldre, és 1222-ben kiadta az Aranybullát, az első magyar 'alkotmányos' okiratot.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#51",
+    "question": "Kit neveztek 'a Kun'-nak? Magyar király, aki kun anyától született, és akit saját kun katonái gyilkoltak meg.",
+    "options": [
+      "IV. (Kun) László",
+      "III. András",
+      "V. István",
+      "IV. Béla"
+    ],
+    "correct": 0,
+    "explanation": "IV. (Kun) László (1272–1290) kun anyától, Erzsébet kun hercegnőtől született. Kun szokásokat követett, saját kun testőrei gyilkolták meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#52",
+    "question": "Kit neveztek 'az Országépítő'-nek és 'a Második Honalapító'-nak? Magyar király, aki a tatárjárás után újjáépítette az országot.",
+    "options": [
+      "IV. Béla",
+      "II. András",
+      "III. András",
+      "I. (Szent) László"
+    ],
+    "correct": 0,
+    "explanation": "IV. Béla (1235–1270) a tatárjárás (1241–42) pusztítása után újjáépítette Magyarországot. Kővárak építésével és telepítéssel erősítette meg az országot.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#53",
+    "question": "Kit neveztek 'az Utolsó Árpád'-nak? Az Árpád-ház utolsó sarja, akinek halálával kihalt a dinasztia.",
+    "options": [
+      "III. András",
+      "IV. (Kun) László",
+      "I. Károly Róbert",
+      "Csák Máté"
+    ],
+    "correct": 0,
+    "explanation": "III. András (1290–1301) az Árpád-ház utolsó férfi tagja. 1301-ben fiúörökös nélkül halt meg, amivel kihalt az Árpád-dinasztia.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#54",
+    "question": "Kit neveztek 'a Luxemburgi'-nak és 'a Zarándok király'-nak? Magyar király, aki sokat utazott Európában és összehívta a konstanzi zsinatot.",
+    "options": [
+      "Zsigmond király",
+      "I. Lajos (Nagy)",
+      "I. Károly Róbert",
+      "Hunyadi Mátyás"
+    ],
+    "correct": 0,
+    "explanation": "Luxemburgi Zsigmond (1387–1437) magyar király, német-római császár és cseh király. Sokat utazott, Budát tette fővárossá, és összehívta a konstanzi zsinatot.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#55",
+    "question": "Kit neveztek 'Igazságos'-nak és 'Corvin'-nak? Magyar király, akinek igazságossága a nép körében legendává vált.",
+    "options": [
+      "Hunyadi Mátyás",
+      "II. Ulászló",
+      "V. László",
+      "Szilágyi Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Hunyadi (Corvin) Mátyás (1458–1490) a reneszánsz magyar királyság szimbóluma. 'Meghalt Mátyás király, oda az igazság' – tartja a népi mondás.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#56",
+    "question": "Kit neveztek 'Dobzse László'-nak? Magyar király, aki a cseh 'dobže' (= jól van) szóról kapta nevét, mert mindent jóváhagyott.",
+    "options": [
+      "II. Ulászló",
+      "Hunyadi Mátyás",
+      "II. Lajos",
+      "Szapolyai János"
+    ],
+    "correct": 0,
+    "explanation": "II. Ulászló (1490–1516) Jagelló-házi király. A 'dobzse' (= jól van) szavajárásáról kapta gúnynevét, mert gyenge akaratú uralkodó volt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#57",
+    "question": "Kit neveztek 'az Első választott fejedelem'-nek? Erdély első fejedelme, Szapolyai János fia.",
+    "options": [
+      "János Zsigmond",
+      "Báthory István",
+      "Bethlen Gábor",
+      "Bocskai István"
+    ],
+    "correct": 0,
+    "explanation": "János Zsigmond (1540–1571) Szapolyai János és Izabella királyné fia, Erdély első választott fejedelme. Az erdélyi fejedelemség alapítója.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#58",
+    "question": "Kit neveztek 'a Lengyel király'-nak és 'a Győzhetetlen'-nek? Erdélyi fejedelem, aki Lengyelország királya is lett.",
+    "options": [
+      "Báthory István",
+      "Báthory Gábor",
+      "János Zsigmond",
+      "Bethlen Gábor"
+    ],
+    "correct": 0,
+    "explanation": "Báthory István (1533–1586) erdélyi fejedelem, majd 1576-tól Lengyelország királya. Kiváló hadvezér, soha nem veszített csatát.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#59",
+    "question": "Kit neveztek 'az Őrült fejedelem'-nek? Erdélyi fejedelem, aki kegyetlenségéről és kiszámíthatatlanságáról volt hírhedt.",
+    "options": [
+      "Báthory Gábor",
+      "Báthory István",
+      "Bethlen Gábor",
+      "Apafi Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Báthory Gábor (1589–1613) erdélyi fejedelem. Kegyetlen és kiszámíthatatlan uralkodása miatt saját emberei ölték meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#60",
+    "question": "Kit neveztek 'az Utolsó Erdélyi fejedelem'-nek? Törökbarát, gyenge fejedelem, akivel lényegében véget ért az erdélyi fejedelemség önállósága.",
+    "options": [
+      "Apafi Mihály",
+      "II. Rákóczi Ferenc",
+      "Thököly Imre",
+      "Báthory Gábor"
+    ],
+    "correct": 0,
+    "explanation": "I. Apafi Mihály (1632–1690) az utolsó valódi erdélyi fejedelem. Törökbarát, gyenge uralkodó, akinek idején Erdély elveszítette önállóságát.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#61",
+    "question": "Kit neveztek 'a Bujdosó Fejedelem'-nek és 'a Szabadságharc vezéré'-nek? Erdélyi fejedelem, aki Rodostóban halt meg számüzetésben.",
+    "options": [
+      "II. Rákóczi Ferenc",
+      "Thököly Imre",
+      "Apafi Mihály",
+      "Bercsényi Miklós"
+    ],
+    "correct": 0,
+    "explanation": "II. Rákóczi Ferenc (1676–1735) a Rákóczi-szabadságharc (1703–1711) vezére. A szatmári béke után száműzetésbe vonult, Rodostóban halt meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#62",
+    "question": "Kit neveztek 'a Fehér Lovag'-nak, 'Törökverő'-nek és 'a Kereszténység pajzsá'-nak? Magyar hadvezér, a nándorfehérvári diadal (1456) hőse.",
+    "options": [
+      "Hunyadi János",
+      "Kinizsi Pál",
+      "Mátyás király",
+      "Kapisztrán János"
+    ],
+    "correct": 0,
+    "explanation": "Hunyadi János (1407–1456) Magyarország kormányzója, a törökök elleni harcok legnagyobb magyar hadvezére. A nándorfehérvári csata (1456) diadala az ő nevéhez fűződik.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#63",
+    "question": "Kit neveztek 'a Vasember'-nek és 'a Malomkő-hős'-nek? Magyar hadvezér, akiről az a legenda szól, hogy malomkövet emelt fel.",
+    "options": [
+      "Kinizsi Pál",
+      "Hunyadi János",
+      "Mátyás király",
+      "Dobó István"
+    ],
+    "correct": 0,
+    "explanation": "Kinizsi Pál (?–1494) Mátyás király legendás hadvezére. A néphagyomány szerint a kenyérszeri csata után két karddal táncolt a holttestek között, és malomkövet emelt fel puszta kézzel.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#64",
+    "question": "Kit neveztek 'a Szigetvári Hős'-nek és 'az Önfeláldozó'-nak? Magyar-horvát főúr, aki 1566-ban hősi kirohanást vezetett Szigetvárnál.",
+    "options": [
+      "Zrínyi Miklós (szigetvári)",
+      "Dobó István",
+      "Szondi György",
+      "Zrínyi Miklós (a költő)"
+    ],
+    "correct": 0,
+    "explanation": "Zrínyi Miklós (1508–1566) a szigetvári hős. 1566-ban I. Szulejmán ostroma alatt hősi kirohanást vezetett, feláldozva életét, hogy feltartóztassa a törököket.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#65",
+    "question": "Kit neveztek 'a Hadtudós'-nak és 'Mars és Pallas fiá'-nak? Magyar költő és hadvezér, a Szigeti veszedelem szerzője.",
+    "options": [
+      "Zrínyi Miklós (a költő)",
+      "Zrínyi Miklós (szigetvári)",
+      "Thököly Imre",
+      "Bethlen Gábor"
+    ],
+    "correct": 0,
+    "explanation": "Zrínyi Miklós (1620–1664) költő, hadvezér és politikus. A Szigeti veszedelem szerzője, hadtudományi művek írója. Vadászbaleset áldozata lett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#66",
+    "question": "Kit neveztek 'Kuruc király'-nak és 'a Kis Törökcsászár'-nak? Felső-Magyarország fejedelme, a kuruc mozgalom vezetője.",
+    "options": [
+      "Thököly Imre",
+      "II. Rákóczi Ferenc",
+      "Apafi Mihály",
+      "Bercsényi Miklós"
+    ],
+    "correct": 0,
+    "explanation": "Thököly Imre (1657–1705) kuruc fejedelem, Felső-Magyarország ura. A török szövetségben harcolt a Habsburgok ellen, de Bécs felmentése után hatalmát elveszítette.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#67",
+    "question": "Kit neveztek 'az Oroszlán'-nak és 'a Szerbek rémé'-nek? Szerb származású honvéd tábornok, az 1848-as szabadságharc hőse, aradi vértanú.",
+    "options": [
+      "Damjanich János",
+      "Görgei Artúr",
+      "Bem József",
+      "Kossuth Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Damjanich János (1804–1849) szerb származású honvéd tábornok. Az 1849-es tavaszi hadjárat legsikeresebb hadvezére, az aradi vértanúk egyike.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#68",
+    "question": "Kit neveztek 'a Lengyel apó'-nak és 'Erdély hősé'-nek? Lengyel tábornok, az erdélyi hadjárat vezetője a szabadságharcban.",
+    "options": [
+      "Bem József",
+      "Damjanich János",
+      "Görgei Artúr",
+      "Kossuth Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Józef Bem (1794–1850) lengyel tábornok, a magyar szabadságharc honvéd tábornoka. Az erdélyi hadjáratban aratott győzelmeivel 'Bem apó' lett a nép kedvence.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#69",
+    "question": "Kit neveztek 'a Szabadságharc árulójá'-nak (vitatott) és 'az Éles eszű'-nek? A magyar honvédsereg fővezére, aki Világosnál letette a fegyvert.",
+    "options": [
+      "Görgei Artúr",
+      "Damjanich János",
+      "Kossuth Lajos",
+      "Bem József"
+    ],
+    "correct": 0,
+    "explanation": "Görgei Artúr (1818–1916) honvéd tábornok, a szabadságharc fővezére. 1849-ben Világosnál tette le a fegyvert az oroszok előtt – árulónak vagy realistának tartják, máig vitatott.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#70",
+    "question": "Kit neveztek 'a Legnagyobb Magyar'-nak? Reformkori politikus és közgazdász, akit Kossuth Lajos nevezett így először.",
+    "options": [
+      "Széchenyi István",
+      "Kossuth Lajos",
+      "Deák Ferenc",
+      "Batthyány Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Gróf Széchenyi István (1791–1860) a magyar reformkor meghatározó alakja. A Lánchíd, a Magyar Tudományos Akadémia és a lóversenyzés meghonosítása fűződik a nevéhez.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#71",
+    "question": "Kit neveztek 'a Nemzet Atyja'-nak és 'a Kormányzó'-nak? Az 1848-as forradalom vezéralakja, Magyarország kormányzó-elnöke.",
+    "options": [
+      "Kossuth Lajos",
+      "Széchenyi István",
+      "Deák Ferenc",
+      "Görgei Artúr"
+    ],
+    "correct": 0,
+    "explanation": "Kossuth Lajos (1802–1894) az 1848–49-es forradalom és szabadságharc vezéralakja. Magyarország kormányzó-elnöke, a függetlenségi nyilatkozat kihirdetője.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#72",
+    "question": "Kit neveztek 'a Haza Bölcsé'-nek és 'a Nemzet Prókátorá'-nak? A kiegyezés atyja, aki tárgyalásaival létrehozta az Osztrák–Magyar Monarchiát.",
+    "options": [
+      "Deák Ferenc",
+      "Kossuth Lajos",
+      "Széchenyi István",
+      "Andrássy Gyula"
+    ],
+    "correct": 0,
+    "explanation": "Deák Ferenc (1803–1876) a kiegyezés (1867) szellemi atyja. Bölcs tárgyalási stratégiájával hozta létre az Osztrák–Magyar Monarchia kompromisszumát.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#73",
+    "question": "Kit neveztek 'a Zsibói Bölény'-nek? Hatalmas termetű, erős magyar főúr, erdélyi politikus.",
+    "options": [
+      "Wesselényi Miklós id.",
+      "Wesselényi Miklós ifj.",
+      "Széchenyi István",
+      "Kazinczy Ferenc"
+    ],
+    "correct": 0,
+    "explanation": "Id. Wesselényi Miklós (1750–1809) erdélyi báró, hatalmas termetű és erejű főúr. Zsibói birtokáról kapta a 'Zsibói Bölény' ragadványnevet.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#74",
+    "question": "Kit neveztek 'az Árvízi Hajós'-nak? Reformkori politikus, aki az 1838-as pesti árvízben csónakkal mentett életeket.",
+    "options": [
+      "Wesselényi Miklós ifj.",
+      "Széchenyi István",
+      "Kossuth Lajos",
+      "Wesselényi Miklós id."
+    ],
+    "correct": 0,
+    "explanation": "Ifj. Wesselényi Miklós (1796–1850) az 1838-as pesti nagy árvíz hőse. Csónakkal járta az elárasztott utcákat és személyesen mentett több száz embert.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#75",
+    "question": "Kit neveztek 'az Első miniszterelnök'-nek és 'a Mártír'-nak? Magyarország első felelős miniszterelnöke, akit 1849. október 6-án végeztek ki.",
+    "options": [
+      "Batthyány Lajos",
+      "Kossuth Lajos",
+      "Deák Ferenc",
+      "Széchenyi István"
+    ],
+    "correct": 0,
+    "explanation": "Gróf Batthyány Lajos (1807–1849) Magyarország első felelős miniszterelnöke (1848). Az aradi vértanúkkal egy napon, 1849. október 6-án végezték ki Pesten.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#76",
+    "question": "Kit neveztek 'a Heves Vérű Tábornok'-nak? Indulatos, de bátor honvéd tábornok az 1848–49-es szabadságharcban.",
+    "options": [
+      "Perczel Mór",
+      "Damjanich János",
+      "Görgei Artúr",
+      "Bem József"
+    ],
+    "correct": 0,
+    "explanation": "Perczel Mór (1811–1899) honvéd tábornok. Heves temperamentumú, de bátor katona, aki több sikeres csatát vívott a szabadságharcban.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#77",
+    "question": "Kit neveztek 'az Első Magyar Humanistá'-nak? Latin nyelvű reneszánsz költő, Mátyás király udvarának dísze.",
+    "options": [
+      "Janus Pannonius",
+      "Vitéz János",
+      "Balassi Bálint",
+      "Galeotto Marzio"
+    ],
+    "correct": 0,
+    "explanation": "Janus Pannonius (1434–1472) az első jelentős magyar humanista költő. Latin nyelvű versei európai hírnevet szereztek neki Mátyás király korában.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#78",
+    "question": "Kit neveztek 'Magyar Petrar'-cának? Az első nagy magyar lírai költő, a reneszánsz szerelmi költészet úttörője.",
+    "options": [
+      "Balassi Bálint",
+      "Janus Pannonius",
+      "Tinódi Lantos Sebestyén",
+      "Zrínyi Miklós (a költő)"
+    ],
+    "correct": 0,
+    "explanation": "Balassi Bálint (1554–1594) a magyar líra megteremtője. Szerelmi, vitézi és istenes verseivel a magyar irodalom egyik alapítója. A törökök elleni harcban esett el.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#79",
+    "question": "Kit neveztek 'Széphalmi Öreg'-nek? A magyar nyelvújítás vezéralakja, aki Széphalmon élt és alkotott.",
+    "options": [
+      "Kazinczy Ferenc",
+      "Berzsenyi Dániel",
+      "Kölcsey Ferenc",
+      "Csokonai Vitéz Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Kazinczy Ferenc (1759–1831) a magyar nyelvújítás vezére. Széphalmi birtokán élt, és levelezésével irányította az irodalmi életet.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#80",
+    "question": "Kit neveztek 'a Niklai Remeté'-nek? Visszavonultan élő költő, akit Kölcsey kritikája mélyen megrendített.",
+    "options": [
+      "Berzsenyi Dániel",
+      "Kazinczy Ferenc",
+      "Kölcsey Ferenc",
+      "Vörösmarty Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Berzsenyi Dániel (1776–1836) a magyar klasszicizmus költője. Niklai birtokán élt visszavonultan, ódáival és elégiáival a korszak legnagyobb lírikusai közé emelkedett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#81",
+    "question": "Kit neveztek 'Csekei remeté'-nek? A Himnusz szerzője, aki Csekén élt visszavonultan és Csurgón is tanított.",
+    "options": [
+      "Kölcsey Ferenc",
+      "Berzsenyi Dániel",
+      "Kazinczy Ferenc",
+      "Vörösmarty Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Kölcsey Ferenc (1790–1838) költő, politikus, a Himnusz szerzője (1823). Szatmárcsekén élt visszavonultan, de az országgyűlésben is részt vett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#82",
+    "question": "Kit neveztek 'a Nemzet Költőjé'-nek? Alföldi témákat feldolgozó forradalmi költő, az 1848-as forradalom szimbóluma.",
+    "options": [
+      "Petőfi Sándor",
+      "Arany János",
+      "Vörösmarty Mihály",
+      "Jókai Mór"
+    ],
+    "correct": 0,
+    "explanation": "Petőfi Sándor (1823–1849) a Nemzet Költője. A Nemzeti dal szerzője, az 1848-as forradalom egyik vezetője. A segesvári csatában tűnt el 1849-ben.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#83",
+    "question": "Kit neveztek 'a Nagykőrösi Remeté'-nek, 'az Eposz Mesteré'-nek és 'Toldi szerzőjé'-nek? A Toldi trilógia alkotója, aki Nagykőrösön tanároskodott.",
+    "options": [
+      "Arany János",
+      "Petőfi Sándor",
+      "Jókai Mór",
+      "Madách Imre"
+    ],
+    "correct": 0,
+    "explanation": "Arany János (1817–1882) a magyar epika legnagyobb mestere. A Toldi trilógia szerzője, Nagykőrösön tanároskodott, később a Magyar Tudományos Akadémia főtitkára lett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#84",
+    "question": "Kit neveztek 'Nagy Mesemondó'-nak és 'a Regénykirály'-nak? Rendkívül termékeny regényíró, a magyar próza egyik legnagyobb alakja.",
+    "options": [
+      "Jókai Mór",
+      "Mikszáth Kálmán",
+      "Arany János",
+      "Madách Imre"
+    ],
+    "correct": 0,
+    "explanation": "Jókai Mór (1825-1904) a 'nagy mesemondó', a magyar irodalom legtermékenyebb regényírója. Több mint 100 regényt írt, köztük Az arany ember és A kőszívű ember fiai.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#85",
+    "question": "Kit neveztek 'a sztregovai remeté'-nek? Az ember tragédiája szerzője.",
+    "options": [
+      "Madách Imre",
+      "Arany János",
+      "Jókai Mór",
+      "Vörösmarty Mihály"
+    ],
+    "correct": 0,
+    "explanation": "Madách Imre (1823–1864) Az ember tragédiája szerzője. Sztregovai birtokán visszavonultan élt, drámai költeménye a magyar irodalom egyik csúcsa.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#86",
+    "question": "Kit neveztek 'Nagy Palóc'-nak? Nógrád megyei palóc vidékről származó író, a magyar anekdotikus próza mestere.",
+    "options": [
+      "Mikszáth Kálmán",
+      "Jókai Mór",
+      "Gárdonyi Géza",
+      "Móricz Zsigmond"
+    ],
+    "correct": 0,
+    "explanation": "Mikszáth Kálmán (1847-1910) a 'Nagy Palóc', Nógrád megyéből származó író. A Tót atyafiak és A jó palócok szerzője, a magyar anekdotikus elbeszélés mestere.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#87",
+    "question": "Kit neveztek 'Lázadó Prófétá'-nak? A forradalmi modernizmus költője, a Nyugat folyóirat emblematikus alakja.",
+    "options": [
+      "Ady Endre",
+      "Babits Mihály",
+      "Móricz Zsigmond",
+      "Kosztolányi Dezső"
+    ],
+    "correct": 0,
+    "explanation": "Ady Endre (1877–1919) a modern magyar líra megteremtője. Forradalmi verseivel és prózájával az irodalmi megújulás prófétája volt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#88",
+    "question": "Kit neveztek 'Fogarasi tanár'-nak? A Nyugat folyóirat főszerkesztője, aki Fogarason tanároskodott pályája elején.",
+    "options": [
+      "Babits Mihály",
+      "Ady Endre",
+      "Móricz Zsigmond",
+      "Kosztolányi Dezső"
+    ],
+    "correct": 0,
+    "explanation": "Babits Mihály (1883–1941) költő, író, a Nyugat főszerkesztője. Fogarason kezdte tanári pályáját, Jónás könyve és más művei a magyar irodalom klasszikusai.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#89",
+    "question": "Kit neveztek 'Parasztok írójá'-nak? A paraszti világ ábrázolója, a magyar népi realizmus legnagyobb alakja.",
+    "options": [
+      "Móricz Zsigmond",
+      "Ady Endre",
+      "Mikszáth Kálmán",
+      "Gárdonyi Géza"
+    ],
+    "correct": 0,
+    "explanation": "Móricz Zsigmond (1879–1942) a magyar népi realizmus legjelentősebb írója. A Légy jó mindhalálig és az Erdély-trilógia szerzője, a paraszti világ leghitelesebb ábrázolója.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#90",
+    "question": "Kit neveztek 'Tanár úr'-nak? Szatirikus, humoros életművű író, az Így írtok ti szerzője.",
+    "options": [
+      "Karinthy Frigyes",
+      "Móricz Zsigmond",
+      "Babits Mihály",
+      "Kosztolányi Dezső"
+    ],
+    "correct": 0,
+    "explanation": "Karinthy Frigyes (1887–1938) humorista, író, a magyar szatíra mestere. Az Így írtok ti irodalmi paródiái és az Utazás a koponyám körül önéletrajzi regénye a legismertebbek.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#91",
+    "question": "Kit neveztek 'Mártír Költő'-nek? Költő, akit az erőltetett menet során öltek meg 1944-ben.",
+    "options": [
+      "Radnóti Miklós",
+      "József Attila",
+      "Babits Mihály",
+      "Illyés Gyula"
+    ],
+    "correct": 0,
+    "explanation": "Radnóti Miklós (1909–1944) a Holokauszt mártír költője. Az Erőltetett menet és a Razglednicák szerzője, akit 1944 novemberében agyonlőttek az erőltetett menet során.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#92",
+    "question": "Kit neveztek 'az Apostol'-nak és 'a Vértanú'-nak? Velencei származású püspök, akit a Gellérthegyről dobtak le kőbe.",
+    "options": [
+      "Gellért püspök",
+      "Astrik érsek",
+      "Szent Adalbert",
+      "Koppány"
+    ],
+    "correct": 0,
+    "explanation": "Szent Gellért (980–1046) velencei származású csanádi püspök. 1046-ban a pogánylázadás során a Gellérthegyről dobták le egy kerekes kordéban – vértanúhalált halt.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#93",
+    "question": "Kit neveztek 'a Bíboros Fejedelem'-nek? Jezsuita szerzetes és esztergomi érsek, a katolikus megújulás vezéralakja Magyarországon.",
+    "options": [
+      "Pázmány Péter",
+      "Mindszenty József",
+      "Márton Áron",
+      "Gellért püspök"
+    ],
+    "correct": 0,
+    "explanation": "Pázmány Péter (1570–1637) jezsuita szerzetes, esztergomi érsek, bíboros. Az ellenreformáció legnagyobb magyar alakja, a Nagyszombati Egyetem alapítója.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#94",
+    "question": "Kit neveztek 'a Bíboros Herceg'-nek? Magyar bíboros, a kommunizmus elleni ellenállás szimbóluma, aki éveket töltött az amerikai nagykövetségen.",
+    "options": [
+      "Mindszenty József",
+      "Pázmány Péter",
+      "Márton Áron",
+      "Gellért püspök"
+    ],
+    "correct": 0,
+    "explanation": "Mindszenty József (1892–1975) esztergomi érsek, bíboros. A kommunista diktatúra ellenfele, 1956 után 15 évig az amerikai nagykövetségen élt menedékben.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#95",
+    "question": "Kit neveztek 'Erdély Apostolá'-nak és 'a Kősziklá'-nak? Erdélyi katolikus püspök, a kommunista és nacionalista elnyomás elleni bátor ellenálló.",
+    "options": [
+      "Márton Áron",
+      "Mindszenty József",
+      "Pázmány Péter",
+      "Gellért püspök"
+    ],
+    "correct": 0,
+    "explanation": "Márton Áron (1896–1980) gyulafehérvári püspök, Erdély nagy egyházi vezetője. A náci és a kommunista diktatúra ellen is kiállt, a romániai magyarság szimbóluma.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#96",
+    "question": "Kit neveztek 'a Csejtei Vámpír'-nak és 'a Vérgrófnő'-nek? Magyar grófnő, akit állítólag 600-nál több fiatal lány meggyilkolásával vádoltak.",
+    "options": [
+      "Báthory Erzsébet",
+      "Báthory István",
+      "Báthory Gábor",
+      "Erzsébet királyné"
+    ],
+    "correct": 0,
+    "explanation": "Báthory Erzsébet (1560–1614) a világ egyik leghírhedtebb sorozatgyilkosa. Csejtei kastélyában állítólag fiatal lányok vérében fürdött – bár a vádak vitatottak.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#97",
+    "question": "Kit neveztek 'a Magyarok Királynéjá'-nak? Osztrák császárné, aki különösen szerette Magyarországot és a magyar nyelvet.",
+    "options": [
+      "Erzsébet királyné",
+      "Mária Terézia",
+      "Báthory Erzsébet",
+      "Zita királyné"
+    ],
+    "correct": 0,
+    "explanation": "Wittelsbach Erzsébet (Sisi, 1837–1898) I. Ferenc József felesége. A magyarok rajongva szerették, mert megtanult magyarul és támogatta a kiegyezést.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#98",
+    "question": "Kit neveztek 'a Szép Akasztott'-nak és 'a Kiegyezés miniszterelnöké'-nek? Arisztokrata politikus, akit a francia lapok szépnek neveztek.",
+    "options": [
+      "Andrássy Gyula id.",
+      "Deák Ferenc",
+      "Tisza István",
+      "Batthyány Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Gróf Andrássy Gyula (1823–1890) a kiegyezés utáni első magyar miniszterelnök. 1849-ben in effigie (jelképesen) felakasztották, szép megjelenése miatt 'szép akasztott'-nak nevezték.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#99",
+    "question": "Kit neveztek 'a Vas Tiszá'-nak? Erős akaratú magyar miniszterelnök az I. világháború idején.",
+    "options": [
+      "Tisza István",
+      "Andrássy Gyula id.",
+      "Teleki Pál",
+      "Bethlen István"
+    ],
+    "correct": 0,
+    "explanation": "Gróf Tisza István (1861–1918) kétszeres miniszterelnök. Vas akaratáról és kompromisszumképtelenségéről volt híres. Az őszirózsás forradalom első napján gyilkolták meg.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#100",
+    "question": "Kit neveztek 'a Tudós Miniszterelnök'-nek és 'a Geográfus'-nak? Földrajztudós és politikus, aki miniszterelnökként öngyilkos lett.",
+    "options": [
+      "Teleki Pál",
+      "Tisza István",
+      "Horthy Miklós",
+      "Bethlen István"
+    ],
+    "correct": 0,
+    "explanation": "Gróf Teleki Pál (1879–1941) földrajztudós, kétszeres miniszterelnök. Magyarország háborúba sodródása miatti lelkiismereti válságában 1941-ben öngyilkos lett.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#101",
+    "question": "Kit neveztek 'a Fehér Lovag'-nak és 'a Kormányzó'-nak? Magyarország kormányzója 1920 és 1944 között.",
+    "options": [
+      "Horthy Miklós",
+      "Teleki Pál",
+      "Tisza István",
+      "Rákosi Mátyás"
+    ],
+    "correct": 0,
+    "explanation": "Horthy Miklós (1868–1957) az Osztrák–Magyar Monarchia altengernagya, Magyarország kormányzója 1920–1944 között. Az ellenforradalmi rendszer vezetője.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#102",
+    "question": "Kit neveztek 'Sztálin legjobb tanítványá'-nak és 'a Kopasz'-nak? A kommunista diktatúra vezetője Magyarországon, aki saját maga is büszkén viselte e jelzőt.",
+    "options": [
+      "Rákosi Mátyás",
+      "Nagy Imre",
+      "Kádár János",
+      "Rajk László"
+    ],
+    "correct": 0,
+    "explanation": "Rákosi Mátyás (1892-1971) a kommunista diktatúra legfőbb vezetője (1948-1956). Sztálin legjobb magyar tanítványa - ahogy magát büszkén nevezte.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#103",
+    "question": "Kit neveztek 'a Mártír Miniszterelnök'-nek és 'a Reformer'-nek? Az 1956-os forradalom szimbolikus alakja, akit 1958-ban végeztek ki.",
+    "options": [
+      "Nagy Imre",
+      "Rákosi Mátyás",
+      "Kádár János",
+      "Mindszenty József"
+    ],
+    "correct": 0,
+    "explanation": "Nagy Imre (1896–1958) miniszterelnök 1956-ban. A forradalom idején Magyarország semlegességét hirdette ki, amiért a szovjet beavatkozás után letartóztatták és kivégezték.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#104",
+    "question": "Kit neveztek 'a Szász bölcs'-nek és 'Marosvásárhely tudósá'-nak? Matematikus és drámaíró, a nem-euklideszi geometria egyik úttörőjének apja.",
+    "options": [
+      "Bolyai Farkas",
+      "Bolyai János",
+      "Gauss",
+      "Kazinczy Ferenc"
+    ],
+    "correct": 0,
+    "explanation": "Bolyai Farkas (1775–1856) matematikus, fizikus és drámaíró. Marosvásárhelyen tanított, fia, Bolyai János a nem-euklideszi geometria megalkotója.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#105",
+    "question": "Kit neveztek 'az Anyák Megmentőjé'-nek? Orvos, aki felfedezte a gyermekágyi láz okát és a kézmosás fontosságát.",
+    "options": [
+      "Semmelweis Ignác",
+      "Bárány Róbert",
+      "Korányi Frigyes",
+      "Balassa János"
+    ],
+    "correct": 0,
+    "explanation": "Semmelweis Ignác (1818–1865) a gyermekágyi láz leküzdésének úttörője. Felismerte, hogy a kézmosás drámaian csökkenti az anyák halálozását – ezért 'az anyák megmentője'.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#106",
+    "question": "Kit neveztek 'a Dinamó atyjá'-nak és 'a Magyar Edison'-nak? Bencés szerzetes, az elektromotor és a szódavíz feltalálója.",
+    "options": [
+      "Jedlik Ányos",
+      "Bánki Donát",
+      "Puskás Tivadar",
+      "Csonka János"
+    ],
+    "correct": 0,
+    "explanation": "Jedlik Ányos (1800–1895) bencés szerzetes és fizikus. Az első villamos dinamó és motor megalkotója, a szódavízgyártás úttörője – méltán a 'Magyar Edison'.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#107",
+    "question": "Kit neveztek 'a Karburátor atyjá'-nak? Gépészmérnök és feltaláló, a porlasztó egyik megalkotója.",
+    "options": [
+      "Bánki Donát",
+      "Csonka János",
+      "Jedlik Ányos",
+      "Galamb József"
+    ],
+    "correct": 0,
+    "explanation": "Bánki Donát (1859–1922) gépészmérnök. Csonka Jánossal együtt fejlesztette ki a karburátort (porlasztót), amely forradalmasította a belső égésű motorokat.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#108",
+    "question": "Kit neveztek 'a Telefon-Hírmondó atyjá'-nak? Feltaláló és mérnök, aki Edison munkatársa is volt.",
+    "options": [
+      "Puskás Tivadar",
+      "Jedlik Ányos",
+      "Bánki Donát",
+      "Bíró László"
+    ],
+    "correct": 0,
+    "explanation": "Puskás Tivadar (1844–1893) a telefonközpont és a Telefon-Hírmondó feltalálója. Edison laboratóriumában is dolgozott, a távközlés úttörője.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#109",
+    "question": "Kit neveztek 'Öcsi'-nek, 'a Csúcstámadó'-nak és 'a Galaktikus'-nak? Real Madrid legenda, Arany labdás magyar futballista.",
+    "options": [
+      "Puskás Ferenc",
+      "Kocsis Sándor",
+      "Czibor Zoltán",
+      "Bozsik József"
+    ],
+    "correct": 0,
+    "explanation": "Puskás Ferenc (1927–2006) a magyar és a világfutball egyik legnagyobb alakja. Az Aranycsapat csillaga, a Real Madrid legendája, 84 válogatott góllal a legeredményesebb magyar labdarúgó.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#110",
+    "question": "Kit neveztek 'Aranyfejes Kocsis'-nak? Az Aranycsapat csatára, aki a legtöbb fejgólt lőtte a válogatottban.",
+    "options": [
+      "Kocsis Sándor",
+      "Puskás Ferenc",
+      "Czibor Zoltán",
+      "Hidegkuti Nándor"
+    ],
+    "correct": 0,
+    "explanation": "Kocsis Sándor (1929–1979) az Aranycsapat fejjátékosa. 75 válogatott mérkőzésen 75 gólt szerzett, fejgóljai legendásak. 1956 után a Barcelonában futballozott.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#111",
+    "question": "Kit neveztek 'a Szélső Villám'-nak? Villámgyors szélső csatár az Aranycsapatban.",
+    "options": [
+      "Czibor Zoltán",
+      "Puskás Ferenc",
+      "Kocsis Sándor",
+      "Bozsik József"
+    ],
+    "correct": 0,
+    "explanation": "Czibor Zoltán (1929–1997) az Aranycsapat szélsője. Rendkívüli gyorsasága miatt kapta a 'Szélső Villám' ragadványnevet. 1956 után a Barcelonában játszott.",
+    "topic": "becenevek"
+  },
+  {
+    "id": "becenevek#112",
+    "question": "Kit neveztek 'a Megvesztegethetetlen'-nek? Francia forradalmi vezető, a jakobinusok és a Közjóléti Bizottság meghatározó alakja, a jakobinus terror irányítója.",
+    "options": [
+      "Maximilien Robespierre",
+      "Georges Danton",
+      "Jean-Paul Marat",
+      "Louis Antoine de Saint-Just"
+    ],
+    "correct": 0,
+    "explanation": "Maximilien Robespierre (1758–1794) puritán életmódja és pénzzel megvehetetlen elvhűsége miatt kapta 'a Megvesztegethetetlen' (l'Incorruptible) nevet. 1793–94-ben a Közjóléti Bizottság vezető alakjaként irányította a terrort; a thermidori fordulat után, 1794. július 28-án guillotine-nal kivégezték. Szövetségesét, Saint-Just-öt 'a terror angyalá'-nak hívták.",
+    "topic": "becenevek"
+  }
+]

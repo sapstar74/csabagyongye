@@ -1,0 +1,2823 @@
+[
+  {
+    "id": "világtörténelem#0",
+    "question": "Mikor zajlott a százéves háború?",
+    "options": [
+      "1337–1453",
+      "1293–1452",
+      "1322–1467",
+      "1366–1496"
+    ],
+    "correct": 0,
+    "explanation": "A százéves háború időszaka: 1337–1453.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#1",
+    "question": "A százéves háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Montfort-ház vs Blois-ház",
+      "Angol Királyság vs Francia Királyság",
+      "Kasztíliai Királyság vs Aragóniai Királyság",
+      "Skót Királyság vs Angol Királyság"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Angol Királyság, illetve Francia Királyság.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#2",
+    "question": "Mikor zajlott a bretagne-i örökösödési háború?",
+    "options": [
+      "1335–1349",
+      "1329–1349",
+      "1341–1364",
+      "1329–1358"
+    ],
+    "correct": 2,
+    "explanation": "A bretagne-i örökösödési háború időszaka: 1341–1364.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#3",
+    "question": "A bretagne-i örökösödési háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Angol Királyság vs Francia Királyság",
+      "Skót Királyság vs Angol Királyság",
+      "Montfort-ház vs Blois-ház",
+      "Kasztíliai Királyság vs Aragóniai Királyság"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Montfort-ház, illetve Blois-ház.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#4",
+    "question": "Mikor zajlott a második skót függetlenségi háború?",
+    "options": [
+      "1332–1357",
+      "1326–1354",
+      "1338–1357",
+      "1335–1354"
+    ],
+    "correct": 0,
+    "explanation": "A második skót függetlenségi háború időszaka: 1332–1357.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#5",
+    "question": "A második skót függetlenségi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Kasztíliai Királyság vs Aragóniai Királyság",
+      "Skót Királyság vs Angol Királyság",
+      "Montfort-ház vs Blois-ház",
+      "Angol Királyság vs Francia Királyság"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Skót Királyság, illetve Angol Királyság.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#6",
+    "question": "Mikor zajlott a két Péter háborúja?",
+    "options": [
+      "1371–1387",
+      "1363–1377",
+      "1341–1357",
+      "1356–1375"
+    ],
+    "correct": 3,
+    "explanation": "A két Péter háborúja időszaka: 1356–1375.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#7",
+    "question": "A két Péter háborúja: kik voltak a szembenálló felek?",
+    "options": [
+      "Montfort-ház vs Blois-ház",
+      "Pápai Állam vs Firenze, Milánó, Siena",
+      "Kasztíliai Királyság vs Aragóniai Királyság",
+      "Angol Királyság vs Francia Királyság"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Kasztíliai Királyság, illetve Aragóniai Királyság.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#8",
+    "question": "Mikor zajlott a nyolc szent háborúja?",
+    "options": [
+      "1378–1384",
+      "1372–1378",
+      "1384–1391",
+      "1375–1378"
+    ],
+    "correct": 3,
+    "explanation": "A nyolc szent háborúja időszaka: 1375–1378.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#9",
+    "question": "A nyolc szent háborúja: kik voltak a szembenálló felek?",
+    "options": [
+      "Keresztes hadsereg vs Oszmán Birodalom",
+      "Pápai Állam vs Firenze, Milánó, Siena",
+      "Angol parasztság vs Angol Királyság",
+      "Kasztíliai Királyság vs Aragóniai Királyság"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Pápai Állam, illetve Firenze, Milánó, Siena.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#10",
+    "question": "Mikor zajlott az angol parasztlázadás?",
+    "options": [
+      "1385",
+      "1393",
+      "1379",
+      "1381"
+    ],
+    "correct": 3,
+    "explanation": "Az angol parasztlázadás éve: 1381.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#11",
+    "question": "Az angol parasztlázadás: kik voltak a szembenálló felek?",
+    "options": [
+      "Pápai Állam vs Firenze, Milánó, Siena",
+      "Kasztíliai Királyság vs Aragóniai Királyság",
+      "Keresztes hadsereg vs Oszmán Birodalom",
+      "Angol parasztság vs Angol Királyság"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Angol parasztság, illetve Angol Királyság.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#12",
+    "question": "Mikor zajlott a nikápolyi csata?",
+    "options": [
+      "1394",
+      "1396",
+      "1399",
+      "1387"
+    ],
+    "correct": 1,
+    "explanation": "A nikápolyi csata éve: 1396.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#13",
+    "question": "A nikápolyi csata: kik voltak a szembenálló felek?",
+    "options": [
+      "Keresztes hadsereg vs Oszmán Birodalom",
+      "Kasztíliai Királyság vs Aragóniai Királyság",
+      "Angol parasztság vs Angol Királyság",
+      "Pápai Állam vs Firenze, Milánó, Siena"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Keresztes hadsereg, illetve Oszmán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#14",
+    "question": "Mikor zajlott a tizenhárom éves háború?",
+    "options": [
+      "1457–1464",
+      "1451–1466",
+      "1451–1460",
+      "1454–1466"
+    ],
+    "correct": 3,
+    "explanation": "A tizenhárom éves háború időszaka: 1454–1466.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#15",
+    "question": "A tizenhárom éves háború: kik voltak a szembenálló felek?",
+    "options": [
+      "I. Izabella hívei vs Johanna la Beltraneja hívei",
+      "Porosz Konföderáció, Lengyel Királyság vs Német Lovagrend",
+      "Burgundiai Hercegség vs Ósvájci Konföderáció",
+      "Velencei Köztársaság vs Oszmán Birodalom"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Porosz Konföderáció, Lengyel Királyság, illetve Német Lovagrend.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#16",
+    "question": "Mikor zajlott az 1463–1479-es oszmán–velencei háború?",
+    "options": [
+      "1465–1487",
+      "1463–1479",
+      "1467–1485",
+      "1471–1481"
+    ],
+    "correct": 1,
+    "explanation": "Az 1463–1479-es oszmán–velencei háború időszaka: 1463–1479.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#17",
+    "question": "Az 1463–1479-es oszmán–velencei háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Porosz Konföderáció, Lengyel Királyság vs Német Lovagrend",
+      "Burgundiai Hercegség vs Ósvájci Konföderáció",
+      "I. Izabella hívei vs Johanna la Beltraneja hívei",
+      "Velencei Köztársaság vs Oszmán Birodalom"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Velencei Köztársaság, illetve Oszmán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#18",
+    "question": "Mikor zajlottak a burgundiai háborúk?",
+    "options": [
+      "1469–1470",
+      "1474–1477",
+      "1475–1482",
+      "1471–1478"
+    ],
+    "correct": 1,
+    "explanation": "A burgundiai háborúk időszaka: 1474–1477.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#19",
+    "question": "A burgundiai háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Kasztília, Aragónia vs Granadai Emírség",
+      "I. Izabella hívei vs Johanna la Beltraneja hívei",
+      "Burgundiai Hercegség vs Ósvájci Konföderáció",
+      "Velencei Köztársaság vs Oszmán Birodalom"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Burgundiai Hercegség, illetve Ósvájci Konföderáció.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#20",
+    "question": "Mikor zajlott a kasztíliai örökösödési háború?",
+    "options": [
+      "1475–1479",
+      "1476–1483",
+      "1473–1474",
+      "1472–1476"
+    ],
+    "correct": 0,
+    "explanation": "A kasztíliai örökösödési háború időszaka: 1475–1479.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#21",
+    "question": "A kasztíliai örökösödési háború: kik voltak a szembenálló felek?",
+    "options": [
+      "I. Izabella hívei vs Johanna la Beltraneja hívei",
+      "Burgundiai Hercegség vs Ósvájci Konföderáció",
+      "Velencei Köztársaság vs Oszmán Birodalom",
+      "Kasztília, Aragónia vs Granadai Emírség"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: I. Izabella hívei, illetve Johanna la Beltraneja hívei.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#22",
+    "question": "Mikor zajlott a granadai háború?",
+    "options": [
+      "1482–1492",
+      "1483–1494",
+      "1483–1495",
+      "1479–1492"
+    ],
+    "correct": 0,
+    "explanation": "A granadai háború időszaka: 1482–1492.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#23",
+    "question": "A granadai háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Burgundiai Hercegség vs Ósvájci Konföderáció",
+      "Kasztília, Aragónia vs Granadai Emírség",
+      "I. Izabella hívei vs Johanna la Beltraneja hívei",
+      "Franciaország vs Velencei Liga"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Kasztília, Aragónia, illetve Granadai Emírség.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#24",
+    "question": "Mikor zajlott VIII. Károly itáliai hadjárata?",
+    "options": [
+      "1485–1487",
+      "1494–1498",
+      "1488–1496",
+      "1491–1499"
+    ],
+    "correct": 1,
+    "explanation": "VIII. Károly itáliai hadjárata időszaka: 1494–1498.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#25",
+    "question": "VIII. Károly itáliai hadjárata: kik voltak a szembenálló felek?",
+    "options": [
+      "Franciaország vs Velencei Liga",
+      "Kasztília, Aragónia vs Granadai Emírség",
+      "I. Izabella hívei vs Johanna la Beltraneja hívei",
+      "Burgundiai Hercegség vs Ósvájci Konföderáció"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Franciaország, illetve Velencei Liga.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#26",
+    "question": "Mikor zajlott a cambrai-i liga háborúja?",
+    "options": [
+      "1510–1521",
+      "1508–1516",
+      "1505–1511",
+      "1509–1515"
+    ],
+    "correct": 1,
+    "explanation": "A cambrai-i liga háborúja időszaka: 1508–1516.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#27",
+    "question": "Mikor zajlott a negyedik itáliai háború?",
+    "options": [
+      "1523–1531",
+      "1521–1526",
+      "1520–1524",
+      "1525–1527"
+    ],
+    "correct": 1,
+    "explanation": "A negyedik itáliai háború időszaka: 1521–1526.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#28",
+    "question": "A negyedik itáliai háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Franciaország vs V. Károly császár, Anglia, Pápai Állam",
+      "Oszmán Birodalom vs Habsburg Monarchia",
+      "Franciaország vs Velencei Liga",
+      "Paraszti seregek vs Sváb Szövetség"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Franciaország, illetve V. Károly császár, Anglia, Pápai Állam.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#29",
+    "question": "Mikor zajlott a német parasztháború?",
+    "options": [
+      "1533–1537",
+      "1524–1525",
+      "1519–1524",
+      "1519–1523"
+    ],
+    "correct": 1,
+    "explanation": "A német parasztháború időszaka: 1524–1525.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#30",
+    "question": "A német parasztháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Paraszti seregek vs Sváb Szövetség",
+      "Franciaország, Pápai Állam, Velence vs V. Károly császár",
+      "Franciaország vs Velencei Liga",
+      "Oszmán Birodalom vs Habsburg Monarchia"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Paraszti seregek, illetve Sváb Szövetség.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#31",
+    "question": "Mikor zajlott a cognaci liga háborúja?",
+    "options": [
+      "1523–1527",
+      "1527–1535",
+      "1523–1530",
+      "1526–1530"
+    ],
+    "correct": 3,
+    "explanation": "A cognaci liga háborúja időszaka: 1526–1530.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#32",
+    "question": "A cognaci liga háborúja: kik voltak a szembenálló felek?",
+    "options": [
+      "Franciaország vs Velencei Liga",
+      "Franciaország, Pápai Állam, Velence vs V. Károly császár",
+      "Paraszti seregek vs Sváb Szövetség",
+      "Oszmán Birodalom vs Habsburg Monarchia"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Franciaország, Pápai Állam, Velence, illetve V. Károly császár.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#33",
+    "question": "Mikor zajlottak az oszmán–Habsburg háborúk?",
+    "options": [
+      "1394–1659",
+      "1526–1791",
+      "1328–1494",
+      "1427–1758"
+    ],
+    "correct": 1,
+    "explanation": "Az oszmán–Habsburg háborúk időszaka: 1526–1791.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#34",
+    "question": "Az oszmán–Habsburg háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Franciaország, Pápai Állam, Velence vs V. Károly császár",
+      "Paraszti seregek vs Sváb Szövetség",
+      "Oszmán Birodalom vs Habsburg Monarchia",
+      "Franciaország vs Velencei Liga"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Oszmán Birodalom, illetve Habsburg Monarchia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#35",
+    "question": "Mikor zajlott III. Ferenc és V. Károly háborúja?",
+    "options": [
+      "1534–1540",
+      "1536–1538",
+      "1542–1544",
+      "1540–1546"
+    ],
+    "correct": 1,
+    "explanation": "III. Ferenc és V. Károly háborúja időszaka: 1536–1538.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#36",
+    "question": "III. Ferenc és V. Károly háborúja: kik voltak a szembenálló felek?",
+    "options": [
+      "Paraszti seregek vs Sváb Szövetség",
+      "Hugenották vs Katolikus Liga",
+      "Franciaország, Oszmán Birodalom vs V. Károly császár",
+      "Franciaország vs Velencei Liga"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Franciaország, Oszmán Birodalom, illetve V. Károly császár.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#37",
+    "question": "Mikor zajlott a hatodik itáliai háború?",
+    "options": [
+      "1542–1546",
+      "1546–1553",
+      "1537–1544",
+      "1546–1554"
+    ],
+    "correct": 0,
+    "explanation": "A hatodik itáliai háború időszaka: 1542–1546.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#38",
+    "question": "A hatodik itáliai háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Hugenották vs Katolikus Liga",
+      "Franciaország vs Velencei Liga",
+      "Franciaország, Oszmán Birodalom vs V. Károly császár, Anglia",
+      "Paraszti seregek vs Sváb Szövetség"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Franciaország, Oszmán Birodalom, illetve V. Károly császár, Anglia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#39",
+    "question": "Mikor zajlott az utolsó itáliai háború?",
+    "options": [
+      "1549–1554",
+      "1551–1559",
+      "1557–1567",
+      "1552–1563"
+    ],
+    "correct": 1,
+    "explanation": "Az utolsó itáliai háború időszaka: 1551–1559.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#40",
+    "question": "Az utolsó itáliai háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Oszmán Birodalom vs Habsburg Monarchia",
+      "Hugenották vs Katolikus Liga",
+      "Paraszti seregek vs Sváb Szövetség",
+      "Franciaország vs Spanyolország, Anglia"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Franciaország, illetve Spanyolország, Anglia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#41",
+    "question": "Mikor zajlottak a francia vallásháborúk?",
+    "options": [
+      "1589–1629",
+      "1562–1598",
+      "1535–1566",
+      "1535–1575"
+    ],
+    "correct": 1,
+    "explanation": "A francia vallásháborúk időszaka: 1562–1598.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#42",
+    "question": "A francia vallásháborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Oszmán Birodalom vs Habsburg Monarchia",
+      "Hugenották vs Katolikus Liga",
+      "Paraszti seregek vs Sváb Szövetség",
+      "Franciaország vs Spanyolország, Anglia"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Hugenották, illetve Katolikus Liga.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#43",
+    "question": "Mikor zajlott a harmincéves háború?",
+    "options": [
+      "1618–1648",
+      "1626–1652",
+      "1630–1664",
+      "1606–1632"
+    ],
+    "correct": 0,
+    "explanation": "A harmincéves háború időszaka: 1618–1648.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#44",
+    "question": "A harmincéves háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Lengyel–Litván Unió vs Oszmán Birodalom",
+      "Habsburgok, Katolikus Liga vs Protestáns Unió, Svédország, Franciaország",
+      "Királypártiak vs Parlamentaristák",
+      "Orosz Cárság vs Lengyel–Litván Unió"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Habsburgok, Katolikus Liga, illetve Protestáns Unió, Svédország, Franciaország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#45",
+    "question": "Mikor zajlott az 1620–1621-es lengyel–török háború?",
+    "options": [
+      "1626–1628",
+      "1620–1621",
+      "1614–1618",
+      "1611–1613"
+    ],
+    "correct": 1,
+    "explanation": "Az 1620–1621-es lengyel–török háború időszaka: 1620–1621.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#46",
+    "question": "Az 1620–1621-es lengyel–török háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Királypártiak vs Parlamentaristák",
+      "Lengyel–Litván Unió vs Oszmán Birodalom",
+      "Orosz Cárság vs Lengyel–Litván Unió",
+      "Habsburgok, Katolikus Liga vs Protestáns Unió, Svédország, Franciaország"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Lengyel–Litván Unió, illetve Oszmán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#47",
+    "question": "Mikor zajlottak a három királyság háborúi?",
+    "options": [
+      "1639–1653",
+      "1627–1637",
+      "1637–1653",
+      "1635–1651"
+    ],
+    "correct": 0,
+    "explanation": "A három királyság háborúi időszaka: 1639–1653.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#48",
+    "question": "A három királyság háborúi: kik voltak a szembenálló felek?",
+    "options": [
+      "Dánia–Norvégia vs Svédország",
+      "Orosz Cárság vs Lengyel–Litván Unió",
+      "Királypártiak vs Parlamentaristák",
+      "Lengyel–Litván Unió vs Oszmán Birodalom"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Királypártiak, illetve Parlamentaristák.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#49",
+    "question": "Mikor zajlott az 1654–1667-es orosz–lengyel háború?",
+    "options": [
+      "1652–1668",
+      "1654–1667",
+      "1651–1665",
+      "1648–1664"
+    ],
+    "correct": 1,
+    "explanation": "Az 1654–1667-es orosz–lengyel háború időszaka: 1654–1667.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#50",
+    "question": "Az 1654–1667-es orosz–lengyel háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Lengyel–Litván Unió vs Oszmán Birodalom",
+      "Királypártiak vs Parlamentaristák",
+      "Dánia–Norvégia vs Svédország",
+      "Orosz Cárság vs Lengyel–Litván Unió"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Orosz Cárság, illetve Lengyel–Litván Unió.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#51",
+    "question": "Mikor zajlott az 1657–1660-as dán–svéd háború?",
+    "options": [
+      "1657–1660",
+      "1654–1660",
+      "1660–1664",
+      "1655–1659"
+    ],
+    "correct": 0,
+    "explanation": "Az 1657–1660-as dán–svéd háború időszaka: 1657–1660.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#52",
+    "question": "Az 1657–1660-as dán–svéd háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Királypártiak vs Parlamentaristák",
+      "Dánia–Norvégia vs Svédország",
+      "Orosz Cárság vs Lengyel–Litván Unió",
+      "Lengyel–Litván Unió vs Oszmán Birodalom"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Dánia–Norvégia, illetve Svédország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#53",
+    "question": "Mikor zajlott a nagy északi háború?",
+    "options": [
+      "1707–1720",
+      "1705–1728",
+      "1700–1721",
+      "1715–1733"
+    ],
+    "correct": 2,
+    "explanation": "A nagy északi háború időszaka: 1700–1721.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#54",
+    "question": "A nagy északi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Orosz Cárság vs Lengyel–Litván Unió",
+      "Svédország vs Oroszország, Dánia–Norvégia, Szászország",
+      "Királypártiak vs Parlamentaristák",
+      "Franciaország, Spanyolország vs Ausztria, Nagy-Britannia, Hollandia"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Svédország, illetve Oroszország, Dánia–Norvégia, Szászország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#55",
+    "question": "Mikor zajlott a spanyol örökösödési háború?",
+    "options": [
+      "1692–1708",
+      "1699–1713",
+      "1701–1714",
+      "1710–1721"
+    ],
+    "correct": 2,
+    "explanation": "A spanyol örökösödési háború időszaka: 1701–1714.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#56",
+    "question": "A spanyol örökösödési háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Királypártiak vs Parlamentaristák",
+      "Franciaország, Spanyolország vs Ausztria, Nagy-Britannia, Hollandia",
+      "Svédország vs Oroszország, Dánia–Norvégia, Szászország",
+      "Orosz Cárság vs Lengyel–Litván Unió"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Franciaország, Spanyolország, illetve Ausztria, Nagy-Britannia, Hollandia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#57",
+    "question": "Mikor zajlott az osztrák örökösödési háború?",
+    "options": [
+      "1740–1748",
+      "1736–1743",
+      "1739–1744",
+      "1737–1746"
+    ],
+    "correct": 0,
+    "explanation": "Az osztrák örökösödési háború időszaka: 1740–1748.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#58",
+    "question": "Az osztrák örökösödési háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Svédország vs Oroszország, Dánia–Norvégia, Szászország",
+      "Görög felkelők vs Oszmán Birodalom",
+      "Francia Köztársaság vs Első és második koalíció",
+      "Ausztria, Nagy-Britannia vs Poroszország, Franciaország, Bajorország"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Ausztria, Nagy-Britannia, illetve Poroszország, Franciaország, Bajorország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#59",
+    "question": "Mikor zajlott a hétéves háború?",
+    "options": [
+      "1752–1762",
+      "1756–1763",
+      "1762–1770",
+      "1750–1755"
+    ],
+    "correct": 1,
+    "explanation": "A hétéves háború időszaka: 1756–1763.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#60",
+    "question": "A hétéves háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Francia Köztársaság vs Első és második koalíció",
+      "Svédország vs Orosz Birodalom",
+      "Görög felkelők vs Oszmán Birodalom",
+      "Nagy-Britannia, Poroszország vs Franciaország, Ausztria, Oroszország"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Nagy-Britannia, Poroszország, illetve Franciaország, Ausztria, Oroszország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#61",
+    "question": "Mikor zajlott az amerikai függetlenségi háború?",
+    "options": [
+      "1778–1789",
+      "1776–1782",
+      "1781–1789",
+      "1775–1783"
+    ],
+    "correct": 3,
+    "explanation": "Az amerikai függetlenségi háború időszaka: 1775–1783.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#62",
+    "question": "Az amerikai függetlenségi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Svédország vs Orosz Birodalom",
+      "Francia Köztársaság vs Első és második koalíció",
+      "Amerikai gyarmatok, Franciaország vs Nagy-Britannia",
+      "Görög felkelők vs Oszmán Birodalom"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Amerikai gyarmatok, Franciaország, illetve Nagy-Britannia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#63",
+    "question": "Mikor zajlottak a francia forradalmi háborúk?",
+    "options": [
+      "1786–1793",
+      "1794–1807",
+      "1793–1801",
+      "1792–1802"
+    ],
+    "correct": 3,
+    "explanation": "A francia forradalmi háborúk időszaka: 1792–1802.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#64",
+    "question": "A francia forradalmi háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Francia Köztársaság vs Első és második koalíció",
+      "Amerikai gyarmatok, Franciaország vs Nagy-Britannia",
+      "Görög felkelők vs Oszmán Birodalom",
+      "Svédország vs Orosz Birodalom"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Francia Köztársaság, illetve Első és második koalíció.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#65",
+    "question": "Mikor zajlottak a napóleoni háborúk?",
+    "options": [
+      "1803–1815",
+      "1794–1810",
+      "1809–1824",
+      "1806–1819"
+    ],
+    "correct": 0,
+    "explanation": "A napóleoni háborúk időszaka: 1803–1815.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#66",
+    "question": "A napóleoni háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Napóleoni Franciaország vs Koalíciós hatalmak",
+      "Amerikai gyarmatok, Franciaország vs Nagy-Britannia",
+      "Görög felkelők vs Oszmán Birodalom",
+      "Svédország vs Orosz Birodalom"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Napóleoni Franciaország, illetve Koalíciós hatalmak.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#67",
+    "question": "Mikor zajlott a finn háború?",
+    "options": [
+      "1811–1815",
+      "1808–1809",
+      "1799–1803",
+      "1811–1816"
+    ],
+    "correct": 1,
+    "explanation": "A finn háború időszaka: 1808–1809.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#68",
+    "question": "A finn háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Svédország vs Orosz Birodalom",
+      "Napóleoni Franciaország vs Koalíciós hatalmak",
+      "Amerikai gyarmatok, Franciaország vs Nagy-Britannia",
+      "Görög felkelők vs Oszmán Birodalom"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Svédország, illetve Orosz Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#69",
+    "question": "Mikor zajlott a görög függetlenségi háború?",
+    "options": [
+      "1825–1835",
+      "1822–1828",
+      "1819–1830",
+      "1821–1829"
+    ],
+    "correct": 3,
+    "explanation": "A görög függetlenségi háború időszaka: 1821–1829.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#70",
+    "question": "A görög függetlenségi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Svédország vs Orosz Birodalom",
+      "Napóleoni Franciaország vs Koalíciós hatalmak",
+      "Görög felkelők vs Oszmán Birodalom",
+      "Szárd–Piemonti Királyság vs Ausztria"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Görög felkelők, illetve Oszmán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#71",
+    "question": "Mikor zajlottak az olasz függetlenségi háborúk?",
+    "options": [
+      "1839–1859",
+      "1848–1871",
+      "1854–1871",
+      "1842–1859"
+    ],
+    "correct": 1,
+    "explanation": "Az olasz függetlenségi háborúk időszaka: 1848–1871.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#72",
+    "question": "Az olasz függetlenségi háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Orosz Birodalom vs Oszmán Birodalom, Nagy-Britannia, Franciaország, Szardínia",
+      "Északi államok vs Déli államok",
+      "Szárd–Piemonti Királyság vs Ausztria",
+      "Poroszország vs Dánia, Ausztria, Franciaország"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Szárd–Piemonti Királyság, illetve Ausztria.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#73",
+    "question": "Mikor zajlott a krími háború?",
+    "options": [
+      "1857–1858",
+      "1850–1856",
+      "1853–1856",
+      "1854–1855"
+    ],
+    "correct": 2,
+    "explanation": "A krími háború időszaka: 1853–1856.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#74",
+    "question": "A krími háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Orosz Birodalom vs Oszmán Birodalom, Nagy-Britannia, Franciaország, Szardínia",
+      "Északi államok vs Déli államok",
+      "Poroszország vs Dánia, Ausztria, Franciaország",
+      "Szárd–Piemonti Királyság vs Ausztria"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Orosz Birodalom, illetve Oszmán Birodalom, Nagy-Britannia, Franciaország, Szardínia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#75",
+    "question": "Mikor zajlott az amerikai polgárháború?",
+    "options": [
+      "1858–1860",
+      "1870–1871",
+      "1855–1860",
+      "1861–1865"
+    ],
+    "correct": 3,
+    "explanation": "Az amerikai polgárháború időszaka: 1861–1865.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#76",
+    "question": "Az amerikai polgárháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Orosz Birodalom vs Oszmán Birodalom, Nagy-Britannia, Franciaország, Szardínia",
+      "Északi államok vs Déli államok",
+      "Szárd–Piemonti Királyság vs Ausztria",
+      "Poroszország vs Dánia, Ausztria, Franciaország"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Északi államok, illetve Déli államok.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#77",
+    "question": "Mikor zajlottak a német egységesítési háborúk?",
+    "options": [
+      "1868–1878",
+      "1864–1871",
+      "1867–1875",
+      "1866–1876"
+    ],
+    "correct": 1,
+    "explanation": "A német egységesítési háborúk időszaka: 1864–1871.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#78",
+    "question": "A német egységesítési háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Orosz Birodalom vs Oszmán Birodalom, Nagy-Britannia, Franciaország, Szardínia",
+      "Szárd–Piemonti Királyság vs Ausztria",
+      "Poroszország vs Dánia, Ausztria, Franciaország",
+      "Északi államok vs Déli államok"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Poroszország, illetve Dánia, Ausztria, Franciaország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#79",
+    "question": "Mikor zajlott a porosz–francia háború?",
+    "options": [
+      "1876–1880",
+      "1870–1871",
+      "1868–1872",
+      "1873–1875"
+    ],
+    "correct": 1,
+    "explanation": "A porosz–francia háború időszaka: 1870–1871.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#80",
+    "question": "A porosz–francia háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Északi államok vs Déli államok",
+      "Orosz Birodalom, Románia vs Oszmán Birodalom",
+      "Nagy-Britannia vs Búr köztársaságok",
+      "Poroszország, német államok vs Franciaország"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Poroszország, német államok, illetve Franciaország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#81",
+    "question": "Mikor zajlott az 1877–1878-as orosz–török háború?",
+    "options": [
+      "1886–1891",
+      "1877–1878",
+      "1880–1885",
+      "1871–1873"
+    ],
+    "correct": 1,
+    "explanation": "Az 1877–1878-as orosz–török háború időszaka: 1877–1878.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#82",
+    "question": "Az 1877–1878-as orosz–török háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Nagy-Britannia vs Búr köztársaságok",
+      "Északi államok vs Déli államok",
+      "Orosz Birodalom, Románia vs Oszmán Birodalom",
+      "Poroszország, német államok vs Franciaország"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Orosz Birodalom, Románia, illetve Oszmán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#83",
+    "question": "Mikor zajlott a spanyol–amerikai háború?",
+    "options": [
+      "1884",
+      "1896",
+      "1900",
+      "1898"
+    ],
+    "correct": 3,
+    "explanation": "A spanyol–amerikai háború éve: 1898.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#84",
+    "question": "A spanyol–amerikai háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Egyesült Államok vs Spanyolország",
+      "Orosz Birodalom vs Japán Birodalom",
+      "Balkáni Szövetség vs Oszmán Birodalom"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Egyesült Államok, illetve Spanyolország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#85",
+    "question": "Mikor zajlottak a búr háborúk?",
+    "options": [
+      "1880–1902",
+      "1886–1911",
+      "1874–1899",
+      "1883–1908"
+    ],
+    "correct": 0,
+    "explanation": "A búr háborúk időszaka: 1880–1902.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#86",
+    "question": "A búr háborúk: kik voltak a szembenálló felek?",
+    "options": [
+      "Egyesült Államok vs Spanyolország",
+      "Orosz Birodalom, Románia vs Oszmán Birodalom",
+      "Poroszország, német államok vs Franciaország",
+      "Nagy-Britannia vs Búr köztársaságok"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Nagy-Britannia, illetve Búr köztársaságok.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#87",
+    "question": "Mikor zajlott az orosz–japán háború?",
+    "options": [
+      "1895–1899",
+      "1908–1910",
+      "1904–1905",
+      "1902–1906"
+    ],
+    "correct": 2,
+    "explanation": "Az orosz–japán háború időszaka: 1904–1905.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#88",
+    "question": "Az orosz–japán háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Egyesült Államok vs Spanyolország",
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Orosz Birodalom vs Japán Birodalom",
+      "Balkáni Szövetség vs Oszmán Birodalom"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Orosz Birodalom, illetve Japán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#89",
+    "question": "Mikor zajlott az első Balkán-háború?",
+    "options": [
+      "1915–1920",
+      "1912–1913",
+      "1909–1911",
+      "1907–1909"
+    ],
+    "correct": 1,
+    "explanation": "Az első Balkán-háború időszaka: 1912–1913.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#90",
+    "question": "Az első Balkán-háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Központi hatalmak vs Antant",
+      "Vörösök vs Fehérek",
+      "Balkáni Szövetség vs Oszmán Birodalom"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Balkáni Szövetség, illetve Oszmán Birodalom.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#91",
+    "question": "Mikor zajlott a második Balkán-háború?",
+    "options": [
+      "1922",
+      "1913",
+      "1908",
+      "1906"
+    ],
+    "correct": 1,
+    "explanation": "A második Balkán-háború éve: 1913.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#92",
+    "question": "A második Balkán-háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Központi hatalmak vs Antant",
+      "Vörösök vs Fehérek",
+      "Balkáni Szövetség vs Oszmán Birodalom"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Bulgária, illetve Szerbia, Görögország, Románia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#93",
+    "question": "Mikor zajlott az első világháború?",
+    "options": [
+      "1905–1913",
+      "1911–1912",
+      "1914–1918",
+      "1908–1909"
+    ],
+    "correct": 2,
+    "explanation": "Az első világháború időszaka: 1914–1918.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#94",
+    "question": "Az első világháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Vörösök vs Fehérek",
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Balkáni Szövetség vs Oszmán Birodalom",
+      "Központi hatalmak vs Antant"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Központi hatalmak, illetve Antant.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#95",
+    "question": "Mikor zajlott az orosz polgárháború?",
+    "options": [
+      "1919–1923",
+      "1917–1922",
+      "1911–1919",
+      "1923–1927"
+    ],
+    "correct": 1,
+    "explanation": "Az orosz polgárháború időszaka: 1917–1922.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#96",
+    "question": "Az orosz polgárháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Központi hatalmak vs Antant",
+      "Török nemzeti mozgalom vs Görögország, Örményország, Franciaország",
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Vörösök vs Fehérek"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Vörösök, illetve Fehérek.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#97",
+    "question": "Mikor zajlott a török függetlenségi háború?",
+    "options": [
+      "1914–1919",
+      "1917–1925",
+      "1928–1929",
+      "1919–1923"
+    ],
+    "correct": 3,
+    "explanation": "A török függetlenségi háború időszaka: 1919–1923.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#98",
+    "question": "A török függetlenségi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Bulgária vs Szerbia, Görögország, Románia",
+      "Török nemzeti mozgalom vs Görögország, Örményország, Franciaország",
+      "Központi hatalmak vs Antant",
+      "Vörösök vs Fehérek"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Török nemzeti mozgalom, illetve Görögország, Örményország, Franciaország.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#99",
+    "question": "Mikor zajlott a spanyol polgárháború?",
+    "options": [
+      "1927–1930",
+      "1933–1940",
+      "1931–1937",
+      "1936–1939"
+    ],
+    "correct": 3,
+    "explanation": "A spanyol polgárháború időszaka: 1936–1939.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#100",
+    "question": "A spanyol polgárháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Köztársaságiak vs Franco nacionalistái",
+      "Török nemzeti mozgalom vs Görögország, Örményország, Franciaország",
+      "Tengelyhatalmak vs Szövetségesek",
+      "Észak-Korea, Kína vs Dél-Korea, ENSZ-erők"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Köztársaságiak, illetve Franco nacionalistái.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#101",
+    "question": "Mikor zajlott a második világháború?",
+    "options": [
+      "1936–1943",
+      "1933–1936",
+      "1943–1951",
+      "1939–1945"
+    ],
+    "correct": 3,
+    "explanation": "A második világháború időszaka: 1939–1945.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#102",
+    "question": "A második világháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Köztársaságiak vs Franco nacionalistái",
+      "Észak-Korea, Kína vs Dél-Korea, ENSZ-erők",
+      "Tengelyhatalmak vs Szövetségesek",
+      "Észak-Vietnám, Vietkong vs Dél-Vietnám, Egyesült Államok"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Tengelyhatalmak, illetve Szövetségesek.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#103",
+    "question": "Mikor zajlott a koreai háború?",
+    "options": [
+      "1951–1955",
+      "1950–1953",
+      "1944–1945",
+      "1953–1954"
+    ],
+    "correct": 1,
+    "explanation": "A koreai háború időszaka: 1950–1953.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#104",
+    "question": "A koreai háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Tengelyhatalmak vs Szövetségesek",
+      "Észak-Vietnám, Vietkong vs Dél-Vietnám, Egyesült Államok",
+      "Köztársaságiak vs Franco nacionalistái",
+      "Észak-Korea, Kína vs Dél-Korea, ENSZ-erők"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Észak-Korea, Kína, illetve Dél-Korea, ENSZ-erők.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#105",
+    "question": "Mikor zajlott a vietnámi háború?",
+    "options": [
+      "1955–1975",
+      "1962–1974",
+      "1950–1965",
+      "1965–1985"
+    ],
+    "correct": 0,
+    "explanation": "A vietnámi háború időszaka: 1955–1975.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#106",
+    "question": "A vietnámi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Tengelyhatalmak vs Szövetségesek",
+      "Izrael vs Egyiptom, Szíria, Jordánia",
+      "Észak-Korea, Kína vs Dél-Korea, ENSZ-erők",
+      "Észak-Vietnám, Vietkong vs Dél-Vietnám, Egyesült Államok"
+    ],
+    "correct": 3,
+    "explanation": "A szembenálló felek: Észak-Vietnám, Vietkong, illetve Dél-Vietnám, Egyesült Államok.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#107",
+    "question": "Mikor zajlott a hatnapos háború?",
+    "options": [
+      "1970",
+      "1967",
+      "1982",
+      "1962"
+    ],
+    "correct": 1,
+    "explanation": "A hatnapos háború éve: 1967.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#108",
+    "question": "A hatnapos háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Észak-Korea, Kína vs Dél-Korea, ENSZ-erők",
+      "Argentína vs Egyesült Királyság",
+      "Izrael vs Egyiptom, Szíria, Jordánia",
+      "Észak-Vietnám, Vietkong vs Dél-Vietnám, Egyesült Államok"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Izrael, illetve Egyiptom, Szíria, Jordánia.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#109",
+    "question": "Mikor zajlott a jom kippuri háború?",
+    "options": [
+      "1973",
+      "1988",
+      "1976",
+      "1978"
+    ],
+    "correct": 0,
+    "explanation": "A jom kippuri háború éve: 1973.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#110",
+    "question": "A jom kippuri háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Argentína vs Egyesült Királyság",
+      "Észak-Vietnám, Vietkong vs Dél-Vietnám, Egyesült Államok",
+      "Egyiptom, Szíria vs Izrael",
+      "Irak vs ENSZ-koalíció"
+    ],
+    "correct": 2,
+    "explanation": "A szembenálló felek: Egyiptom, Szíria, illetve Izrael.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#111",
+    "question": "Mikor zajlott a falklandi háború?",
+    "options": [
+      "1987",
+      "1973",
+      "1984",
+      "1982"
+    ],
+    "correct": 3,
+    "explanation": "A falklandi háború éve: 1982.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#112",
+    "question": "A falklandi háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Egyesült Államok, NATO vs Tálibok",
+      "Argentína vs Egyesült Királyság",
+      "Egyiptom, Szíria vs Izrael",
+      "Irak vs ENSZ-koalíció"
+    ],
+    "correct": 1,
+    "explanation": "A szembenálló felek: Argentína, illetve Egyesült Királyság.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#113",
+    "question": "Mikor zajlott az öbölháború?",
+    "options": [
+      "1994–1995",
+      "1990–1991",
+      "1985–1990",
+      "1987–1991"
+    ],
+    "correct": 1,
+    "explanation": "Az öbölháború időszaka: 1990–1991.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#114",
+    "question": "Az öbölháború: kik voltak a szembenálló felek?",
+    "options": [
+      "Irak vs ENSZ-koalíció",
+      "Egyesült Államok, NATO vs Tálibok",
+      "Argentína vs Egyesült Királyság",
+      "Egyiptom, Szíria vs Izrael"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Irak, illetve ENSZ-koalíció.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#115",
+    "question": "Mikor zajlottak a délszláv háborúk?",
+    "options": [
+      "1992–2004",
+      "1988–1997",
+      "1989–2000",
+      "1991–2001"
+    ],
+    "correct": 3,
+    "explanation": "A délszláv háborúk időszaka: 1991–2001.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#116",
+    "question": "Mikor zajlott az afganisztáni háború?",
+    "options": [
+      "2001–2021",
+      "1996–2008",
+      "1998–2010",
+      "2003–2015"
+    ],
+    "correct": 0,
+    "explanation": "Az afganisztáni háború időszaka: 2001–2021.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#117",
+    "question": "Az afganisztáni háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Egyesült Államok, NATO vs Tálibok",
+      "Egyiptom, Szíria vs Izrael",
+      "Egyesült Államok vezette koalíció vs Irak",
+      "Argentína vs Egyesült Királyság"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Egyesült Államok, NATO, illetve Tálibok.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#118",
+    "question": "Mikor zajlott az iraki háború?",
+    "options": [
+      "2006–2013",
+      "2006–2011",
+      "2003–2011",
+      "2001–2008"
+    ],
+    "correct": 2,
+    "explanation": "Az iraki háború időszaka: 2003–2011.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#119",
+    "question": "Az iraki háború: kik voltak a szembenálló felek?",
+    "options": [
+      "Egyesült Államok vezette koalíció vs Irak",
+      "Egyesült Államok, NATO vs Tálibok",
+      "Argentína vs Egyesült Királyság",
+      "Egyiptom, Szíria vs Izrael"
+    ],
+    "correct": 0,
+    "explanation": "A szembenálló felek: Egyesült Államok vezette koalíció, illetve Irak.",
+    "topic": "háborúk"
+  },
+  {
+    "id": "világtörténelem#120",
+    "question": "1755. november 2-án született Ausztriai Mária Antónia, aki fiatalon Franciaország királynéja lett. Kezdeti népszerűsége idővel megromlott, fényűző életvitelét okolták az ország pénzügyi válságáért. A francia forradalom alatt a Forradalmi Törvényszék hazaárulás vádjával perbe fogta és guillotine általi halálra ítélte férjével együtt. Ki volt a férje?",
+    "options": [
+      "XIV. Lajos",
+      "XV. Lajos",
+      "XVI. Lajos",
+      "XVII. Lajos"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: XVI. Lajos",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#121",
+    "question": "1862-ben ezen a napon mutatta be Richard Jordan Gatling a róla elnevezett géppuskát, amely a harcászatban az első sikeres géppuska. Mi volt a legnagyobb probléma a korai gépfegyvereknél?",
+    "options": [
+      "a fegyvercsövek újratöltése",
+      "a fegyverek tömege",
+      "a fegyvercsövek túlmelegedése",
+      "a célzás pontossága"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: a fegyvercsövek túlmelegedése",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#122",
+    "question": "1922-ben ezen a napon találta meg Howard Carter brit régész a Tutankhamon fáraó sírjához vezető első nyomot. Mikor uralkodott a fáraó?",
+    "options": [
+      "i.e. 3330 körül",
+      "i.e. 2330 körül",
+      "i.e. 1330 körül",
+      "i.e. 330 körül"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: i.e. 1330 körül",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#123",
+    "question": "1946. november 4-én lépett hatályba az UNESCO, az Egyesült Nemzetek Nevelésügyi, Tudományos és Kulturális Szervezete alkotmánya. Abban a szellemiségben hívták életre, hogy az emberiség „intellektuális és morális szolidaritását” elősegítse a nemzetek és népek közötti tartós béke megteremtése érdekében. Hol van a szervezet székhelye?",
+    "options": [
+      "New York",
+      "Párizs",
+      "Genf",
+      "Berlin"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Párizs",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#124",
+    "question": "1966. november 4-én óriási áradás lepte el Velence városát. A több évszázadon keresztül jól működő hullámtörő kövek, olasz nevén a murazzi felmondta a szolgálatot és a város történelmi központja 140 cm-es magasságig víz alá került. Melyik név nem Velencét takarja?",
+    "options": [
+      "Az Adria kapuja",
+      "A lagúnák városa",
+      "Az Adria királynője",
+      "A víz városa"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Az Adria kapuja",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#125",
+    "question": "1887. november 7-én született Gragger Róbert irodalomtörténész, aki az egyik legkorábbi nyelvemlékünket, az Ómagyar Mária-siralmat felfedezte 1922-ben. Mikor keletkezett ez a nyelvemlékünk?",
+    "options": [
+      "11. század",
+      "12. század",
+      "13. század",
+      "14. század"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 13. század",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#126",
+    "question": "1957. november 7-én gurult le a futószalagról az első Trabant. Néhány éven belül a legelterjedtebb autóvá vált Kelet-Németországban, és a többi szocialista országba is exportáltak belőle. 1976-ban hány százaléka volt Trabant a keletnémet autóparknak?",
+    "options": [
+      "14%",
+      "29%",
+      "47%",
+      "61%"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 47%",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#127",
+    "question": "1970-ben ezen a napon nyitották meg a kínai nagy falat a turisták előtt. Az i.e. 3. század és i.sz. 17. század eleje között Kína északi határán épített erődítményrendszernek az volt a célja, hogy a földművelő Kínát megvédje az északi nomád törzsek (részben a hunok) támadásaitól. Melyik állítás nem igaz?",
+    "options": [
+      "a kínai nagy fal szabad szemmel látható a világűrből",
+      "a kínai nagy fal soha nem volt egy hosszú, összefüggő fal",
+      "az összes falszakasz hossza a legfrissebb kutatások szerint kb. 21 ezer kilométer",
+      "a fal magassága átlagosan 10 méter"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: a kínai nagy fal szabad szemmel látható a világűrből",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#128",
+    "question": "Szent Márton ünnepnapjához számos népszokás, néphit kapcsolódik. A libaevés római eredetű: november 11. a téli évnegyed kezdő napja volt, ekkor az új termésből és az újborból tartottak nagy lakomát. Általában ludat, vagyis a hadisten, Mars szent madarát fogyasztották, ami latinul „avis Martis” (Mars isten madara). Ebből lett népies szófejtéssel „Márton madara”. Milyen jóslás kapcsolódott a sült liba mellcsontjához?",
+    "options": [
+      "a téli időjárásra következtettek belőle",
+      "a következő évi termés minőségét jelezte",
+      "a következő évi gyermekáldásokról szolgált információkkal",
+      "az esetleges családi viszályokat mutatta meg"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: a téli időjárásra következtettek belőle",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#129",
+    "question": "1844. november 13-án fogadták el a magyart államnyelvvé tevő 1844. évi II. törvényt, ezért november 13-a a magyar nyelv napja. A magyar nyelvet napjainkban kb. 15 millióan beszélik. Az anyanyelvi beszélők száma szerint hányadik a nyelvünk a világon beszélt több ezer nyelv között?",
+    "options": [
+      "18.",
+      "62.",
+      "117.",
+      "425."
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 62.",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#130",
+    "question": "1954-ben fedezték fel az Aggteleki-karszt harmadik leghosszabb barlangját, a Szabadság-barlangot, amely egy, a nagyközönség számára nem megnyitott cseppkőbarlang. Hány barlangot ismerünk az Aggteleki-karszt és a hozzá kapcsolódó Szlovák-karszt területén összesen?",
+    "options": [
+      "24",
+      "186",
+      "374",
+      "712"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 712",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#131",
+    "question": "1670. november 15-én hunyt el Jan Amos Komenský, latinosított nevén Comenius, cseh pedagógus és író, „a nemzetek tanítója”. Ő tekinthető az első modern, haladó szellemiségű európai pedagógusnak. Az alábbiak közül melyik nem az ő gondolata a 6 évnél fiatalabb gyermekek nevelésével kapcsolatban?",
+    "options": [
+      "A gyermeknek hatéves koráig az anyja mellett a helye",
+      "A fegyelmezetlen gyermek megrendszabályozásának hatásos eszköze a verés",
+      "Szüleitől sajátítsa el az anyanyelvét és az alapvető viselkedési szabályokat",
+      "Fontos, hogy a szülő jó erkölcsi példát mutasson gyermekének"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: A fegyelmezetlen gyermek megrendszabályozásának hatásos eszköze a verés",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#132",
+    "question": "November 16-a az izlandi nyelv napja, Jónas Hallgrímsson 19. századi izlandi költő születése évfordulóján. Melyik nyelv nem rokona az izlandinak?",
+    "options": [
+      "baszk nyelv",
+      "grönlandi norvég nyelv (kihalt)",
+      "feröeri nyelv",
+      "norn nyelv"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: baszk nyelv",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#133",
+    "question": "1869. november 16-én tartották a Szuezi-csatorna megnyitóünnepségét. Hány évig tartott a csatorna építése?",
+    "options": [
+      "három",
+      "tíz",
+      "huszonöt",
+      "több mint ötven"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: tíz",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#134",
+    "question": "November 17-e a nemzetközi diáknap. Melyik országban történtek 1939-ben azok az események, amelyekre ezen a napon emlékezünk?",
+    "options": [
+      "Lengyelország",
+      "Németország",
+      "Franciaország",
+      "Csehszlovákia"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Csehszlovákia",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#135",
+    "question": "A legenda szerint Tell Vilmos november 18-án lőtte le nyílvesszővel a fia fejére helyezett almát, 100 lépés távolságról. Melyik évben történt ez?",
+    "options": [
+      "1207",
+      "1307",
+      "1407",
+      "1507"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1307",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#136",
+    "question": "November 19-e a nemzetközi férfinap. Célja, hogy felhívja a figyelmet  a fiúk és a férfiak egészségére, illetve hangsúlyozza a nemek közötti egyenlőséget. Melyik országban tartották meg először, 1999-ben?",
+    "options": [
+      "Trinidad és Tobagó",
+      "Indonézia",
+      "Svájc",
+      "Amerikai Egyesült Államok"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Trinidad és Tobagó",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#137",
+    "question": "1839. november 19-én született Emil Škoda cseh gépészmérnök, a Škoda Művek alapítója. A közlekedési eszközökön kívül mit gyártott még a cég, egészen a 2. világháború végéig?",
+    "options": [
+      "mezőgazdasági eszközöket",
+      "orvosi műszereket",
+      "háztartási edényeket",
+      "fegyvereket"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: fegyvereket",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#138",
+    "question": "November 21-e a televízió világnapja. Mikor volt fogható az első televízióadás Magyarországon?",
+    "options": [
+      "1946. január 20-án",
+      "1950. január 20-án",
+      "1954. január 20-án",
+      "1958. január 20-án"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 1954. január 20-án",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#139",
+    "question": "1694. november 21-én született Voltaire, a francia felvilágosodás egyik legnagyobb alakja; író, költő és filozófus. Melyik az a szatirikus műve, amelyben azt a nézetet figurázza ki, hogy világunk a lehetséges világok legjobbika?",
+    "options": [
+      "Oidipusz",
+      "Filozófiai levelek",
+      "Filozófiai ábécé",
+      "Candide"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Candide",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#140",
+    "question": "November 25-e a Szovjetunióba hurcolt magyar politikai rabok és kényszermunkások emléknapja. 1953-ban ezen a napon érkezett vissza Magyarországra a Gulag-lágerekből szabadon bocsátott rabok első csoportja. A Magyarországon fogságba vetett, „kis munkára” (málenkij robot) összegyűjtött polgári személyek nagy részét hadifogolyként, kisebb részüket internáltként hurcolták el a szovjet fegyveres erők 1944-től. Becslések szerint hány embert?",
+    "options": [
+      "50 ezer",
+      "100 ezer",
+      "500 ezer",
+      "800 ezer"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 800 ezer",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#141",
+    "question": "1924. november 26-án kiáltották ki a Mongol Népköztársaságot, a mai nap az országban nemzeti ünnep. Mongólia kb. tizenhétszer akkora, mint Magyarország. Hányan lakják?",
+    "options": [
+      "kb. 3,3 millió",
+      "kb. 11 millió",
+      "kb. 26 millió",
+      "kb. 54 millió"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: kb. 3,3 millió",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#142",
+    "question": "November 27-e a véradók napja Magyarországon annak emlékére, hogy 1957-ben e napon adtak át először kitüntetéseket a sokszoros véradóknak. Hány véradásra van szükség hazánkban évente, hogy az egészségügyi ellátásokhoz szükséges mennyiségű vér rendelkezésre álljon?",
+    "options": [
+      "90 ezer",
+      "190 ezer",
+      "390 ezer",
+      "590 ezer"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 390 ezer",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#143",
+    "question": "Panama 1821. november 28-án vált függetlenné Spanyolországtól, az ország ekkor Nagy-Kolumbia részévé vált, majd 1903-ban lett teljesen önálló. Az ország leginkább a Panama-csatornáról ismert, amely összeköti a Csendes- és az Atlanti-óceánt. Milyen hosszú a csatorna?",
+    "options": [
+      "52 km",
+      "77 km",
+      "126 km",
+      "199 km"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 77 km",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#144",
+    "question": "1999. december 1-jén nyitotta meg kapuit a Burdzs al-Arab (magyarul: Arabok tornya) luxusszálloda Dubajban, amely a közel-keleti város szimbólumává vált. Egy mesterséges szigeten található, 280 méterre a parttól. Milyen magas az épület?",
+    "options": [
+      "121 méter",
+      "221 méter",
+      "321 méter",
+      "421 méter"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 321 méter",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#145",
+    "question": "1409. december 2-án nyílt meg a Lipcsei Egyetem, amely a legrégibb európai egyetemek egyike. Melyik városban található az az 1088-ban alapított egyetem, amely a ma működők közül a legrégebben alapított?",
+    "options": [
+      "Barcelona",
+      "Párizs",
+      "Bologna",
+      "Ulm"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Bologna",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#146",
+    "question": "Július 1-jén kezdték építeni, és még ugyanabban az évben, december 2-án át is adták a lakihegyi adótornyot, ami Magyarország legmagasabb építménye a maga 314 méteres magasságával. Melyik évben épült?",
+    "options": [
+      "1913",
+      "1933",
+      "1953",
+      "1973"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1933",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#147",
+    "question": "1971. december 2-án írta alá a két alapító uralkodó, Abu-Dzabi és Dubaj vezetője az Egyesült Arab Emirátusok megalapításáról szóló megállapodást. Hány emírségből áll az ország?",
+    "options": [
+      "öt",
+      "hét",
+      "tíz",
+      "tizenkettő"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: hét",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#148",
+    "question": "December 3-a a baszk nyelv nemzetközi napja. A baszk nyelv a spanyolországi autonóm Baszkföldön és Franciaország délnyugati sarkában beszélt, ismeretlen eredetű toldalékoló nyelv. A kutatások túlnyomó része szerint egyetlen jelenleg élő nyelvvel sem áll rokonságban. Hogy nevezik baszkul a baszk nyelvet?",
+    "options": [
+      "euskara",
+      "baska",
+      "euskadi",
+      "basque"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: euskara",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#149",
+    "question": "A 3. században élt Szent Borbála, a tizennégy segítő szent egyike, akinek ma van az emléknapja. Apja pogány volt és hogy megóvja, egy toronyban nevelte, de Borbála titokban kereszténnyé lett, ami akkor a Római Birodalomban bűnnek számított. Megkínozták, végül halálra ítélték; az ítéletet apja hajtotta végre, akit ezután villám sújtott. Kiknek NEM védőszentje Szent Borbála?",
+    "options": [
+      "ékszerészek",
+      "kohászok",
+      "tüzérek, tűzszerészek",
+      "bányászok"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: ékszerészek",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#150",
+    "question": "1642. december 4-én hunyt el Richelieu bíboros, a „Vörös Eminenciás”, francia államférfi. Melyik király uralkodása alatt volt ő a hatalom valódi birtokosa?",
+    "options": [
+      "XII. Lajos",
+      "XIII. Lajos",
+      "XIV. Lajos",
+      "XV. Lajos"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: XIII. Lajos",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#151",
+    "question": "1917. december 6-án, nem sokkal az 1917-es októberi orosz forradalom után Finnország kikiáltotta függetlenségét és elszakadt Oroszországtól. Finnországot az ezer tó országának is nevezik, 338 ezer km²-es területének kb. 10 százalékát víz borítja. Hány tó található az országban?",
+    "options": [
+      "kb. 1.100",
+      "kb. 5.600",
+      "kb. 20.400",
+      "kb. 188.000"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: kb. 188.000",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#152",
+    "question": "Minden év december 7-én kerül sor az ördögégetésre, amikor az emberek a megtisztulás, a gonosz elűzése érdekében ördögfigurákat, illetve száraz ágakat, papírokat és régi, használaton kívüli tárgyaikat égetnek el. Melyik ország népszokása ez?",
+    "options": [
+      "Guatemala",
+      "Görögország",
+      "Spanyolország",
+      "Japán"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Guatemala",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#153",
+    "question": "43. december 7-én hunyt el Marcus Tullius Cicero ókori római író, filozófus és politikus. Kortársai – köztük politikai ellenfelei is – ragyogó, már-már boszorkányos tehetségű szónoknak tartották, de írásai is remekművek. Mely területen használják Cicero nevét mértékegységként?",
+    "options": [
+      "hajózás",
+      "építészet",
+      "nyomdászat",
+      "órásmesterség"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: nyomdászat",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#154",
+    "question": "1878. december 7-én ratifikálta az első állam az Egyesült Államok alkotmányát, ezért gyakran az Első Államnak (angolul First State) nevezik. Melyik ez az állam?",
+    "options": [
+      "Delaware",
+      "Dél-Karolina",
+      "Connecticut",
+      "Maryland"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Delaware",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#155",
+    "question": "December 7-én zajlott a Pearl Harbor elleni japán támadás – a Japán Császári Haditengerészet meglepetésszerű légicsapást mért az Egyesült Államok Csendes-óceáni Flottájának Hawaii-szigeteken lévő fő támaszpontja ellen. A támadás következményeként másnap az USA hadat üzent Japánnak és ezzel belépett a 2. világháborúba. Melyik évben történt ez?",
+    "options": [
+      "1939",
+      "1940",
+      "1941",
+      "1942"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 1941",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#156",
+    "question": "1967. december 9-én lett Románia elnöke Nicolae Ceaușescu. Hány évig vezette az országot?",
+    "options": [
+      "16",
+      "19",
+      "22",
+      "25"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 22",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#157",
+    "question": "1902-ben ezen a napon fejeződött be az első asszuáni gát építése a Níluson, Egyiptomban, ezáltal megszűntek az áradások, szabályozni tudták a hajóforgalmat és újabb földterületeket tudtak bevonni a termesztésbe. Később (1960–70 között) egy második gát is épült. Milyen hosszú a Nílus folyó?",
+    "options": [
+      "kb. 4800 kilométer",
+      "kb. 5800 kilométer",
+      "kb. 6800 kilométer",
+      "kb. 7800 kilométer"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: kb. 6800 kilométer",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#158",
+    "question": "December 11-e a hegyek nemzetközi napja. Magyarország legmagasabb hegye a Kékes, magassága 1014 méter. És melyik a második?",
+    "options": [
+      "Hidas-bérc",
+      "Csóványos",
+      "Istállós-kő",
+      "Galya-tető"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Hidas-bérc",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#159",
+    "question": "1911. december 11-én V. György brit uralkodó Kalkutta helyett újra Delhit tette meg Brit India fővárosának. Az 1920-as években aztán itt épült fel az új főváros, Újdelhi. Miután India felszabadult a brit uralom alól, Újdelhi lett az új állam fővárosa is. A metropolisznak ma közel 13 millió lakója van, az elővárosokkal együtt 22 millió. Melyik évben vált függetlenné India?",
+    "options": [
+      "1934",
+      "1947",
+      "1955",
+      "1968"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1947",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#160",
+    "question": "1911. december 14-én érte el a Déli-sarkot a norvég Roald Amundsen, négy társával. Mennyivel előzték meg a vetélytárs angol Robert Falcon Scott expedícióját?",
+    "options": [
+      "1 nap",
+      "11 nap",
+      "kb. 1 hónap",
+      "kb. 3 hónap"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: kb. 1 hónap",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#161",
+    "question": "December 15-e a Zamenhof-nap, amelyet az eszperantó nyelv megalkotójának emlékére és tiszteletére tartanak születése napján. Milyen nemzetiségű volt a szemészorvos foglalkozású Zamenhof, aki a mesterséges nyelv tervezetét megalkotta?",
+    "options": [
+      "litván",
+      "német",
+      "lengyel",
+      "holland"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: lengyel",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#162",
+    "question": "1737. december 18-án, 93 éves korában hunyt el Antonio Stradivari olasz hegedűkészítő, aki szakmájában mai napig az egyik legjobban hangzó névnek számít. Melyik városban élt és készítette hangszereit?",
+    "options": [
+      "Verona",
+      "Genova",
+      "Cremona",
+      "Velence"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Cremona",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#163",
+    "question": "1913. december 21-én jelent meg a világ első keresztrejtvénye. Az első magyar nyelvű játékra még tizenkét évet kellett várnia az olvasóknak, a „Ma este” című lapban jelent meg 1925-ben. Melyik országé az elsőség?",
+    "options": [
+      "Olaszország",
+      "Hollandia",
+      "Egyesült Államok",
+      "Nagy-Britannia"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Egyesült Államok",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#164",
+    "question": "1991. december 21-én alakult meg a FÁK, a Független Államok Közössége, amely a volt Szovjetunió 15 tagállama közül 11-nek a laza együttműködése, konföderációja. A megalakulás egyben a Szovjetunió felbomlását is jelentette. Melyik az az ország, amely az alapításkor nem, később viszont csatlakozott a közösséghez?",
+    "options": [
+      "Grúzia",
+      "Litvánia",
+      "Észtország",
+      "Lettország"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Grúzia",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#165",
+    "question": "1236-ban ezen a napon tért vissza keletről Julianus barát, a távoli magyarok létezésének és a mongolok közeledtének hírével. Melyik évben támadták meg a tatárok Magyarországot?",
+    "options": [
+      "1237",
+      "1241",
+      "1245",
+      "1249"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1241",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#166",
+    "question": "Melyik évben történt, hogy az Egyesült Államokban január 1-jétől betiltották a rabszolgakereskedelmet?",
+    "options": [
+      "1808",
+      "1708",
+      "1908",
+      "1608"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: 1808",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#167",
+    "question": "Norvégia fővárosát korábban Christianiának hívták, 1925. január 1-jén kapta meg mai nevét. Hogy nevezik most?",
+    "options": [
+      "Oslo",
+      "Bergen",
+      "Stockholm",
+      "Kristiansand"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Oslo",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#168",
+    "question": "Szintén január 1-jén történt Csehszlovákia felbomlása, Csehország és Szlovákia létrejötte. Melyik évben?",
+    "options": [
+      "1988",
+      "1993",
+      "1998",
+      "2003"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1993",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#169",
+    "question": "2010-ben ezen a napon adták át a Burdzs Kalifa (korábbi nevén Burdzs Dubaj) szupermagas felhőkarcolót Dubajban. Hány méteres?",
+    "options": [
+      "628 méter",
+      "728 méter",
+      "828 méter",
+      "928 méter"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 828 méter",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#170",
+    "question": "2011. január 4-én részleges napfogyatkozás volt. Mikor lesz a következő teljes napfogyatkozás, amit Magyarországról is látni lehet majd?",
+    "options": [
+      "2035. július 13.",
+      "2055. július 13.",
+      "2075. július 13.",
+      "2095. július 13."
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 2075. július 13.",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#171",
+    "question": "Kolumbusz Kristóf, miután 1492-ben felfedezte Amerikát, 1493. január 4-én visszaindult az Újvilágból Európába. Milyen nemzetiségű volt Kolumbusz?",
+    "options": [
+      "francia",
+      "spanyol",
+      "olasz",
+      "portugál"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: olasz",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#172",
+    "question": "1862. január 6-án született August Oetker, a jól ismert Dr. Oetker márka megalapítója. Mi volt az első termék, ami a sikerét megalapozta?",
+    "options": [
+      "étkezési keményítő",
+      "vaníliás cukor",
+      "sütőpor",
+      "pudingpor"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: sütőpor",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#173",
+    "question": "1990. január 7-én biztonsági okokból lezárták a pisai ferde tornyot – a felújítás 10 évig tartott. Hány éve kezdődött a torony építése?",
+    "options": [
+      "kb. 850 (1170 körül kezdték)",
+      "kb. 650 (1370 körül kezdték)",
+      "kb. 450 (1570 körül kezdték)",
+      "kb. 250 (1770 körül kezdték)"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: kb. 850 (1170 körül kezdték)",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#174",
+    "question": "2015-ben ezen a napon támadta meg két fegyveres a Charlie Hebdo szatirikus magazin irodáját – a támadásban 12-en életüket vesztették. Hol történt a terrortámadás?",
+    "options": [
+      "London",
+      "Madrid",
+      "Párizs",
+      "New York"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Párizs",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#175",
+    "question": "1297-ben ezen a napon kiáltották ki az egyik európai miniállam függetlenségét. Melyikét?",
+    "options": [
+      "San Marino",
+      "Liechtenstein",
+      "Monaco",
+      "Andorra"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Monaco",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#176",
+    "question": "1324. január 8-án hunyt el Marco Polo, velencei utazó, kereskedő. Elbeszélése alapján melyik keleti országban élt közel 20 évig?",
+    "options": [
+      "India",
+      "Kína",
+      "Mongólia",
+      "Japán"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Kína",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#177",
+    "question": "1982. január 9-én született Katalin cambridge-i hercegné. Melyik évben házasodott össze Vilmos herceggel?",
+    "options": [
+      "2003",
+      "2007",
+      "2011",
+      "2015"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 2011",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#178",
+    "question": "1863-ban ezen a napon adták át a világ első földalatti vasútját. Melyik városban?",
+    "options": [
+      "London",
+      "Párizs",
+      "New York",
+      "Berlin"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: London",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#179",
+    "question": "2008-ban ezen a napon hunyt el Edmund Hillary, aki 1953-ban Tendzing Norgajjal együtt elsőként mászta meg a Föld legmagasabb hegycsúcsát, a Mount Everestet. Milyen nemzetiségű Hillary?",
+    "options": [
+      "amerikai",
+      "angol",
+      "új-zélandi",
+      "skót"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: új-zélandi",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#180",
+    "question": "Január 13-a Litvániában a szabadság védelmének emléknapja. Mi az ország fővárosa?",
+    "options": [
+      "Tallinn",
+      "Vilnius",
+      "Minszk",
+      "Riga"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Vilnius",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#181",
+    "question": "2022. szeptember 8-i haláláig II. Erzsébet volt az Egyesült Királyság uralkodója. I. Erzsébetet sok-sok évvel ezelőtt éppen ezen a napon koronázták meg. Mikor uralkodott?",
+    "options": [
+      "1458–1503",
+      "1558–1603",
+      "1658–1703",
+      "1758–1803"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1558–1603",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#182",
+    "question": "Január 16-a volt a napja az amerikai alkoholtilalom bevezetésének. Melyik évben történt?",
+    "options": [
+      "1892",
+      "1909",
+      "1920",
+      "1932"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 1920",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#183",
+    "question": "2014. január 16-án hunyt el Onoda Hiroo japán katona, aki a 2. világháború lezárását követően még évekig harcolt kis csapatával a Fülöp-szigeteken. Melyik évben tette le a fegyvert?",
+    "options": [
+      "1949",
+      "1953",
+      "1965",
+      "1974"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1974",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#184",
+    "question": "1945-ben ezen a napon szabadult fel a budapesti gettó. Melyik kerületben volt zsidók kényszerlakhelye?",
+    "options": [
+      "III. kerület",
+      "VII. kerület",
+      "IX. kerület",
+      "XIV. kerület"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: VII. kerület",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#185",
+    "question": "1535. január 18-án Francisco Pizarro spanyol konkvisztádor, az Inka Birodalom meghódítója megalapította Lima városát. Melyik ország fővárosa Lima?",
+    "options": [
+      "Ecuador",
+      "Chile",
+      "Bolívia",
+      "Peru"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Peru",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#186",
+    "question": "1986-ban ezen a napon Franciaország és Nagy-Britannia megállapodást kötött a La Manche-csatorna alatti alagút megépítéséről. Hány év múlva készült el a Csalagút?",
+    "options": [
+      "4 (1990-ben)",
+      "8 (1994-ben)",
+      "12 (1998-ban)",
+      "16 (2002-ben)"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 8 (1994-ben)",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#187",
+    "question": "1960. január 23-án Jacques Piccard mélytengeri búvárhajóval leereszkedett a Csendes-óceáni Mariana-árokba, a világ legmélyebb pontjára. Milyen mély ez az árok?",
+    "options": [
+      "6 ezer méter",
+      "9 ezer méter",
+      "11 ezer méter",
+      "17 ezer méter"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 11 ezer méter",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#188",
+    "question": "76. január 24-én született Hadrianus római császár. Melyik mai ország területén áll a Hadrianus falának nevezett kőfal?",
+    "options": [
+      "Magyarország",
+      "Franciaország",
+      "Egyesült Királyság",
+      "Olaszország"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Egyesült Királyság",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#189",
+    "question": "1949. január 25-én alakult meg a KGST, a Kölcsönös Gazdasági Segítség Tanácsa, a Szovjetunió érdekkörébe tartozó államok szervezete. Meddig működött?",
+    "options": [
+      "1956",
+      "1967",
+      "1980",
+      "1991"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1991",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#190",
+    "question": "1947. január 25-én hunyt el Al Capone amerikai gengszter. Milyen bűncselekmény miatt sikerült börtönbe zárni 1931-ben?",
+    "options": [
+      "adócsalás",
+      "tiltott szerencsejáték szervezése",
+      "szeszcsempészet",
+      "gyilkosság"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: adócsalás",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#191",
+    "question": "1987. január 25-én hunyt el Rodolfo. Kitől tanulta az első bűvésztrükkjét?",
+    "options": [
+      "egy kínai gyöngyárustól",
+      "Alfonzótól",
+      "Latabár Kálmántól",
+      "édesapjától, aki betűszedő volt"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: egy kínai gyöngyárustól",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#192",
+    "question": "1788. január 26-án Arthur Phillip angol kapitány 1030 bevándorlóval (ebből 736 fegyenc) megérkezett Ausztráliába és megalapította az első európai gyarmatot. Melyik mai városnál?",
+    "options": [
+      "Melbourne",
+      "Sydney",
+      "Perth",
+      "Adelaide"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Sydney",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#193",
+    "question": "Január 27-e a holokauszt nemzetközi emléknapja: 1945-ben ezen a napon szabadult fel az auschwitzi haláltábor. Melyik ország katonái szabadították fel?",
+    "options": [
+      "Szovjetunió",
+      "Egyesült Királyság",
+      "Lengyelország",
+      "Franciaország"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Szovjetunió",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#194",
+    "question": "Január 27-én ért véget a vietnami háború is – az Amerikai Egyesült Államok és Vietnám képviselői aláírták a békeszerződést. Mettől meddig tartott Vietnamban az amerikai beavatkozás?",
+    "options": [
+      "1965–1973",
+      "1965–1983",
+      "1945–1973",
+      "1955–1983"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: 1965–1973",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#195",
+    "question": "1653-ban alapították meg a várost, aminek később New York lett a neve. Milyen nemzetiségűek voltak a környék első gyarmatosítói?",
+    "options": [
+      "angol",
+      "spanyol",
+      "francia",
+      "holland"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: holland",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#196",
+    "question": "Február 3-a a rejtvényfejtők napja, annak tiszteletére, hogy 1957-ben ezen a napon jelent meg a Füles rejtvényújság első száma. Milyen állat Füles, a lap kabalafigurája?",
+    "options": [
+      "szamár",
+      "kutya",
+      "bagoly",
+      "nyúl"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: szamár",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#197",
+    "question": "Február 4-e a rákellenes világnap, egy 2000-ben tartott párizsi kongresszuson aláírt történelmi dokumentum emlékére, amely világméretű összefogásra szólít fel a halálos kór ellen. Melyik a leggyakoribb rákfajta Magyarországon?",
+    "options": [
+      "gyomorrák",
+      "emlőrák",
+      "agydaganat",
+      "tüdőrák"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: tüdőrák",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#198",
+    "question": "1947. február 4-én született Máté Péter, akinek egyik dala „Nicolas” címmel, Sylvie Vartan előadásában világsláger lett. Melyik ez a dal?",
+    "options": [
+      "Kell, hogy várj",
+      "Most élsz",
+      "Elmegyek",
+      "Egyszer véget ér"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Elmegyek",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#199",
+    "question": "1746. február 4-én született Tadeusz Kościuszko lengyel szabadsághős, hadmérnök, lengyel és amerikai tábornok, az amerikai függetlenségi háború résztvevője, a lengyel, a litván, a fehérorosz és az amerikai nemzetek hőse. Melyik ország legmagasabb hegyét nevezték el róla?",
+    "options": [
+      "Belarusz (Fehéroroszország)",
+      "Ausztrália",
+      "Litvánia",
+      "Lengyelország"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Ausztrália",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#200",
+    "question": "Február 5-e San Marinóban a köztársaság napja. San Marino a világ legrégebben fennálló, egyben legkisebb területű köztársasága. Melyik ország öleli körbe?",
+    "options": [
+      "Franciaország",
+      "Olaszország",
+      "Portugália",
+      "Spanyolország"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Olaszország",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#201",
+    "question": "Február 7-én történt, hogy a nyugati demokráciák közül utolsóként Svájc is választójogot adott női állampolgárai számára. Melyik évben?",
+    "options": [
+      "1835",
+      "1871",
+      "1935",
+      "1971"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1971",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#202",
+    "question": "1906. február 7-én született Pu Ji, az utolsó kínai császár, akit 3 éves korában ültettek a trónra. Mi a neve a császárok lakóhelyének és hatalmi központjának Pekingben?",
+    "options": [
+      "Napváros",
+      "Titkos Város",
+      "Császárváros",
+      "Tiltott Város"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Tiltott Város",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#203",
+    "question": "1934. február 8-án hunyt el Móra Ferenc. Milyen állat egyik legismertebb mesehőse, Csilicsali Csalavári Csalavér?",
+    "options": [
+      "csóka",
+      "róka",
+      "vadászkutya",
+      "medve"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: róka",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#204",
+    "question": "1981. február 9-én hunyt el Bill Haley, aki 1954-ben felvett híres dalával elindította a modern kori rocktörténelmet. Mi a dal címe?",
+    "options": [
+      "On the Rocks",
+      "Rock on the Clock",
+      "Rock Around the Clock",
+      "Rock and Clock"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Rock Around the Clock",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#205",
+    "question": "1922. február 10-én született Göncz Árpád magyar író, műfordító, köztársasági elnök. Mikor volt Magyarország köztársasági elnöke?",
+    "options": [
+      "1990–2000",
+      "1998–2004",
+      "1998–2008",
+      "1990–1994"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: 1990–2000",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#206",
+    "question": "Február 13-a a rádió világnapja, annak emlékére, hogy az ENSZ ezen a napon hozott határozatot saját rádiójának létrehozásáról 1946-ban. Mikor volt az első olyan rádióadás a világon, amely emberi hangot közvetített?",
+    "options": [
+      "1901",
+      "1910",
+      "1925",
+      "1946"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1910",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#207",
+    "question": "1918-ban Oroszországban naptárreformot hajtottak végre, az addig használt Juliánus naptár helyett áttértek az általunk is használt Gergely-naptárra. Mi a legnagyobb különbség a kettő között?",
+    "options": [
+      "A Juliánus naptárban több szökőév van",
+      "A Juliánus naptár 10 hónapra osztja az évet",
+      "A Juliánus naptárban az év júliusban kezdődik",
+      "A Juliánus naptárban mindig azonos napra esik a húsvét"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: A Juliánus naptárban több szökőév van",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#208",
+    "question": "1763. február 15-én írták alá a hubertusburgi békét, amely a hétéves háborút lezáró megállapodás volt. Melyik állítás NEM igaz erről a háborúról?",
+    "options": [
+      "Ausztrália kivételével minden kontinensen dúlt",
+      "Franciaország észak-amerikai gyarmatait Nagy-Britannia és Spanyolország szerzezte meg",
+      "Franciaország átvette a vezető szerepet India gyarmatosításában",
+      "A háború Európában nem okozott területi változást"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Franciaország átvette a vezető szerepet India gyarmatosításában",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#209",
+    "question": "1940. február 16-án mérték a valaha volt legalacsonyabb hőmérsékletet Magyarországon, mégpedig Miskolc Görömbölytapolca nevű részén. Mennyit?",
+    "options": [
+      "–27 °C",
+      "–32 °C",
+      "–35 °C",
+      "–38 °C"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: –35 °C",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#210",
+    "question": "Február 16-a Litvánia nemzeti ünnepe: 1918-ban ezen a napon kiáltották ki függetlenségüket az Orosz Birodalomtól. Hányan laknak Litvániában?",
+    "options": [
+      "kb. 1,6 millióan",
+      "kb. 2,8 millióan",
+      "kb. 3,6 millióan",
+      "kb. 5,4 millióan"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: kb. 2,8 millióan",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#211",
+    "question": "2008-ban ezen a napon kiáltotta ki a pristinai parlament országuk függetlenségét Szerbiától – Európában új állam alakult, amelyet a világ országai csak részben ismernek el. Mi a neve?",
+    "options": [
+      "Koszovó",
+      "Észak-Macedónia",
+      "Bosznia-Hercegovina",
+      "Montenegró"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Koszovó",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#212",
+    "question": "1986. február 19-én indították el Föld körüli pályájára a Mir űrállomás első elemét, a lakómodult. A MIR 1999-ig folyamatosan lakott volt. Mennyi időt töltött a fedélzetén az űrrepülési időtartamrekordot tartó Valerij Poljakov űrhajós?",
+    "options": [
+      "126 nap",
+      "364 nap",
+      "437 nap",
+      "726 nap"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 437 nap",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#213",
+    "question": "1963. november 22-én hunyt el John Fitzgerald Kennedy, az Amerikai Egyesült Államok 35. elnöke, 1961 és 1963 között. Melyik államban követte el ellene a merényletet Lee Harvey Oswald, amelynek következtében életét vesztette?",
+    "options": [
+      "Texas",
+      "Maine",
+      "Kalifornia",
+      "Iowa"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Texas",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#214",
+    "question": "1912-ben ezen a napon vált függetlenné Albánia az Oszmán Birodalomtól. Mi a legvalószínűbb jelentése az ország nevének saját nyelvükön?",
+    "options": [
+      "aranyló búzamezők földje",
+      "sasok földje",
+      "déli vidék",
+      "bátor vitézek földje"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: sasok földje",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#215",
+    "question": "1547. december 2-án hunyt el Hernán Cortés de Monroy y Pizarro spanyol konkvisztádor, aki 1521-ben megdöntötte az Azték Birodalmat, létrehozta a mai Mexikó elődjének számító Új-Spanyolország gyarmatot és annak első kormányzója volt. Mikor vált függetlenné Mexikó Spanyolországtól?",
+    "options": [
+      "1786",
+      "1821",
+      "1856",
+      "1898"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1821",
+    "topic": "világtörténelem"
+  },
+  {
+    "id": "világtörténelem#216",
+    "question": "1965-ben ezen a napon hunyt el Winston Churchill. Melyik állítás NEM igaz vele kapcsolatban?",
+    "options": [
+      "soha nem fogyasztott alkoholt",
+      "kétszer volt az Egyesült Királyság miniszterelnöke, néhány év kihagyással",
+      "termékeny festő volt, több mint 750 képet alkotott",
+      "irodalmi Nobel-díjat kapott"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: soha nem fogyasztott alkoholt",
+    "topic": "világtörténelem"
+  }
+]

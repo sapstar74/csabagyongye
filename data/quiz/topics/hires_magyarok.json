@@ -1,0 +1,912 @@
+[
+  {
+    "id": "híres magyarok#0",
+    "question": "Keszthelyen született 1811-ben. A szabadságharc bukása után Amerikába emigrált, ahol az amerikai polgárháborúban uniós tábornok lett. Később Argentína és Uruguay amerikai nagykövete volt.",
+    "options": [
+      "Asbóth Sándor",
+      "Pulitzer József",
+      "Haraszty Ágoston",
+      "Zukor Adolf"
+    ],
+    "correct": 0,
+    "explanation": "Asbóth Sándor (1811–1868) magyar származású amerikai uniós tábornok és diplomata volt. Keszthelyen született, a szabadságharc után emigrált, és az Arlingtoni Nemzeti Temetőben nyugszik.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#1",
+    "question": "Magyar mérnök és repülőmérnök, a helikopter fejlesztésének úttörője. 1928-ban AH-1 helikopterével elsőként a világon szállt fel függőlegesen pilótával, és huzamosabb ideig lebegett nagyobb magasságban.",
+    "options": [
+      "Asboth Oszkár",
+      "Kármán Tódor",
+      "Pavlics Ferenc",
+      "Kandó Kálmán"
+    ],
+    "correct": 0,
+    "explanation": "Asboth Oszkár (1891–1960) a helikopter fejlesztésének magyar úttörője volt. Kármán Tódor mellett dolgozott a PKZ helikopteren, majd saját AH-sorozatot fejlesztett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#2",
+    "question": "Magyar zeneszerző, zongoraművész és népzenekutató. A 20. század egyik legnagyobb zeneszerzője, aki magyar és kelet-európai népzenei elemeket ötvözött modern kompozíciós technikákkal.",
+    "options": [
+      "Bartók Béla",
+      "Liszt Ferenc",
+      "Goldmark Károly",
+      "Kőrösi Csoma Sándor"
+    ],
+    "correct": 0,
+    "explanation": "Bartók Béla (1881–1945) a magyar és kelet-európai népzene gyűjtője és feldolgozója volt. Művei – pl. a Mikrokosmosz, a Zene húros hangszerekre és ütőkre – a 20. század klasszikusai.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#3",
+    "question": "Magyar fizikus és asztrofizikus. Az első nő, aki fizikából doktorált egy budapesti egyetemen. A kozmikus sugárzás kutatásának úttörője, később az USA-ban a gravitációs lencsézés és a biomágnesség terén dolgozott.",
+    "options": [
+      "Barnóthy Forró Magda",
+      "Telkes Mária",
+      "Karikó Katalin",
+      "Pécsi Eszter"
+    ],
+    "correct": 0,
+    "explanation": "Barnóthy Forró Magda (1904–1995) az első magyar női fizikus doktor. Férjével, Barnóthy Jenővel együtt Európa egyik első kozmikus sugárzás-teleszkópját építette.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#4",
+    "question": "Magyar gépészmérnök és feltaláló. A Csonka–Bánki motor, az első magyar szabadalmas benzinmotor egyik megalkotója. A karburátor feltalálásában is közreműködött.",
+    "options": [
+      "Bánki Donát",
+      "Csonka János",
+      "Jedlik Ányos",
+      "Galamb József"
+    ],
+    "correct": 0,
+    "explanation": "Bánki Donát (1859–1922) gépészmérnök, aki Csonka Jánossal együtt fejlesztette ki a magyar benzinmotort. A karburátor feltalálása is a nevéhez fűződik.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#5",
+    "question": "Magyar újságíró és feltaláló. 1938-ban szabadalmazta a golyóstollat, amely forradalmasította az írás eszközeit. A Bíró László József nevet használta.",
+    "options": [
+      "Bíró László",
+      "Puskás Tivadar",
+      "Rubik Ernő",
+      "Dallos József"
+    ],
+    "correct": 0,
+    "explanation": "Bíró László (1899–1985) a golyóstoll feltalálója. Argentínában fejlesztette ki a ma is használt elvet, és ott is halt meg.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#6",
+    "question": "Magyar gépészmérnök és feltaláló. A Csonka–Bánki motor egyik megalkotója, a magyar gépészet úttörője. Számos szabadalma volt a mezőgazdasági és ipari gépekre.",
+    "options": [
+      "Csonka János",
+      "Bánki Donát",
+      "Jedlik Ányos",
+      "Kandó Kálmán"
+    ],
+    "correct": 0,
+    "explanation": "Csonka János (1852–1939) gépészmérnök, Bánki Donáttal együtt a magyar benzinmotor feltalálója. Mezőgazdasági és ipari gépeket is tervezett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#7",
+    "question": "Magyar szemorvos és kontaktológus. 1929-ben elsőként fejlesztett ki olyan kontaktlencséket, amelyek a szem alakjához idomultak, így egész nap viselhetővé váltak.",
+    "options": [
+      "Dallos József",
+      "Semmelweis Ignác",
+      "Bárány Róbert",
+      "Békésy György"
+    ],
+    "correct": 0,
+    "explanation": "Dallos József (1905–1979) a kontaktlencsék tökéletesítője. A British Contact Lens Association halála után az „Josef Dallos Award” pályadíjat alapított.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#8",
+    "question": "Magyar úszónő, ötszörös olimpiai bajnok. Az egyetlen női sportoló, aki ugyanabban a számban három egymást követő olimpián nyert aranyérmet (200 m hát).",
+    "options": [
+      "Egerszegi Krisztina",
+      "Szeles Mónika",
+      "Polgár Judit",
+      "Marton Kati"
+    ],
+    "correct": 0,
+    "explanation": "Egerszegi Krisztina (1974–) magyar úszónő, ötszörös olimpiai bajnok. A 200 méteres hátúszásban 1988, 1992 és 1996-ban is aranyérmet nyert.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#9",
+    "question": "Magyar gépészmérnök, a Ford T-modell egyik fő tervezője. A futómű és a gyártási folyamatok fejlesztésében volt kulcsfontosságú szerepe.",
+    "options": [
+      "Galamb József",
+      "Bánki Donát",
+      "Csonka János",
+      "Pavlics Ferenc"
+    ],
+    "correct": 0,
+    "explanation": "Galamb József (1881–1955) a Ford Motor Company mérnöke volt. A Ford T-modell, a „tin lizzie” tervezésében fontos szerepet játszott.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#10",
+    "question": "Amerikai színésznő és énekesnő, magyar származású. Apja budapesti születésű zenész volt. A South Pacific és más musicalek sztárjaként vált híressé.",
+    "options": [
+      "Mitzi Gaynor",
+      "Gábor Zsazsa",
+      "Estée Lauder",
+      "Adrienne Vittadini"
+    ],
+    "correct": 0,
+    "explanation": "Mitzi Gaynor (1930–2024) apja, Henry de Czanyi von Gerber budapesti születésű zenész volt. A South Pacific (1958) és más filmek sztárjaként ismert.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#11",
+    "question": "Magyar származású brit fizikus, a holográfia feltalálója. 1971-ben fizikai Nobel-díjat kapott a holografikus eljárás kidolgozásáért.",
+    "options": [
+      "Gábor Dénes",
+      "Wigner Jenő",
+      "Szilárd Leo",
+      "Teller Ede"
+    ],
+    "correct": 0,
+    "explanation": "Gábor Dénes (1900–1979) a holográfia feltalálója, 1971-ben fizikai Nobel-díjat kapott. Londonban élt és dolgozott.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#12",
+    "question": "Magyar származású hollywoodi színésznő, a „budapesti díva”. Számos filmben játszott, hét férjet vett el, és a sztárélet stílusának egyik ikonja volt.",
+    "options": [
+      "Gábor Zsazsa",
+      "Mitzi Gaynor",
+      "Hargitay Mariska",
+      "Estée Lauder"
+    ],
+    "correct": 0,
+    "explanation": "Gábor Zsazsa (1917–2016) budapesten született, Hollywoodban lett sztár. A Moulin Rouge, a Lili és más filmekben játszott.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#13",
+    "question": "Magyar zeneszerző, a 19. század egyik legnagyobb romantikus zeneszerzője. A zongoraművészet és a szimfonikus költemény úttörője.",
+    "options": [
+      "Goldmark Károly",
+      "Bartók Béla",
+      "Liszt Ferenc",
+      "Puskás Tivadar"
+    ],
+    "correct": 0,
+    "explanation": "Goldmark Károly (1830–1915) magyar zeneszerző, a Sakuntala és a Sába királynője operák szerzője. A bécsi konzervatórium tanára volt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#14",
+    "question": "Magyar származású amerikai üzletember. A Intel Corporation egyik alapítója és vezérigazgatója volt. A személyi számítógép forradalom egyik kulcsfigurája.",
+    "options": [
+      "Gróf András (Andrew Grove)",
+      "Neumann János",
+      "Simonyi Károly",
+      "Zukor Adolf"
+    ],
+    "correct": 0,
+    "explanation": "Gróf András (1936–2016), ismertebb nevén Andrew Grove, a Intel vezérigazgatója volt. Budapesten született, 1956 után emigrált az USA-ba.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#15",
+    "question": "Magyar nemes és kaliforniai borászat úttörője. „Kalifornia szőlőtermesztésének atyjaként” ismert. A Buena Vista Winery alapítója Sonoma-ban.",
+    "options": [
+      "Haraszty Ágoston",
+      "Asbóth Sándor",
+      "Pulitzer József",
+      "Zukor Adolf"
+    ],
+    "correct": 0,
+    "explanation": "Haraszty Ágoston (1812–1869) az első magyar, aki állandóan letelepedett az USA-ban. Kaliforniában hozta létre a modern szőlőtermesztést.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#16",
+    "question": "Magyar származású amerikai színésznő. A Law & Order: Special Victims Unit főszereplője, ahol Olivia Benson nyomozót alakítja. Apja, Hargitay Miklós bodybuilder és színész volt.",
+    "options": [
+      "Hargitay Mariska",
+      "Gábor Zsazsa",
+      "Rachel Weisz",
+      "Estée Lauder"
+    ],
+    "correct": 0,
+    "explanation": "Hargitay Mariska (1964–) Hargitay Miklós és Jayne Mansfield lánya. A Law & Order: SVU sztárjaként ismert.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#17",
+    "question": "Magyar grófnő, az első magyar nő, aki orvosként diplomázott. Zürichben tanult, hazatérve 18 évig csak bábaként dolgozhatott, mert nem ismerték el a diplomáját.",
+    "options": [
+      "Hugonnay Vilma",
+      "Brunszvik Teréz",
+      "Pécsi Eszter",
+      "Slachta Margit"
+    ],
+    "correct": 0,
+    "explanation": "Hugonnay Vilma (1847–1922) az első magyar női orvos. 1897-ben ismerték el végül a diplomáját, és magánpraxist nyitott főleg nőknek és szegényeknek.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#18",
+    "question": "Magyar grófnő és neveléspedagógus. 1828-ban megnyitotta az első magyar óvodát Budapesten, Pestalozzi tanításai alapján.",
+    "options": [
+      "Brunszvik Teréz",
+      "Hugonnay Vilma",
+      "Slachta Margit",
+      "Barnóthy Forró Magda"
+    ],
+    "correct": 0,
+    "explanation": "Brunszvik Teréz (1775–1861) az első magyar óvoda alapítója. „A korai nevelés a legfontosabb!” – hangzott el híres mondása.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#19",
+    "question": "Magyar kémikus és feltaláló. A biztonságos gyufa feltalálója 1836-ban. A fehér foszfor helyett a vörös foszfort használta, ami kevésbé mérgező és kevésbé könnyen gyúlékony.",
+    "options": [
+      "Irinyi János",
+      "Bánki Donát",
+      "Jedlik Ányos",
+      "Bíró László"
+    ],
+    "correct": 0,
+    "explanation": "Irinyi János (1817–1895) a biztonságos gyufa feltalálója. A „cikketlen gyufa” forradalmasította a mindennapi életet.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#20",
+    "question": "Magyar bencés szerzetes, fizikus és feltaláló. Az első villamos dinamó és az első villamos motor megalkotója. Az elektromos járművek úttörője.",
+    "options": [
+      "Jedlik Ányos",
+      "Kandó Kálmán",
+      "Csonka János",
+      "Puskás Tivadar"
+    ],
+    "correct": 0,
+    "explanation": "Jedlik Ányos (1800–1895) bencés szerzetes és fizikus. Az első elektromos generátort és motort készítette, és a szódavíz készítésének egyik úttörője is volt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#21",
+    "question": "Magyar mérnök, a villamos vasút egyik úttörője. A háromfázisú váltakozó áramú vontatás kidolgozója, a Ganz gyár mérnöke.",
+    "options": [
+      "Kandó Kálmán",
+      "Jedlik Ányos",
+      "Puskás Tivadar",
+      "Kármán Tódor"
+    ],
+    "correct": 0,
+    "explanation": "Kandó Kálmán (1869–1931) a villamos vasút úttörője. A milánói villamosvonal és más nagyberuházások tervezője volt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#22",
+    "question": "Magyar származású amerikai aerodinamikus. Az aerodinamika és a repülőgépmérnöki tudomány egyik megalapítója. A NASA Jet Propulsion Laboratory szellemi atyja.",
+    "options": [
+      "Kármán Tódor",
+      "Szilárd Leo",
+      "Neumann János",
+      "Teller Ede"
+    ],
+    "correct": 0,
+    "explanation": "Kármán Tódor (1881–1963) az aerodinamika úttörője. A repülőgépek és rakéták tervezésének elméleti alapjait fektette le.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#23",
+    "question": "Magyar származású amerikai informatikus. A BASIC programozási nyelv egyik megalkotója a Dartmouth Egyetemen. A személyi számítógépek elterjedésének úttörője.",
+    "options": [
+      "Kemény János",
+      "Neumann János",
+      "Simonyi Károly",
+      "Rubik Ernő"
+    ],
+    "correct": 0,
+    "explanation": "Kemény János (1926–1992) a BASIC programozási nyelv egyik megalkotója. A Dartmouth Egyetem elnöke volt, és a számítógépes oktatás úttörője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#24",
+    "question": "Magyar orientalista és tibetológus. Indiában és Tibeten utazott, összeállította az első tibeti–angol szótárt, és a buddhizmus európai tanulmányozásának úttörője volt.",
+    "options": [
+      "Kőrösi Csoma Sándor",
+      "Irinyi János",
+      "Jedlik Ányos",
+      "Kandó Kálmán"
+    ],
+    "correct": 0,
+    "explanation": "Kőrösi Csoma Sándor (1784–1842) a tibetológia megalapítója. Kőrösen (Romániában) született, Indiában és Tibeten kutatta a tibeti nyelvet és kultúrát.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#25",
+    "question": "Kossuth Lajos lánya, magyar írónő és publicista. Apja emigrációja alatt és után is aktívan támogatta a magyar ügyet, és írásaival népszerűsítette a szabadságharcot.",
+    "options": [
+      "Kossuth Zsuzsanna",
+      "Brunszvik Teréz",
+      "Slachta Margit",
+      "Hugonnay Vilma"
+    ],
+    "correct": 0,
+    "explanation": "Kossuth Zsuzsanna (1817–1854) Kossuth Lajos lánya. Írónőként és publicistaként dolgozott apja mellett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#26",
+    "question": "Magyar orvos, a szervezett mentés és a budapesti önkéntes mentőszolgálat (BÖME) megalapítója 1887-ben. Az anyatej-ellátás és a korcsolyázás népszerűsítője is volt.",
+    "options": [
+      "Kresz Géza",
+      "Semmelweis Ignác",
+      "Bárány Róbert",
+      "Békésy György"
+    ],
+    "correct": 0,
+    "explanation": "Kresz Géza (1845–1901) orvos, aki 1887-ben megalapította a budapesti önkéntes mentőszolgálatot. Az első szervezett mentés egyik úttörője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#27",
+    "question": "Magyar származású amerikai üzletasszony, aki az Estée Lauder kozmetikai birodalom alapítója lett. A világ egyik legsikeresebb kozmetikai márkáját hozta létre.",
+    "options": [
+      "Estée Lauder",
+      "Adrienne Vittadini",
+      "Gábor Zsazsa",
+      "Anna M. Rosenberg"
+    ],
+    "correct": 0,
+    "explanation": "Estée Lauder (1906–2004) magyar zsidó családban született New Yorkban. Az Estée Lauder Companies alapítója, a kozmetikai ipar egyik legnagyobb alakja.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#28",
+    "question": "Magyar zeneszerző és zongoraművész, a 19. század egyik legnagyobb zeneszerzője. A szimfonikus költemény megteremtője, a zongoraművészet forradalmára.",
+    "options": [
+      "Liszt Ferenc",
+      "Bartók Béla",
+      "Goldmark Károly",
+      "Puskás Tivadar"
+    ],
+    "correct": 0,
+    "explanation": "Liszt Ferenc (1811–1886) a romantika egyik legnagyobb zeneszerzője és zongoraművésze. A szimfonikus költemények, a zongoraversenyek és a Magyar rapszódiák szerzője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#29",
+    "question": "Magyar operaénekesnő (szoprán), a Metropolitan Opera sztárja. A világ vezető operaházainak vendégművésze, számos Grammy-díjas felvétel készült vele.",
+    "options": [
+      "Marton Kati",
+      "Egerszegi Krisztina",
+      "Polgár Judit",
+      "Pécsi Eszter"
+    ],
+    "correct": 0,
+    "explanation": "Marton Kati (1943–) magyar operaénekesnő. A Metropolitan Opera és más világvezető operaházak sztárjaként ismert.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#30",
+    "question": "Magyar bíboros és esztergomi érsek. A kommunista rezsim egyik legkiemelkedőbb ellenállója, éveket töltött börtönben és az amerikai nagykövetségen menedékben.",
+    "options": [
+      "Mindszenty József",
+      "Slachta Margit",
+      "Kossuth Zsuzsanna",
+      "Brunszvik Teréz"
+    ],
+    "correct": 0,
+    "explanation": "Mindszenty József (1892–1975) bíboros, esztergomi érsek. A kommunista diktatúra ellenállója, 1956 után 15 évig az amerikai nagykövetségen élt menedékben.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#31",
+    "question": "Magyar származású amerikai matematikus és fizikus. A modern számítógép-architektúra és a játékelmélet egyik megalapítója. A „Neumann-architektúra” a nevéhez fűződik.",
+    "options": [
+      "Neumann János",
+      "Kemény János",
+      "Wigner Jenő",
+      "Szilárd Leo"
+    ],
+    "correct": 0,
+    "explanation": "Neumann János (1903–1957) a számítógép-architektúra és a kvantummechanika úttörője. A Manhattan-projektben is részt vett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#32",
+    "question": "Magyar származású amerikai mérnök, a NASA holdjáró (Lunar Rover Vehicle) főkonstruktőre. Az Apollo 15, 16 és 17 küldetések holdjáróját tervezte.",
+    "options": [
+      "Pavlics Ferenc",
+      "Kandó Kálmán",
+      "Galamb József",
+      "Asboth Oszkár"
+    ],
+    "correct": 0,
+    "explanation": "Pavlics Ferenc (1928–2024) a holdjáró vezető mérnöke volt. 1956 után emigrált, a General Motorsnál dolgozott, majd a NASA holdjáró-projektjét vezette.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#33",
+    "question": "Magyar építészmérnök és statikus. Az első magyar nő, aki mérnöki diplomát szerzett. A Margitszigeti fedett uszoda és más jelentős épületek statikus tervezője volt.",
+    "options": [
+      "Pécsi Eszter",
+      "Barnóthy Forró Magda",
+      "Telkes Mária",
+      "Adrienne Vittadini"
+    ],
+    "correct": 0,
+    "explanation": "Pécsi Eszter (1899–1975) az első magyar női mérnök. A modern építészet és statika terén dolgozott Budapesten és később New Yorkban.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#34",
+    "question": "Magyar sakknagymester, a sakktörténelem legerősebb női játékosa. A legfiatalabb sakknagymester címet szerezte meg (korábban), és háromszor nyert világbajnokságot.",
+    "options": [
+      "Polgár Judit",
+      "Egerszegi Krisztina",
+      "Szeles Mónika",
+      "Marton Kati"
+    ],
+    "correct": 0,
+    "explanation": "Polgár Judit (1976–) a sakktörténelem legerősebb női játékosa. A „Polgár nővérek” (Zsófia, Zsuzsa, Judit) mind sakknagymesterek lettek.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#35",
+    "question": "Magyar újságíró és kiadó. A Pulitzer-díj alapítója, aki végrendeletében létrehozta a híres Pulitzer-díjat az amerikai újságírás, irodalom és zene terén.",
+    "options": [
+      "Pulitzer József",
+      "Zukor Adolf",
+      "Haraszty Ágoston",
+      "Asbóth Sándor"
+    ],
+    "correct": 0,
+    "explanation": "Pulitzer József (1847–1911) magyar származású amerikai újságíró és kiadó. A Pulitzer-díj alapítója, a New York World tulajdonosa volt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#36",
+    "question": "Magyar mérnök és feltaláló. A telefonközpont és a színházi telefon feltalálója. Edisonnal is dolgozott együtt, és a „távíró” szót is ő alkotta.",
+    "options": [
+      "Puskás Tivadar",
+      "Bíró László",
+      "Kandó Kálmán",
+      "Jedlik Ányos"
+    ],
+    "correct": 0,
+    "explanation": "Puskás Tivadar (1844–1893) a telefonközpont feltalálója. Edison laboratóriumában dolgozott, és a színházi telefont is feltalálta.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#37",
+    "question": "Magyar származású amerikai színésznő. A The Mummy és a The Constant Gardener filmekben játszott, utóbbival Oscar-díjat nyert. Brit állampolgár, magyar felmenőkkel.",
+    "options": [
+      "Rachel Weisz",
+      "Gábor Zsazsa",
+      "Hargitay Mariska",
+      "Estée Lauder"
+    ],
+    "correct": 0,
+    "explanation": "Rachel Weisz (1970–) brit színésznő magyar zsidó felmenőkkel. Oscar-díjat nyert A Constant Gardener – A tégla meleg napja című filmben nyújtott alakításáért.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#38",
+    "question": "Magyar származású amerikai kormánytisztviselő. Truman elnök alatt a Védelmi Minisztérium emberi erőforrásokért felelős helyettes államtitkára volt – a legmagasabb rangú nő a hadseregben.",
+    "options": [
+      "Anna M. Rosenberg",
+      "Estée Lauder",
+      "Adrienne Vittadini",
+      "Slachta Margit"
+    ],
+    "correct": 0,
+    "explanation": "Anna M. Rosenberg (1899/1902–1983) Budapesten született, az USA-ba emigrált. A koreai háború idején a hadsereg deszegregációjában és a nők bevonásában kulcsfontosságú szerepet játszott.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#39",
+    "question": "Magyar építész és feltaláló. A Rubik-kocka megalkotója, amely a világ egyik legnagyobb példányszámban eladott játéka lett.",
+    "options": [
+      "Rubik Ernő",
+      "Bíró László",
+      "Neumann János",
+      "Gábor Dénes"
+    ],
+    "correct": 0,
+    "explanation": "Rubik Ernő (1944–) a Rubik-kocka feltalálója. Építész és formatervező, a Budapesti Műszaki Egyetem professzora.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#40",
+    "question": "Magyar orvos, a gyermekágyi láz megelőzésének úttörője. Az aszeptikus módszerek és a kézmosás bevezetésével drámai csökkenést ért el az anyák halálozásában.",
+    "options": [
+      "Semmelweis Ignác",
+      "Bárány Róbert",
+      "Békésy György",
+      "Kresz Géza"
+    ],
+    "correct": 0,
+    "explanation": "Semmelweis Ignác (1818–1865) a gyermekágyi láz okának felfedezője. A kézmosás és az aszepszis bevezetésével megmentette több ezer anya életét.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#41",
+    "question": "Magyar apáca, politikus és humanitárius aktivista. Az első nő, aki bekerült a magyar országgyűlésbe (1920). A Holokauszt alatt több ezer zsidót mentett, és Világraszólóként ismerik.",
+    "options": [
+      "Slachta Margit",
+      "Brunszvik Teréz",
+      "Hugonnay Vilma",
+      "Anna M. Rosenberg"
+    ],
+    "correct": 0,
+    "explanation": "Slachta Margit (1884–1974) az első magyar női országgyűlési képviselő. A Szociális Testvérek Kongregációjának alapítója, a Holokauszt alatt több ezer zsidót mentett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#42",
+    "question": "Magyar származású amerikai fizikus. Az első láncreakció elméleti megalapozója, a Manhattan-projekt egyik kezdeményezője. A Szilárd-lemma és más fontos elméletek a nevéhez fűződnek.",
+    "options": [
+      "Szilárd Leo",
+      "Teller Ede",
+      "Wigner Jenő",
+      "Neumann János"
+    ],
+    "correct": 0,
+    "explanation": "Szilárd Leo (1898–1964) a nukleáris láncreakció elméleti megalapozója. Einsteinnel együtt írta a Roosevelt elnöknek küldött levelet az atombomba fejlesztéséről.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#43",
+    "question": "Magyar származású amerikai tudós és feltaláló. A napenergia hasznosításának úttörője, a napenergiával működő ház és a szoláris sós vízdesztilláció kidolgozója.",
+    "options": [
+      "Telkes Mária",
+      "Barnóthy Forró Magda",
+      "Karikó Katalin",
+      "Pécsi Eszter"
+    ],
+    "correct": 0,
+    "explanation": "Telkes Mária (1900–1995) a napenergia kutatásának úttörője. A passzív napenergia-hasznosítás és a szoláris desztilláció terén dolgozott.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#44",
+    "question": "Magyar származású amerikai fizikus, „a hidrogénbomba atyja”. A Manhattan-projektben és a hidrogénbomba fejlesztésében kulcsfontosságú szerepet játszott.",
+    "options": [
+      "Teller Ede",
+      "Szilárd Leo",
+      "Wigner Jenő",
+      "Neumann János"
+    ],
+    "correct": 0,
+    "explanation": "Teller Ede (1908–2003) a hidrogénbomba egyik fő fejlesztője. A Strategic Defense Initiative (SDI, „Csillagháború”) egyik szellemi atyja is volt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#45",
+    "question": "Magyar származású divattervező. Budapesten született, 1956 után emigrált. Az Adrienne Vittadini divatmárka alapítója, elegancia és sportos stílus keverékével.",
+    "options": [
+      "Adrienne Vittadini",
+      "Estée Lauder",
+      "Gábor Zsazsa",
+      "Anna M. Rosenberg"
+    ],
+    "correct": 0,
+    "explanation": "Adrienne Vittadini (1945–) Budapesten született, 1956 után emigrált. Az Adrienne Vittadini divatmárka alapítója, sportruházat és kiegészítők tervezője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#46",
+    "question": "Magyar származású úszó és színész. Ötszörös olimpiai bajnok, „Tarzan” szerepében vált világhírűvé a klasszikus filmekben.",
+    "options": [
+      "Weissmüller János",
+      "Egerszegi Krisztina",
+      "Pavlics Ferenc",
+      "Kőrösi Csoma Sándor"
+    ],
+    "correct": 0,
+    "explanation": "Weissmüller János (1904–1984) magyar származású amerikai úszó és színész. Ötszörös olimpiai bajnok, a Tarzan-filmek sztárja.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#47",
+    "question": "Magyar származású amerikai fizikus. Az atommag és az elemi részecskék elméletéhez adott alapvető hozzájárulásaiért kapott Nobel-díjat. A szimmetriaelvek a kutatásának középpontjában álltak.",
+    "options": [
+      "Wigner Jenő",
+      "Szilárd Leo",
+      "Teller Ede",
+      "Gábor Dénes"
+    ],
+    "correct": 0,
+    "explanation": "Wigner Jenő (1902–1995) fizikai Nobel-díjas. Az atommagfizika és a kvantummechanika egyik megalapítója, a Wigner-függvény a nevéhez fűződik.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#48",
+    "question": "Magyar származású amerikai filmproducer. A Paramount Pictures egyik alapítója, a moziipar úttörője. A „A mozi királya” melléknevet kapta.",
+    "options": [
+      "Zukor Adolf",
+      "Pulitzer József",
+      "Gróf András",
+      "Haraszty Ágoston"
+    ],
+    "correct": 0,
+    "explanation": "Zukor Adolf (1873–1976) a Paramount Pictures alapítója. A hosszú játékfilmek és a moziipar egyik úttörője volt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#49",
+    "question": "Magyar fizikus, a katódsugarak vizsgálatáért kapott Nobel-díjat. A fotoelektromos jelenség és a röntgensugárzás kutatásában is fontos eredményeket ért el.",
+    "options": [
+      "Lénárd Fülöp",
+      "Bárány Róbert",
+      "Zsigmondy Richard Adolf",
+      "Gábor Dénes"
+    ],
+    "correct": 0,
+    "explanation": "Lénárd Fülöp (1862–1947) fizikai Nobel-díjas. A katódsugarak vizsgálatáért kapta a díjat, bár később a nácizmussal szimpatizált.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#50",
+    "question": "Magyar orvos, a belső fül és az egyensúlyérzék kutatásáért kapott Nobel-díjat. Az egyensúlyozó szervek működésének feltérképezője.",
+    "options": [
+      "Bárány Róbert",
+      "Békésy György",
+      "Semmelweis Ignác",
+      "Karikó Katalin"
+    ],
+    "correct": 0,
+    "explanation": "Bárány Róbert (1876–1936) orvostudományi Nobel-díjas. A belső fül és az egyensúlyérzék kutatásáért kapta a díjat.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#51",
+    "question": "Magyar származású német kémikus. A kolloidok vizsgálatáért és az ultramikroszkóp fejlesztéséért kapott Nobel-díjat.",
+    "options": [
+      "Zsigmondy Richard Adolf",
+      "Hevesy György",
+      "Oláh György",
+      "Herskó Ferenc"
+    ],
+    "correct": 0,
+    "explanation": "Zsigmondy Richard Adolf (1865–1929) kémiai Nobel-díjas. Az ultramikroszkóp feltalálója, a kolloidkémia úttörője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#52",
+    "question": "Magyar biokémikus, a C-vitamin azonosításáért és a biológiai oxidáció vizsgálatáért kapott Nobel-díjat. A magyar tudomány egyik legnagyobb alakja.",
+    "options": [
+      "Szent-Györgyi Albert",
+      "Hevesy György",
+      "Békésy György",
+      "Karikó Katalin"
+    ],
+    "correct": 0,
+    "explanation": "Szent-Györgyi Albert (1893–1986) orvostudományi Nobel-díjas. A C-vitamin felfedezője, a biológiai oxidáció és az izomkutatás úttörője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#53",
+    "question": "Magyar származású kémikus. Az izotópos nyomjelzés módszeréért kapott Nobel-díjat. A hafnium elem egyik felfedezője.",
+    "options": [
+      "Hevesy György",
+      "Zsigmondy Richard Adolf",
+      "Oláh György",
+      "Polányi János"
+    ],
+    "correct": 0,
+    "explanation": "Hevesy György (1885–1966) kémiai Nobel-díjas. Az izotópos nyomjelzés módszerének kidolgozója, a hafnium felfedezője.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#54",
+    "question": "Magyar származású amerikai biofizikus. A hallás mechanizmusának és a csiga működésének vizsgálatáért kapott Nobel-díjat.",
+    "options": [
+      "Békésy György",
+      "Bárány Róbert",
+      "Semmelweis Ignác",
+      "Karikó Katalin"
+    ],
+    "correct": 0,
+    "explanation": "Békésy György (1899–1972) orvostudományi Nobel-díjas. A hallás fiziológiájának kutatásáért kapta a díjat.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#55",
+    "question": "Magyar származású amerikai író és aktivista. A Holokauszt túlélője, a Békélnobel-díjjal kitüntetett író. Az Éj (La Nuit) és más művek szerzője.",
+    "options": [
+      "Elie Wiesel",
+      "Kertész Imre",
+      "Slachta Margit",
+      "Anna M. Rosenberg"
+    ],
+    "correct": 0,
+    "explanation": "Elie Wiesel (1928–2016) magyar származású (Érsekújváron született) amerikai író. 1986-ban Békélnobel-díjat kapott, a Holokauszt egyik legfontosabb tanúja.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#56",
+    "question": "Magyar származású kanadai kémikus. A kémiai elemi reakciók dinamikájának kutatásáért kapott Nobel-díjat.",
+    "options": [
+      "Polányi János",
+      "Oláh György",
+      "Herskó Ferenc",
+      "Hevesy György"
+    ],
+    "correct": 0,
+    "explanation": "Polányi János (1929–) kémiai Nobel-díjas. A kémiai reakciók dinamikájának kutatásáért kapta a díjat.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#57",
+    "question": "Magyar származású amerikai kémikus. A karbokationok és szupererős savak kutatásáért kapott Nobel-díjat.",
+    "options": [
+      "Oláh György",
+      "Polányi János",
+      "Herskó Ferenc",
+      "Zsigmondy Richard Adolf"
+    ],
+    "correct": 0,
+    "explanation": "Oláh György (1927–2017) kémiai Nobel-díjas. A karbokationok kémiájának kutatásáért kapta a díjat.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#58",
+    "question": "Magyar származású amerikai közgazdász. A hiányos információjú játékelmélet kidolgozásáért kapott Nobel-díjat.",
+    "options": [
+      "Harsányi János",
+      "Neumann János",
+      "Kemény János",
+      "Gróf András"
+    ],
+    "correct": 0,
+    "explanation": "Harsányi János (1920–2000) közgazdasági Nobel-díjas. A játékelmélet és a közgazdaságtan terén végzett munkájáért kapta a díjat.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#59",
+    "question": "Magyar író, a Sorstalanság című regényéért kapott irodalmi Nobel-díjat. A Holokauszt irodalmi feldolgozásának egyik legnagyobb alakja.",
+    "options": [
+      "Kertész Imre",
+      "Elie Wiesel",
+      "Polgár Judit",
+      "Kossuth Zsuzsanna"
+    ],
+    "correct": 0,
+    "explanation": "Kertész Imre (1929–2016) irodalmi Nobel-díjas. A Sorstalanság a Holokauszt egyik legfontosabb irodalmi emlékműve.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#60",
+    "question": "Magyar származású izraeli biokémikus. Az ubikvitin-mediált fehérjelebontás felfedezéséért kapott Nobel-díjat.",
+    "options": [
+      "Herskó Ferenc",
+      "Karikó Katalin",
+      "Szent-Györgyi Albert",
+      "Oláh György"
+    ],
+    "correct": 0,
+    "explanation": "Herskó Ferenc (1937–) kémiai Nobel-díjas. Az ubikvitin-mediált fehérjelebontás felfedezéséért kapta a díjat.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#61",
+    "question": "Magyar biokémikus, a nukleozid-módosított mRNS technológiáért kapott Nobel-díjat. A COVID-19 mRNA vakcinák alapját fektette le.",
+    "options": [
+      "Karikó Katalin",
+      "Telkes Mária",
+      "Barnóthy Forró Magda",
+      "Szent-Györgyi Albert"
+    ],
+    "correct": 0,
+    "explanation": "Karikó Katalin (1955–) orvostudományi Nobel-díjas. A mRNA technológia úttörője, a COVID-19 vakcinák alapját fektette le.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#62",
+    "question": "Magyar fizikus, az attoszekundumos fényimpulzusok előállításáért és méréséért kapott Nobel-díjat.",
+    "options": [
+      "Krausz Ferenc",
+      "Gábor Dénes",
+      "Wigner Jenő",
+      "Lénárd Fülöp"
+    ],
+    "correct": 0,
+    "explanation": "Krausz Ferenc (1962–) fizikai Nobel-díjas. Az attoszekundumos lézertechnika úttörője, a legrövidebb fényimpulzusok előállítója.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#63",
+    "question": "Magyar származású amerikai informatikus. A Microsoft Word és Excel egyik fő fejlesztője. Az első magánűrhajósok egyike, aki a Nemzetközi Űrállomásra repült.",
+    "options": [
+      "Simonyi Károly",
+      "Neumann János",
+      "Kemény János",
+      "Gróf András"
+    ],
+    "correct": 0,
+    "explanation": "Simonyi Károly (1948–) a Microsoft Word és Excel egyik fő fejlesztője. Kétszer repült az űrbe magánűrhajósként.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#64",
+    "question": "Magyar származású teniszezőnő. Kilenc Grand Slam győzelmet aratott, a világranglista első helyén állt. 2007-ben magyar állampolgárságot kapott.",
+    "options": [
+      "Szeles Mónika",
+      "Egerszegi Krisztina",
+      "Polgár Judit",
+      "Marton Kati"
+    ],
+    "correct": 0,
+    "explanation": "Szeles Mónika (Monica Seles, 1973–) etnikailag magyar teniszezőnő, Jugoszláviában született. Kilenc Grand Slam-et nyert, 2007-ben magyar állampolgár lett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#65",
+    "question": "Magyar és az Osztrák-Magyar Monarchia első női pilótája. 1912-ben Bécsújhelyen letette a pilótavizsgát, 21 évesen. A budapesti repülőverseny ihlette el a repülés iránti szenvedélyét.",
+    "options": [
+      "Steinschneider Lilly",
+      "Barnóthy Forró Magda",
+      "Pécsi Eszter",
+      "Telkes Mária"
+    ],
+    "correct": 0,
+    "explanation": "Steinschneider Lilly (1891–1975) az első magyar női pilóta. Budapesten született, 1912-ben kapta meg a Magyar Aero Szövetség 4. számú pilótaigazolványát.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#66",
+    "question": "Magyar származású osztrák író, születési neve Salzmann Zsigmond. A Bambi című regény szerzője, amely a Walt Disney rajzfilm alapjául szolgált. Pesten született, háromhetes korában Bécsbe költözött.",
+    "options": [
+      "Salzmann Zsigmond",
+      "Pulitzer József",
+      "Zukor Adolf",
+      "Kertész Imre"
+    ],
+    "correct": 0,
+    "explanation": "Salzmann Zsigmond (1869–1945), ismertebb nevén Felix Salten, a Bambi szerzője. Magyar származású író, Pesten született, Bécsben és később Zürichben élt.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#67",
+    "question": "Magyar sakknagymester, Polgár Judit és Polgár Zsuzsa testvére. 1989-ben Rómában világszenzációt keltett 14 évesen páratlan teljesítménnyel. Kétszeres sakkolimpiai bajnok.",
+    "options": [
+      "Polgár Zsófia",
+      "Polgár Judit",
+      "Egerszegi Krisztina",
+      "Szeles Mónika"
+    ],
+    "correct": 0,
+    "explanation": "Polgár Zsófia (1974–) a „Polgár nővérek” egyike, női nemzetközi nagymester. 1989-ben Rómában 2900 körüli performance ratinggel játszott, máig páratlan eredmény.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#68",
+    "question": "Magyar hegedűművész és zeneszerző, születési nevén Hoffmann Ede. Az 1848/49-es szabadságharc után emigrált, Görgey Artúr tábornok kedvenc hegedűse volt. Liszt Ferenc barátja és munkatársa.",
+    "options": [
+      "Reményi Ede",
+      "Liszt Ferenc",
+      "Bartók Béla",
+      "Goldmark Károly"
+    ],
+    "correct": 0,
+    "explanation": "Reményi Ede (1828–1898) hegedűművész és zeneszerző. Miskolcon született, az 1848/49-es forradalom után Amerikába emigrált, később hazatért és Európában koncertezett.",
+    "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#69",
+    "question": "Magyar származású amerikai fizikus, a plazmafizika és a fúziós energia kutatásának nemzetközileg elismert szakértője. A MIT Plasma Science and Fusion Center igazgatója volt, a James Clerk Maxwell-díj és a Hannes Alfvén-díj kitüntetettje.",
+    "options": [
+      "Porkoláb Miklós",
+      "Kármán Tódor",
+      "Szilárd Leo",
+      "Teller Ede"
+    ],
+    "correct": 0,
+    "explanation": "Porkoláb Miklós (1937–) magyar származású fizikus, Budapesten született. A MIT professzora, a fúziós energia kutatásának világszínvonalú szakértője, 2016-ban a Magyar Tudományos Akadémia külső tagjává választották.",
+    "topic": "híres_magyarok"
+  }
+]

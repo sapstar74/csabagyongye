@@ -1,9 +1,8 @@
 """Témakörök és kérdések.
 
-A kérdésadatbázis a repó meglévő `quiz_data.QUIZ_DATA_BY_TOPIC` szótára;
-ez a modul csak egységes formára hozza, és megkeresi a hozzájuk tartozó
-hang- és képfájlokat. Új kérdést továbbra is a `topics/` mappában kell
-felvenni – az új felület automatikusan látja.
+A kérdésadatbázis a data/quiz/ mappa (catalog.json + topics/*.json), amelyet a
+webes admin (web/admin.html) szerkeszt; a `quiz_data` tölti be. Ez a modul
+egységes formára hozza a kérdéseket, és megkeresi a hang- és képfájlokat.
 """
 
 from __future__ import annotations
@@ -25,54 +24,30 @@ ROOT = Path(__file__).resolve().parent.parent
 # ---------------------------------------------------------------------------
 
 @dataclass(frozen=True)
+class SubMeta:
+    key: str
+    name: str
+
+
+@dataclass(frozen=True)
 class TopicMeta:
     key: str          # kulcs a QUIZ_DATA_BY_TOPIC-ban
     name: str         # megjelenített név
     group: str        # csoport a választóban
+    subs: tuple[SubMeta, ...] = ()   # altémák (üres: nincs bontás)
 
 
-# A sorrend a választóban is ez lesz.
-GROUPS = ["Zene", "Kép", "Történelem", "Tudomány és természet", "Kultúra", "Kalandorok", "Sport", "Nyelv és emberek"]
+def _load_meta() -> tuple[list[str], list[TopicMeta]]:
+    from quiz_data import QUIZ_CATALOG
+    topics = [
+        TopicMeta(t["key"], t["name"], t["group"], tuple(SubMeta(s["key"], s["name"]) for s in t.get("subs", [])))
+        for t in QUIZ_CATALOG["topics"]
+    ]
+    return list(QUIZ_CATALOG["groups"]), topics
 
-TOPICS: list[TopicMeta] = [
-    TopicMeta("komolyzene", "Komolyzene", "Zene"),
-    TopicMeta("magyar_zenekarok", "Magyar előadók", "Zene"),
-    TopicMeta("nemzetkozi_zenekarok", "Nemzetközi előadók", "Zene"),
-    TopicMeta("one_hit_wonders", "One hit wonders", "Zene"),
-    TopicMeta("sorozat_focimek", "Sorozat-főcímek", "Zene"),
-    TopicMeta("hip_hop", "Hip-hop", "Zene"),
-    TopicMeta("rock_metal", "Rock és metal", "Zene"),
-    TopicMeta("dj_producer", "DJ-k és producerek", "Zene"),
-    TopicMeta("almombol_felebresztve", "Álmomból felébresztve", "Zene"),
-    TopicMeta("rock_70s", "Klasszikus rock", "Zene"),
-    TopicMeta("festmények", "Festmények", "Kép"),
-    TopicMeta("magyar_festmenyek", "Magyar festmények", "Kép"),
-    TopicMeta("zászlók", "Zászlók", "Kép"),
-    TopicMeta("zászlórészlet", "Zászlórészletek", "Kép"),
-    TopicMeta("zászlórészlet_nehéz", "Zászlórészletek – nehéz (hasonmások és címeres zászlók)", "Kép"),
-    TopicMeta("sport_logók", "Sportlogók", "Kép"),
-    TopicMeta("magyar történelem", "Magyar történelem", "Történelem"),
-    TopicMeta("világtörténelem", "Világtörténelem", "Történelem"),
-    TopicMeta("csaták", "Nagy csaták", "Történelem"),
-    TopicMeta("politika", "Politika", "Történelem"),
-    TopicMeta("vallás és egyháztörténet", "Vallás és egyháztörténet", "Történelem"),
-    TopicMeta("természettudomány", "Természettudomány és földrajz", "Tudomány és természet"),
-    TopicMeta("biológia", "Biológia", "Tudomány és természet"),
-    TopicMeta("állatok", "Állatok", "Tudomány és természet"),
-    TopicMeta("tudósok", "Tudósok", "Tudomány és természet"),
-    TopicMeta("irodalom", "Irodalom és drámák", "Kultúra"),
-    TopicMeta("regények", "Regények", "Kultúra"),
-    TopicMeta("művészet", "Művészet", "Kultúra"),
-    TopicMeta("mitológia", "Mitológia", "Kultúra"),
-    TopicMeta("építészek", "20–21. századi építészek", "Kultúra"),
-    TopicMeta("felfedezők", "Felfedezők és híres hajók", "Kalandorok"),
-    TopicMeta("űrszondák", "Űrszondák", "Kalandorok"),
-    TopicMeta("sport", "Sport", "Sport"),
-    TopicMeta("labdarugo_palyafutas", "Labdarúgó-pályafutások", "Sport"),
-    TopicMeta("híres magyarok", "Híres magyarok", "Nyelv és emberek"),
-    TopicMeta("becenevek", "Becenevek", "Nyelv és emberek"),
-    TopicMeta("idióta_szavak", "Idióta szavak", "Nyelv és emberek"),
-]
+
+# A sorrend a választóban is ez lesz (data/quiz/catalog.json).
+GROUPS, TOPICS = _load_meta()
 
 TOPIC_BY_KEY = {t.key: t for t in TOPICS}
 
@@ -83,7 +58,7 @@ TOPIC_BY_KEY = {t.key: t for t in TOPICS}
 
 @dataclass
 class Question:
-    uid: str                      # stabil azonosító: "<téma>#<index>"
+    uid: str                      # stabil azonosító (a JSON "id" mezője)
     topic: str
     text: str
     options: list[str]
@@ -94,6 +69,7 @@ class Question:
     caption: str = ""             # pl. dal- vagy műcím, ha külön adott
     credit: str = ""              # kép forrása/licence (távoli képeknél kötelező)
     credit_url: str = ""
+    sub: str = ""                 # altéma kulcsa (üres: nincs)
     aliases: dict[str, list[str]] = field(default_factory=dict)  # opció → beírásnál elfogadott más alakok
     extra: dict = field(default_factory=dict)
 
@@ -214,7 +190,7 @@ def _normalize(topic: str, i: int, raw: dict) -> Optional[Question]:
             explanation = explanation.replace(en, options[correct])
 
     return Question(
-        uid=f"{topic}#{i}",
+        uid=str(raw.get("id") or f"{topic}#{i}"),
         topic=topic,
         text=str(raw.get("question", "")).strip(),
         options=options,
@@ -226,6 +202,7 @@ def _normalize(topic: str, i: int, raw: dict) -> Optional[Question]:
         caption=str(raw.get("song_title", "") or "").strip(),
         credit=str(raw.get("credit", "") or ""),
         credit_url=str(raw.get("credit_url", "") or ""),
+        sub=str(raw.get("sub", "") or ""),
     )
 
 

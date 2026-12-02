@@ -1,0 +1,1081 @@
+[
+  {
+    "id": "magyar történelem#0",
+    "question": "Melyik király alapította meg a keresztény magyar államot, amikor III. Silvester pápától koronát kapott 1000-ben?",
+    "options": [
+      "Szent István",
+      "Szent László",
+      "Kálmán",
+      "II. András"
+    ],
+    "correct": 0,
+    "explanation": "Szent István (1000–1038) volt Magyarország első királya. Törvénykezéssel, egyházszervezéssel és a keresztény hitre térítéssel alapozta meg az európai szintű magyar államot.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#1",
+    "question": "Melyik királyt űzték el kétszer a trónról, mert a német császár katonai támogatásával került hatalomra, idegennek tartották?",
+    "options": [
+      "Orseolo Péter",
+      "Aba Sámuel",
+      "I. András",
+      "I. Béla"
+    ],
+    "correct": 0,
+    "explanation": "Orseolo Péter (1038–1041, majd 1044–1046) István király unokaöccse volt. A magyar nemesség nem fogadta el, mert túl szoros kapcsolatot tartott a német udvarral; kétszer is elűzték.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#2",
+    "question": "Melyik király került trónra 1041-ben Orseolo Péter elűzése után, és szenvedett vereséget 1044-ben Ménfőnél III. Henrik német császártól?",
+    "options": [
+      "Aba Sámuel",
+      "Orseolo Péter",
+      "I. András",
+      "I. Béla"
+    ],
+    "correct": 0,
+    "explanation": "Aba Sámuel (1041–1044) a magyar nemesség támogatásával került trónra. A ménfői csatában III. Henrik német császár legyőzte, és Orseolo Péter visszakerült a trónra.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#3",
+    "question": "Melyik király került trónra az 1046-os Vata-féle pogánylázadás idején, majd a pogányok ellen fordulva helyreállította a kereszténységet?",
+    "options": [
+      "I. András",
+      "Orseolo Péter",
+      "Aba Sámuel",
+      "I. Béla"
+    ],
+    "correct": 0,
+    "explanation": "I. András (1046–1060) a Vata-féle lázadás idején tért haza és lett király, utána leverte a pogány mozgalmat. Fiát, Salamont jelölte örökösének, ami öccsével, Bélával való viszályhoz vezetett.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#4",
+    "question": "Melyik király uralkodott mindössze három évig, és Lengyelországban élt hosszú ideig, mielőtt trónra lépett?",
+    "options": [
+      "I. Béla",
+      "I. András",
+      "Salamon",
+      "I. Géza"
+    ],
+    "correct": 0,
+    "explanation": "I. Béla (1060–1063) András öccse volt, aki fiatalon Lengyelországban élt. A trónt bátyjától harcban szerezte meg; rövid uralkodása alatt megpróbálta megerősíteni a királyi hatalmat.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#5",
+    "question": "Melyik király vesztette el a mogyoródi csatát unokatestvérével, Gézával szemben, miután a német császár segítségével került trónra?",
+    "options": [
+      "Salamon",
+      "I. Géza",
+      "I. Béla",
+      "I. László"
+    ],
+    "correct": 0,
+    "explanation": "Salamon (1063–1074) András fia volt. 1074-ben a mogyoródi csatában Géza és László legyőzte, és elvesztette a trónt.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#6",
+    "question": "Melyik király uralkodott mindössze három évig a Mogyoródi csata után, és testvére, László követte a trónon?",
+    "options": [
+      "I. Géza",
+      "Salamon",
+      "I. László",
+      "I. Béla"
+    ],
+    "correct": 0,
+    "explanation": "I. Géza (1074–1077) Béla fia volt. A mogyoródi győzelem után lett király, de rövid uralkodás után meghalt, és öccse, László követte.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#7",
+    "question": "Melyik királyt avatták szentté, aki törvényei alapján a boszorkányságot halálbüntetéssel sújtotta, és a kunok ellen vívott hadjáratokat?",
+    "options": [
+      "I. László",
+      "I. István",
+      "Kálmán",
+      "I. Géza"
+    ],
+    "correct": 0,
+    "explanation": "I. (Szent) László (1077–1095) törvénykezéséről és hadvezéri képességeiről híres. A kunok elleni győzelmei védték meg az országot. 1192-ben avatták szentté.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#8",
+    "question": "Melyik királyt nevezték „Könyves”-nek, aki meghódította Horvátországot és Dalmáciát, és törvényeiben tiltotta a boszorkánypereket?",
+    "options": [
+      "Szent László",
+      "Kálmán",
+      "II. István",
+      "II. Géza"
+    ],
+    "correct": 1,
+    "explanation": "Kálmán Könyves (1095–1116) tanult, művelt király volt. „A boszorkányok nem léteznek” – írta törvényeiben. Horvátországot diplomáciai úton szerezte meg.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#9",
+    "question": "Melyik király uralkodott 1116-tól 1131-ig, és Kálmán fia volt, aki békés időszakot biztosított az országnak?",
+    "options": [
+      "II. István",
+      "Kálmán",
+      "II. Géza",
+      "II. Béla"
+    ],
+    "correct": 0,
+    "explanation": "II. István (1116–1131) Kálmán fia volt. Uralkodása alatt megerősödött a királyi hatalom, és békés kapcsolatot tartottak a szomszédos országokkal.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#10",
+    "question": "Melyik királyt nevezték „Vak” Bélának, mert gyermekkorában Kálmán király parancsára megvakították, de később mégis trónra került?",
+    "options": [
+      "II. Béla",
+      "I. Béla",
+      "III. Béla",
+      "IV. Béla"
+    ],
+    "correct": 0,
+    "explanation": "II. (Vak) Béla (1131–1141) Álmos herceg fia volt. Kálmán király apjával együtt megvakíttatta, hogy ne tarthassanak igényt a trónra. Ennek ellenére király lett, a kormányzásban felesége, Ilona királyné segítette.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#11",
+    "question": "Melyik király uralkodott 21 évig a 12. század közepén, és Vak Béla fia volt?",
+    "options": [
+      "II. Géza",
+      "III. István",
+      "II. László",
+      "III. Béla"
+    ],
+    "correct": 0,
+    "explanation": "II. Géza (1141–1162) II. (Vak) Béla fia volt. Hosszú uralkodása alatt megerősödött a királyság, Bizánccal azonban többször is háborúzott.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#12",
+    "question": "Melyik király uralkodott mindössze hat hónapig 1162-ben, és a bizánci császár nyomására került trónra?",
+    "options": [
+      "II. László",
+      "II. Géza",
+      "III. István",
+      "III. Béla"
+    ],
+    "correct": 0,
+    "explanation": "II. László (1162–1163) II. Géza testvére volt. A bizánci császár támogatásával lett király, de mindössze fél évig uralkodott.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#13",
+    "question": "Melyik király uralkodott 1162-től 1172-ig, és II. Géza fia volt, aki hosszú trónviszályok közepette uralkodott?",
+    "options": [
+      "III. István",
+      "II. László",
+      "III. Béla",
+      "II. Imre"
+    ],
+    "correct": 0,
+    "explanation": "III. István (1162–1172) II. Géza fia volt. Uralkodása alatt folytatódtak a trónviszályok a bizánci befolyás miatt.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#14",
+    "question": "Melyik király nevelkedett a bizánci udvarban, majd hazatérve a 12. század végén a középkori Magyarország egyik leggazdagabb uralkodója lett?",
+    "options": [
+      "III. Béla",
+      "II. László",
+      "II. Imre",
+      "III. István"
+    ],
+    "correct": 0,
+    "explanation": "III. Béla (1172–1196) ifjúkorát Konstantinápolyban töltötte, Manuél császár örököseként is számoltak vele. Uralkodása alatt virágzott a magyar kultúra; esztergomi udvara és bevételei egész Európában ismertek voltak.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#15",
+    "question": "Melyik király vezetett keresztes hadjáratot, és „Jeruzsálemi” melléknevet kapott, bár nem érte el a Szent Várost?",
+    "options": [
+      "II. András",
+      "II. Imre",
+      "III. László",
+      "IV. Béla"
+    ],
+    "correct": 0,
+    "explanation": "II. András (1205–1235) 1217–1218-ban vezette a magyar keresztes hadjáratot a Szentföldre. Jeruzsálemet nem érte el, mégis a „Jeruzsálemi” melléknevet kapta.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#16",
+    "question": "Melyik király uralkodott mindössze négy hónapig 1204–1205-ben, és II. Imre kiskorú fia volt?",
+    "options": [
+      "III. László",
+      "II. András",
+      "IV. Béla",
+      "III. István"
+    ],
+    "correct": 0,
+    "explanation": "III. László (1204–1205) II. Imre fia volt. Gyermekként került trónra, és négy hónap után meghalt.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#17",
+    "question": "Melyik király adta ki 1222-ben az Aranybullát, amely korlátozta a királyi hatalmat és a nemesség jogait védte?",
+    "options": [
+      "II. András",
+      "IV. Béla",
+      "III. István",
+      "V. István"
+    ],
+    "correct": 0,
+    "explanation": "II. András (1205–1235) 1222-ben kiadta az Aranybullát – ez volt az első európai alkotmányszerű okirat, amely a nemesség jogait védte a király önkénye ellen.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#18",
+    "question": "Melyik király uralkodott a tatárjárás (1241–1242) után, és kővárak építésével, kun szövetséggel védte meg az országot?",
+    "options": [
+      "IV. Béla",
+      "III. István",
+      "V. István",
+      "IV. László"
+    ],
+    "correct": 0,
+    "explanation": "IV. Béla (1235–1270) a tatárjárás pusztítása után építette újjá az országot. Kővárakat építtetett, kun segédcsapatokat telepített, hogy védje a határokat.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#19",
+    "question": "Melyik királyt nevezték Kun Lászlónak, aki IV. Béla unokája volt, és anyja kun hercegnő volt?",
+    "options": [
+      "IV. László",
+      "I. László",
+      "III. László",
+      "V. László"
+    ],
+    "correct": 0,
+    "explanation": "IV. (Kun) László (1272–1290) V. István és a kun Erzsébet fia volt. Kun anyja és a kunokhoz húzó életmódja miatt kapta melléknevét. 1278-ban Habsburg Rudolffal szövetségben győzte le II. Ottokár cseh királyt.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#20",
+    "question": "Melyik királyt gyilkolták meg 1290-ben kun alattvalói Kőrösszegnél?",
+    "options": [
+      "IV. László",
+      "III. András",
+      "V. István",
+      "III. László"
+    ],
+    "correct": 0,
+    "explanation": "IV. (Kun) László (1272–1290) uralkodása végére elvesztette a főurak támogatását. 1290-ben Kőrösszegnél kunok gyilkolták meg.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#21",
+    "question": "Melyik király volt az Árpád-ház utolsó tagja, aki Velenceből származott, és 1301-ben fiúörökös nélkül halt meg?",
+    "options": [
+      "III. András",
+      "IV. László",
+      "V. István",
+      "I. Károly"
+    ],
+    "correct": 0,
+    "explanation": "III. András (1290–1301) az Árpád-ház utolsó férfi tagja volt. Velencei származású anyja miatt „Veneciai”-nek nevezték. Halálával kihalt az Árpád-ház.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#22",
+    "question": "Melyik király volt az első Anjou-házi magyar király, aki Károly Róbert néven ismert, és megtörte az oligarchák hatalmát?",
+    "options": [
+      "I. Károly",
+      "I. Lajos",
+      "II. Károly",
+      "III. András"
+    ],
+    "correct": 0,
+    "explanation": "I. Károly (Károly Róbert, 1301/1308–1342) az Anjou-házból került a magyar trónra. Hosszú harcok után megtörte a tartományurak hatalmát.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#23",
+    "question": "Melyik királyt nevezték Nagy Lajosnak, aki Nápolyt és Dalmáciát is meghódította, és a lengyel trónra is igényt tartott?",
+    "options": [
+      "I. Lajos",
+      "II. Lajos",
+      "I. Károly",
+      "Zsigmond"
+    ],
+    "correct": 0,
+    "explanation": "I. Lajos Nagy (1342–1382) uralma alatt ért el Magyarország a legnagyobb területi kiterjedésére. Nápolyi és dalmát hadjáratai híresek.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#24",
+    "question": "Melyik magyar királynő volt Nagy Lajos lánya, aki Luxemburgi Zsigmonddal kötött házasságot?",
+    "options": [
+      "Mária",
+      "Hedvig",
+      "Erzsébet",
+      "Mária Terézia"
+    ],
+    "correct": 0,
+    "explanation": "Mária (1382–1395) Nagy Lajos lánya volt, apja halála után koronázták meg. Zsigmondot vette férjül – ez alapozta meg a Luxemburgi uralmat. Húga, Hedvig a lengyel trónt örökölte.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#25",
+    "question": "Melyik királyt nevezték Kis Károlynak, aki Nápolyból jött, rövid ideig uralkodott, majd Budán halálos merénylet érte?",
+    "options": [
+      "II. Károly",
+      "I. Károly",
+      "III. Károly",
+      "IV. Károly"
+    ],
+    "correct": 0,
+    "explanation": "II. (Kis) Károly (1385–1386) a nápolyi Anjou-házból származott. Alacsony termete miatt hívták „Kis” Károlynak. Mária királynő hívei Budán megsebesítették, és sebeibe belehalt.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#26",
+    "question": "Melyik király volt egyszerre magyar király, német-római császár és cseh király, aki 50 évig uralkodott, és Budát tette fővárossá?",
+    "options": [
+      "Zsigmond",
+      "Albert",
+      "I. Ulászló",
+      "I. Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Zsigmond (1387–1437) a Luxemburgi-házból származott. Magyar királyként, német-római császáraként és cseh királyként is uralkodott. Buda az ő idejében lett a főváros.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#27",
+    "question": "Melyik király uralkodott mindössze két évig, aki Zsigmond vejeként Ausztriából került a magyar trónra?",
+    "options": [
+      "Albert",
+      "Zsigmond",
+      "V. László",
+      "I. Ulászló"
+    ],
+    "correct": 0,
+    "explanation": "Albert (1437–1439) Zsigmond veje, osztrák herceg volt, az első Habsburg a magyar trónon. Rövid uralkodás után vérhasban halt meg.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#28",
+    "question": "Melyik lengyel királyt választották magyar királyként is, aki 1444-ben a várnai csatában esett el a törökök ellen?",
+    "options": [
+      "I. Ulászló",
+      "II. Ulászló",
+      "V. László",
+      "Albert"
+    ],
+    "correct": 0,
+    "explanation": "I. Ulászló (1440–1444) lengyel királyként III. Ulászló néven uralkodott. A várnai csatában (1444) a törökök elleni keresztes hadjárat során esett el – „nem futunk tovább!”.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#29",
+    "question": "Melyik király tartott reneszánsz udvart Budán, és alapította meg a Corvina könyvtárat?",
+    "options": [
+      "I. Mátyás",
+      "II. Mátyás",
+      "II. Ulászló",
+      "V. László"
+    ],
+    "correct": 0,
+    "explanation": "I. (Hunyadi) Mátyás (1458–1490) Hunyadi János fia volt. A reneszánsz magyar királya, a Corvina könyvtár és a budai vár reneszánsz átépítése az ő nevéhez fűződik.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#30",
+    "question": "Melyik királyt nevezték „Dobzse” Ulászlónak, mert állítólag mindenre azt mondta: „dobře” (jól van)?",
+    "options": [
+      "II. Ulászló",
+      "I. Ulászló",
+      "II. Lajos",
+      "I. Mátyás"
+    ],
+    "correct": 0,
+    "explanation": "II. Ulászló (1490–1516) Jagelló-házi cseh király volt, mielőtt magyar király lett. „Dobzse” melléknevét a cseh „dobře” (jól van) szóról kapta, mert állítólag mindenre rábólintott – gyenge uralkodónak tartották.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#31",
+    "question": "Melyik király esett el 1526-ban a mohácsi csatában, amely a magyar történelem egyik legnagyobb katasztrófája volt?",
+    "options": [
+      "II. Lajos",
+      "II. Ulászló",
+      "I. János",
+      "I. Ferdinánd"
+    ],
+    "correct": 0,
+    "explanation": "II. Lajos (1516–1526) a mohácsi csatában (1526. augusztus 29.) veszítette életét. A vereség után Magyarország három részre szakadt: királyi Magyarország, török és Erdély.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#32",
+    "question": "Melyik Habsburg király lett magyar király a mohácsi csata után, és 38 évig uralkodott, kezdetben Szapolyai Jánossal megosztva az országot?",
+    "options": [
+      "I. Ferdinánd",
+      "I. János",
+      "Miksa",
+      "II. Rudolf"
+    ],
+    "correct": 0,
+    "explanation": "I. Ferdinánd (1526–1564) a mohácsi csata után lett magyar király. A Habsburg uralom Magyarországon az ő nevéhez fűződik. Duális királyság alakult ki I. Jánossal.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#33",
+    "question": "Melyik magyar király uralkodott a Habsburgokkal szemben a török szultán támogatásával, korábban pedig erdélyi vajda volt?",
+    "options": [
+      "I. János",
+      "I. Ferdinánd",
+      "Miksa",
+      "II. Lajos"
+    ],
+    "correct": 0,
+    "explanation": "I. (Szapolyai) János (1526–1540) korábban erdélyi vajda volt. Mohács után királlyá választották, és I. Szulejmán szultán támogatásával tartotta meg az ország keleti részét I. Ferdinánddal szemben.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#34",
+    "question": "Melyik király költözött Prágába, ahol a reneszánsz udvarában csillagászok és alkimisták dolgoztak?",
+    "options": [
+      "II. Rudolf",
+      "II. Mátyás",
+      "Miksa",
+      "II. Ferdinánd"
+    ],
+    "correct": 0,
+    "explanation": "II. Rudolf (1576–1612) Prágában élt, ahol a „csodálatos” udvart tartott. Tycho Brahe és Kepler csillagászok dolgoztak nála. Keveset foglalkozott magyar ügyekkel.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#35",
+    "question": "Melyik király uralkodott a harmincéves háború (1618–1648) nagy részében, és keményen fellépett a protestánsok ellen?",
+    "options": [
+      "II. Ferdinánd",
+      "III. Ferdinánd",
+      "II. Mátyás",
+      "I. Lipót"
+    ],
+    "correct": 0,
+    "explanation": "II. Ferdinánd (1619–1637) a harmincéves háború egyik fő szereplője volt. Katolikus restaurációt hajtott végre, és a protestáns felkelőkkel szemben keményen fellépett.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#36",
+    "question": "Melyik király uralkodott a Bécs 1683-as török ostroma és felszabadítása idején, amikor Sobieski lengyel király megmentette a várost?",
+    "options": [
+      "I. Lipót",
+      "I. József",
+      "III. Károly",
+      "III. Ferdinánd"
+    ],
+    "correct": 0,
+    "explanation": "I. Lipót (1657–1705) uralkodása alatt zajlott a török háborúk felszámolása. 1683-ban a törökök ostromolták Bécset, amit Sobieski János lengyel király mentett meg.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#37",
+    "question": "Melyik király hirdette ki 1713-ban a Pragmatikus szankciót, amely lehetővé tette, hogy lánya, Mária Terézia örökölje a trónt?",
+    "options": [
+      "III. Károly",
+      "I. József",
+      "I. Lipót",
+      "II. Lipót"
+    ],
+    "correct": 0,
+    "explanation": "III. Károly (1711–1740; német-római császárként VI. Károly) a Pragmatica Sanctióval biztosította, hogy lányai is örökölhessék a Habsburg birodalmat. A magyar országgyűlés 1723-ban fogadta el. Ez alapozta meg Mária Terézia uralmát.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#38",
+    "question": "Melyik uralkodó uralkodott 40 évig, akit Pozsonyban koronáztak meg, és a magyar rendek hűségét megnyerte a háborúk idején?",
+    "options": [
+      "Mária Terézia",
+      "III. Károly",
+      "II. József",
+      "I. Lipót"
+    ],
+    "correct": 0,
+    "explanation": "Mária Terézia (1740–1780) a magyar rendek segítségével védte meg trónját. „Vitam et sanguinem” – életet és vért ígért a magyar nemeseknek. Reformjai modernizálták az országot.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#39",
+    "question": "Melyik királyt nevezték „kalapos” királynak, aki felvilágosult abszolutizmust vezetett be, és a németet tette hivatalos nyelvvé?",
+    "options": [
+      "II. József",
+      "II. Lipót",
+      "I. Ferenc",
+      "III. Károly"
+    ],
+    "correct": 0,
+    "explanation": "II. József (1780–1790) magát nem koronáztatta meg, ezért hívták „kalapos királynak”. Radikális reformokat vezetett be: eltörölte az örökös jobbágyságot, és a németet tette hivatalos nyelvvé.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#40",
+    "question": "Melyik király uralkodott a napóleoni háborúk alatt, amikor Napóleon többször legyőzte a Habsburg seregeket?",
+    "options": [
+      "I. Ferenc",
+      "II. Lipót",
+      "V. Ferdinánd",
+      "II. József"
+    ],
+    "correct": 0,
+    "explanation": "I. Ferenc (1792–1835) uralkodása alatt zajlottak a napóleoni háborúk. Lánya, Mária Luiza feleségül ment Napóleonhoz. Német-római császárként II. Ferenc, osztrák császárként I. Ferenc néven uralkodott.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#41",
+    "question": "Melyik király uralkodott a reformkorban (1835–1848), aki „jólelkű” Ferdinánd néven ismert, és 1848-ban lemondott a forradalom miatt?",
+    "options": [
+      "V. Ferdinánd",
+      "I. Ferenc",
+      "III. Ferdinánd",
+      "I. Ferenc József"
+    ],
+    "correct": 0,
+    "explanation": "V. Ferdinánd (1835–1848; osztrák császárként I. Ferdinánd) a reformkor uralkodója volt. „Jóságos” Ferdinándnak is hívták. 1848 decemberében lemondott unokaöccse, Ferenc József javára.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#42",
+    "question": "Melyik király uralkodott 68 évig, aki 1848-ban lépett trónra, majd a kiegyezés (1867) után Budán magyar királlyá koronázták?",
+    "options": [
+      "I. Ferenc József",
+      "V. Ferdinánd",
+      "IV. Károly",
+      "I. Ferenc"
+    ],
+    "correct": 0,
+    "explanation": "I. Ferenc József (1848–1916) a leghosszabb ideig uralkodó magyar király. 1867. június 8-án a budai Mátyás-templomban koronázták meg. Az Osztrák–Magyar Monarchia szimbóluma.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#43",
+    "question": "Ki volt az utolsó magyar király, aki 1916-ban lépett trónra, 1918-ban visszavonult az államügyektől, majd kétszer próbálta visszaszerezni a magyar trónt?",
+    "options": [
+      "IV. Károly",
+      "I. Ferenc József",
+      "III. Károly",
+      "V. Ferdinánd"
+    ],
+    "correct": 0,
+    "explanation": "IV. Károly (1916–1918) volt az utolsó magyar király. 1918 novemberében lemondott az államügyekben való részvételről, de a trónról formálisan nem. 1921-ben kétszer próbált visszatérni (királypuccsok), sikertelenül.",
+    "topic": "magyar_királyok"
+  },
+  {
+    "id": "magyar történelem#44",
+    "question": "1962-ben ezen a napon avatták fel a Kab-hegyi televízióadót. A Kab-hegy a Déli-Bakony legmagasabb hegye, Úrkút és Nagyvázsony között helyezkedik el, tengerszint feletti magassága 599 méter. 2013-ban kilátó épült a hegyre, amelyet egy magyar hősről neveztek el. Kiről?",
+    "options": [
+      "Hunyadi János",
+      "Zrínyi Miklós",
+      "Kinizsi Pál",
+      "Dobó István"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Kinizsi Pál",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#45",
+    "question": "November 4-e nemzeti gyásznap Magyarországon az 1956-os forradalom leverésének emlékére. Ennek a napnak a hajnalán szovjet csapatok hadüzenet nélküli háborút indítottak Magyarország ellen. Kinek a beszéde hangzott el kora reggel a Kossuth Rádióban, amely így hangzott: „... Ma hajnalban a szovjet csapatok támadást indítottak fővárosunk ellen azzal a nyilvánvaló szándékkal, hogy megdöntsék a törvényes magyar demokratikus kormányt. Csapataink harcban állnak! A kormány a helyén van. Ezt közlöm az ország népével és a világ közvéleményével!”",
+    "options": [
+      "Nagy Imre",
+      "Kádár János",
+      "Bibó István",
+      "Tildy Zoltán"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Nagy Imre",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#46",
+    "question": "Kőszeg 1648. november 6-án lett szabad királyi város, erre emlékeznek minden évben a Királyi Nap ünnepség keretében a városban. Kőszeg történelmének legnevesebb eseménye az 1532-ben lezajlott török ostrom, amikor a kis számú várvédő visszaverte a Bécs ellen vonuló, többszörös túlerőben lévő török sereget. Ki volt a várkapitány?",
+    "options": [
+      "Losonczy István",
+      "Zrínyi Miklós",
+      "Szondi György",
+      "Jurisics Miklós"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Jurisics Miklós",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#47",
+    "question": "1921. november 6-án mondta ki a Nemzetgyűlés a Habsburg-ház trónfosztását, és IV. Károlyt Madeira szigetére száműzték. A történelem során hányszor került sor egy-egy Habsburg uralkodó eltávolítására a magyar trónról?",
+    "options": [
+      "egyszer",
+      "kétszer",
+      "háromszor",
+      "négyszer"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: négyszer",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#48",
+    "question": "1457. november 14-én született Aragóniai Beatrix nápolyi királyi hercegnő, aki először Mátyás király második feleségeként volt magyar királyné. Melyik királyunk felesége lett Mátyás halálát követően?",
+    "options": [
+      "I. Ulászló",
+      "II. Ulászló",
+      "II. Lajos",
+      "I. János"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: II. Ulászló",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#49",
+    "question": "1629. november 15-én hunyt el Bethlen Gábor erdélyi fejedelem (1613–1629), I. Gábor néven megválasztott magyar király (1620–1621), a 17. századi magyar történelem egyik legjelentősebb személyisége. Melyik bankjegyünkön látható az arcképe?",
+    "options": [
+      "1000 forint",
+      "2000 forint",
+      "5000 forint",
+      "10000 forint"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 2000 forint",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#50",
+    "question": "1912. november 20-án született Habsburg Ottó, az utolsó Habsburg-trónörökös, politikus, közíró, az Európai Parlament volt tagja. Apját, aki IV. Károly néven volt magyar király, 1921-ben fosztották meg trónjától. Mikor mondott le Habsburg Ottó véglegesen az osztrák trónról, hogy lehetősége legyen újra Ausztria területére lépni?",
+    "options": [
+      "1924",
+      "1939",
+      "1945",
+      "1961"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 1961",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#51",
+    "question": "1916. november 21-én hunyt el I. Ferenc József osztrák császár, magyar és cseh király, az Osztrák–Magyar Monarchia első uralkodója. Ő volt a Habsburg monarchia leghosszabb ideig regnáló uralkodója. Hány évig ült a trónon?",
+    "options": [
+      "48",
+      "58",
+      "68",
+      "78"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 68",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#52",
+    "question": "1948. november 26-án fogadta el az Országgyűlés „a nőkre nézve a közszolgálat körében és más életpályákon fennálló hátrányos helyzet megszüntetéséről\" szóló törvényt, amely immár minden téren a férfiakkal egyenlő jogokat biztosított a nők számára. Mióta van a nőknek szavazati joga országunkban?",
+    "options": [
+      "1848",
+      "1896",
+      "1918",
+      "1946"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 1918",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#53",
+    "question": "1780. november 29-én hunyt el Mária Terézia magyar királynő, aki 40 éven keresztül uralkodott országunkban. Melyik állítás NEM igaz vele kapcsolatban?",
+    "options": [
+      "ő volt a Habsburg Birodalom egyetlen női uralkodója",
+      "apja halálakor több európai uralkodó háborút indított a Habsburgok ellen, mert nem ismerték el a nőági öröklést",
+      "Magyarország, Csehország és Ausztria uralkodója volt, illetve a Német-római Birodalom császárnéja",
+      "házastársa I. Ferenc német-római császár volt, gyermekük nem született"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: házastársa I. Ferenc német-római császár volt, gyermekük nem született",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#54",
+    "question": "1351. december 11-én hirdette ki a király az ősiség törvényét, amely az 1848 előtti magyar jogban a nemesi birtok öröklési és elidegenítési szabályrendszere volt. Egyenesági fiúörökös hiányában a rokonság, a nemzetség örökösödését biztosította a koronára való visszaháramlással szemben, és érvénytelennek tekintette az öröklött birtok eladását, eladományozását vagy örökül hagyását. Ki volt ekkor a király?",
+    "options": [
+      "I. Lajos",
+      "III. András",
+      "I. Károly",
+      "IV. Béla"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: I. Lajos",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#55",
+    "question": "1921. december 14–16. között Sopron és környékének lakossága népszavazáson döntötte el, hogy 257 km²-nyi terület Magyarországhoz vagy Ausztriához tartozzon-e. Ez volt a trianoni békeszerződés egyetlen komolyabb területi revíziója, amit a nagyhatalmak tartósan elfogadtak. A szavazók 65%-a Magyarország mellett döntött. Milyen megnevezéssel illetjük Sopront a szavazás óta?",
+    "options": [
+      "A leghűségesebb város / A hűség városa",
+      "A leghősiesebb város",
+      "A legbátrabb város",
+      "A legmagyarabb város"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: A leghűségesebb város / A hűség városa",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#56",
+    "question": "1978-ban a Szent Korona ezen a napon tért vissza Magyarországra, miután a 2. világháború után elvitték. Melyik országtól kaptuk vissza?",
+    "options": [
+      "Amerikai Egyesült Államok",
+      "Németország",
+      "Franciaország",
+      "Szovjetunió"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Amerikai Egyesült Államok",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#57",
+    "question": "1973-ban hozták létre Magyarország első nemzeti parkját. Melyik volt az?",
+    "options": [
+      "Hortobágyi Nemzeti Park",
+      "Fertő-Hanság Nemzeti Park",
+      "Duna-Dráva Nemzeti Park",
+      "Kiskunsági Nemzeti Park"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Hortobágyi Nemzeti Park",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#58",
+    "question": "2015. január 10-én megdőlt az országos hőmérsékleti rekord – a Soprontól nem messze fekvő Fertőrákoson mértek szokatlanul meleget. Hány fokot?",
+    "options": [
+      "9,6 °C",
+      "13,4 °C",
+      "16,1 °C",
+      "19,7 °C"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: 19,7 °C",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#59",
+    "question": "Január 12-e a 2. magyar hadsereg emléknapja. Hány fős volt a hadsereg, amelyet 1943. január 12-én szovjet támadás ért?",
+    "options": [
+      "kb. 100.000",
+      "kb. 150.000",
+      "kb. 200.000",
+      "kb. 250.000"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: kb. 250.000",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#60",
+    "question": "1519-ben ezen a napon hunyt el I. Miksa német-római császár, aki Mátyás király halála után, a vele kötött szerződés értelmében jogosult lett volna a magyar trónra. Kit választottak helyette királynak a magyar rendek, vagyis ki uralkodott Mátyás után?",
+    "options": [
+      "I. Ulászló",
+      "I. János",
+      "II. Ulászló",
+      "II. Lajos"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: II. Ulászló",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#61",
+    "question": "1301-ben ezen a napon hunyt el az utolsó Árpád-házi királyunk. Ki volt ő?",
+    "options": [
+      "I. Károly",
+      "III. István",
+      "I. Géza",
+      "III. András"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: III. András",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#62",
+    "question": "1688. január 15-én az osztrák császári haderő elfoglalta a munkácsi várat. Ki volt a vár védője?",
+    "options": [
+      "Jurisics Miklós",
+      "Zrínyi Ilona",
+      "Zrínyi Miklós",
+      "Dobó István"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Zrínyi Ilona",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#63",
+    "question": "Január 18-a Árpád-házi Szent Margit ünnepe. Melyik királyunk lánya volt?",
+    "options": [
+      "I. Károly",
+      "IV. Béla",
+      "V. István",
+      "III. László"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: IV. Béla",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#64",
+    "question": "1898. január 23-án született Széchenyi Zsigmond magyar vadász, utazó, író, a magyar vadászati kultúra kimagasló alakja. Melyik városban található a róla elnevezett vadászati múzeum?",
+    "options": [
+      "Szekszárd",
+      "Sopron",
+      "Hatvan",
+      "Békéscsaba"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Hatvan",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#65",
+    "question": "Ezen a napon válaszották magyar királlyá Hunyadi Mátyást, I. Mátyás néven. Melyik évben?",
+    "options": [
+      "1358",
+      "1458",
+      "1558",
+      "1658"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1458",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#66",
+    "question": "1830. január 28-án jelent meg a Hitel, a magyar gazdasági szakirodalom egyik első képviselője. Ki a szerzője?",
+    "options": [
+      "Széchenyi István",
+      "Deák Ferenc",
+      "Kossuth Lajos",
+      "Batthyány Lajos"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Széchenyi István",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#67",
+    "question": "1919-ben bátor önkéntesek visszaverték a megszálló cseh helyőrséget, ezzel a város kiérdemelte a Civitas Fortissima (Legbátrabb Város) kitüntető elnevezést. Melyik városról van szó?",
+    "options": [
+      "Balassagyarmat",
+      "Vác",
+      "Esztergom",
+      "Komárom"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Balassagyarmat",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#68",
+    "question": "1892. január 29-én született Matuska Szilveszter. Melyik évben követte el a biatorbágyi vonatrobbantásos merényletet?",
+    "options": [
+      "1911",
+      "1921",
+      "1931",
+      "1941"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: 1931",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#69",
+    "question": "1990. január 31-én nyílt meg az első McDonald’s étterem Moszkvában. És Budapesten, a Régiposta utcában melyik évben volt a megnyitó?",
+    "options": [
+      "1985",
+      "1988",
+      "1991",
+      "1994"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1988",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#70",
+    "question": "997. február 1-jén hunyt el Géza fejedelem. Melyik magyar várost alapította 972-ben?",
+    "options": [
+      "Szeged",
+      "Székesfehérvár",
+      "Sopron",
+      "Pécs"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Székesfehérvár",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#71",
+    "question": "2012. február 3-án a Malév bejelentette, hogy gépei többé nem szállnak fel, megkezdődött a nemzeti légtársaság felszámolása. Melyik évben alakult meg a Malév jogelődje?",
+    "options": [
+      "1946",
+      "1956",
+      "1966",
+      "1976"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: 1946",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#72",
+    "question": "1849-ben ezen a napon volt a piski csata, melyben Bem tábornok a piski hídnál megtámadta Puchner császári csapatait és döntő vereséget mért rájuk. Merrefelé van Ópiski település, ahol a csata zajlott?",
+    "options": [
+      "Pécs környékén",
+      "Erdélyben",
+      "Az Alföldön",
+      "Győrtől nem messze"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: Erdélyben",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#73",
+    "question": "1853-ban ezen a napon kezdték el építeni a Budai Váralagutat Clark Ádám tervei szerint. Ötletadója Széchenyi István volt. Milyen hosszú az alagút?",
+    "options": [
+      "150 méter",
+      "350 méter",
+      "550 méter",
+      "750 méter"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 350 méter",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#74",
+    "question": "1945. február 13-án ért véget Budapest ostroma, a várost a német megszállás alól felszabadító szovjet csapatok szállták meg. Melyik állítás NEM igaz?",
+    "options": [
+      "Február 11-én német–magyar kitörési kísérlet kezdődött, amelynek során a védelem parancsnokainak nagy része is fogságba esett",
+      "Az ostrom alatt és után a szovjet katonák több tízezer civil lakost hurcoltak el „málenkij robot”-ra, vagyis kényszermunkára",
+      "A harcokat különösen kegyetlenné tette, hogy a védőknek bőven volt fegyverük és lőszerük",
+      "Az ostrom során a németek felrobbantották a Duna-hidakat, hogy a szovjetek előrejutását akadályozzák"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: A harcokat különösen kegyetlenné tette, hogy a védőknek bőven volt fegyverük és lőszerük",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#75",
+    "question": "1837. február 16-án született Sobri Jóska, dunántúli betyár. Bandájával általában gazdag számadó juhászokat, kereskedőket fosztogatott. Hogyan ért véget az élete?",
+    "options": [
+      "egy betörés során elfogták és rövid per után felakasztották",
+      "társaival összekülönböztek egy gazdag zsákmányon, lövöldözés kezdődött, amiben találat is érte",
+      "lova megcsúszott egy jeges úton és lovasával együtt szakadékba zuhant",
+      "katonák kerítették be társaival együtt, véres küzdelmet követően, reménytelen helyzetét látva szíven lőtte magát"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: katonák kerítették be társaival együtt, véres küzdelmet követően, reménytelen helyzetét látva szíven lőtte magát",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#76",
+    "question": "1867-ben ezen a napon született meg az osztrák–magyar kiegyezés a Habsburg-uralkodóház, pontosabban annak feje, I. Ferenc József és a Deák Ferenc és Andrássy Gyula gróf vezette magyar tárgyalódelegáció között. Meddig állt fenn az ekkor létrejött Osztrák–Magyar Monarchia?",
+    "options": [
+      "1896",
+      "1918",
+      "1920",
+      "1945"
+    ],
+    "correct": 1,
+    "explanation": "Helyes válasz: 1918",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#77",
+    "question": "1703. február 18-án hunyt el Zrínyi Ilona, Thököly Imre felesége, II. Rákóczi Ferenc fejedelem édesanyja. Melyik várnak volt védője a 1685–1688 közötti években?",
+    "options": [
+      "Eger",
+      "Regéc",
+      "Sárospatak",
+      "Munkács"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Munkács",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#78",
+    "question": "November 17-e Budapest napja annak emlékére, hogy 1873-ban ezen a napon ülésezett először a Pest, Buda és Óbuda egyesülésével létrejött székesfőváros közgyűlése. Ki nevezte először Buda-Pestnek a korábban Pest-Budaként emlegetett városokat?",
+    "options": [
+      "Arany János",
+      "Petőfi Sándor",
+      "Széchenyi István",
+      "Kossuth Lajos"
+    ],
+    "correct": 2,
+    "explanation": "Helyes válasz: Széchenyi István",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#79",
+    "question": "1945. január 13-án a németek felrobbantották a budapesti Horthy Miklós hidat. Melyik mai híd volt a Horthy híd?",
+    "options": [
+      "Petőfi híd",
+      "Megyeri híd",
+      "Lánchíd",
+      "Szabadság híd"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Petőfi híd",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#80",
+    "question": "1946. január 15-én nyitották meg Budapesten a gyalogos forgalom számára a világháború után megépített első állandó dunai átkelőt. Kiről kapta a nevét a híd?",
+    "options": [
+      "Petőfi Sándor",
+      "Széchenyi István",
+      "II. Rákóczi Ferenc",
+      "Kossuth Lajos"
+    ],
+    "correct": 3,
+    "explanation": "Helyes válasz: Kossuth Lajos",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#81",
+    "question": "1945-ben a németek ezen a napon robbantották fel a budapesti Ferenc József hidat. Mi a híd mai neve?",
+    "options": [
+      "Szabadság híd",
+      "Erzsébet híd",
+      "Petőfi híd",
+      "Árpád híd"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: Szabadság híd",
+    "topic": "magyar_tortenelm"
+  },
+  {
+    "id": "magyar történelem#82",
+    "question": "1945. január 23-án indult útnak az aranyvonat, amely a Magyar Nemzeti Bank arany- és devizakészletét és más értékeket szállított nyugat felé az előretörő szovjet hadsereg elől. Mikor kapta vissza Magyarország az aranykészletét?",
+    "options": [
+      "1946-ban",
+      "1956-ban",
+      "1972-ben",
+      "1989-ben"
+    ],
+    "correct": 0,
+    "explanation": "Helyes válasz: 1946-ban",
+    "topic": "magyar_tortenelm"
+  }
+]

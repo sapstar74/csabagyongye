@@ -1,0 +1,883 @@
+[
+  {
+    "id": "felfedezők#0",
+    "question": "Mi volt Kolumbusz Kristóf zászlóshajójának neve 1492-ben?",
+    "options": [
+      "Santa María",
+      "São Gabriel",
+      "Golden Hind",
+      "Victoria"
+    ],
+    "correct": 0,
+    "explanation": "A flotta három hajója a Santa María, a Pinta és a Niña volt. A Santa María karácsonykor zátonyra futott Hispaniolánál.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#1",
+    "question": "Mi volt Kolumbusz Kristóf eredeti célja 1492-es útján?",
+    "options": [
+      "Afrika megkerülése",
+      "Egy új kontinens felfedezése",
+      "Az Északnyugati átjáró megtalálása",
+      "Ázsia elérése nyugati irányban"
+    ],
+    "correct": 3,
+    "explanation": "Kolumbusz Indiát, Kínát és Japánt (Cipangót) akarta elérni nyugat felé hajózva – haláláig úgy hitte, Ázsia partjainál járt.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#2",
+    "question": "Mi volt Vasco da Gama zászlóshajójának neve első indiai útján (1497–1499)?",
+    "options": [
+      "Santa María",
+      "São Gabriel",
+      "Pinta",
+      "Trinidad"
+    ],
+    "correct": 1,
+    "explanation": "A São Gabriel mellett a São Rafael, a Berrio és egy ellátóhajó tartozott a flottához.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#3",
+    "question": "Melyik indiai kikötőbe érkezett meg Vasco da Gama 1498-ban, megnyitva az első tengeri utat Európából Indiába?",
+    "options": [
+      "Goa",
+      "Kalikut",
+      "Bombay",
+      "Madrász"
+    ],
+    "correct": 1,
+    "explanation": "Kalikut (ma Kozhikode) a Malabár-part fűszerkereskedelmi központja volt. Goát a portugálok csak 1510-ben foglalták el.",
+    "topic": "felfedezők",
+    "accept": [
+      "Calicut",
+      "Kozhikode"
+    ]
+  },
+  {
+    "id": "felfedezők#4",
+    "question": "Ki kerülte meg elsőként Afrika déli csücskét, a Jóreménység fokát (1488)?",
+    "options": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Magellán Ferdinánd",
+      "Pedro Álvares Cabral"
+    ],
+    "correct": 1,
+    "explanation": "Dias a „Viharok fokának” nevezte el; II. János portugál király keresztelte át Jóreménység fokára.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#5",
+    "question": "Melyik portugál hajós érte el 1500-ban Brazília partjait, miközben Indiába tartott?",
+    "options": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Pedro Álvares Cabral",
+      "Amerigo Vespucci"
+    ],
+    "correct": 2,
+    "explanation": "Cabral flottája a szélrendszereket kihasználva messze nyugatra kanyarodott, így bukkant Brazíliára, majd továbbhajózott Indiába.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#6",
+    "question": "Kiről kapta a nevét Amerika?",
+    "options": [
+      "Amerigo Vespucci",
+      "Pedro Álvares Cabral",
+      "John Cabot",
+      "Kolumbusz Kristóf"
+    ],
+    "correct": 0,
+    "explanation": "Martin Waldseemüller 1507-es térképe nevezte el az új földrészt Vespucciról, aki elsőként írta le, hogy új kontinensről van szó.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#7",
+    "question": "Mi volt Magellán expedíciójának eredeti célja (1519)?",
+    "options": [
+      "A Fűszer-szigetek elérése nyugati úton",
+      "Gyarmat alapítása Dél-Amerikában",
+      "Ausztrália felfedezése",
+      "A Föld megkerülése"
+    ],
+    "correct": 0,
+    "explanation": "A cél a Molukkák (Fűszer-szigetek) elérése volt nyugat felé, Spanyolország számára. A Föld megkerülése ennek lett a következménye.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#8",
+    "question": "Magellán öt hajójából melyik tért vissza egyedül Spanyolországba 1522-ben?",
+    "options": [
+      "Concepción",
+      "Trinidad",
+      "Victoria",
+      "San Antonio"
+    ],
+    "correct": 2,
+    "explanation": "A Trinidad volt a zászlóshajó, a San Antonio megszökött és hazatért, a Concepciónt felégették, a Santiago hajótörést szenvedett. A Victoria 18 túlélővel ért haza.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#9",
+    "question": "Ki vezette haza Magellán halála után az expedíciót, elsőként megkerülve a Földet?",
+    "options": [
+      "Francis Drake",
+      "Antonio Pigafetta",
+      "Bartolomeu Dias",
+      "Juan Sebastián Elcano"
+    ],
+    "correct": 3,
+    "explanation": "Magellán 1521-ben a Fülöp-szigeteken, Mactan szigetén esett el. Pigafetta a krónikása volt, ő is túlélte az utat.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#10",
+    "question": "Mi volt a neve Francis Drake hajójának, amellyel 1577–1580-ban megkerülte a Földet?",
+    "options": [
+      "Golden Hind",
+      "Victory",
+      "Mayflower",
+      "Endeavour"
+    ],
+    "correct": 0,
+    "explanation": "A hajót eredetileg Pelicannak hívták, útközben nevezték át Golden Hindra (arany szarvasünő) a vállalkozás támogatója, Christopher Hatton címere után. Drake ezzel az úttal lett az első angol, aki megkerülte a Földet.",
+    "topic": "felfedezők",
+    "accept": [
+      "Golden Hinde",
+      "Pelican"
+    ]
+  },
+  {
+    "id": "felfedezők#11",
+    "question": "Ki kereste Guyanában a mesés aranyvárost, Eldorádót (1595)?",
+    "options": [
+      "Walter Raleigh",
+      "Francis Drake",
+      "Francisco de Orellana",
+      "Hernán Cortés"
+    ],
+    "correct": 0,
+    "explanation": "I. Erzsébet kegyeltje az Orinoco vidékén kutatott; 1617-es második útja kudarcba fulladt, és hazatérése után kivégezték.",
+    "topic": "felfedezők",
+    "accept": [
+      "Sir Walter Raleigh",
+      "Raleigh"
+    ]
+  },
+  {
+    "id": "felfedezők#12",
+    "question": "Mi volt James Cook első felfedezőútjának hajója (1768–1771)?",
+    "options": [
+      "Bounty",
+      "Erebus",
+      "Beagle",
+      "Endeavour"
+    ],
+    "correct": 3,
+    "explanation": "Második és harmadik útján a Resolution volt Cook hajója. Az Endeavour nevét később egy amerikai űrsikló is viselte.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#13",
+    "question": "Mi volt James Cook első útjának hivatalos célja?",
+    "options": [
+      "Kenyérfa szállítása a Karib-térségbe",
+      "A Déli-sark elérése",
+      "A Vénusz-átvonulás megfigyelése Tahitin",
+      "Az Északnyugati átjáró megtalálása"
+    ],
+    "correct": 2,
+    "explanation": "Az 1769-es Vénusz-átvonulásból a Nap–Föld távolságot akarták kiszámolni. A titkos utasítás a feltételezett déli kontinens felkutatása volt.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#14",
+    "question": "Hol vesztette életét James Cook 1779-ben?",
+    "options": [
+      "Hawaii",
+      "Tahiti",
+      "Új-Zéland",
+      "Ausztrália"
+    ],
+    "correct": 0,
+    "explanation": "A Kealakekua-öbölben, egy ellopott csónak miatt kirobbant összecsapásban ölték meg harmadik útja során.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#15",
+    "question": "Melyik hajó fedélzetén tette meg Charles Darwin világkörüli útját (1831–1836)?",
+    "options": [
+      "Beagle",
+      "Fram",
+      "Endeavour",
+      "Discovery"
+    ],
+    "correct": 0,
+    "explanation": "A HMS Beagle útja során gyűjtött megfigyelések – köztük a Galápagos-szigeteken – vezették el Darwint az evolúcióelmélethez.",
+    "topic": "felfedezők",
+    "accept": [
+      "HMS Beagle"
+    ]
+  },
+  {
+    "id": "felfedezők#16",
+    "question": "Ki volt a kapitánya annak a hajónak, amelyen Charles Darwin világkörüli útját tette?",
+    "options": [
+      "James Cook",
+      "John Franklin",
+      "William Bligh",
+      "Robert FitzRoy"
+    ],
+    "correct": 3,
+    "explanation": "FitzRoy később meteorológusként lett híres: ő vezette be az időjárás-előrejelzést a brit sajtóban.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#17",
+    "question": "Mi volt a Bounty küldetése, amelynek során 1789-ben kitört a híres lázadás?",
+    "options": [
+      "Bálnavadászat a Déli-tengeren",
+      "Kenyérfa szállítása Tahitiről a Karib-térségbe",
+      "A Vénusz-átvonulás megfigyelése",
+      "Fegyencek szállítása Ausztráliába"
+    ],
+    "correct": 1,
+    "explanation": "A kenyérfát a karibi ültetvények rabszolgáinak olcsó élelmeként akarták meghonosítani.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#18",
+    "question": "Ki volt a Bounty kapitánya, akit a lázadók 1789-ben egy csónakban kitettek az óceánon?",
+    "options": [
+      "Fletcher Christian",
+      "James Cook",
+      "William Bligh",
+      "Robert FitzRoy"
+    ],
+    "correct": 2,
+    "explanation": "Fletcher Christian volt a lázadás vezetője. Bligh 18 emberével mintegy 6700 km-t tett meg a nyitott csónakban Timorig.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#19",
+    "question": "Ki sodródott 1893–1896-ban a jégbe szándékosan befagyasztott hajójával az Északi-sark felé?",
+    "options": [
+      "Robert Peary",
+      "Roald Amundsen",
+      "Fridtjof Nansen",
+      "Ernest Shackleton"
+    ],
+    "correct": 2,
+    "explanation": "Nansen elmélete szerint a tengeráramlás a sark felé sodorja a jeget. A hajó nem jutott el a sarkig, ezért Nansen kutyaszánon indult tovább, és 86°14′-ig jutott – akkor ez volt a rekord.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#20",
+    "question": "Melyik hajóval jutott el Roald Amundsen az Antarktiszra a Déli-sark meghódításához (1910–1912)?",
+    "options": [
+      "Discovery",
+      "Fram",
+      "Endurance",
+      "Terra Nova"
+    ],
+    "correct": 1,
+    "explanation": "A hajót eredetileg egy északi-sarki jégsodródásos expedícióhoz építették. Amundsen 1911. december 14-én érte el a Déli-sarkot, öt héttel Scott előtt.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#21",
+    "question": "Melyik hajóval hajózott át elsőként az Északnyugati átjárón Roald Amundsen (1903–1906)?",
+    "options": [
+      "Gjøa",
+      "Nimrod",
+      "Erebus",
+      "Fram"
+    ],
+    "correct": 0,
+    "explanation": "A kis, 47 tonnás halászhajóval három évig tartott az út az amerikai kontinens északi partjai mentén.",
+    "topic": "felfedezők",
+    "accept": [
+      "Gjoa"
+    ]
+  },
+  {
+    "id": "felfedezők#22",
+    "question": "Mi volt a neve Robert Falcon Scott hajójának végzetes déli-sarki expedícióján (1910–1913)?",
+    "options": [
+      "Terra Nova",
+      "Fram",
+      "Nimrod",
+      "Endurance"
+    ],
+    "correct": 0,
+    "explanation": "Scott és négy társa 1912 januárjában érte el a sarkot, de a visszaúton mind életüket vesztették. Első expedícióján a Discovery volt a hajója.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#23",
+    "question": "Mi lett Ernest Shackleton Endurance nevű hajójának sorsa?",
+    "options": [
+      "Épségben hazatért Angliába",
+      "Elsodorta a jég az Északi-sarkig",
+      "Összeroppantotta a jég és elsüllyedt",
+      "Lángok martalékává vált a kikötőben"
+    ],
+    "correct": 2,
+    "explanation": "Az Endurance 1915-ben a Weddell-tengeren süllyedt el; roncsát 2022-ben, 3000 méter mélyen találták meg. A legénység mind túlélte.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#24",
+    "question": "Mi volt Shackleton Endurance-expedíciójának (1914) célja?",
+    "options": [
+      "Az Antarktisz átszelése a Déli-sarkon át",
+      "Elsőként elérni a Déli-sarkot",
+      "Az Északnyugati átjáró megtalálása",
+      "A Déli mágneses pólus elérése"
+    ],
+    "correct": 0,
+    "explanation": "A Déli-sarkot ekkor már Amundsen és Scott is elérte; Shackleton a kontinens gyalogos átszelését tűzte ki célul.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#25",
+    "question": "Melyik két hajóval tűnt el John Franklin expedíciója 1845-ben, az Északnyugati átjárót keresve?",
+    "options": [
+      "Resolution és Discovery",
+      "Erebus és Terror",
+      "Fram és Gjøa",
+      "Pinta és Niña"
+    ],
+    "correct": 1,
+    "explanation": "Mind a 129 ember odaveszett. A roncsokat 2014-ben (Erebus) és 2016-ban (Terror) találták meg a kanadai sarkvidéken.",
+    "topic": "felfedezők",
+    "accept": [
+      "Erebus, Terror",
+      "Terror és Erebus"
+    ]
+  },
+  {
+    "id": "felfedezők#26",
+    "question": "Mi volt a neve Henry Hudson hajójának 1609-ben, amikor feltérképezte a róla elnevezett folyót?",
+    "options": [
+      "Matthew",
+      "Half Moon",
+      "Golden Hind",
+      "Mayflower"
+    ],
+    "correct": 1,
+    "explanation": "A Holland Kelet-indiai Társaság hajója volt, hollandul Halve Maen. Hudson 1610-es útján már a Discovery-vel hajózott.",
+    "topic": "felfedezők",
+    "accept": [
+      "Halve Maen",
+      "Félhold"
+    ]
+  },
+  {
+    "id": "felfedezők#27",
+    "question": "Mit keresett Henry Hudson 1607 és 1611 közötti útjain?",
+    "options": [
+      "Új halászterületeket Izlandnál",
+      "Az Eldorádót",
+      "Az ifjúság forrását",
+      "Északi tengeri utat Ázsiába"
+    ],
+    "correct": 3,
+    "explanation": "Előbb az Északi-sarkon át, majd északkeleti és északnyugati irányban kereste az átjárót Kína felé. Utolsó útján legénysége fellázadt és kitette.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#28",
+    "question": "Melyik hajóval érte el John Cabot 1497-ben Új-Fundland partjait?",
+    "options": [
+      "Golden Hind",
+      "Matthew",
+      "Pinta",
+      "Mayflower"
+    ],
+    "correct": 1,
+    "explanation": "Az olasz születésű Giovanni Caboto angol megbízásból, Ázsiát keresve hajózott nyugatra.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#29",
+    "question": "Melyik francia hajós tárta fel a Szent Lőrinc-folyót, és tőle ered Kanada neve (1534–1535)?",
+    "options": [
+      "Giovanni da Verrazzano",
+      "Robert de La Salle",
+      "Jacques Cartier",
+      "Samuel de Champlain"
+    ],
+    "correct": 2,
+    "explanation": "A „kanata” irokéz szó, jelentése falu; Cartier az egész vidéket nevezte így. Champlain 1608-ban alapította Québecet.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#30",
+    "question": "Melyik spanyol hódító kereste a legenda szerint az ifjúság forrását, és ért el Floridába 1513-ban?",
+    "options": [
+      "Hernán Cortés",
+      "Hernando de Soto",
+      "Francisco de Orellana",
+      "Juan Ponce de León"
+    ],
+    "correct": 3,
+    "explanation": "A Florida nevet ő adta, mert húsvétkor (Pascua Florida) érkezett. Az ifjúság forrásának legendája csak halála után kapcsolódott a nevéhez.",
+    "topic": "felfedezők",
+    "accept": [
+      "Ponce de León",
+      "Ponce"
+    ]
+  },
+  {
+    "id": "felfedezők#31",
+    "question": "Ki hajózott le elsőként az Amazonason egészen a torkolatig (1542)?",
+    "options": [
+      "Francisco de Orellana",
+      "Francisco Pizarro",
+      "Pedro Álvares Cabral",
+      "Juan Ponce de León"
+    ],
+    "correct": 0,
+    "explanation": "Orellana Gonzalo Pizarro expedíciójából vált ki. Az amazon nevet az állítólag velük harcoló harcos nőkről adta a folyónak.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#32",
+    "question": "Ki vezette a 15. század elején a kínai „kincses flotta” hét nagy expedícióját egészen Kelet-Afrikáig?",
+    "options": [
+      "Ibn Battúta",
+      "Kubláj kán",
+      "Marco Polo",
+      "Cseng Ho (Zheng He)"
+    ],
+    "correct": 3,
+    "explanation": "Cseng Ho óriási dzsunkái 1405 és 1433 között az Indiai-óceán partjait járták be, évtizedekkel a portugálok előtt.",
+    "topic": "felfedezők",
+    "accept": [
+      "Zheng He",
+      "Cseng Ho"
+    ]
+  },
+  {
+    "id": "felfedezők#33",
+    "question": "Melyik viking hajós érte el Kolumbusz előtt, 1000 körül Észak-Amerikát, amelyet Vinlandnak nevezett?",
+    "options": [
+      "Harald Hardrada",
+      "Ragnar Lodbrok",
+      "Vörös Erik",
+      "Leif Eriksson"
+    ],
+    "correct": 3,
+    "explanation": "Vörös Erik az apja volt, ő alapította a grönlandi telepeket. A kanadai L'Anse aux Meadows-ban viking település maradványait találták.",
+    "topic": "felfedezők",
+    "accept": [
+      "Leif Ericson",
+      "Leifur Eiríksson",
+      "Szerencsés Leif"
+    ]
+  },
+  {
+    "id": "felfedezők#34",
+    "question": "Melyik holland hajósról nevezték el a Jeges-tenger egyik tengerét, aki 1596–1597-ben Novaja Zemlján telelt át?",
+    "options": [
+      "Abel Tasman",
+      "Henry Hudson",
+      "Vitus Bering",
+      "Willem Barents"
+    ],
+    "correct": 3,
+    "explanation": "Az Északkeleti átjárót kereste; hajója befagyott, ő maga a visszaúton halt meg.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#35",
+    "question": "Ki volt az első európai, aki elérte Tasmaniát és Új-Zélandot (1642)?",
+    "options": [
+      "William Dampier",
+      "Abel Tasman",
+      "Willem Barents",
+      "James Cook"
+    ],
+    "correct": 1,
+    "explanation": "A Holland Kelet-indiai Társaság megbízásából hajózott; Új-Zélandon a maorikkal vívott összecsapás után nem szállt partra.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#36",
+    "question": "Melyik dán születésű, orosz szolgálatban álló hajósról nevezték el az Ázsiát és Amerikát elválasztó szorost?",
+    "options": [
+      "Willem Barents",
+      "Henry Hudson",
+      "Vitus Bering",
+      "James Cook"
+    ],
+    "correct": 2,
+    "explanation": "Bering 1728-ban hajózott át a szoroson; második expedícióján, 1741-ben, egy szigeten halt meg, amely szintén az ő nevét viseli.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#37",
+    "question": "Melyik magyar felfedező bukkant 1888-ban Kelet-Afrikában a Rudolf-tóra (ma Turkana-tó)?",
+    "options": [
+      "Kőrösi Csoma Sándor",
+      "Almásy László",
+      "Vámbéry Ármin",
+      "Teleki Sámuel"
+    ],
+    "correct": 3,
+    "explanation": "Teleki Sámuel gróf Ludwig von Höhnel osztrák tengerésztiszttel fedezte fel a tavat, amelyet Rudolf trónörökösről nevezett el.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#38",
+    "question": "Mi volt Thor Heyerdahl balsafa tutajának neve, amellyel 1947-ben Perutól Polinéziáig hajózott?",
+    "options": [
+      "Kon-Tiki",
+      "Tigris",
+      "Calypso",
+      "Ra II"
+    ],
+    "correct": 0,
+    "explanation": "A Ra és a Ra II papiruszhajó, a Tigris nádhajó volt – ezek is Heyerdahl későbbi expedícióit szolgálták.",
+    "topic": "felfedezők",
+    "accept": [
+      "Kon Tiki",
+      "Kontiki"
+    ]
+  },
+  {
+    "id": "felfedezők#39",
+    "question": "Mit akart bizonyítani Thor Heyerdahl 1947-es csendes-óceáni tutajútjával?",
+    "options": [
+      "Ember egyedül is megkerülheti a Földet",
+      "Az Atlanti-óceán papiruszhajóval is átszelhető",
+      "Polinéziát Dél-Amerikából is benépesíthették",
+      "A vikingek eljutottak Amerikába"
+    ],
+    "correct": 2,
+    "explanation": "A 101 napos, mintegy 7000 km-es út sikerült, de a mai genetikai kutatások szerint Polinézia lakói Ázsia felől érkeztek.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#40",
+    "question": "Mi volt Jacques-Yves Cousteau híres kutatóhajójának neve?",
+    "options": [
+      "Nautilus",
+      "Kon-Tiki",
+      "Calypso",
+      "Beagle"
+    ],
+    "correct": 2,
+    "explanation": "A Calypso egykori brit aknaszedőből lett úszó laboratórium; a fedélzetén forgatott filmekkel Cousteau megismertette a világgal a tenger alatti életet.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#41",
+    "question": "Mi volt a neve Joshua Slocum hajójának, amellyel elsőként kerülte meg egyedül a Földet (1895–1898)?",
+    "options": [
+      "Spray",
+      "Kon-Tiki",
+      "Gipsy Moth IV",
+      "Suhaili"
+    ],
+    "correct": 0,
+    "explanation": "A Suhailival Robin Knox-Johnston 1969-ben elsőként kerülte meg a Földet egyedül, megállás nélkül; a Gipsy Moth IV Francis Chichesteré volt.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#42",
+    "question": "Melyik hajó vitte 1620-ban a zarándokatyákat Angliából Észak-Amerikába?",
+    "options": [
+      "Golden Hind",
+      "Mayflower",
+      "Endeavour",
+      "Speedwell"
+    ],
+    "correct": 1,
+    "explanation": "A 102 utas eredetileg két hajóval indult, de a Speedwell szivárgott, ezért vissza kellett fordulnia.",
+    "topic": "felfedezők",
+    "accept": [
+      "May Flower"
+    ]
+  },
+  {
+    "id": "felfedezők#43",
+    "question": "Hol kötöttek ki végül a zarándokatyák 1620 novemberében, bár Virginia északi részére indultak?",
+    "options": [
+      "Manhattan (New York)",
+      "Jamestown (Virginia)",
+      "Roanoke-sziget",
+      "Cape Cod (Massachusetts)"
+    ],
+    "correct": 3,
+    "explanation": "A viharok miatt északabbra értek partot. Kikötés előtt a hajón aláírták önkormányzati egyezményüket, majd megalapították Plymouth települést.",
+    "topic": "felfedezők",
+    "accept": [
+      "Plymouth"
+    ]
+  },
+  {
+    "id": "felfedezők#44",
+    "question": "Melyik kikötőből indult első és egyetlen útjára a Titanic 1912-ben?",
+    "options": [
+      "Liverpool",
+      "Southampton",
+      "Belfast",
+      "Glasgow"
+    ],
+    "correct": 1,
+    "explanation": "A hajó Belfastban épült, és Liverpoolban volt bejegyezve. Southamptonból indult, Cherbourgban és Queenstownban állt meg utasokért.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#45",
+    "question": "Melyik hajó ért elsőként a Titanic túlélőihez 1912. április 15-én?",
+    "options": [
+      "Olympic",
+      "Carpathia",
+      "Californian",
+      "Lusitania"
+    ],
+    "correct": 1,
+    "explanation": "A Carpathia a New York–Fiume vonalon közlekedett, sok magyar kivándorlót is szállított. A közelben veszteglő Californian nem reagált a vészjelzésekre.",
+    "topic": "felfedezők",
+    "accept": [
+      "RMS Carpathia"
+    ]
+  },
+  {
+    "id": "felfedezők#46",
+    "question": "Melyik brit óceánjárót süllyesztette el egy német tengeralattjáró 1915-ben, ami az amerikai közvéleményt Németország ellen fordította?",
+    "options": [
+      "Britannic",
+      "Lusitania",
+      "Mauretania",
+      "Titanic"
+    ],
+    "correct": 1,
+    "explanation": "Az U-20 torpedója után a hajó 18 perc alatt elsüllyedt; 1198 ember halt meg, köztük 128 amerikai.",
+    "topic": "felfedezők",
+    "accept": [
+      "RMS Lusitania"
+    ]
+  },
+  {
+    "id": "felfedezők#47",
+    "question": "Melyik hajó fedélzetén halt meg Nelson admirális a trafalgari csatában (1805)?",
+    "options": [
+      "Bellerophon",
+      "Temeraire",
+      "Royal Sovereign",
+      "Victory"
+    ],
+    "correct": 3,
+    "explanation": "A HMS Victory ma is szolgálatban álló hadihajó, Portsmouthban, szárazdokkban látható.",
+    "topic": "felfedezők",
+    "accept": [
+      "HMS Victory"
+    ]
+  },
+  {
+    "id": "felfedezők#48",
+    "question": "Melyik brit csatacirkáló süllyedt el 1941 májusában a Dánia-szorosban percek alatt, 1418 fős legénységéből mindössze három túlélővel?",
+    "options": [
+      "Prince of Wales",
+      "Hood",
+      "Warspite",
+      "Ark Royal"
+    ],
+    "correct": 1,
+    "explanation": "A lőszerraktárát ért találat robbantotta szét. A Prince of Wales is részt vett az ütközetben, és sérülten kivonult.",
+    "topic": "felfedezők",
+    "accept": [
+      "HMS Hood"
+    ]
+  },
+  {
+    "id": "felfedezők#49",
+    "question": "Melyik német csatahajót bénította meg 1941 májusában egy brit torpedóvető repülőgép találata a kormányművén, ami az elsüllyedéséhez vezetett?",
+    "options": [
+      "Admiral Graf Spee",
+      "Tirpitz",
+      "Scharnhorst",
+      "Bismarck"
+    ],
+    "correct": 3,
+    "explanation": "Az Ark Royal anyahajóról felszálló Swordfish gép találata után a hajó csak körözni tudott; május 27-én a brit flotta elsüllyesztette. Roncsát 1989-ben Robert Ballard találta meg.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#50",
+    "question": "Melyik német csatahajót süllyesztették el 1944 novemberében brit Lancaster bombázók 5,4 tonnás Tallboy bombákkal Tromsø közelében?",
+    "options": [
+      "Bismarck",
+      "Admiral Scheer",
+      "Gneisenau",
+      "Tirpitz"
+    ],
+    "correct": 3,
+    "explanation": "Szinte végig norvég fjordokban rejtőzött, de puszta jelenlétével is jelentős brit erőket kötött le. Churchill „a fenevadnak” nevezte, a norvégok „Észak magányos királynőjének”.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#51",
+    "question": "Melyik hajó elsüllyedése követelte a legtöbb emberéletet a hajózás történetében (1945)?",
+    "options": [
+      "Titanic",
+      "Wilhelm Gustloff",
+      "Lusitania",
+      "Goya"
+    ],
+    "correct": 1,
+    "explanation": "Az egykori KdF-üdülőhajó Kelet-Poroszországból menekülő civilekkel és katonákkal zsúfolva indult; 1945. január 30-án a szovjet S-13 tengeralattjáró torpedói süllyesztették el a Balti-tengeren. Becslések szerint több mint 9000 ember halt meg. A néhány héttel később elsüllyesztett Goya katasztrófájában is mintegy 6000-en vesztek oda.",
+    "topic": "felfedezők",
+    "accept": [
+      "Gustloff"
+    ]
+  },
+  {
+    "id": "felfedezők#52",
+    "question": "Melyik osztrák–magyar csatahajót süllyesztette el egy olasz torpedónaszád 1918-ban, és elsüllyedéséről filmfelvétel is készült?",
+    "options": [
+      "Viribus Unitis",
+      "Szent István",
+      "Novara",
+      "Tegetthoff"
+    ],
+    "correct": 1,
+    "explanation": "A Szent István a fiumei Ganz–Danubius hajógyárban épült, ez volt a Monarchia egyetlen Magyarországon épült csatahajója. A Premuda-sziget közelében süllyedt el.",
+    "topic": "felfedezők",
+    "accept": [
+      "SMS Szent István"
+    ]
+  },
+  {
+    "id": "felfedezők#53",
+    "question": "Melyik orosz csatahajó legénysége lázadt fel 1905-ben, amiből Eisenstein híres némafilmje készült?",
+    "options": [
+      "Patyomkin",
+      "Auróra",
+      "Varjag",
+      "Kurszk"
+    ],
+    "correct": 0,
+    "explanation": "Az 1925-ös film odesszai lépcsőjelenete a filmtörténet egyik leghíresebb jelenete.",
+    "topic": "felfedezők",
+    "accept": [
+      "Potemkin",
+      "Patyomkin Tavricseszkij"
+    ]
+  },
+  {
+    "id": "felfedezők#54",
+    "question": "Melyik cirkáló lövése adta a jelet a Téli Palota ostromához 1917-ben?",
+    "options": [
+      "Auróra",
+      "Varjag",
+      "Kirov",
+      "Patyomkin"
+    ],
+    "correct": 0,
+    "explanation": "Vaktöltényes jelzőlövés volt. A cirkáló ma múzeumhajó Szentpéterváron.",
+    "topic": "felfedezők",
+    "accept": [
+      "Aurora"
+    ]
+  },
+  {
+    "id": "felfedezők#55",
+    "question": "Melyik város múzeumában látható a Vasa hadihajó, amely 1628-ban az első útján, alig 1300 méter után elsüllyedt?",
+    "options": [
+      "Helsinki",
+      "Koppenhága",
+      "Oslo",
+      "Stockholm"
+    ],
+    "correct": 3,
+    "explanation": "A túlterhelt, instabil hajót 1961-ben emelték ki; csaknem teljes épségben maradt meg.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#56",
+    "question": "Mit szállított elsősorban a Cutty Sark, a 19. század egyik leggyorsabb vitorlás klipperhajója?",
+    "options": [
+      "Fűszert az Antillákról",
+      "Aranyat Kaliforniából",
+      "Teát Kínából Angliába",
+      "Gyapotot Amerikából"
+    ],
+    "correct": 2,
+    "explanation": "A Szuezi-csatorna megnyitása után a gőzösök átvették a teaszállítást, ezért a hajó később ausztrál gyapjút fuvarozott. Ma Greenwichben látható.",
+    "topic": "felfedezők",
+    "accept": []
+  },
+  {
+    "id": "felfedezők#57",
+    "question": "Mi volt a neve az első atommeghajtású tengeralattjárónak, amely 1958-ban a víz alatt elsőként haladt át az Északi-sark alatt?",
+    "options": [
+      "Nautilus",
+      "Thresher",
+      "Kurszk",
+      "Skate"
+    ],
+    "correct": 0,
+    "explanation": "A USS Nautilus nevét Jules Verne regényének tengeralattjárójáról kapta. A Skate 1959-ben elsőként emelkedett a felszínre a sarkon.",
+    "topic": "felfedezők",
+    "accept": [
+      "USS Nautilus"
+    ]
+  },
+  {
+    "id": "felfedezők#58",
+    "question": "Melyik ország titkosszolgálata süllyesztette el 1985-ben Aucklandben a Greenpeace Rainbow Warrior nevű hajóját?",
+    "options": [
+      "Egyesült Királyság",
+      "Franciaország",
+      "Egyesült Államok",
+      "Japán"
+    ],
+    "correct": 1,
+    "explanation": "A hajó a francia csendes-óceáni atomkísérletek elleni tiltakozásra készült. A robbantásban egy fotós meghalt.",
+    "topic": "felfedezők",
+    "accept": []
+  }
+]
