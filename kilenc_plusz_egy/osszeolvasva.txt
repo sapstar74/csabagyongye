@@ -38,7 +38,7 @@
 @természettudomány#0 | Mi a Mátra – és egyben Magyarország – legmagasabb csúcsa? | Kékes-tető; Kékestető
 @mitológia#6 | Ki a görög mitológiában a szerelem és a szépség istennője, aki a tenger habjaiból született? | Aphrodite; Afrodité; Afrodite
 @híres magyarok#39 | Melyik magyar építész-feltaláló alkotta meg 1974-ben a bűvös kockát? | Rubik
-@becenevek#0 | Melyik 5. századi hun uralkodót nevezték „Isten ostorának”?
+@irodalom#47 | Melyik Shakespeare-vígjátékban hangzik el a „Színház az egész világ” kezdetű monológ? | As You Like It
 @mitológia#38 | Ki a római mitológiában a bölcsesség istennője, Pallasz Athéné megfelelője?
 @természettudomány#25 | Melyik hegy Európa legmagasabb csúcsa – a Kaukázus kialudt vulkánja? | Elbrus
 @idióta_szavak#5 | Hogy hívják a sefárd zsidók spanyol alapú nyelvét? | judeo-spanyol; judezmo
@@ -62,7 +62,7 @@
 @természettudomány#21
 @természettudomány#18 | | Mount Everest; Csomolungma
 @természettudomány#20 | Melyik a világ leghosszabb folyója a hagyományos mérés szerint? | Nile
-@regények#70
+@híres magyarok#8 | Melyik magyar úszónő nyert 200 méter háton három egymást követő olimpián (1988, 1992, 1996)? | Egerszegi
 @regények#150 | | The Catcher in the Rye
 @regények#66
 @tudósok#3 | | Leonhard Euler
@@ -77,7 +77,7 @@
 @idióta_szavak#22 | Hogy hívják a fekete lyuk határát, ahonnan már a fény sem szökhet meg?
 @híres magyarok#31 | Melyik magyar származású matematikus nevét viseli a ma is használt számítógép-architektúra? | Neumann; John von Neumann
 @regények#26 | | Madame Bovary
-@mitológia#20 | Ki volt Orpheusz felesége, akit az alvilágból próbált visszahozni? | Euridiké; Eurydiké; Eurydike; Euridike
+@űrszondák#45 | | Europa
 @mitológia#70 | Mi az északi mitológiában a világvége, az istenek végső pusztulásának neve? | Ragnarok
 @űrszondák#50
 + Ki tökéletesítette a 15. század közepén Mainzban a mozgatható betűs könyvnyomtatást? | Gutenberg | Johannes Gutenberg; Gutenberg János
@@ -93,3 +93,183 @@
 @természettudomány#23
 @csaták#5 | | Miltiadesz; Miltiades
 + Melyik holland kikötőváros Európa legnagyobb tengeri kikötője, a Rajna és a Maas torkolatánál? | Rotterdam
+
+# ov-balalajka | BALALAJKA
+@regények#103 | Melyik regény szerelmespárja Elizabeth Bennet és Mr. Darcy? | Pride and Prejudice
+@mitológia#5 | Ki a görög mitológiában a bölcsesség istennője, aki teljes fegyverzetben pattant ki Zeusz fejéből? | Athena; Pallasz Athéné
+@világtörténelem#178 | Melyik városban adták át 1863-ban a világ első földalatti vasútját?
+@természettudomány#36 | | Astana; Nur-Szultan
+@regények#104 | Melyik regény szereplői Nyilas Misi, Doroghy Bella és Gimesi? | Légy jó mind halálig
+@mitológia#7 | Ki a görög mitológiában a vadászat istennője, Apollón ikertestvére? | Artemis
+@mitológia#74 | Hogy hívják az északi mitológiában a világot körülölelő óriáskígyót, Loki fiát? | Jörmungandr; Jormungand
+@idióta_szavak#14 | Hogy hívják azt a bíborost, aki a pápa halála után ideiglenesen intézi a Szentszék ügyeit? | Camerlengo
+@természettudomány#61
++ Melyik háromszög alakú testű, háromhúros orosz népi pengetős hangszer? | balalajka
+
+# ov-kalamajka | KALAMAJKA
+@zászlók#31 | Melyik ország zászlaja ez? | Canada
+@mitológia#0 | Ki a görög mitológiában a nap, a jóslás és a költészet istene, Artemisz ikertestvére? | Apollon; Apollo
+@zászlók#138 | Melyik ország zászlaja ez?
+@mitológia#8 | Ki a görög mitológiában a háború kegyetlen, vérszomjas istene? | Arész; Ares
+@becenevek#85 | Kit neveztek „a sztregovai remetének”, Az ember tragédiája szerzőjét? | Madách
+@felfedezők#6 | | Vespucci
+@felfedezők#9 | Ki vezette haza Magellán halála után az expedíciót, elsőként megkerülve a Földet? | Elcano; Juan Sebastian Elcano
+@felfedezők#38 | | Kon Tiki; Kontiki
+@becenevek#60 | Ki volt az utolsó erdélyi fejedelem, akivel lényegében véget ért az önálló fejedelemség? | Apafi; I. Apafi Mihály
++ Melyik szavunk jelent zűrzavart, felfordulást – és egy kelet-európai népi táncot is? | kalamajka
+
+# ov-manhattan | MANHATTAN
+@zászlók#110 | Melyik ország zászlaja ez? | Mexiko
+@becenevek#83 | Melyik költőnket, a Toldi szerzőjét nevezték „nagykőrösi remetének”? | Arany
+@becenevek#35 | Melyik korzikai születésű francia hadvezért és császárt nevezték „a kis káplárnak”? | Napóleon; Napoleon; Bonaparte Napóleon
+@csaták#44 | Ki győzött 1066-ban a hastingsi csatában? | Hódító Vilmos; I. Vilmos; William the Conqueror
+@csaták#35 | Kinek a seregét állította meg Aëtius 451-ben a catalaunumi csatában? | Attila; Attiláé
+@irodalom#9 | Melyik József Attila-vers miatt tanácsolta el a tanári pályától Horger Antal szegedi professzor?
+@természettudomány#37 | | Thimpu; Timpu
+@építészek#11 | Ki tervezte ezt az épületet, a helsinki Finlandia-csarnokot? | Aalto
+@felfedezők#57 | Mi volt a neve az első atommeghajtású tengeralattjárónak, amely 1958-ban a jég alatt átkelt az Északi-sarkon?
++ Melyik New York-i városrész ad otthont a Central Parknak, a Wall Streetnek és a Broadwaynek? | Manhattan
+
+# ov-hamburger | HAMBURGER
+@irodalom#34 | Melyik Shakespeare-drámában áll bosszút egy dán királyfi apja gyilkosán?
+@zászlók#9 | Melyik ország zászlaja ez? | Austria
+@természettudomány#28 | Melyik folyó Észak-Amerika leghosszabbja? | Mississipi; Misszisszippi
+@regények#2 | Melyik regény szereplői Raszkolnyikov, Szonya és Porfirij? | Bűn és bűnhődés
+@idióta_szavak#37 | Milyen becenéven vált hírhedtté Theodore „Ted” Kaczynski, aki levélbombákat küldött egyetemeknek és légitársaságoknak?
+@becenevek#91 | Melyik költőnket ölték meg 1944-ben az erőltetett menet során, és kinek az utolsó versei maradtak fenn a bori noteszben? | Radnóti
+@felfedezők#10 | | Golden Hinde; Pelican
+@felfedezők#25 | | Erebus; Erebus and Terror
+@mitológia#99 | Ki a japán mitológiában a tenger sárkányistene, aki a mélyben palotában lakik? | Rjudzsin; Ryujin; Ryūjin
++ Melyik német kikötővárosról kapta a nevét a zsemlébe tett húspogácsa, a gyorsétkezés jelképe? | hamburger
+
+# ov-badminton | BADMINTON
+@mitológia#46 | Ki a római mitológiában a bor és a mámor istene, Dionüszosz megfelelője? | Bakkhusz
+@zászlók#185 | Melyik ország zászlaja ez? | Egyesült Államok; USA; Amerika
+@becenevek#72 | Kit neveztek „a haza bölcsének”, az 1867-es kiegyezés fő alakját? | Deák
+@regények#64 | Melyik regény szereplői Clarissa, Septimus és Peter Walsh? | Mrs Dalloway
+@regények#120 | Melyik regény szereplői Cedric, Rowena és Rebecca?
+@regények#40 | Melyik regény szereplői Toru, Naoko és Midori? | Norwegian Wood
+@természettudomány#31 | | Tashkent
+@magyar történelem#1 | Melyik királyunkat űzték el kétszer a trónról, mert a német császár támogatásával került hatalomra? | Orseolo; Péter király
+@természettudomány#58
++ Melyik tollaslabdás sportág kapta a nevét egy angliai kastélyról? | badminton
+
+# ov-akvamarin | AKVAMARIN
+@becenevek#87 | Melyik költőnket, a Nyugat vezéralakját nevezték „lázadó prófétának”? | Ady
+@zászlók#35 | Melyik ország zászlaja ez? | China
+@mitológia#39 | Ki a római mitológiában a szerelem és a szépség istennője, Aphrodité megfelelője? | Vénusz; Venusz
+@mitológia#24 | Ki a görög mitológiában az a kivételes szépségű ifjú, akit Aphrodité is szeretett, és akit egy vadkan ölt meg? | Adonis
+@felfedezők#42 | | 
+@becenevek#98 | Kit neveztek „a szép akasztottnak”, a kiegyezés utáni első magyar miniszterelnököt? | Andrássy; Andrássy Gyula; id. Andrássy Gyula
+@építészek#37 | Ki tervezte ezt az épületet, a londoni The Shardot? | Piano
+@mitológia#91 | Ki a japán mitológiában a rizs és a termékenység istennője, akinek hírnökei a rókák?
+@idióta_szavak#21 | Hogy hívják az égbolt legalsó, a zenittel átellenes pontját? | Nadir
++ Melyik tengerkék drágakő a berill egyik változata, és neve latinul „tengervizet” jelent? | akvamarin
+
+# ov-palatinus | PALATINUS
+@mitológia#29 | Ki a görög mitológiában az a titán, aki ellopta a tüzet az istenektől, és odaadta az embereknek? | Prométheus; Prometheusz
+@zászlók#6 | Melyik ország zászlaja ez? | Argentina
+@festmények#0 | Ki festette ezt a képet, a Mona Lisát? | Leonardo
+@vallás és egyháztörténet#46 | 1309 és 1377 között melyik város volt a pápák székhelye Róma helyett?
+@mitológia#21 | Ki volt Akhilleusz anyja, a tengeri istennő, aki fiát a Sztüx folyóba mártotta? | Thetis
+@zászlók#75 | Melyik ország zászlaja ez? | Iceland
+@idióta_szavak#33 | Melyik hegyről pillantotta meg Mózes az ígéret földjét, Kánaánt, és hol halt meg? | Nébó; Nebo
+@űrszondák#59
+@mitológia#72 | Hogy hívják az északi mitológiában a Napot üldöző farkast, Hati testvérét? | Skoll; Sköl
++ Melyik római dombon álltak a császári paloták – és melyik margitszigeti strand viseli ugyanezt a nevet? | Palatinus
+
+# ov-karmester | KARMESTER
+@irodalom#37 | Melyik Shakespeare-drámában osztja fel országát egy idős király a három lánya között? | Lear király; Lear
+@zászlók#8 | Melyik ország zászlaja ez? | Australia
+@mitológia#48 | Ki volt Remus ikertestvére, Róma legendás alapítója?
+@magyar történelem#38 | Melyik uralkodónőnket koronázták meg Pozsonyban 1741-ben, és uralkodott negyven évig? | Mária Terézia királynő
+@mitológia#13 | Ki a görög mitológiában a szerelem és a vágy istene, Aphrodité fia? | Erósz; Eros
+@felfedezők#0 | | Santa Maria
+@mitológia#15 | Ki a görög mitológiában a halál megszemélyesítője? | Thanatos
+@híres magyarok#55 | Melyik Máramarosszigeten született, holokausztot túlélő író kapott 1986-ban Nobel-békedíjat? | Wiesel; Elie Wiesel
+@felfedezők#16 | | FitzRoy; Fitzroy
++ Hogyan nevezzük a zenekart pálcájával irányító zenészt? | karmester
+
+# ov-hollandia | HOLLANDIA
+@mitológia#3 | Ki a görög mitológiában az alvilág istene, Zeusz és Poszeidón testvére? | Hádész; Hades
+@zászlók#142 | Melyik ország zászlaja ez? | Russia; Orosz Föderáció
+@festmények#11 | Ki festette ezt a képet, Az utolsó vacsorát? | Leonardo
+@építészek#59 | | Le Corbusier
+@regények#52 | Melyik regény szereplői Arkagyij, Bazarov és Anna? | Apák és fiúk
+@mitológia#31 | Ki a görög mitológiában a szépséges ifjú, aki beleszeretett a saját tükörképébe? | Narcisszusz; Nárcisz; Narkisszosz
+@mitológia#95 | Ki a japán mitológiában a gazdagság és a bőség istene? | Daikokuten
+@mitológia#97 | Ki a japán mitológiában a teremtő isten, aki Izanamival együtt alkotta meg a japán szigeteket?
+@becenevek#22 | Ki volt az első esztergomi érsek, aki a hagyomány szerint Rómából hozta István király koronáját? | Asztrik; Astrik; Anasztáz
++ Melyik ország tájait jelképezik a szélmalmok, a tulipánmezők és a tengertől elhódított polderek? | Hollandia | Németalföld; Netherlands
+
+# ov-pendragon | PENDRAGON
+@becenevek#82 | Kit neveztek „a nemzet költőjének”, a Nemzeti dal szerzőjét? | Petőfi
+@zászlók#184 | Melyik ország zászlaja ez? | Nagy-Britannia; Anglia; Britannia
+@mitológia#36 | Ki a római mitológiában a tenger istene, Poszeidón megfelelője? | Neptun
+@regények#58 | Melyik regény szereplői David, Agnes és Uriah Heep?
+@becenevek#40 | Melyik svéd diplomatát, aki 1944-ben tízezreket mentett meg Budapesten, nevezték „svéd angyalnak”? | Wallenberg
+@mitológia#60 | Mi az északi mitológiában az istenek otthonának neve, ahol Odin uralkodik? | Ásgard; Asgardr
+@mitológia#66 | Mi az északi mitológiában Odin soha nem tévedő lándzsájának neve? | Gungnyir
+@építészek#61 | Melyik építész tervezte Brazíliaváros legfontosabb középületeit? | Niemeyer
+@természettudomány#62 | | Nukualofa
++ Mi volt Arthur király apjának, Uthernek a mellékneve, amely „sárkányfőt” jelent? | Pendragon
+
+# ov-pepperoni | PEPPERONI
+@természettudomány#104 | Melyik állat a Linux operációs rendszer kabalája, a Tux nevű figura? | Tux
+@zászlók#51 | Melyik ország zászlaja ez? | Egypt
+@biológia#56 | Milyen kutyáról szól Fekete István Bogáncs című regénye?
+@becenevek#108 | Ki találta fel a telefonközpontot és a Telefonhírmondót? | Puskás
+@becenevek#97 | Kit neveztek „a magyarok királynéjának”, Ferenc József feleségét? | Erzsébet; Sisi; Sissi
+@idióta_szavak#24 | Melyik Jamaicában született vallási mozgalom tiszteli istenként Hailé Szelasszié etióp császárt? | Rasztafarianizmus; Rastafari
+@regények#138 | Melyik Virginia Woolf-regény főhőse él évszázadokon át, és férfiként indulva nővé változik?
+@idióta_szavak#41 | Melyik babiloni király foglalta el Jeruzsálemet, és hurcolta fogságba a zsidókat? | Nebukadnezár; Nabukodonozor; Nebukadnezar
+@mitológia#96 | Ki a japán mitológiában a halál istennője, Izanagi társa?
++ Melyik csípős, paprikás szalámi kerül leggyakrabban az amerikai pizzákra? | pepperoni | peperoni
+
+# ov-harmonika | HARMONIKA
+@mitológia#10 | Ki a görög mitológiában az istenek hírnöke, a kereskedők és az utazók istene? | Hermes
+@festmények#25 | Melyik pop-art művész festette ezt a képet? | Warhol
+@természettudomány#101 | Melyik szót használta először Karel Čapek 1921-ben, ami ma már a mindennapjaink része?
+@becenevek#86 | Kit neveztek „a nagy palócnak”, A Szent Péter esernyője szerzőjét? | Mikszáth
+@regények#56 | Melyik regény szereplői Fagin, Nancy és Bill Sikes? | Twist Olivér
+@regények#158 | Melyik regény szereplői Scout, Atticus Finch és Boo Radley? | Ne bántsátok a feketerigót; To Kill a Mockingbird
+@regények#114 | Melyik kisregény szereplői Suhov, Tyurin és Aljoska? | Ivan Gyenyiszovics; Iván Gyenyiszovics egy napja
+@építészek#69 | Melyik építész házát hívják Varjúvárnak az erdélyi Sztánán? | Kós
+@építészek#75 | Melyik amerikai építész volt a dubaji Burdzs Kalifa vezető tervezője? | Smith
++ Melyik fújtatós hangszert hívják tangóharmonikának is? | harmonika | tangóharmonika
+
+# ov-katakomba | KATAKOMBA
+@becenevek#71 | Kit neveztek „a nemzet atyjának”, az 1849-es kormányzó-elnököt? | Kossuth
+@festmények#21 | Ki alkotta ezt a szobrot, A gondolkodót? | Rodin
+@zászlók#178 | Melyik ország zászlaja ez? | Turkey; Türkiye
+@építészek#64 | Melyik építészt gázolta el egy villamos Barcelonában 1926-ban? | Gaudí; Gaudi
+@regények#130 | Melyik regény szereplői Jo, Meg, Beth és Amy March? | Little Women; Kisasszonyok
+@mitológia#51 | Ki az északi mitológiában az istenek atyja, aki fél szemét feláldozta a bölcsességért? | Ódin; Wotan; Wodan
+@becenevek#18 | Melyik osztrák kancellárt, a Szent Szövetség szervezőjét nevezték „Európa kocsisának”? | Metternich; Klemens von Metternich
+@felfedezők#4 | | Bartolomeo Diaz; Dias; Diaz
+@természettudomány#42
++ Hogyan nevezzük a föld alatti temetkezési folyosórendszert, amilyet a római keresztények használtak? | katakomba
+
+# ov-spielberg | SPIELBERG
+@becenevek#105 | Kit neveztek „az anyák megmentőjének”, mert felismerte a gyermekágyi láz okát? | Semmelweis
+@mitológia#30 | Ki az első nő a görög mitológiában, aki kinyitotta a bajokkal teli szelencét? | Pandora
+@zászlók#81 | Melyik ország zászlaja ez? | Israel
+@politika#28 | Minek a megalakulását jelentette az 1992-ben aláírt maastrichti szerződés? | EU
+@irodalom#2 | Mi volt Csokonai Vitéz Mihály múzsájának, nagy szerelmének költői neve?
+@becenevek#33 | Melyik porosz államférfit, a német egység megteremtőjét nevezték „vaskancellárnak”? | Otto von Bismarck
+@világtörténelem#148 | Hogy nevezik baszkul a baszk nyelvet? | euskera
+@építészek#9 | Ki tervezte ezt az épületet, a londoni Lloyd's-székházat? | Rogers
+@felfedezők#21 | | Gjoa
++ Melyik rendező forgatta A cápát, az E.T.-t és a Jurassic Parkot? | Spielberg | Steven Spielberg
+
+# ov-tarantino | TARANTINO
+@sport#27 | Melyik város rendezte a 2020-as nyári olimpiát, amelyet a járvány miatt 2021-ben tartottak meg? | Tokio; Tokyo
+@magyar történelem#56 | Melyik országtól kaptuk vissza 1978-ban a Szent Koronát? | Egyesült Államok; USA; Amerika
+@művészet#21 | Melyik városban játszódik Bruce Lee A Sárkány útja című filmje, a Colosseumban vívott híres párbajjal? | Rome
+@mitológia#47 | Ki a rómaiak legendás ősatyja, a trójai hős, aki Trója pusztulása után Itáliába menekült? | Aineiasz; Aenéas; Éneás
+@becenevek#103 | Kit neveztek „mártír miniszterelnöknek”, az 1956-os forradalom kormányfőjét? | Nagy Imre miniszterelnök
+@becenevek#99 | Melyik első világháborús miniszterelnököt nevezték „a vas Tiszának”? | Tisza
+@híres magyarok#19 | Melyik magyar kémikus találta fel 1836-ban a zajtalan, robbanásmentes gyufát? | Irinyi
+@idióta_szavak#40 | Melyik akkád király uralkodott Kr. e. 2254–2218 között, és nevezte magát „a világ négy sarka királyának”? | Naram-Sin; Narám-Szín
+@idióta_szavak#30 | Hogy nevezték az ókori Athénban a cserépszavazást? | Osztrakizmosz; osztrakiszmosz; ostracism
++ Melyik rendező forgatta a Ponyvaregényt és a Kill Billt? | Tarantino | Quentin Tarantino
