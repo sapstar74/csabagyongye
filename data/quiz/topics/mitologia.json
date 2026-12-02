@@ -10,7 +10,8 @@
     ],
     "correct": 1,
     "explanation": "Apollón a nap, jóslás, költészet és zene istene, a legszebb isten.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 0,
     "explanation": "Zeusz a görög mitológiában a főisten, az istenek királya.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 1,
     "explanation": "Poszeidón a görög mitológiában a tenger istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 2,
     "explanation": "Hadész a görög mitológiában az alvilág istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "Héra a görög mitológiában a házasság istennője, Zeus felesége.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 2,
     "explanation": "Athéné a görög mitológiában a bölcsesség és háború istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 1,
     "explanation": "Aphrodité a görög mitológiában a szerelem és szépség istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 3,
     "explanation": "Artemisz a görög mitológiában a vadászat istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 1,
     "explanation": "Arész a görög mitológiában a háború istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 3,
     "explanation": "Héphaisztosz a görög mitológiában a tűz és kovácsmesterség istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 2,
     "explanation": "Hermész a görög mitológiában a kereskedelem és utazás istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 1,
     "explanation": "Démétér a görög mitológiában a termékenység istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 2,
     "explanation": "Dionüszosz a görög mitológiában a bor és ünnepek istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 2,
     "explanation": "Erosz a görög mitológiában a szerelem és vágy istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 1,
     "explanation": "Némeszisz a görög mitológiában a bosszú istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 2,
     "explanation": "Thanatosz a görög mitológiában a halál megszemélyesítője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 1,
     "explanation": "Hébé a görög mitológiában az ifjúság istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 2,
     "explanation": "Irisz a görög mitológiában a szivárvány istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 1,
     "explanation": "Hesztia a görög mitológiában az otthon és tűzhely istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 2,
     "explanation": "Pán a görög mitológiában a természet és pásztorok istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_istenek"
   },
   {
     "id": "mitológia#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "Eurüdiké volt Orpheusz felesége, akit a kígyócsípés után elvesztett.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 2,
     "explanation": "Thetisz tengeri istennő Akhilleusz anyja.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#22",
@@ -296,20 +318,22 @@
     ],
     "correct": 3,
     "explanation": "Kharón az alvilág révésze, aki a halottak lelkét viszi át a Stüx folyón.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#23",
-    "question": "Mi okozta a trójai háborút? (amit Párisznak adott, hogy a legszebb nőt megkapja)",
+    "question": "Mi okozta a trójai háborút? (Erisz dobta az istenek közé, Párisz Aphroditének ítélte)",
     "options": [
       "Héra bosszúja",
       "Zeus haragja",
       "Athéné bosszúja",
-      "Aphrodité aranyalmája"
+      "A viszály aranyalmája"
     ],
     "correct": 3,
-    "explanation": "Aphrodité aranyalmája okozta a trójai háborút.",
-    "topic": "mitológia"
+    "explanation": "Erisz, a viszály istennője „a legszebbnek” feliratú aranyalmát dobott az istenek közé; Párisz Aphroditének ítélte, aki cserébe Helenét ígérte neki – ebből lett a trójai háború.",
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 1,
     "explanation": "Adonisz a görög mitológiában a szépség megtestesítője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 1,
     "explanation": "Orpheusz a görög mitológiában a legendás zenész és költő.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 2,
     "explanation": "Péleusz Akhilleusz apja, halandó hős.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 1,
     "explanation": "Párisz a trójai háború kirobbantója.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 1,
     "explanation": "Hektór Trója legnagyobb harcosa.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 1,
     "explanation": "Prométheusz a görög mitológiában a tűz ellopója.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 1,
     "explanation": "Pandóra az első nő a görög mitológiában.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 1,
     "explanation": "Narkisszosz a görög mitológiában a szépséges ifjú.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 1,
     "explanation": "Sziszüphosz a görög mitológiában a ravasz király.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#33",
@@ -437,9 +470,10 @@
       "Prométheusz",
       "Orpheusz"
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": "Tantalosz a görög mitológiában a király, akit örök éhség gyötör.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "gorog_mondak"
   },
   {
     "id": "mitológia#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 1,
     "explanation": "Jupiter a római mitológiában a főisten, Zeus megfelelője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 2,
     "explanation": "Juno a római mitológiában a házasság istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 2,
     "explanation": "Neptunusz a római mitológiában a tenger istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 1,
     "explanation": "Mars a római mitológiában a háború istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 1,
     "explanation": "Minerva a római mitológiában a bölcsesség istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 2,
     "explanation": "Venus a római mitológiában a szerelem istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 2,
     "explanation": "Apollo a római mitológiában a nap istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 3,
     "explanation": "Diana a római mitológiában a vadászat istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#42",
@@ -554,9 +596,10 @@
       "Mercurius",
       "Vulcanus"
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": "Mercurius a római mitológiában a kereskedelem istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#43",
@@ -567,9 +610,10 @@
       "Mercurius",
       "Vulcanus"
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": "Vulcanus a római mitológiában a tűz istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 1,
     "explanation": "Vesta a római mitológiában az otthon istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#45",
@@ -593,9 +638,10 @@
       "Ceres",
       "Diana"
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": "Ceres a római mitológiában a földművelés istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#46",
@@ -606,13 +652,14 @@
       "Bacchus",
       "Vulcanus"
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": "Bacchus a római mitológiában a bor istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#47",
-    "question": "Ki a római mitológiában Róma legendás alapítója? (trójai hős, Róma legendás alapítója)",
+    "question": "Ki a római mitológiában a rómaiak legendás ősatyja? (trójai hős, aki Trója pusztulása után Itáliába menekült)",
     "options": [
       "Romulus",
       "Remus",
@@ -620,8 +667,9 @@
       "Numitor"
     ],
     "correct": 2,
-    "explanation": "Aeneas a római mitológiában Róma legendás alapítója.",
-    "topic": "mitológia"
+    "explanation": "Aeneas trójai hős, Vergilius Aeneisének főhőse, a rómaiak legendás ősatyja; Róma alapítója leszármazottja, Romulus.",
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#48",
@@ -632,9 +680,10 @@
       "Aeneas",
       "Numitor"
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": "Romulus a római mitológiában Róma egyik alapítója.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 1,
     "explanation": "Faunus a római mitológiában a természet istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 1,
     "explanation": "Fortuna a római mitológiában a szerencse istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "romai"
   },
   {
     "id": "mitológia#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 1,
     "explanation": "Odin az északi mitológiában a menny istene, az istenek atyja.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 1,
     "explanation": "Thor az északi mitológiában a mennydörgés istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 2,
     "explanation": "Loki az északi mitológiában a csalárdság istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 1,
     "explanation": "Freya az északi mitológiában a szerelem istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 3,
     "explanation": "Freyr az északi mitológiában a termékenység istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 1,
     "explanation": "Frigg az északi mitológiában a házasság istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 2,
     "explanation": "Sif az északi mitológiában a termékenység istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#58",
@@ -764,11 +822,12 @@
     ],
     "correct": 3,
     "explanation": "Hel az északi mitológiában a halál istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#59",
-    "question": "Mi az északi mitológiában a világfa neve? (a három világot összekötő óriási kőrisfa)",
+    "question": "Mi az északi mitológiában a világfa neve? (a kilenc világot összekötő óriási kőrisfa)",
     "options": [
       "Bifröst",
       "Yggdrasil",
@@ -776,8 +835,9 @@
       "Asgard"
     ],
     "correct": 1,
-    "explanation": "Yggdrasil az északi mitológiában a világfa.",
-    "topic": "mitológia"
+    "explanation": "Yggdrasil az északi mitológiában a kilenc világot összekötő világfa.",
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 1,
     "explanation": "Asgard az északi mitológiában a mennyország.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 1,
     "explanation": "Valhalla az északi mitológiában a harcosok mennyországa.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 0,
     "explanation": "Bifröst az északi mitológiában a szivárványhíd.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 2,
     "explanation": "Midgard az északi mitológiában az emberek világa.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 3,
     "explanation": "Helheim az északi mitológiában az alvilág.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 1,
     "explanation": "Mjölnir az északi mitológiában Thor kalapácsának neve.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#66",
@@ -868,7 +934,8 @@
     ],
     "correct": 0,
     "explanation": "Gungnir az északi mitológiában Odin lándzsájának neve.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#67",
@@ -881,7 +948,8 @@
     ],
     "correct": 2,
     "explanation": "Tyr az északi mitológiában a háború istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#68",
@@ -894,7 +962,8 @@
     ],
     "correct": 2,
     "explanation": "Njord az északi mitológiában a tenger istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#69",
@@ -907,7 +976,8 @@
     ],
     "correct": 2,
     "explanation": "Saga az északi mitológiában a történetek istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#70",
@@ -920,7 +990,8 @@
     ],
     "correct": 2,
     "explanation": "Ragnarök az északi mitológiában a világ végének neve.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#71",
@@ -933,7 +1004,8 @@
     ],
     "correct": 1,
     "explanation": "Fenrir az északi mitológiában a hatalmas farkas.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#72",
@@ -946,7 +1018,8 @@
     ],
     "correct": 2,
     "explanation": "Sköll az északi mitológiában az a farkas, amely az égen a Napot (Sól szekerét) üldözi; testvére, Hati a Holdat (Máni) kergeti. A Ragnarök idején mindketten utolérik és elnyelik zsákmányukat.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#73",
@@ -959,7 +1032,8 @@
     ],
     "correct": 0,
     "explanation": "Sleipnir az északi mitológiában Odin lovának neve.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#74",
@@ -972,11 +1046,12 @@
     ],
     "correct": 0,
     "explanation": "Jormungandr az északi mitológiában a világkígyó.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#75",
-    "question": "Ki az északi mitológiában a hollók istene? (Odin hollói, a gondolat és az emlékezet)",
+    "question": "Melyik isten hollói Huginn és Muninn az északi mitológiában? (a gondolat és az emlékezet, akik bejárják a világot és hírt hoznak)",
     "options": [
       "Thor",
       "Odin",
@@ -984,8 +1059,9 @@
       "Freyr"
     ],
     "correct": 1,
-    "explanation": "Huginn és Muninn az északi mitológiában Odin hollói.",
-    "topic": "mitológia"
+    "explanation": "Huginn (gondolat) és Muninn (emlékezet) Odin hollói, naponta bejárják a világot, és mindenről hírt hoznak neki.",
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#76",
@@ -998,7 +1074,8 @@
     ],
     "correct": 1,
     "explanation": "A Valkürök feladata a hősi halott harcosok kiválasztása Valhallába.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#77",
@@ -1011,20 +1088,22 @@
     ],
     "correct": 2,
     "explanation": "Bragi az északi mitológiában a szkald költészet és zene istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "eszaki"
   },
   {
     "id": "mitológia#78",
-    "question": "Ki a kínai mitológiában a menny istene? (ti - a menny ura, aki a világot uralja)",
+    "question": "Ki a kínai mitológiában a menny istene? (a menny ura, aki a világot uralja)",
     "options": [
-      "Jü-ti",
-      "Jade Császár",
+      "Jü-ti (Jáde Császár)",
+      "Sen-nung",
       "Pangu",
       "Nuwa"
     ],
     "correct": 0,
-    "explanation": "Jü-ti a kínai mitológiában a menny istene.",
-    "topic": "mitológia"
+    "explanation": "Jü-ti, a Jáde Császár a kínai mitológiában a menny ura és az istenek uralkodója.",
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#79",
@@ -1037,7 +1116,8 @@
     ],
     "correct": 2,
     "explanation": "Pangu a kínai mitológiában a világ teremtője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#80",
@@ -1050,11 +1130,12 @@
     ],
     "correct": 3,
     "explanation": "Nuwa a kínai mitológiában az emberiség teremtője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#81",
-    "question": "Ki a kínai mitológiában a hold istennője? (e - aki a holdban él és a halhatatlanság elixírjét őrzi)",
+    "question": "Ki a kínai mitológiában a hold istennője? (aki megitta a halhatatlanság elixírjét, és a Holdba szállt)",
     "options": [
       "Csang-e",
       "Hszien-nü",
@@ -1062,12 +1143,13 @@
       "Ma-cu"
     ],
     "correct": 0,
-    "explanation": "Csang-e a kínai mitológiában a hold istennője.",
-    "topic": "mitológia"
+    "explanation": "Csang-e a kínai mitológiában a hold istennője: megitta a halhatatlanság elixírjét, és a Holdba szállt.",
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#82",
-    "question": "Ki a kínai mitológiában a kegyesség istennője? (jin - a kegyesség és irgalom istennője)",
+    "question": "Ki a kínai mitológiában a kegyesség istennője? (a kegyesség és irgalom istennője)",
     "options": [
       "Csang-e",
       "Hszien-nü",
@@ -1076,11 +1158,12 @@
     ],
     "correct": 2,
     "explanation": "Kuan-jin a kínai mitológiában a kegyesség istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#83",
-    "question": "Ki a kínai mitológiában a tenger istennője? (cu - a tenger és hajózás védelmezője)",
+    "question": "Ki a kínai mitológiában a tenger istennője? (a tenger és hajózás védelmezője)",
     "options": [
       "Csang-e",
       "Hszien-nü",
@@ -1089,11 +1172,12 @@
     ],
     "correct": 3,
     "explanation": "Ma-cu a kínai mitológiában a tenger istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#84",
-    "question": "Ki a kínai mitológiában a háború istene? (jü - a hűség és bátorság istene)",
+    "question": "Ki a kínai mitológiában a háború istene? (a hűség és bátorság istene)",
     "options": [
       "Kuan-jü",
       "Csang Fej",
@@ -1102,7 +1186,8 @@
     ],
     "correct": 0,
     "explanation": "Kuan-jü a kínai mitológiában a háború istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#85",
@@ -1115,20 +1200,22 @@
     ],
     "correct": 1,
     "explanation": "Csaj Seng a kínai mitológiában a gazdagság istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#86",
-    "question": "Ki a kínai mitológiában a tűz istene? (a tűz és kovácsmesterség istene)",
+    "question": "Ki a kínai mitológiában a tűz istene? (aki legyőzte Kung-kungot, a víz istenét)",
     "options": [
       "Kuan-jü",
       "Csaj Seng",
-      "Li Tien",
+      "Csu Zsung",
       "Vang Mu"
     ],
     "correct": 2,
-    "explanation": "Li Tien a kínai mitológiában a tűz istene.",
-    "topic": "mitológia"
+    "explanation": "Csu Zsung a kínai mitológiában a tűz istene, aki legyőzte Kung-kungot, a víz istenét.",
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#87",
@@ -1141,7 +1228,8 @@
     ],
     "correct": 3,
     "explanation": "Vang Mu a kínai mitológiában a halhatatlanság istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "kinai"
   },
   {
     "id": "mitológia#88",
@@ -1154,7 +1242,8 @@
     ],
     "correct": 0,
     "explanation": "Amateraszu a japán mitológiában a nap istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#89",
@@ -1167,7 +1256,8 @@
     ],
     "correct": 1,
     "explanation": "Suszanoo a japán mitológiában a vihar istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#90",
@@ -1180,7 +1270,8 @@
     ],
     "correct": 2,
     "explanation": "Cukujomi a japán mitológiában a hold istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#91",
@@ -1193,7 +1284,8 @@
     ],
     "correct": 3,
     "explanation": "Inari a japán mitológiában a rizs istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#92",
@@ -1206,7 +1298,8 @@
     ],
     "correct": 0,
     "explanation": "Hacsiman a japán mitológiában a harcos isten.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#93",
@@ -1219,7 +1312,8 @@
     ],
     "correct": 1,
     "explanation": "Benzaiten a japán mitológiában a szerencse istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#94",
@@ -1232,7 +1326,8 @@
     ],
     "correct": 2,
     "explanation": "Bisamon a japán mitológiában a háború istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#95",
@@ -1241,11 +1336,12 @@
       "Hacsiman",
       "Benzaiten",
       "Bisamon",
-      "Daiszoku"
+      "Daikoku"
     ],
     "correct": 3,
-    "explanation": "Daiszoku a japán mitológiában a gazdagság istene.",
-    "topic": "mitológia"
+    "explanation": "Daikoku a japán mitológiában a gazdagság istene, a hét szerencseisten egyike.",
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#96",
@@ -1258,7 +1354,8 @@
     ],
     "correct": 0,
     "explanation": "Izanami a japán mitológiában a halál istennője.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#97",
@@ -1271,7 +1368,8 @@
     ],
     "correct": 1,
     "explanation": "Izanagi a japán mitológiában a teremtés istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#98",
@@ -1284,19 +1382,21 @@
     ],
     "correct": 2,
     "explanation": "Kagucucsi a japán mitológiában a tűz istene.",
-    "topic": "mitológia"
+    "topic": "mitológia",
+    "sub": "japan"
   },
   {
     "id": "mitológia#99",
-    "question": "Ki a japán mitológiában a halhatatlanság istene? (a halhatatlanság és megváltás istene)",
+    "question": "Ki a japán mitológiában a tenger sárkányistene? (a tenger mélyi palotában lakik, és az árapályt irányító ékköveket őrzi)",
     "options": [
       "Izanami",
       "Izanagi",
       "Kagucucsi",
-      "Amida"
+      "Rjúdzsin"
     ],
     "correct": 3,
-    "explanation": "Amida a japán mitológiában a halhatatlanság istene.",
-    "topic": "mitológia"
+    "explanation": "Rjúdzsin a japán mitológiában a tenger sárkányistene, aki a tenger mélyi palotájában lakik, és az árapály ékköveit őrzi.",
+    "topic": "mitológia",
+    "sub": "japan"
   }
 ]
