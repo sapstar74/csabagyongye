@@ -211,7 +211,32 @@
       "name": "Mitológia",
       "group": "Kultúra",
       "file": "mitologia.json",
-      "subs": []
+      "subs": [
+        {
+          "key": "gorog_istenek",
+          "name": "Görög istenek"
+        },
+        {
+          "key": "gorog_mondak",
+          "name": "Görög hősök és mondák"
+        },
+        {
+          "key": "romai",
+          "name": "Római mitológia"
+        },
+        {
+          "key": "eszaki",
+          "name": "Északi mitológia"
+        },
+        {
+          "key": "kinai",
+          "name": "Kínai mitológia"
+        },
+        {
+          "key": "japan",
+          "name": "Japán mitológia"
+        }
+      ]
     },
     {
       "key": "építészek",
