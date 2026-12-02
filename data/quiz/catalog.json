@@ -155,7 +155,28 @@
       "name": "Vallás és egyháztörténet",
       "group": "Történelem",
       "file": "vallas_es_egyhaztortenet.json",
-      "subs": []
+      "subs": [
+        {
+          "key": "kereszteny",
+          "name": "Keresztény ünnepek és szentek"
+        },
+        {
+          "key": "egyhaztortenet",
+          "name": "Egyháztörténet"
+        },
+        {
+          "key": "zsido",
+          "name": "Zsidó ünnepek"
+        },
+        {
+          "key": "vilagvallasok",
+          "name": "Más világvallások"
+        },
+        {
+          "key": "evfordulok",
+          "name": "Egyéb évfordulók és szokások"
+        }
+      ]
     },
     {
       "key": "természettudomány",
@@ -204,7 +225,28 @@
       "name": "Művészet",
       "group": "Kultúra",
       "file": "muveszet.json",
-      "subs": []
+      "subs": [
+        {
+          "key": "film_szinhaz",
+          "name": "Film és színház"
+        },
+        {
+          "key": "konnyuzene",
+          "name": "Könnyűzene"
+        },
+        {
+          "key": "komolyzene",
+          "name": "Komolyzene és opera"
+        },
+        {
+          "key": "kepzomuveszet",
+          "name": "Képzőművészet és építészet"
+        },
+        {
+          "key": "evfordulok",
+          "name": "Történelmi évfordulók"
+        }
+      ]
     },
     {
       "key": "mitológia",
@@ -285,7 +327,40 @@
       "name": "Becenevek",
       "group": "Nyelv és emberek",
       "file": "becenevek.json",
-      "subs": []
+      "subs": [
+        {
+          "key": "hoditok",
+          "name": "Mongolok, törökök, kunok"
+        },
+        {
+          "key": "habsburgok",
+          "name": "Habsburgok és törökverők"
+        },
+        {
+          "key": "kulfoldiek",
+          "name": "Külföldi politikusok és diplomaták"
+        },
+        {
+          "key": "uralkodok",
+          "name": "Királyok, fejedelmek, királynék"
+        },
+        {
+          "key": "hadvezerek",
+          "name": "Magyar hadvezérek"
+        },
+        {
+          "key": "allamferfiak",
+          "name": "Magyar államférfiak"
+        },
+        {
+          "key": "irok_muveszek",
+          "name": "Írók, költők, művészek"
+        },
+        {
+          "key": "egyhaz_tudomany_sport",
+          "name": "Egyháziak, tudósok, sportolók"
+        }
+      ]
     },
     {
       "key": "idióta_szavak",

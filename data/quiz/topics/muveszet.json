@@ -10,7 +10,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Michelangelo",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a második világháborúban",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Raffaello",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Nemzeti Filharmonikus Zenekar",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Kaliforniai álom",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Torda",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Csontváry Kosztka Tivadar",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A visszatérő (The Revenant)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Ghost",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: egy vágóhídon",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Margit István király unokája volt",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: tíz",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: lila",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Makó",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Pécs",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Déryné hol van?",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1978",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Weimar",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Macska-jaj (Crna mačka, beli mačor)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: We Will Rock You",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Latabár Kálmán",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Róma",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1969",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Drágám, add az életed! (Spy Hard)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Szerelmi bájital",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: a főszereplő képzeletében",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Annie Hall",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A Keresztapa II.",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Először hegedűn tanult meg zenélni",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 26",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Roman Polański",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Illés-együttes",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1990-ben New York-ban hunyt el és ott is helyezték örök nyugalomra.",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1963",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 7",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: norvég",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Leányvásár",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Jangce",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Hunyadi László",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Argentína",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: B",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Fidelio",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1783",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 100 Ft-os",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Az ötödik elem (The Fifth Element)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1998",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Volt egyszer egy… Hollywood (Once Upon a Time in… Hollywood)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Franciaország",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 120 méter",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Líbia",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Turandot",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Pest",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Paul Gauguin",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: ügyvéd",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Kairó",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1038",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Sztálin",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: zöld",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#58",
@@ -764,7 +822,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: bolgár",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#59",
@@ -777,7 +836,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: harminchárom",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Makk felső",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Ausztrália",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Giovanni Gatto - Perzsa macska, a macskaszindikátus fővezére",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Las Vegas, végállomás (1996)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 88",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Led Zeppelin",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#66",
@@ -868,7 +934,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Madarász Viktor",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#67",
@@ -881,7 +948,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Egy szoknya, egy nadrág (1943)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#68",
@@ -894,7 +962,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Kiemelése után Genovában feldarabolták",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#69",
@@ -907,7 +976,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Karak (Vuk nagybátyja)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#70",
@@ -920,7 +990,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Orlando Bloom",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#71",
@@ -933,7 +1004,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Giacomo Puccini",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#72",
@@ -946,7 +1018,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Farkasokkal táncoló",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#73",
@@ -959,7 +1032,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a klub tagjai 27 éves korukban haltak meg",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#74",
@@ -972,7 +1046,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: A burzsoázia diszkrét bája",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#75",
@@ -985,7 +1060,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Római vakáció",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#76",
@@ -998,7 +1074,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: görög",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#77",
@@ -1011,7 +1088,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Gyalog galopp (Monty Python and the Holy Grail, 1975)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#78",
@@ -1024,7 +1102,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Bakonybél",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#79",
@@ -1037,7 +1116,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: szürrealizmus",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#80",
@@ -1050,7 +1130,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: a Moszkvából a mintegy 1500 kilométerre lévő Krasznodarba telepítették ki, a Szovjetunióban halt meg",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#81",
@@ -1063,7 +1144,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Jenő",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#82",
@@ -1076,7 +1158,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: A pénz színe (1986)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#83",
@@ -1089,7 +1172,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Hunyadi János, Magyarország kormányzója",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#84",
@@ -1102,7 +1186,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Először hegedűn tanult meg zenélni",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#85",
@@ -1115,7 +1200,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1967",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#86",
@@ -1128,7 +1214,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: U2",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#87",
@@ -1141,7 +1228,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: London",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#88",
@@ -1154,7 +1242,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Egy tál lencse",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#89",
@@ -1167,7 +1256,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Giacomo Puccini",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#90",
@@ -1180,7 +1270,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: impresszionizmus",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#91",
@@ -1193,7 +1284,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Bill Murray",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#92",
@@ -1206,7 +1298,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Volgográd",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "evfordulok"
   },
   {
     "id": "művészet#93",
@@ -1219,7 +1312,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Szinyei Merse Pál",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#94",
@@ -1232,7 +1326,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Gusztáv",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#95",
@@ -1245,7 +1340,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Ciprus szigetén",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "komolyzene"
   },
   {
     "id": "művészet#96",
@@ -1258,7 +1354,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: belarusz (fehérorosz)",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#97",
@@ -1271,7 +1368,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: rasztafarianizmus",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#98",
@@ -1284,7 +1382,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: gitár",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "konnyuzene"
   },
   {
     "id": "művészet#99",
@@ -1297,7 +1396,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1990-ben New York-ban hunyt el és ott is helyezték örök nyugalomra.",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#100",
@@ -1310,11 +1410,12 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: impresszionizmus",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#101",
-    "question": "1810. február 10-én született Barabás Miklós magyar festőművész, grafikus, aki az előző kérdésnél látható Batthyány-portrét is festette. Melyik állítás NEM igaz vele kapcsolatban?",
+    "question": "1810. február 10-én született Barabás Miklós magyar festőművész, grafikus, aki Batthyány Lajos híres portréját is festette. Melyik állítás NEM igaz vele kapcsolatban?",
     "options": [
       "Liszt Ferencet is lefestette",
       "Kizárólag portrékat festett",
@@ -1323,7 +1424,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Kizárólag portrékat festett",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#102",
@@ -1336,7 +1438,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1878",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   },
   {
     "id": "művészet#103",
@@ -1349,7 +1452,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Ódry Árpád",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "film_szinhaz"
   },
   {
     "id": "művészet#104",
@@ -1362,6 +1466,7 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Bécs",
-    "topic": "művészet"
+    "topic": "művészet",
+    "sub": "kepzomuveszet"
   }
 ]
