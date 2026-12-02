@@ -1,0 +1,95 @@
+# ov-parlament | PARLAMENT
+@világtörténelem#174 | 2015 januárjában két fegyveres támadt rá a Charlie Hebdo szatirikus lap szerkesztőségére. Melyik városban? | Paris
+@természettudomány#29 | Melyik folyó Dél-Amerika leghosszabbja? | Amazon
+@zászlók#141 | Melyik ország zászlaja ez? | Romania
+@csaták#8 | | Leonidasz; Leonidas
+@regények#144
+@regények#72 | | Moby-Dick
+@felfedezők#12 | | HMS Endeavour
+@űrszondák#48
+@felfedezők#37 | | Teleki; gróf Teleki Sámuel
++ Melyik idegen eredetű szóval nevezzük az országgyűlést – és Steindl Imre Duna-parti épületét is? | parlament
+
+# ov-diplomata | DIPLOMATA
+@mitológia#41 | Ki a római mitológiában a vadászat istennője, Artemisz megfelelője?
+@zászlók#76 | Melyik ország zászlaja ez?
+@mitológia#2 | Ki a görög mitológiában a tenger istene, aki háromágú szigonyával uralja a vizeket? | Poszeidon; Poseidon
+@építészek#67 | | Lechner
+@irodalom#36 | Melyik Shakespeare-drámában öli meg féltékenységében a feleségét egy mór hadvezér?
+@irodalom#42 | Melyik Shakespeare-drámában kap jóslatot egy skót hadvezér három boszorkánytól?
+@felfedezők#54 | | Aurora
+@űrszondák#42 | | Titan
+@mitológia#88 | Ki a japán mitológiában a nap istennője, a császári család ősanyja? | Amaterasu
++ Hogyan nevezzük az államot külföldön képviselő, követségen szolgáló tisztviselőt? | diplomata
+
+# ov-romantika | ROMANTIKA
+@irodalom#38 | Melyik Shakespeare-darab szerelmesei nem lehetnek egymáséi, mert a Capulet és a Montague család gyűlöli egymást? | Rómeó és Júlia; Romeo and Juliet
+@világtörténelem#167 | Mi Norvégia fővárosának mai neve, amelyet 1925-ig Christianiának hívtak?
+@mitológia#37 | Ki a római mitológiában a háború istene?
+@regények#4
+@regények#8
+@becenevek#66 | Melyik kuruc fejedelmet, Felső-Magyarország urát nevezték „kuruc királynak” és „kis törökcsászárnak”? | Thököly; Tököly Imre; Tököli Imre
+@tudósok#12
+@felfedezők#3 | | Kozhikode; Calicut
+@űrszondák#49 | | Ultima Thule
++ Melyik 18–19. századi irányzat állította előtérbe az érzelmet, a képzeletet és a nemzeti múltat – Petőfi, Chopin és Delacroix korának stílusa? | romantika | romanticizmus
+
+# ov-karamella | KARAMELLA
+@természettudomány#0 | Mi a Mátra – és egyben Magyarország – legmagasabb csúcsa? | Kékes-tető; Kékestető
+@mitológia#6 | Ki a görög mitológiában a szerelem és a szépség istennője, aki a tenger habjaiból született? | Aphrodite; Afrodité; Afrodite
+@híres magyarok#39 | Melyik magyar építész-feltaláló alkotta meg 1974-ben a bűvös kockát? | Rubik
+@becenevek#0 | Melyik 5. századi hun uralkodót nevezték „Isten ostorának”?
+@mitológia#38 | Ki a római mitológiában a bölcsesség istennője, Pallasz Athéné megfelelője?
+@természettudomány#25 | Melyik hegy Európa legmagasabb csúcsa – a Kaukázus kialudt vulkánja? | Elbrus
+@idióta_szavak#5 | Hogy hívják a sefárd zsidók spanyol alapú nyelvét? | judeo-spanyol; judezmo
+@felfedezők#46 | | Lusitánia
+@űrszondák#25 | | Akatsuki
++ Melyik édességet nyerik a cukor barnára hevítésével – tejes, vajas és sós változata is van? | karamella | karamell
+
+# ov-barcelona | BARCELONA
+@híres magyarok#5 | Melyik magyar feltaláló szabadalmaztatta 1938-ban a golyóstollat? | Bíró; Bíró László József
+@természettudomány#19
+@festmények#7 | Ki festette ezt a képet, Az éjjeli őrjáratot? | Rembrandt van Rijn
+@természettudomány#51
+@regények#20 | | Gone with the Wind
+@mitológia#53 | Ki az északi mitológiában a csalárdság és a csel istene?
+@űrszondák#18
+@mitológia#68 | Ki az északi mitológiában a tenger és a hajózás istene, Freyr és Freyja apja? | Njörd; Njordr; Njörðr
+@csaták#26 | | Hermann
++ Melyik katalán nagyváros ad otthont a Sagrada Famíliának és a Camp Nou stadionnak? | Barcelona
+
+# ov-venezuela | VENEZUELA
+@természettudomány#21
+@természettudomány#18 | | Mount Everest; Csomolungma
+@természettudomány#20 | Melyik a világ leghosszabb folyója a hagyományos mérés szerint? | Nile
+@regények#70
+@regények#150 | | The Catcher in the Rye
+@regények#66
+@tudósok#3 | | Leonhard Euler
+@űrszondák#3 | | Lunohod 1; Lunohod; Lunokhod 1; Lunokhod
+@becenevek#46 | Melyik törzsfőt, „a Maros-vidék urát” győzte le utolsóként Szent István? | Ajtony; Achtum
++ Melyik dél-amerikai ország neve jelent „kis Velencét”, és melyikben zuhog alá az Angel-vízesés? | Venezuela
+
+# ov-gutenberg | GUTENBERG
+@zászlók#66 | Melyik ország zászlaja ez? | Hellász
+@zászlók#182 | Melyik ország zászlaja ez?
+@mitológia#52 | Ki az északi mitológiában a mennydörgés istene, a Mjölnir kalapács gazdája?
+@idióta_szavak#22 | Hogy hívják a fekete lyuk határát, ahonnan már a fény sem szökhet meg?
+@híres magyarok#31 | Melyik magyar származású matematikus nevét viseli a ma is használt számítógép-architektúra? | Neumann; John von Neumann
+@regények#26 | | Madame Bovary
+@mitológia#20 | Ki volt Orpheusz felesége, akit az alvilágból próbált visszahozni? | Euridiké; Eurydiké; Eurydike; Euridike
+@mitológia#70 | Mi az északi mitológiában a világvége, az istenek végső pusztulásának neve? | Ragnarok
+@űrszondák#50
++ Ki tökéletesítette a 15. század közepén Mainzban a mozgatható betűs könyvnyomtatást? | Gutenberg | Johannes Gutenberg; Gutenberg János
+
+# ov-rotterdam | ROTTERDAM
+@sport#7 | Melyik spanyol klubban futballozott Puskás Ferenc 1958 és 1966 között? | Real
+@világtörténelem#200 | Melyik ország veszi teljesen körül San Marinót? | Italy
+@világtörténelem#213 | Melyik amerikai államban gyilkolták meg 1963 novemberében John F. Kennedy elnököt?
+@híres magyarok#44 | Melyik magyar származású amerikai fizikust nevezték „a hidrogénbomba atyjának”? | Teller; Edward Teller
+@regények#142 | | Of Mice and Men
+@irodalom#15 | Melyik magyar író adta ki műveit P. Howard álnéven? | Rejtő
+@természettudomány#33 | | Dushanbe
+@természettudomány#23
+@csaták#5 | | Miltiadesz; Miltiades
++ Melyik holland kikötőváros Európa legnagyobb tengeri kikötője, a Rajna és a Maas torkolatánál? | Rotterdam

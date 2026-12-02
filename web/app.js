@@ -1,6 +1,7 @@
 /* Csabagyöngye – webes felület. Kérdéssor: választott számú kérdés, minden válasz
    után visszajelzés és magyarázat, a végén szőlőfürt. Külön játék a 9+1: tíz beírós
-   kérdés egy oldalon, a válaszokat összefüggés köti össze, kiértékelés a végén. */
+   kérdés egy oldalon, a válaszokat összefüggés köti össze, kiértékelés a végén. Ugyanígy
+   működik az Összeolvasva: a kilenc válasz kezdőbetűje egy kilencbetűs szót ad ki. */
 (function () {
   'use strict';
 
@@ -21,7 +22,7 @@
   var wantN = 10;
   var round = null;                  // { items, idx, results, off }
   var npData = null;                 // 9+1 játékok: { games } (ha a fájl hiányzik, a kártya nem jelenik meg)
-  var nine = null;                   // folyó 9+1 játék: { game, answers, result, warned }
+  var nine = null;                   // folyó 9+1 / Összeolvasva játék: { mode, game, answers, result, warned }
   var free = false;                  // „3. blokk”: beírós válaszok a kérdéssorban
   var advanceTimer = null;          // automatikus továbblépés időzítője
   var scrubbing = false;            // éppen húzza-e a lejátszási csúszkát
@@ -513,44 +514,90 @@
     });
   }
 
+  // Két játékmód ugyanazon a felületen: „np” (9+1, párok) és „ov” (Összeolvasva). A lejátszott
+  // játékok és a félbehagyott játék módonként külön tárolódik (cg.np.*, cg.ov.*).
+  function isOv(game) { return game.type === OV; }
+  function modeGames(mode) { return npData.games.filter(function (g) { return (mode === 'ov') === isOv(g); }); }
   function npItems(game) { return game.closer ? game.items.concat([game.closer]) : game.items; }
   function npLabel(game, i) { return game.closer && i === game.items.length ? '+1' : pad2(i + 1); }
   function npGame(id) { return npData.games.filter(function (g) { return g.id === id; })[0] || null; }
-  function npPlayed() { var p = load('np.played', []); return Array.isArray(p) ? p : []; }
-  function npLeft() { var played = npPlayed(); return npData.games.filter(function (g) { return played.indexOf(g.id) < 0; }); }
-  function npDraft() {
-    var d = load('np.draft', null);
+  function npPlayed(mode) { var p = load(mode + '.played', []); return Array.isArray(p) ? p : []; }
+  function npLeft(mode) { var played = npPlayed(mode); return modeGames(mode).filter(function (g) { return played.indexOf(g.id) < 0; }); }
+  function npDraft(mode) {
+    var d = load(mode + '.draft', null);
     var game = d && npData ? npGame(d.id) : null;
+    if (game && (mode === 'ov') !== isOv(game)) game = null;
     return game && Array.isArray(d.answers) && d.answers.length === npItems(game).length ? { game: game, answers: d.answers } : null;
   }
-  function npPick() {
-    var left = npLeft();
-    if (!left.length) { store('np.played', []); left = npData.games; }   // elfogytak: új kör
+  function npPick(mode) {
+    var left = npLeft(mode);
+    if (!left.length) { store(mode + '.played', []); left = modeGames(mode); }   // elfogytak: új kör
     return left[Math.floor(Math.random() * left.length)];
   }
 
+  function npCardHTML(mode, name, extra) {
+    var all = modeGames(mode).length;
+    if (!all) return '';
+    var draft = npDraft(mode), left = npLeft(mode).length;
+    return '<button class="np-card" id="' + mode + '"><span class="name disp">' + name + '</span>' +
+      '<span class="sub">' + (draft ? 'Félbehagyott játék folytatása' : extra + all + ' játék' + (left && left < all ? ', ebből ' + left + ' új' : '')) +
+      ' · beírós válaszok</span></button>';
+  }
   function npHomeHTML() {
     if (!npData || !npData.games.length) return '';
-    var draft = npDraft(), left = npLeft().length, all = npData.games.length;
     return '<section><div class="group-head np-head"><h2>9+1</h2></div>' +
-      '<button class="np-card" id="np"><span class="name disp">Kilenc kérdés, egy összefüggés</span>' +
-      '<span class="sub">' + (draft ? 'Félbehagyott játék folytatása' : all + ' játék' + (left && left < all ? ', ebből ' + left + ' új' : '')) +
-      ' · beírós válaszok</span></button></section>';
+      npCardHTML('np', 'Kilenc kérdés, egy összefüggés', '') +
+      npCardHTML('ov', 'Összeolvasva', 'Kilenc kezdőbetű, egy szó · ') + '</section>';
   }
 
-  function startNine(fresh) {
+  function startNine(fresh, mode) {
     holdAdvance();
     stopAudio();
     round = null;
-    var draft = fresh ? null : npDraft();
-    var game = draft ? draft.game : npPick();
+    var draft = fresh ? null : npDraft(mode);
+    var game = draft ? draft.game : npPick(mode);
     var answers = npItems(game).map(function (_, i) { return draft && typeof draft.answers[i] === 'string' ? draft.answers[i] : ''; });
-    nine = { game: game, answers: answers, result: null, warned: false };
+    nine = { mode: mode, game: game, answers: answers, result: null, warned: false };
     renderNine();
   }
 
+  /* ---------- Összeolvasva ---------- */
+  // Kilenc kérdés a kérdésbankból (1–3. könnyű, 4–6. közepes, 7–9. nehéz); a válaszok kezdőbetűi
+  // felülről lefelé egy kilencbetűs szót adnak, a +1 kérdés válasza maga a szó. Az összevetés
+  // elnézőbb a 9+1-nél: kis elgépelést is elfogad, mint a 3. blokk (a válaszok a bankból jönnek).
+  var OV = 'összeolvasva';
+  var OV_RULE = 'Kilenc kérdés: a válaszok kezdőbetűi felülről lefelé összeolvasva egy kilencbetűs szót adnak. ' +
+    'Az 1–3. kérdés könnyű, a 4–6. közepes, a 7–9. nehéz. A +1 kérdés válasza maga a szó.';
+  var OV_LEVELS = ['Könnyű', 'Közepes', 'Nehéz'];
+  // A beírt válasz kezdőbetűje (a névelőt átugorja); ezt mutatja a betűsor játék közben.
+  function ovLetter(s) {
+    var w = String(s).trim().replace(/^(?:a|az|the)\s+/i, '');
+    return w ? w.charAt(0).toUpperCase() : '';
+  }
+  function ovCorrect(given, item) {
+    var g = fnorm(given);
+    if (!g) return false;
+    return item.a.some(function (a) {
+      a = fnorm(a);
+      if (!a) return false;
+      if (a === g) return true;
+      if (/\d/.test(a) || a.length < 5) return false;
+      return lev(a, g) <= (a.length >= 10 ? 2 : 1);
+    });
+  }
+  // A betűsor: játék közben a beírt válaszok kezdőbetűi, kiértékelés után a szó betűi (helyes/hibás).
+  function ovStripHTML(letters, states, label) {
+    return '<div class="ov-strip' + (states ? '' : ' live') + '" role="img" aria-label="' + esc(label) + '">' + letters.map(function (l, i) {
+      return '<span class="ov-tile disp' + (states ? ' ' + states[i] : l ? ' set' : '') + '" data-i="' + i + '">' + esc(l || '') + '</span>';
+    }).join('') + '</div>';
+  }
+  function ovTypedLabel() {
+    var w = nine.answers.slice(0, 9).map(function (a) { return ovLetter(a) || '_'; }).join(' ');
+    return 'A beírt válaszok kezdőbetűi: ' + w;
+  }
+
   function renderNine() {
-    var game = nine.game, items = npItems(game), n = items.length, pairs = !game.closer;
+    var game = nine.game, items = npItems(game), n = items.length, pairs = !game.closer, ov = isOv(game);
     var filled = nine.answers.filter(function (a) { return a.trim(); }).length;
     var cl = clusterHTML(n, nine.answers.map(function (a) { return a.trim() ? 'set' : ''; }), {
       W: 96, H: 112, top: 22, rmax: 11, roll: false, cur: 0, anim: 'pop', label: 'Kitöltve ' + filled + ' a ' + n + ' válaszból'
@@ -558,16 +605,19 @@
     var rows = items.map(function (it, i) {
       var label = npLabel(game, i);
       return ((pairs ? i === 5 : i === n - 1) ? '<hr class="np-sep">' : '') +
+        (ov && i < 9 && i % 3 === 0 ? '<h2 class="ov-level">' + OV_LEVELS[i / 3] + '</h2>' : '') +
         '<label class="np-item"><span class="np-num disp" aria-hidden="true">' + label + '</span>' +
         '<span class="np-q"><span class="sr">' + label + '. kérdés: </span>' + rich(it.q) + '</span>' +
+        (it.i ? '<img class="np-img" src="' + esc(mediaUrl(it.i)) + '" alt="A kérdéshez tartozó kép" loading="lazy">' : '') +
         '<input class="np-in" type="text" data-i="' + i + '" value="' + esc(nine.answers[i]) + '" autocomplete="off" autocapitalize="off" ' +
         'autocorrect="off" spellcheck="false" enterkeyhint="' + (i === n - 1 ? 'done' : 'next') + '"></label>';
     }).join('');
     app.innerHTML =
       '<div class="qhead"><div class="qhead-left"><div class="qhead-row">' +
       '<button class="close" id="quit" aria-label="Kilépés a játékból">' + ICON.x + '</button>' +
-      '<span class="topic-label">9+1' + (pairs ? ' · párok' : '') + '</span></div>' + palsHTML() + '</div>' + cl.html + '</div>' +
-      '<p class="np-rule">' + (pairs ? NP_PAIRS_RULE : NP_RULE) + ' A kiértékelésig bármelyik válaszodat javíthatod.</p>' +
+      '<span class="topic-label">' + (ov ? 'Összeolvasva' : '9+1' + (pairs ? ' · párok' : '')) + '</span></div>' + palsHTML() + '</div>' + cl.html + '</div>' +
+      '<p class="np-rule">' + (ov ? OV_RULE : pairs ? NP_PAIRS_RULE : NP_RULE) + ' A kiértékelésig bármelyik válaszodat javíthatod.</p>' +
+      (ov ? ovStripHTML(nine.answers.slice(0, 9).map(ovLetter), null, ovTypedLabel()) : '') +
       '<div class="np-form" id="npform">' + rows + '</div>' +
       '<p class="np-warn" id="npwarn" role="status"></p>' +
       '<button class="cta next" id="np-check">Kiértékelés</button>';
@@ -580,9 +630,16 @@
     nine.warned = false;
     var warn = document.getElementById('npwarn');
     if (warn) warn.textContent = '';
-    store('np.draft', { id: nine.game.id, answers: nine.answers });
+    store(nine.mode + '.draft', { id: nine.game.id, answers: nine.answers });
     var berry = app.querySelector('.berry[data-i="' + i + '"]');
     if (berry) berry.className = 'berry' + (el.value.trim() ? ' set' : '');
+    var tile = isOv(nine.game) && i < 9 ? app.querySelector('.ov-tile[data-i="' + i + '"]') : null;
+    if (tile) {
+      var l = ovLetter(el.value);
+      tile.textContent = l;
+      tile.className = 'ov-tile disp' + (l ? ' set' : '');
+      tile.parentNode.setAttribute('aria-label', ovTypedLabel());
+    }
   }
 
   function checkNine() {
@@ -593,39 +650,48 @@
       document.getElementById('npwarn').textContent = empty + ' válasz még üres. Ha így is kéred a kiértékelést, koppints újra.';
       return;
     }
-    nine.result = items.map(function (it, i) { return npCorrect(nine.answers[i], it); });
-    var played = npPlayed();
+    var match = isOv(game) ? ovCorrect : npCorrect;
+    nine.result = items.map(function (it, i) { return match(nine.answers[i], it); });
+    var played = npPlayed(nine.mode);
     if (played.indexOf(game.id) < 0) played.push(game.id);
-    store('np.played', played);
-    store('np.draft', null);
+    store(nine.mode + '.played', played);
+    store(nine.mode + '.draft', null);
     renderNineResult();
   }
 
   function renderNineResult() {
-    var game = nine.game, items = npItems(game), n = items.length, pairs = !game.closer;
+    var game = nine.game, items = npItems(game), n = items.length, pairs = !game.closer, ov = isOv(game);
     var okN = nine.result.filter(Boolean).length, bad = n - okN;
     var cl = clusterHTML(n, nine.result.map(function (ok) { return ok ? 'ok' : 'bad'; }), {
       W: 240, H: 250, top: 44, rmax: 27, roll: false, cur: 0, anim: 'fall',
       label: 'A játék fürtje: ' + okN + ' helyes, ' + bad + ' hibás válasz'
     });
-    var link = pairs
+    var link = ov
+      ? '<div class="why good"><h2 class="disp">Összeolvasva: ' + esc(game.word) + '</h2>' +
+        ovStripHTML(game.word.split(''), nine.result.slice(0, 9).map(function (ok) { return ok ? 'ok' : 'bad'; }),
+          'A szó: ' + game.word + '. Helyes betűk: ' + nine.result.slice(0, 9).filter(Boolean).length + ' a 9-ből') +
+        (game.note ? '<p>' + esc(game.note) + '</p>' : '') + '</div>'
+      : pairs
       ? '<div class="why good"><h2 class="disp">' + esc(game.theme) + '</h2><p>' + esc(game.pairs.join(' · ')) + '</p></div>'
       : '<div class="why good"><h2 class="disp">Összefüggés: ' + esc(game.link) + '</h2>' + (game.note ? '<p>' + esc(game.note) + '</p>' : '') + '</div>';
     var review = items.map(function (it, i) {
       var ok = nine.result[i], given = nine.answers[i].trim();
+      // Összeolvasásnál a helyes válasz mindig látszik, kiemelt kezdőbetűvel, a forrás témakörrel és a magyarázattal.
+      var right = ov ? '<strong>' + esc(it.a[0].charAt(0)) + '</strong>' + esc(it.a[0].slice(1)) : esc(it.a[0]);
       return '<li><p class="rq">' + npLabel(game, i) + '. ' + rich(it.q) + '</p>' +
         '<p class="' + (ok ? 'ra' : 'rb') + '">A te válaszod: ' + (given ? esc(given) : '–') + '</p>' +
-        (ok ? '' : '<p class="ra">Helyes: ' + esc(it.a[0]) + '</p>') +
-        (it.k ? '<p class="rk">' + esc(it.k) + '</p>' : '') + '</li>';
+        (ok && !ov ? '' : '<p class="ra">Helyes: ' + right + '</p>') +
+        (it.k ? '<p class="rk">' + esc(it.k) + '</p>' : '') +
+        (ov && it.src ? '<p class="rk">' + esc(it.src) + (i < 9 ? ' · ' + OV_LEVELS[Math.floor(i / 3)].toLowerCase() : '') + (it.e ? ' – ' + rich(it.e) : '') + '</p>' : '') + '</li>';
     }).join('');
     app.innerHTML =
-      '<div class="rhead"><span class="topic-label">9+1 · ' + esc(game.type) + '</span>' + palsHTML() + '</div>' +
+      '<div class="rhead"><span class="topic-label">' + (ov ? 'Összeolvasva' : '9+1 · ' + esc(game.type)) + '</span>' + palsHTML() + '</div>' +
       '<div class="rcluster">' + cl.html + '</div>' +
       '<div class="score disp"><b>' + okN + '</b><span aria-hidden="true">/' + n + '</span></div>' +
       '<h1 class="verdict disp">' + (bad ? okN + ' gyöngyszem, ' + bad + ' mazsola' : 'Hibátlan szüret: ' + n + ' gyöngyszem') + '</h1>' +
       link +
       '<section class="review-wrap"><h2>A tíz válasz</h2><ul class="review">' + review + '</ul></section>' +
-      '<div class="actions"><button class="cta" id="np-again">Új 9+1</button><button class="ghost" id="home">Vissza a témákhoz</button></div>';
+      '<div class="actions"><button class="cta" id="np-again">' + (ov ? 'Új összeolvasás' : 'Új 9+1') + '</button><button class="ghost" id="home">Vissza a témákhoz</button></div>';
     window.scrollTo(0, 0);
   }
 
@@ -711,9 +777,9 @@
       if (qs.length) startRound(qs, free);
       return;
     }
-    if (t.id === 'np') return startNine(false);
+    if (t.id === 'np' || t.id === 'ov') return startNine(false, t.id);
     if (t.id === 'np-check') return checkNine();
-    if (t.id === 'np-again') return startNine(true);
+    if (t.id === 'np-again') return startNine(true, nine.mode);
     if (t.id === 'accept') return acceptFree();
     if (t.id === 'next') return nextQuestion();
     if (t.id === 'hold') return holdAdvance();

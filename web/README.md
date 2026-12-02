@@ -105,6 +105,23 @@ Külön játék a témaválasztó tetején, saját kártyával (a témák kijel�
   (mindkettő a böngészőben tárolódik)
 - Üres válasznál az első koppintásra csak figyelmeztet, a második értékel ki
 
+### Összeolvasva
+
+Külön kártya a 9+1 alatt, saját „lejátszott” listával és félbehagyott játékkal (`cg.ov.*`).
+
+- Kilenc beírós kérdés a kérdésbankból (zenei kérdés nem lehet), a válaszok kezdőbetűi felülről
+  lefelé egy kilencbetűs szót adnak (köznév vagy tulajdonnév); a +1 kérdés válasza maga a szó
+- Sorrend: 1–3. könnyű, 4–6. közepes, 7–9. nehéz (a felület fejlécekkel jelzi)
+- A kérdések fölött rögzített betűsor mutatja a beírt válaszok kezdőbetűit; a kiértékelés után a
+  szó betűi zöldek (helyes) vagy szaggatott keretesek (hibás), és minden helyes válasz látszik a
+  forrás témakörrel és a bank magyarázatával
+- Az összevetés a 3. blokké: kis- és nagybetű, ékezet, névelő nem számít, 5 betűtől egy, 10 betűtől
+  két elgépelés belefér (számot tartalmazó válasznál nem)
+- Forrás: `kilenc_plusz_egy/osszeolvasva.txt`, soronként `@kérdésbank-azonosító | átírt kérdés |
+  további elfogadott alakok`. A válasz, a kép és a magyarázat a bankból jön. Az export ellenőrzi
+  a kezdőbetűket (ékezet szerint is), hogy a szóban és a válaszok elején ne álljon kétjegyű
+  mássalhangzó (cs, gy, sz…), hogy a kérdés ne legyen zenei és ne ismétlődjön két játék között
+
 Új játék: a `kilenc_plusz_egy/` megfelelő fájljába kell beírni (a formátum leírása a
 `scripts/export_kilenc_plusz_egy.py` elején), majd az exportot újra futtatni. Az export
 ellenőriz is: kérdésszám, két nehéz kérdés, összetételek, rejtett elemek, ételek átfedése.

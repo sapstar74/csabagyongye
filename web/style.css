@@ -325,3 +325,20 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Összeolvasva ---------- */
+/* Kilenc betűhely: játék közben a beírt válaszok kezdőbetűi (görgetéskor is látszik), a végén a szó. */
+.ov-strip { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 4px; }
+.ov-strip.live { position: sticky; top: 0; z-index: 2; margin: 0 -4px; padding: 8px 4px; background: var(--ground); }
+.ov-tile {
+  aspect-ratio: 1 / 1.15; min-width: 0; display: flex; align-items: center; justify-content: center;
+  border: 2px dashed var(--line); border-radius: 8px; background: var(--panel); color: var(--ink);
+  font-size: clamp(18px, 6vw, 28px); line-height: 1;
+}
+.ov-tile.set { border: 2px solid var(--accent); color: var(--accent); animation: pop 0.3s both; }
+.ov-tile.ok { border: 2px solid var(--pearl-deep); background: var(--ok-berry); color: var(--on-pearl); animation: pop 0.4s both; }
+.ov-tile.bad { border: 2px dashed var(--bad-border); background: var(--bad-tile); color: var(--bad-line); animation: pop 0.4s both; }
+.ov-strip .ov-tile:nth-child(3n) { margin-right: 3px; }
+.ov-level { margin: 6px 0 -4px; font-family: var(--text); font-size: 13px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+.np-img { grid-column: 2; display: block; max-width: 100%; max-height: 150px; border-radius: 6px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.06); }
+.review .rk strong { color: var(--accent); }

@@ -5,10 +5,13 @@ Futtatás a repó gyökeréből:  python scripts/export_kilenc_plusz_egy.py
 A forrás a kilenc_plusz_egy/ mappa, kategóriánként egy szövegfájl. Új vagy
 módosított játék után újra kell futtatni, és a JSON-t is commitolni kell.
 
-Kétféle játék van:
+Háromféle játék van:
 - 9+1: kilenc kérdés válaszai összefüggnek, a +1 kérdés válasza is ebbe az
   összefüggésbe illik (az összefüggést a játék csak a kiértékelés után írja ki);
-- párok: tíz kérdés, az 1–6., 2–7., 3–8., 4–9. és 5–10. válasz párt alkot.
+- párok: tíz kérdés, az 1–6., 2–7., 3–8., 4–9. és 5–10. válasz párt alkot;
+- összeolvasva (külön kártya a felületen): kilenc kérdés a kérdésbankból, a
+  válaszok kezdőbetűi felülről lefelé összeolvasva egy kilencbetűs szót adnak,
+  a +1 kérdés válasza maga a szó.
 
 Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyhatók):
 
@@ -19,14 +22,24 @@ Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyható
     ---                                         összetett szó: előtagok / utótagok határa
     + kérdés | válasz | elfogadott;… | kapcsolat     a +1 kérdés
 
+Összeolvasva (osszeolvasva.txt):
+
+    # azonosító | SZÓ | megjegyzés            fejléc (a szó kilenc betű, kétjegyű mássalhangzó nélkül)
+    @kérdésbank-azonosító | kérdés | elfogadott;…   a bankból vett kérdés (pl. @regények#72)
+    + kérdés | válasz | elfogadott;…          a +1 kérdés, válasza maga a szó
+
+A bankból jön a válasz (a helyes lehetőség), a kép és a magyarázat; a kérdés
+szövege átírható (üresen a bank szövege marad). Az 1–3. kérdés könnyű, a 4–6.
+közepes, a 7–9. nehéz – ebben a sorrendben kell felírni. Zenei kérdés nem lehet.
+
 "N" = nehéz kérdés (játékonként pontosan kettő). A "kapcsolat" a kiértékelés
 után jelenik meg: összetett szónál maga az összetétel, rejtett listánál a
 válaszban megbúvó listaelem. A „közös kezdőbetűk” játékokban az összefüggés a
 három közös kezdőbetű (ékezet szerint is egyezniük kell).
 
 A szkript ellenőrzi is a játékokat (kérdésszám, két nehéz kérdés, ismétlődő
-válasz, összetételek, rejtett elemek, közös kezdőbetűk, az ételek hozzávalóinak átfedése), és
-hibánál nem ír fájlt.
+válasz, összetételek, rejtett elemek, közös kezdőbetűk, az ételek hozzávalóinak átfedése,
+összeolvasásnál a kezdőbetűk és a bankbeli kérdések), és hibánál nem ír fájlt.
 """
 
 from __future__ import annotations
@@ -36,6 +49,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "kilenc_plusz_egy"
@@ -43,6 +57,7 @@ OUT = ROOT / "web" / "data" / "kilenc_plusz_egy.json"
 
 COMPOUND, PAIRS, HIDDEN, FOOD = "összetett szó", "párok", "rejtett lista", "híres étel összetevői"
 PREFIX = "közös kezdőbetűk"
+OV = "összeolvasva"
 SOURCES = [
     ("osszetett_szo.txt", COMPOUND),
     ("muvek.txt", "mű címe, szereplői, helyszínei"),
@@ -52,7 +67,11 @@ SOURCES = [
     ("parok.txt", PAIRS),
     ("rejtett_lista.txt", HIDDEN),
     ("kozos_kezdet.txt", PREFIX),
+    ("osszeolvasva.txt", OV),
 ]
+# Kétjegyű magyar mássalhangzók: ezek egy betűnek számítanak, ezért nem kezdhetik az egybetűs helyre szánt választ.
+DIGRAPHS = ("cs", "dz", "gy", "ly", "ny", "sz", "ty", "zs")
+LEVELS = ("könnyű", "közepes", "nehéz")
 
 
 def normalize(text: str) -> str:
@@ -93,6 +112,10 @@ def parse(path: Path, kind: str) -> list[dict]:
                 game = {"id": gid, "type": kind, "items": []}
                 if kind == PAIRS:
                     game["theme"] = title
+                elif kind == OV:
+                    game["word"] = title
+                    if note:
+                        game["note"] = note
                 else:
                     game["link"] = title
                     if note:
@@ -102,6 +125,9 @@ def parse(path: Path, kind: str) -> list[dict]:
                 game["pairs"] = [p.strip() for p in line[1:].split(";") if p.strip()]
             elif line == "---":
                 game["prefixes"] = len(game["items"])
+            elif line.startswith("@"):
+                ref, q, alts = _fields(line[1:], 3)[:3]
+                game["items"].append({"ref": ref, "q": q, "alts": [a.strip() for a in alts.split(";") if a.strip()]})
             elif line.startswith("+"):
                 game["closer"] = _item(line[1:])
             else:
@@ -117,11 +143,90 @@ def parse(path: Path, kind: str) -> list[dict]:
     return games
 
 
+def _media(path: str | None) -> str | None:
+    """Ugyanaz az útvonal-kódolás, mint a scripts/export_web.py-ban."""
+    if not path:
+        return None
+    if path.startswith(("http://", "https://")):
+        return path
+    return quote(Path(path).relative_to(ROOT).as_posix())
+
+
+def resolve_bank(games: list[dict]) -> list[str]:
+    """Az összeolvasós játékok @-os sorait kitölti a kérdésbankból (data/quiz/)."""
+    ov = [g for g in games if g["type"] == OV]
+    if not ov:
+        return []
+    sys.path.insert(0, str(ROOT))
+    from gyongy.catalog import TOPIC_BY_KEY, load_bank  # noqa: E402
+
+    bank = {q.uid: q for qs in load_bank().values() for q in qs}
+    errors: list[str] = []
+    for g in ov:
+        for it in g["items"]:
+            ref = it.pop("ref", None)
+            if ref is None:
+                errors.append(f"{g['id']}: a kilenc kérdés mind a bankból jöjjön (@azonosító): {it.get('q')!r}")
+                continue
+            q = bank.get(ref)
+            if q is None:
+                errors.append(f"{g['id']}: nincs ilyen kérdés a bankban: {ref}")
+                continue
+            meta = TOPIC_BY_KEY.get(q.topic)
+            if q.audio or (meta and meta.group == "Zene"):
+                errors.append(f"{g['id']}: zenei kérdés nem lehet: {ref}")
+            answer = q.correct_text
+            accepted = [answer, re.sub(r"\s*\([^)]*\)", "", answer)] + it.pop("alts")
+            seen: set[str] = set()
+            it["a"] = [a for a in accepted if a and not (normalize(a) in seen or seen.add(normalize(a)))]
+            it["q"] = it["q"] or q.text
+            it["id"] = ref
+            it["src"] = meta.name if meta else q.topic
+            if q.explanation and not normalize(q.explanation).startswith("helyesvalasz"):
+                it["e"] = q.explanation    # a puszta „Helyes válasz: …” csak a választ ismételné
+            if q.image:
+                it["i"] = _media(q.image)
+                if q.credit:
+                    it["cr"] = q.credit
+                if q.credit_url:
+                    it["cru"] = q.credit_url
+    return errors
+
+
+def validate_ov(g: dict, err) -> None:
+    """Összeolvasva: kilenc betű, a kilenc válasz kezdőbetűje sorban kiadja a szót, a +1 válasza a szó."""
+    word = g.get("word", "")
+    if len(word) != 9 or not word.isalpha() or word != word.upper():
+        err(g, f"a szó kilenc nagybetű legyen: {word!r}")
+    if any(d in word.lower() for d in DIGRAPHS):
+        err(g, f"a szóban kétjegyű mássalhangzó van (az egy betűnek számít): {word!r}")
+    if len(g["items"]) != 9:
+        err(g, f"{len(g['items'])} kérdés van 9 helyett")
+    for i, (it, letter) in enumerate(zip(g["items"], word)):
+        a = it.get("a", [""])[0].strip()
+        level = LEVELS[i // 3]
+        if re.match(r"(?i)(a|az|the)\s", a) or re.match(r"[IVXLCDM]+\.\s", a) or not a[:1].isalpha():
+            err(g, f"{i + 1}. ({level}): a válasz nem betűvel, névelővel vagy római számmal kezdődik: {a!r}")
+        elif a[0].upper() != letter:
+            err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűvel kezdődik")
+        elif a[:2].lower() in DIGRAPHS:
+            err(g, f"{i + 1}. ({level}): a(z) {a!r} kétjegyű betűvel ({a[:2]}) kezdődik, nem {letter}-vel")
+    closer = g.get("closer")
+    if not closer:
+        err(g, "hiányzik a +1 kérdés (+ …)")
+    elif normalize(closer["a"][0]) != normalize(word):
+        err(g, f"a +1 válasza maga a szó legyen ({word}), nem {closer['a'][0]!r}")
+
+
 def validate(games: list[dict]) -> list[str]:
     errors: list[str] = []
 
     def err(game: dict, msg: str) -> None:
         errors.append(f"{game['id']}: {msg}")
+
+    refs = [it["id"] for g in games if g["type"] == OV for it in g["items"] if "id" in it]
+    for ref in sorted({r for r in refs if refs.count(r) > 1}):
+        errors.append(f"összeolvasva: a(z) {ref} kérdés több játékban is szerepel")
 
     ids = [g["id"] for g in games]
     for gid in sorted({i for i in ids if ids.count(i) > 1}):
@@ -129,13 +234,18 @@ def validate(games: list[dict]) -> list[str]:
     food_seen: dict[str, str] = {}
     for g in games:
         pairs = g["type"] == PAIRS
-        want = 10 if pairs else 9
-        if len(g["items"]) != want:
-            err(g, f"{len(g['items'])} kérdés van {want} helyett")
-        if sum(1 for it in g["items"] if it.get("h")) != 2:
-            err(g, "pontosan két nehéz (N) kérdés kell")
+        if g["type"] == OV:
+            validate_ov(g, err)            # a nehézséget a sorrend adja, nincs N jelölés
+        else:
+            want = 10 if pairs else 9
+            if len(g["items"]) != want:
+                err(g, f"{len(g['items'])} kérdés van {want} helyett")
+            if sum(1 for it in g["items"] if it.get("h")) != 2:
+                err(g, "pontosan két nehéz (N) kérdés kell")
         everything = g["items"] + ([] if pairs else [g.get("closer") or {"q": "", "a": [""]}])
         for it in everything:
+            if "a" not in it:
+                continue                   # a bankból nem feloldható sor (a hibát a resolve_bank jelzi)
             if not it["q"].endswith("?"):
                 err(g, f"nem kérdőjelre végződik: {it['q']!r}")
             if not normalize(it["a"][0]):
@@ -146,6 +256,8 @@ def validate(games: list[dict]) -> list[str]:
         if pairs:
             if len(g.get("pairs", [])) != 5 or not g.get("theme"):
                 err(g, "öt pár (= …) és téma kell")
+            continue
+        if g["type"] == OV:
             continue
         if "closer" not in g:
             err(g, "hiányzik a +1 kérdés (+ …)")
@@ -185,7 +297,7 @@ def main() -> None:
     games: list[dict] = []
     for name, kind in SOURCES:
         games += parse(SRC / name, kind)
-    errors = validate(games)
+    errors = resolve_bank(games) + validate(games)
     if errors:
         sys.exit("Hibás játékok:\n" + "\n".join(errors))
     for g in games:

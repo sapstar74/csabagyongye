@@ -87,6 +87,15 @@ def main() -> None:
         if i and not i.startswith(("http://", "https://")):
             images.add(unquote(i))
 
+    # Az összeolvasós játékok a bank képeit használják; ha egy kép csak ott szerepelne, azt is vinni kell.
+    np_path = out / "web" / "data" / "kilenc_plusz_egy.json"
+    if np_path.exists():
+        for g in json.loads(np_path.read_text(encoding="utf-8")).get("games", []):
+            for it in g.get("items", []):
+                i = it.get("i")
+                if i and not i.startswith(("http://", "https://")):
+                    images.add(unquote(i))
+
     missing = [str(src) for src, _ in audio_jobs.values() if not src.exists()] + [p for p in images if not (ROOT / p).exists()]
     if missing:
         sys.exit("Hiányzó médiafájlok:\n" + "\n".join(missing[:20]))
