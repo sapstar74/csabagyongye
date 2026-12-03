@@ -10,7 +10,8 @@
     ],
     "correct": 1,
     "explanation": "Jean-Henri Dunant alapította a Vöröskeresztet.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 2,
     "explanation": "Jedlik Ányos bencés szerzetes volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 3,
     "explanation": "Augustin-Louis Cauchy francia matematikus dolgozta ki.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 2,
     "explanation": "Leonhard Euler oldotta meg, megalapítva a gráfelméletet.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "Konrad Lorenz osztrák etológus (állatviselkedés-kutató) volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 3,
     "explanation": "Kármán Tódor magyar származású aerodinamikus volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 2,
     "explanation": "Albert Schweitzer német-francia orvos és filozófus volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 3,
     "explanation": "Csonka János magyar gépészmérnök és feltaláló volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 3,
     "explanation": "A fotoszintézis során a növények szénhidrátot készítenek fényenergiából.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 2,
     "explanation": "A ganglion idegdúc, idegsejtek csoportosulása.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 0,
     "explanation": "Bakunyin Mihail (1814-1876) orosz anarchista író és filozófus volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 0,
     "explanation": "Bondarcsuk Szergej (1920-1994) szovjet filmrendező és színész volt.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 0,
     "explanation": "Dzsószer fáraó piramisát Imhotep tervezte. Imhotep (kb. 2650-2600 Kr.e.) ókori egyiptomi építész, orvos, írnok és tanácsadó volt, aki a világ első kőpiramisát, a lépcsős piramist tervezte Szakkarában. Később istenként is tisztelték.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "Lénárd Fülöp a katódsugarak vizsgálatáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 0,
     "explanation": "Lénárd Fülöp fizikai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 0,
     "explanation": "Bárány Róbert a belső fül és az egyensúlyérzék kutatásáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 0,
     "explanation": "Bárány Róbert orvostudományi Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 0,
     "explanation": "Zsigmondy Richárd a kolloidok vizsgálatáért és az ultramikroszkóp fejlesztéséért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 0,
     "explanation": "Zsigmondy Richárd kémiai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 0,
     "explanation": "Szent-Györgyi Albert a C-vitamin azonosításáért és a biológiai oxidációs folyamatok kutatásáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "Szent-Györgyi Albert orvostudományi Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "Hevesy György az izotópos nyomjelzés módszeréért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 0,
     "explanation": "Hevesy György kémiai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 0,
     "explanation": "Békésy György a hallás mechanizmusának vizsgálatáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 0,
     "explanation": "Békésy György orvostudományi Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 0,
     "explanation": "Wigner Jenő az atommag és az elemi részecskék elméletéhez adott alapvető hozzájárulásaiért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 0,
     "explanation": "Wigner Jenő fizikai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 0,
     "explanation": "Gábor Dénes a holográfia feltalálásáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "Gábor Dénes fizikai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 0,
     "explanation": "Polányi János a kémiai reakciók dinamikájának kutatásáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 0,
     "explanation": "Polányi János kémiai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 0,
     "explanation": "Harsányi János a hiányos információjú játékelmélet kidolgozásáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 0,
     "explanation": "Harsányi János közgazdasági Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 0,
     "explanation": "Oláh György a karbokationok kémiájának kutatásáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 0,
     "explanation": "Oláh György kémiai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 0,
     "explanation": "Kertész Imre a Sorstalanság című regényéért kapott irodalmi Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 0,
     "explanation": "Kertész Imre irodalmi Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 0,
     "explanation": "Herskó Ferenc az ubikvitin-mediált fehérjelebontás felfedezéséért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "nehéz"
   },
   {
     "id": "tudósok#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 0,
     "explanation": "Herskó Ferenc kémiai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 0,
     "explanation": "Krausz Ferenc az attoszekundumos fényimpulzusokkal kapcsolatos munkájáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 0,
     "explanation": "Krausz Ferenc fizikai Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "közepes"
   },
   {
     "id": "tudósok#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 0,
     "explanation": "Karikó Katalin a nukleozid-módosított mRNS technológiájáért kapott Nobel-díjat.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   },
   {
     "id": "tudósok#42",
@@ -556,6 +598,7 @@
     ],
     "correct": 0,
     "explanation": "Karikó Katalin orvostudományi Nobel-díjat kapott.",
-    "topic": "tudósok"
+    "topic": "tudósok",
+    "difficulty": "könnyű"
   }
 ]

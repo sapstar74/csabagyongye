@@ -10,7 +10,8 @@
     ],
     "correct": 0,
     "explanation": "Szent István (1000–1038) volt Magyarország első királya. Törvénykezéssel, egyházszervezéssel és a keresztény hitre térítéssel alapozta meg az európai szintű magyar államot.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 0,
     "explanation": "Orseolo Péter (1038–1041, majd 1044–1046) István király unokaöccse volt. A magyar nemesség nem fogadta el, mert túl szoros kapcsolatot tartott a német udvarral; kétszer is elűzték.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 0,
     "explanation": "Aba Sámuel (1041–1044) a magyar nemesség támogatásával került trónra. A ménfői csatában III. Henrik német császár legyőzte, és Orseolo Péter visszakerült a trónra.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 0,
     "explanation": "I. András (1046–1060) a Vata-féle lázadás idején tért haza és lett király, utána leverte a pogány mozgalmat. Fiát, Salamont jelölte örökösének, ami öccsével, Bélával való viszályhoz vezetett.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "I. Béla (1060–1063) András öccse volt, aki fiatalon Lengyelországban élt. A trónt bátyjától harcban szerezte meg; rövid uralkodása alatt megpróbálta megerősíteni a királyi hatalmat.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 0,
     "explanation": "Salamon (1063–1074) András fia volt. 1074-ben a mogyoródi csatában Géza és László legyőzte, és elvesztette a trónt.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 0,
     "explanation": "I. Géza (1074–1077) Béla fia volt. A mogyoródi győzelem után lett király, de rövid uralkodás után meghalt, és öccse, László követte.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 0,
     "explanation": "I. (Szent) László (1077–1095) törvénykezéséről és hadvezéri képességeiről híres. A kunok elleni győzelmei védték meg az országot. 1192-ben avatták szentté.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 1,
     "explanation": "Kálmán Könyves (1095–1116) tanult, művelt király volt. „A boszorkányok nem léteznek” – írta törvényeiben. Horvátországot diplomáciai úton szerezte meg.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 0,
     "explanation": "II. István (1116–1131) Kálmán fia volt. Uralkodása alatt megerősödött a királyi hatalom, és békés kapcsolatot tartottak a szomszédos országokkal.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 0,
     "explanation": "II. (Vak) Béla (1131–1141) Álmos herceg fia volt. Kálmán király apjával együtt megvakíttatta, hogy ne tarthassanak igényt a trónra. Ennek ellenére király lett, a kormányzásban felesége, Ilona királyné segítette.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 0,
     "explanation": "II. Géza (1141–1162) II. (Vak) Béla fia volt. Hosszú uralkodása alatt megerősödött a királyság, Bizánccal azonban többször is háborúzott.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 0,
     "explanation": "II. László (1162–1163) II. Géza testvére volt. A bizánci császár támogatásával lett király, de mindössze fél évig uralkodott.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "III. István (1162–1172) II. Géza fia volt. Uralkodása alatt folytatódtak a trónviszályok a bizánci befolyás miatt.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 0,
     "explanation": "III. Béla (1172–1196) ifjúkorát Konstantinápolyban töltötte, Manuél császár örököseként is számoltak vele. Uralkodása alatt virágzott a magyar kultúra; esztergomi udvara és bevételei egész Európában ismertek voltak.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 0,
     "explanation": "II. András (1205–1235) 1217–1218-ban vezette a magyar keresztes hadjáratot a Szentföldre. Jeruzsálemet nem érte el, mégis a „Jeruzsálemi” melléknevet kapta.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 0,
     "explanation": "III. László (1204–1205) II. Imre fia volt. Gyermekként került trónra, és négy hónap után meghalt.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 0,
     "explanation": "II. András (1205–1235) 1222-ben kiadta az Aranybullát – ez volt az első európai alkotmányszerű okirat, amely a nemesség jogait védte a király önkénye ellen.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 0,
     "explanation": "IV. Béla (1235–1270) a tatárjárás pusztítása után építette újjá az országot. Kővárakat építtetett, kun segédcsapatokat telepített, hogy védje a határokat.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 0,
     "explanation": "IV. (Kun) László (1272–1290) V. István és a kun Erzsébet fia volt. Kun anyja és a kunokhoz húzó életmódja miatt kapta melléknevét. 1278-ban Habsburg Rudolffal szövetségben győzte le II. Ottokár cseh királyt.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "IV. (Kun) László (1272–1290) uralkodása végére elvesztette a főurak támogatását. 1290-ben Kőrösszegnél kunok gyilkolták meg.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "III. András (1290–1301) az Árpád-ház utolsó férfi tagja volt. Velencei származású anyja miatt „Veneciai”-nek nevezték. Halálával kihalt az Árpád-ház.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 0,
     "explanation": "I. Károly (Károly Róbert, 1301/1308–1342) az Anjou-házból került a magyar trónra. Hosszú harcok után megtörte a tartományurak hatalmát.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 0,
     "explanation": "I. Lajos Nagy (1342–1382) uralma alatt ért el Magyarország a legnagyobb területi kiterjedésére. Nápolyi és dalmát hadjáratai híresek.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 0,
     "explanation": "Mária (1382–1395) Nagy Lajos lánya volt, apja halála után koronázták meg. Zsigmondot vette férjül – ez alapozta meg a Luxemburgi uralmat. Húga, Hedvig a lengyel trónt örökölte.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 0,
     "explanation": "II. (Kis) Károly (1385–1386) a nápolyi Anjou-házból származott. Alacsony termete miatt hívták „Kis” Károlynak. Mária királynő hívei Budán megsebesítették, és sebeibe belehalt.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 0,
     "explanation": "Zsigmond (1387–1437) a Luxemburgi-házból származott. Magyar királyként, német-római császáraként és cseh királyként is uralkodott. Buda az ő idejében lett a főváros.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 0,
     "explanation": "Albert (1437–1439) Zsigmond veje, osztrák herceg volt, az első Habsburg a magyar trónon. Rövid uralkodás után vérhasban halt meg.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "I. Ulászló (1440–1444) lengyel királyként III. Ulászló néven uralkodott. A várnai csatában (1444) a törökök elleni keresztes hadjárat során esett el – „nem futunk tovább!”.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 0,
     "explanation": "I. (Hunyadi) Mátyás (1458–1490) Hunyadi János fia volt. A reneszánsz magyar királya, a Corvina könyvtár és a budai vár reneszánsz átépítése az ő nevéhez fűződik.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 0,
     "explanation": "II. Ulászló (1490–1516) Jagelló-házi cseh király volt, mielőtt magyar király lett. „Dobzse” melléknevét a cseh „dobře” (jól van) szóról kapta, mert állítólag mindenre rábólintott – gyenge uralkodónak tartották.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 0,
     "explanation": "II. Lajos (1516–1526) a mohácsi csatában (1526. augusztus 29.) veszítette életét. A vereség után Magyarország három részre szakadt: királyi Magyarország, török és Erdély.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 0,
     "explanation": "I. Ferdinánd (1526–1564) a mohácsi csata után lett magyar király. A Habsburg uralom Magyarországon az ő nevéhez fűződik. Duális királyság alakult ki I. Jánossal.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 0,
     "explanation": "I. (Szapolyai) János (1526–1540) korábban erdélyi vajda volt. Mohács után királlyá választották, és I. Szulejmán szultán támogatásával tartotta meg az ország keleti részét I. Ferdinánddal szemben.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 0,
     "explanation": "II. Rudolf (1576–1612) Prágában élt, ahol a „csodálatos” udvart tartott. Tycho Brahe és Kepler csillagászok dolgoztak nála. Keveset foglalkozott magyar ügyekkel.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 0,
     "explanation": "II. Ferdinánd (1619–1637) a harmincéves háború egyik fő szereplője volt. Katolikus restaurációt hajtott végre, és a protestáns felkelőkkel szemben keményen fellépett.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 0,
     "explanation": "I. Lipót (1657–1705) uralkodása alatt zajlott a török háborúk felszámolása. 1683-ban a törökök ostromolták Bécset, amit Sobieski János lengyel király mentett meg.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 0,
     "explanation": "III. Károly (1711–1740; német-római császárként VI. Károly) a Pragmatica Sanctióval biztosította, hogy lányai is örökölhessék a Habsburg birodalmat. A magyar országgyűlés 1723-ban fogadta el. Ez alapozta meg Mária Terézia uralmát.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 0,
     "explanation": "Mária Terézia (1740–1780) a magyar rendek segítségével védte meg trónját. „Vitam et sanguinem” – életet és vért ígért a magyar nemeseknek. Reformjai modernizálták az országot.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 0,
     "explanation": "II. József (1780–1790) magát nem koronáztatta meg, ezért hívták „kalapos királynak”. Radikális reformokat vezetett be: eltörölte az örökös jobbágyságot, és a németet tette hivatalos nyelvvé.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 0,
     "explanation": "I. Ferenc (1792–1835) uralkodása alatt zajlottak a napóleoni háborúk. Lánya, Mária Luiza feleségül ment Napóleonhoz. Német-római császárként II. Ferenc, osztrák császárként I. Ferenc néven uralkodott.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 0,
     "explanation": "V. Ferdinánd (1835–1848; osztrák császárként I. Ferdinánd) a reformkor uralkodója volt. „Jóságos” Ferdinándnak is hívták. 1848 decemberében lemondott unokaöccse, Ferenc József javára.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 0,
     "explanation": "I. Ferenc József (1848–1916) a leghosszabb ideig uralkodó magyar király. 1867. június 8-án a budai Mátyás-templomban koronázták meg. Az Osztrák–Magyar Monarchia szimbóluma.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 0,
     "explanation": "IV. Károly (1916–1918) volt az utolsó magyar király. 1918 novemberében lemondott az államügyekben való részvételről, de a trónról formálisan nem. 1921-ben kétszer próbált visszatérni (királypuccsok), sikertelenül.",
-    "topic": "magyar_királyok"
+    "topic": "magyar_királyok",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Kinizsi Pál",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Nagy Imre",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Jurisics Miklós",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: négyszer",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: II. Ulászló",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 2000 forint",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1961",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 68",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1918",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: házastársa I. Ferenc német-római császár volt, gyermekük nem született",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: I. Lajos",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: A leghűségesebb város / A hűség városa",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Amerikai Egyesült Államok",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Hortobágyi Nemzeti Park",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#58",
@@ -764,7 +822,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 19,7 °C",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#59",
@@ -777,7 +836,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: kb. 250.000",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: II. Ulászló",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: III. András",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Zrínyi Ilona",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: IV. Béla",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Hatvan",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1458",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#66",
@@ -868,7 +934,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Széchenyi István",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#67",
@@ -881,7 +948,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Balassagyarmat",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#68",
@@ -894,7 +962,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1931",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#69",
@@ -907,7 +976,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1988",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#70",
@@ -920,7 +990,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Székesfehérvár",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#71",
@@ -933,7 +1004,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1946",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#72",
@@ -946,7 +1018,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Erdélyben",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#73",
@@ -959,7 +1032,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 350 méter",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#74",
@@ -972,7 +1046,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A harcokat különösen kegyetlenné tette, hogy a védőknek bőven volt fegyverük és lőszerük",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#75",
@@ -985,7 +1060,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: katonák kerítették be társaival együtt, véres küzdelmet követően, reménytelen helyzetét látva szíven lőtte magát",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#76",
@@ -998,7 +1074,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1918",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#77",
@@ -1011,7 +1088,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Munkács",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "könnyű"
   },
   {
     "id": "magyar történelem#78",
@@ -1024,7 +1102,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Széchenyi István",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#79",
@@ -1037,7 +1116,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Petőfi híd",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#80",
@@ -1050,7 +1130,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Kossuth Lajos",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   },
   {
     "id": "magyar történelem#81",
@@ -1063,7 +1144,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Szabadság híd",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "közepes"
   },
   {
     "id": "magyar történelem#82",
@@ -1076,6 +1158,7 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1946-ban",
-    "topic": "magyar_tortenelm"
+    "topic": "magyar_tortenelm",
+    "difficulty": "nehéz"
   }
 ]

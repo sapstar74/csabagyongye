@@ -10,7 +10,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Guillaume Apollinaire",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1213-ban",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Lilla",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Amerikai Egyesült Államok",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A vén cigány",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: azért, hogy a gyerekek jobban megismerjék Svédország földrajzát",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Csinszka",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A könyvtár minden nyomtatott kiadványból 2 kötelespéldányt kap, de nem nyomtatott kiadványokat nem gyűjt",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A vén cigány",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Tiszta szívvel",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: E. T. A. Hoffmann",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Párizs",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Petőfivel egy év ismeretség után házasodott össze, kevesebb mint két évig tartott a házasságuk, gyermekük nem született",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Ady Endre",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Petőfi Sándor",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Rejtő Jenő",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Egyesült Államok",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Örkény István",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: fösvény",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Rokonok",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Karinthy Frigyes",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1947–55 között, az épülő kommunizmus idején",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: disztópia",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Kölcsey Ferenc: Himnusz",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: spanyolnátha",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Lilla",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: soha nem házasodott meg",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Híre eljutott Ferdinánd király udvarába is aki 1553. augusztus 23-án börtönbe záratta, itt is halt meg 1555-ben",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Magyar Igazság és Élet Pártja",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Mathias Sandorf (Sándor Mátyás)",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Háború és béke",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1.000.000",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Vígszínház",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Jókai Mór",
-    "topic": "irodalom"
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 0,
     "explanation": "Hamlet - a dán herceg, aki bosszút áll apja haláláért, miután apja szelleme elmondja, hogy bátyja mérgezte meg.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 1,
     "explanation": "Macbeth - a skót tábornok, aki a három boszorkány jóslata miatt meggyilkolja a királyt, hogy király legyen.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 2,
     "explanation": "Othello - a mór tábornok, aki Iago manipulálására féltékeny lesz és megfojtja feleségét, Desdemonát.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 3,
     "explanation": "King Lear - a király, aki három lányának osztja országát, de csak a legkisebb, Cordelia mondja meg az igazat.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 0,
     "explanation": "Romeo és Júlia - a két szerelmes, akik a Capulet és Montague családok ellenségeskedése miatt nem lehetnek együtt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 2,
     "explanation": "Ahogy tetszik - Rosalind, aki férfi ruhában menekül az erdőbe, miután elűzték a udvarból.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 3,
     "explanation": "Vízkereszt - Viola, aki férfi ruhában szolgál Orsino hercegnél, miután hajótörést szenvedett.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 1,
     "explanation": "A velencei kalmár - Portia, aki férfi ruhában védi Bassanio barátját a bíróságon.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 1,
     "explanation": "Macbeth - a király, aki a három boszorkánytól kap jóslatot, hogy király lesz.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 0,
     "explanation": "Hamlet - a herceg, aki a híres 'Lenni vagy nem lenni' monológot mondja a halálról és a cselekvésről.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 0,
     "explanation": "Romeo és Júlia - Júlia álomba hullatja magát, hogy meghaljon, de Romeo nem tudja és megmérgezi magát.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 1,
     "explanation": "A velencei kalmár - Portia, aki három ládikából választ: arany, ezüst, ólom, és csak az ólomban van a kép.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 3,
     "explanation": "Vízkereszt - Viola, aki ikerhúga, Sebastian után kutat, miután hajótörést szenvedett.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 2,
     "explanation": "Ahogy tetszik - Jacques, aki a híres 'A világ egy színház' monológot mondja.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 3,
     "explanation": "King Lear - Cordelia, aki a 'Minden világos' monológot mondja apjának.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 0,
     "explanation": "A cseresznyéskert - a Ranevszkaja család, aki a cseresznyéskert eladását tervezi, mert nincs pénzük.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 3,
     "explanation": "A sirály - Treplev, aki szerelmes Nina Zarecsnajába, de Nina Trigorin íróba szerelmes.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 2,
     "explanation": "Három nővér - Olga, Mása és Irina, akik Moszkvába akarnak költözni, de soha nem jutnak el oda.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "könnyű"
   },
   {
     "id": "irodalom#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 1,
     "explanation": "Ványa bácsi - Ványa bácsi, aki szerelmes Jelena sógorába, de Jelena nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 3,
     "explanation": "A sirály - Nina Zarecsnaja, aki szerelmes Trigorin íróba, de Trigorin nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "közepes"
   },
   {
     "id": "irodalom#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 2,
     "explanation": "Három nővér - Mása, aki szerelmes Versinyin orvosba, de Versinyin feleségével él.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 0,
     "explanation": "A cseresznyéskert - Lopahin, aki szerelmes Váryába, de Várya nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 1,
     "explanation": "Ványa bácsi - Szonya, aki szerelmes Asztrov orvosba, de Asztrov nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 2,
     "explanation": "Három nővér - Irina, aki szerelmes Tusenbach báróba, de Tusenbach meghal a párbajban.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#58",
@@ -764,7 +822,8 @@
     ],
     "correct": 3,
     "explanation": "A sirály - Arkagyina, aki szerelmes Trigorin íróba, de Trigorin Nina Zarecsnajába szerelmes.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#59",
@@ -777,7 +836,8 @@
     ],
     "correct": 0,
     "explanation": "A cseresznyéskert - Trofimov, aki szerelmes Anjába, de Anja nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 1,
     "explanation": "Ványa bácsi - Asztrov, aki szerelmes Jelena sógorába, de Jelena nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 2,
     "explanation": "Három nővér - Versinyin, aki szerelmes Mása nővérébe, de Mása férjével él.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 3,
     "explanation": "A sirály - Trigorin, aki szerelmes Nina Zarecsnajába, de Nina nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 0,
     "explanation": "A cseresznyéskert - Várya, aki szerelmes Lopahinba, de Lopahin nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 1,
     "explanation": "Ványa bácsi - Jelena, aki szerelmes Asztrov orvosba, de Asztrov nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 2,
     "explanation": "Három nővér - Olga, aki szerelmes Kuliginba, de Kuligin nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   },
   {
     "id": "irodalom#66",
@@ -868,6 +934,7 @@
     ],
     "correct": 3,
     "explanation": "A sirály - Nina Zarecsnaja, aki szerelmes Trigorin íróba, de Trigorin nem szereti őt.",
-    "topic": "drámák"
+    "topic": "drámák",
+    "difficulty": "nehéz"
   }
 ]

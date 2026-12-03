@@ -10,7 +10,8 @@
     ],
     "correct": 0,
     "explanation": "A százéves háború időszaka: 1337–1453.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Angol Királyság, illetve Francia Királyság.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 2,
     "explanation": "A bretagne-i örökösödési háború időszaka: 1341–1364.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Montfort-ház, illetve Blois-ház.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "A második skót függetlenségi háború időszaka: 1332–1357.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Skót Királyság, illetve Angol Királyság.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 3,
     "explanation": "A két Péter háborúja időszaka: 1356–1375.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Kasztíliai Királyság, illetve Aragóniai Királyság.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 3,
     "explanation": "A nyolc szent háborúja időszaka: 1375–1378.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Pápai Állam, illetve Firenze, Milánó, Siena.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 3,
     "explanation": "Az angol parasztlázadás éve: 1381.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Angol parasztság, illetve Angol Királyság.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 1,
     "explanation": "A nikápolyi csata éve: 1396.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Keresztes hadsereg, illetve Oszmán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 3,
     "explanation": "A tizenhárom éves háború időszaka: 1454–1466.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Porosz Konföderáció, Lengyel Királyság, illetve Német Lovagrend.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 1,
     "explanation": "Az 1463–1479-es oszmán–velencei háború időszaka: 1463–1479.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Velencei Köztársaság, illetve Oszmán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 1,
     "explanation": "A burgundiai háborúk időszaka: 1474–1477.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Burgundiai Hercegség, illetve Ósvájci Konföderáció.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "A kasztíliai örökösödési háború időszaka: 1475–1479.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: I. Izabella hívei, illetve Johanna la Beltraneja hívei.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 0,
     "explanation": "A granadai háború időszaka: 1482–1492.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Kasztília, Aragónia, illetve Granadai Emírség.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 1,
     "explanation": "VIII. Károly itáliai hadjárata időszaka: 1494–1498.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Franciaország, illetve Velencei Liga.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 1,
     "explanation": "A cambrai-i liga háborúja időszaka: 1508–1516.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 1,
     "explanation": "A negyedik itáliai háború időszaka: 1521–1526.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Franciaország, illetve V. Károly császár, Anglia, Pápai Állam.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 1,
     "explanation": "A német parasztháború időszaka: 1524–1525.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Paraszti seregek, illetve Sváb Szövetség.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 3,
     "explanation": "A cognaci liga háborúja időszaka: 1526–1530.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Franciaország, Pápai Állam, Velence, illetve V. Károly császár.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 1,
     "explanation": "Az oszmán–Habsburg háborúk időszaka: 1526–1791.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Oszmán Birodalom, illetve Habsburg Monarchia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 1,
     "explanation": "III. Ferenc és V. Károly háborúja időszaka: 1536–1538.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Franciaország, Oszmán Birodalom, illetve V. Károly császár.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 0,
     "explanation": "A hatodik itáliai háború időszaka: 1542–1546.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Franciaország, Oszmán Birodalom, illetve V. Károly császár, Anglia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 1,
     "explanation": "Az utolsó itáliai háború időszaka: 1551–1559.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Franciaország, illetve Spanyolország, Anglia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 1,
     "explanation": "A francia vallásháborúk időszaka: 1562–1598.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Hugenották, illetve Katolikus Liga.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 0,
     "explanation": "A harmincéves háború időszaka: 1618–1648.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Habsburgok, Katolikus Liga, illetve Protestáns Unió, Svédország, Franciaország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 1,
     "explanation": "Az 1620–1621-es lengyel–török háború időszaka: 1620–1621.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Lengyel–Litván Unió, illetve Oszmán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 0,
     "explanation": "A három királyság háborúi időszaka: 1639–1653.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Királypártiak, illetve Parlamentaristák.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 1,
     "explanation": "Az 1654–1667-es orosz–lengyel háború időszaka: 1654–1667.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Orosz Cárság, illetve Lengyel–Litván Unió.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 0,
     "explanation": "Az 1657–1660-as dán–svéd háború időszaka: 1657–1660.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Dánia–Norvégia, illetve Svédország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 2,
     "explanation": "A nagy északi háború időszaka: 1700–1721.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Svédország, illetve Oroszország, Dánia–Norvégia, Szászország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 2,
     "explanation": "A spanyol örökösödési háború időszaka: 1701–1714.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Franciaország, Spanyolország, illetve Ausztria, Nagy-Britannia, Hollandia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 0,
     "explanation": "Az osztrák örökösödési háború időszaka: 1740–1748.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#58",
@@ -764,7 +822,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Ausztria, Nagy-Britannia, illetve Poroszország, Franciaország, Bajorország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#59",
@@ -777,7 +836,8 @@
     ],
     "correct": 1,
     "explanation": "A hétéves háború időszaka: 1756–1763.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Nagy-Britannia, Poroszország, illetve Franciaország, Ausztria, Oroszország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 3,
     "explanation": "Az amerikai függetlenségi háború időszaka: 1775–1783.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Amerikai gyarmatok, Franciaország, illetve Nagy-Britannia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 3,
     "explanation": "A francia forradalmi háborúk időszaka: 1792–1802.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Francia Köztársaság, illetve Első és második koalíció.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 0,
     "explanation": "A napóleoni háborúk időszaka: 1803–1815.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#66",
@@ -868,7 +934,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Napóleoni Franciaország, illetve Koalíciós hatalmak.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#67",
@@ -881,7 +948,8 @@
     ],
     "correct": 1,
     "explanation": "A finn háború időszaka: 1808–1809.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#68",
@@ -894,7 +962,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Svédország, illetve Orosz Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#69",
@@ -907,7 +976,8 @@
     ],
     "correct": 3,
     "explanation": "A görög függetlenségi háború időszaka: 1821–1829.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#70",
@@ -920,7 +990,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Görög felkelők, illetve Oszmán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#71",
@@ -933,7 +1004,8 @@
     ],
     "correct": 1,
     "explanation": "Az olasz függetlenségi háborúk időszaka: 1848–1871.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#72",
@@ -946,7 +1018,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Szárd–Piemonti Királyság, illetve Ausztria.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#73",
@@ -959,7 +1032,8 @@
     ],
     "correct": 2,
     "explanation": "A krími háború időszaka: 1853–1856.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#74",
@@ -972,7 +1046,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Orosz Birodalom, illetve Oszmán Birodalom, Nagy-Britannia, Franciaország, Szardínia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#75",
@@ -985,7 +1060,8 @@
     ],
     "correct": 3,
     "explanation": "Az amerikai polgárháború időszaka: 1861–1865.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#76",
@@ -998,7 +1074,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Északi államok, illetve Déli államok.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#77",
@@ -1011,7 +1088,8 @@
     ],
     "correct": 1,
     "explanation": "A német egységesítési háborúk időszaka: 1864–1871.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#78",
@@ -1024,7 +1102,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Poroszország, illetve Dánia, Ausztria, Franciaország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#79",
@@ -1037,7 +1116,8 @@
     ],
     "correct": 1,
     "explanation": "A porosz–francia háború időszaka: 1870–1871.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#80",
@@ -1050,7 +1130,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Poroszország, német államok, illetve Franciaország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#81",
@@ -1063,7 +1144,8 @@
     ],
     "correct": 1,
     "explanation": "Az 1877–1878-as orosz–török háború időszaka: 1877–1878.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#82",
@@ -1076,7 +1158,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Orosz Birodalom, Románia, illetve Oszmán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#83",
@@ -1089,7 +1172,8 @@
     ],
     "correct": 3,
     "explanation": "A spanyol–amerikai háború éve: 1898.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#84",
@@ -1102,7 +1186,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Egyesült Államok, illetve Spanyolország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#85",
@@ -1115,7 +1200,8 @@
     ],
     "correct": 0,
     "explanation": "A búr háborúk időszaka: 1880–1902.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#86",
@@ -1128,7 +1214,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Nagy-Britannia, illetve Búr köztársaságok.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#87",
@@ -1141,7 +1228,8 @@
     ],
     "correct": 2,
     "explanation": "Az orosz–japán háború időszaka: 1904–1905.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#88",
@@ -1154,7 +1242,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Orosz Birodalom, illetve Japán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#89",
@@ -1167,7 +1256,8 @@
     ],
     "correct": 1,
     "explanation": "Az első Balkán-háború időszaka: 1912–1913.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#90",
@@ -1180,7 +1270,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Balkáni Szövetség, illetve Oszmán Birodalom.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#91",
@@ -1193,7 +1284,8 @@
     ],
     "correct": 1,
     "explanation": "A második Balkán-háború éve: 1913.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#92",
@@ -1206,7 +1298,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Bulgária, illetve Szerbia, Görögország, Románia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#93",
@@ -1219,7 +1312,8 @@
     ],
     "correct": 2,
     "explanation": "Az első világháború időszaka: 1914–1918.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#94",
@@ -1232,7 +1326,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Központi hatalmak, illetve Antant.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#95",
@@ -1245,7 +1340,8 @@
     ],
     "correct": 1,
     "explanation": "Az orosz polgárháború időszaka: 1917–1922.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#96",
@@ -1258,7 +1354,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Vörösök, illetve Fehérek.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#97",
@@ -1271,7 +1368,8 @@
     ],
     "correct": 3,
     "explanation": "A török függetlenségi háború időszaka: 1919–1923.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#98",
@@ -1284,7 +1382,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Török nemzeti mozgalom, illetve Görögország, Örményország, Franciaország.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#99",
@@ -1297,7 +1396,8 @@
     ],
     "correct": 3,
     "explanation": "A spanyol polgárháború időszaka: 1936–1939.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#100",
@@ -1310,7 +1410,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Köztársaságiak, illetve Franco nacionalistái.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#101",
@@ -1323,7 +1424,8 @@
     ],
     "correct": 3,
     "explanation": "A második világháború időszaka: 1939–1945.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#102",
@@ -1336,7 +1438,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Tengelyhatalmak, illetve Szövetségesek.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#103",
@@ -1349,7 +1452,8 @@
     ],
     "correct": 1,
     "explanation": "A koreai háború időszaka: 1950–1953.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#104",
@@ -1362,7 +1466,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Észak-Korea, Kína, illetve Dél-Korea, ENSZ-erők.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#105",
@@ -1375,7 +1480,8 @@
     ],
     "correct": 0,
     "explanation": "A vietnámi háború időszaka: 1955–1975.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#106",
@@ -1388,7 +1494,8 @@
     ],
     "correct": 3,
     "explanation": "A szembenálló felek: Észak-Vietnám, Vietkong, illetve Dél-Vietnám, Egyesült Államok.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#107",
@@ -1401,7 +1508,8 @@
     ],
     "correct": 1,
     "explanation": "A hatnapos háború éve: 1967.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#108",
@@ -1414,7 +1522,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Izrael, illetve Egyiptom, Szíria, Jordánia.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#109",
@@ -1427,7 +1536,8 @@
     ],
     "correct": 0,
     "explanation": "A jom kippuri háború éve: 1973.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#110",
@@ -1440,7 +1550,8 @@
     ],
     "correct": 2,
     "explanation": "A szembenálló felek: Egyiptom, Szíria, illetve Izrael.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#111",
@@ -1453,7 +1564,8 @@
     ],
     "correct": 3,
     "explanation": "A falklandi háború éve: 1982.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#112",
@@ -1466,7 +1578,8 @@
     ],
     "correct": 1,
     "explanation": "A szembenálló felek: Argentína, illetve Egyesült Királyság.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#113",
@@ -1479,7 +1592,8 @@
     ],
     "correct": 1,
     "explanation": "Az öbölháború időszaka: 1990–1991.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#114",
@@ -1492,7 +1606,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Irak, illetve ENSZ-koalíció.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#115",
@@ -1505,7 +1620,8 @@
     ],
     "correct": 3,
     "explanation": "A délszláv háborúk időszaka: 1991–2001.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#116",
@@ -1518,7 +1634,8 @@
     ],
     "correct": 0,
     "explanation": "Az afganisztáni háború időszaka: 2001–2021.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#117",
@@ -1531,7 +1648,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Egyesült Államok, NATO, illetve Tálibok.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#118",
@@ -1544,7 +1662,8 @@
     ],
     "correct": 2,
     "explanation": "Az iraki háború időszaka: 2003–2011.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#119",
@@ -1557,7 +1676,8 @@
     ],
     "correct": 0,
     "explanation": "A szembenálló felek: Egyesült Államok vezette koalíció, illetve Irak.",
-    "topic": "háborúk"
+    "topic": "háborúk",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#120",
@@ -1570,7 +1690,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: XVI. Lajos",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#121",
@@ -1583,7 +1704,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: a fegyvercsövek túlmelegedése",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#122",
@@ -1596,7 +1718,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: i.e. 1330 körül",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#123",
@@ -1609,7 +1732,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Párizs",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#124",
@@ -1622,7 +1746,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Az Adria kapuja",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#125",
@@ -1635,7 +1760,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 13. század",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#126",
@@ -1648,7 +1774,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 47%",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#127",
@@ -1661,7 +1788,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a kínai nagy fal szabad szemmel látható a világűrből",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#128",
@@ -1674,7 +1802,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a téli időjárásra következtettek belőle",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#129",
@@ -1687,7 +1816,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 62.",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#130",
@@ -1700,7 +1830,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 712",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#131",
@@ -1713,7 +1844,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: A fegyelmezetlen gyermek megrendszabályozásának hatásos eszköze a verés",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#132",
@@ -1726,7 +1858,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: baszk nyelv",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#133",
@@ -1739,7 +1872,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: tíz",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#134",
@@ -1752,7 +1886,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Csehszlovákia",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#135",
@@ -1765,7 +1900,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1307",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#136",
@@ -1778,7 +1914,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Trinidad és Tobagó",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#137",
@@ -1791,7 +1928,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: fegyvereket",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#138",
@@ -1804,7 +1942,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1954. január 20-án",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#139",
@@ -1817,7 +1956,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Candide",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#140",
@@ -1830,7 +1970,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 800 ezer",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#141",
@@ -1843,7 +1984,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: kb. 3,3 millió",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#142",
@@ -1856,7 +1998,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 390 ezer",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#143",
@@ -1869,7 +2012,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 77 km",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#144",
@@ -1882,7 +2026,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 321 méter",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#145",
@@ -1895,7 +2040,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Bologna",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#146",
@@ -1908,7 +2054,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1933",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#147",
@@ -1921,7 +2068,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: hét",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#148",
@@ -1934,7 +2082,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: euskara",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#149",
@@ -1947,7 +2096,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: ékszerészek",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#150",
@@ -1960,7 +2110,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: XIII. Lajos",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#151",
@@ -1973,7 +2124,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: kb. 188.000",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#152",
@@ -1986,7 +2138,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Guatemala",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#153",
@@ -1999,7 +2152,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: nyomdászat",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#154",
@@ -2012,7 +2166,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Delaware",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#155",
@@ -2025,7 +2180,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1941",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#156",
@@ -2038,7 +2194,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 22",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#157",
@@ -2051,7 +2208,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: kb. 6800 kilométer",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#158",
@@ -2064,7 +2222,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Hidas-bérc",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#159",
@@ -2077,7 +2236,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1947",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#160",
@@ -2090,7 +2250,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: kb. 1 hónap",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#161",
@@ -2103,7 +2264,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: lengyel",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#162",
@@ -2116,7 +2278,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Cremona",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#163",
@@ -2129,7 +2292,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Egyesült Államok",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#164",
@@ -2142,7 +2306,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Grúzia",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#165",
@@ -2155,7 +2320,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1241",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#166",
@@ -2168,7 +2334,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1808",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#167",
@@ -2181,7 +2348,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Oslo",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#168",
@@ -2194,7 +2362,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1993",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#169",
@@ -2207,7 +2376,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 828 méter",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#170",
@@ -2220,7 +2390,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 2075. július 13.",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#171",
@@ -2233,7 +2404,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: olasz",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#172",
@@ -2246,7 +2418,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: sütőpor",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#173",
@@ -2259,7 +2432,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: kb. 850 (1170 körül kezdték)",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#174",
@@ -2272,7 +2446,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Párizs",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#175",
@@ -2285,7 +2460,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Monaco",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#176",
@@ -2298,7 +2474,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Kína",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#177",
@@ -2311,7 +2488,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 2011",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#178",
@@ -2324,7 +2502,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: London",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#179",
@@ -2337,7 +2516,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: új-zélandi",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#180",
@@ -2350,7 +2530,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Vilnius",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#181",
@@ -2363,7 +2544,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1558–1603",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#182",
@@ -2376,7 +2558,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1920",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#183",
@@ -2389,7 +2572,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1974",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#184",
@@ -2402,7 +2586,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: VII. kerület",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#185",
@@ -2415,7 +2600,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Peru",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#186",
@@ -2428,7 +2614,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 8 (1994-ben)",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#187",
@@ -2441,7 +2628,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 11 ezer méter",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#188",
@@ -2454,7 +2642,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Egyesült Királyság",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#189",
@@ -2467,7 +2656,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1991",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#190",
@@ -2480,7 +2670,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: adócsalás",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#191",
@@ -2493,7 +2684,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: egy kínai gyöngyárustól",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#192",
@@ -2506,7 +2698,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Sydney",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#193",
@@ -2519,7 +2712,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Szovjetunió",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#194",
@@ -2532,7 +2726,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1965–1973",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#195",
@@ -2545,7 +2740,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: holland",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#196",
@@ -2558,7 +2754,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: szamár",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#197",
@@ -2571,7 +2768,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: tüdőrák",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#198",
@@ -2584,7 +2782,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Elmegyek",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#199",
@@ -2597,7 +2796,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Ausztrália",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#200",
@@ -2610,7 +2810,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Olaszország",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#201",
@@ -2623,7 +2824,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 1971",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#202",
@@ -2636,7 +2838,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Tiltott Város",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#203",
@@ -2649,7 +2852,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: róka",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#204",
@@ -2662,7 +2866,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Rock Around the Clock",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#205",
@@ -2675,7 +2880,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1990–2000",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#206",
@@ -2688,7 +2894,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1910",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#207",
@@ -2701,7 +2908,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: A Juliánus naptárban több szökőév van",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#208",
@@ -2714,7 +2922,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Franciaország átvette a vezető szerepet India gyarmatosításában",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#209",
@@ -2727,7 +2936,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: –35 °C",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#210",
@@ -2740,7 +2950,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: kb. 2,8 millióan",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#211",
@@ -2753,7 +2964,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Koszovó",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#212",
@@ -2766,7 +2978,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 437 nap",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#213",
@@ -2779,7 +2992,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Texas",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   },
   {
     "id": "világtörténelem#214",
@@ -2792,7 +3006,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: sasok földje",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   },
   {
     "id": "világtörténelem#215",
@@ -2805,7 +3020,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1821",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "nehéz"
   },
   {
     "id": "világtörténelem#216",
@@ -2818,6 +3034,7 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: soha nem fogyasztott alkoholt",
-    "topic": "világtörténelem"
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
   }
 ]
