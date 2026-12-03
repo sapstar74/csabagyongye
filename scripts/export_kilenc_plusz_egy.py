@@ -11,7 +11,7 @@ Háromféle játék van:
 - párok: tíz kérdés, az 1–6., 2–7., 3–8., 4–9. és 5–10. válasz párt alkot;
 - összeolvasva (külön kártya a felületen): kilenc kérdés a kérdésbankból, a
   válaszok kezdőbetűi felülről lefelé összeolvasva egy kilencbetűs szót adnak,
-  a +1 kérdés válasza maga a szó.
+  a +1 kérdés a kirakott szóról kérdez egy kevésbé ismert dolgot.
 
 Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyhatók):
 
@@ -26,11 +26,12 @@ Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyható
 
     # azonosító | SZÓ | megjegyzés            fejléc (a szó kilenc betű, kétjegyű mássalhangzó nélkül)
     @kérdésbank-azonosító | kérdés | elfogadott;…   a bankból vett kérdés (pl. @regények#72)
-    + kérdés | válasz | elfogadott;…          a +1 kérdés, válasza maga a szó
+    + kérdés | válasz | elfogadott;…          a +1 kérdés: a kirakott szóról, kevésbé ismert tényre
 
 A bankból jön a válasz (a helyes lehetőség), a kép és a magyarázat; a kérdés
 szövege átírható (üresen a bank szövege marad). Az 1–3. kérdés könnyű, a 4–6.
-közepes, a 7–9. nehéz – ebben a sorrendben kell felírni. Zenei kérdés nem lehet.
+közepes, a 7–9. nehéz – ebben a sorrendben kell felírni. Zenei kérdés nem lehet, és egy
+játékon belül minden kérdés más témakörből jöjjön. A +1 kérdés a „kirakott szóra” hivatkozik.
 
 "N" = nehéz kérdés (játékonként pontosan kettő). A "kapcsolat" a kiértékelés
 után jelenik meg: összetett szónál maga az összetétel, rejtett listánál a
@@ -194,7 +195,8 @@ def resolve_bank(games: list[dict]) -> list[str]:
 
 
 def validate_ov(g: dict, err) -> None:
-    """Összeolvasva: kilenc betű, a kilenc válasz kezdőbetűje sorban kiadja a szót, a +1 válasza a szó."""
+    """Összeolvasva: kilenc betű, a kilenc válasz kezdőbetűje sorban kiadja a szót, mindegyik más témakörből;
+    a +1 a kirakott szóhoz kapcsolódó, kevésbé ismert tényre kérdez rá (a szót magát nem írhatja ki)."""
     word = g.get("word", "")
     if len(word) != 9 or not word.isalpha() or word != word.upper():
         err(g, f"a szó kilenc nagybetű legyen: {word!r}")
@@ -211,11 +213,14 @@ def validate_ov(g: dict, err) -> None:
             err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűvel kezdődik")
         elif a[:2].lower() in DIGRAPHS:
             err(g, f"{i + 1}. ({level}): a(z) {a!r} kétjegyű betűvel ({a[:2]}) kezdődik, nem {letter}-vel")
+    topics = [it["id"].split("#")[0] for it in g["items"] if "id" in it]
+    for t in sorted({t for t in topics if topics.count(t) > 1}):
+        err(g, f"egy témakörből csak egy kérdés lehet, a(z) {t} {topics.count(t)}-szer szerepel")
     closer = g.get("closer")
     if not closer:
         err(g, "hiányzik a +1 kérdés (+ …)")
-    elif normalize(closer["a"][0]) != normalize(word):
-        err(g, f"a +1 válasza maga a szó legyen ({word}), nem {closer['a'][0]!r}")
+    elif normalize(word) in normalize(closer["q"]) or normalize(closer["a"][0]) == normalize(word):
+        err(g, f"a +1 a kirakott szóról kérdezzen, de ne árulja el és ne maga a szó legyen ({word})")
 
 
 def validate(games: list[dict]) -> list[str]:

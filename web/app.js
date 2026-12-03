@@ -563,11 +563,11 @@
 
   /* ---------- Összeolvasva ---------- */
   // Kilenc kérdés a kérdésbankból (1–3. könnyű, 4–6. közepes, 7–9. nehéz); a válaszok kezdőbetűi
-  // felülről lefelé egy kilencbetűs szót adnak, a +1 kérdés válasza maga a szó. Az összevetés
+  // felülről lefelé egy kilencbetűs szót adnak, a +1 a kirakott szóról kérdez. Az összevetés
   // elnézőbb a 9+1-nél: kis elgépelést is elfogad, mint a 3. blokk (a válaszok a bankból jönnek).
   var OV = 'összeolvasva';
   var OV_RULE = 'Kilenc kérdés: a válaszok kezdőbetűi felülről lefelé összeolvasva egy kilencbetűs szót adnak. ' +
-    'Az 1–3. kérdés könnyű, a 4–6. közepes, a 7–9. nehéz. A +1 kérdés válasza maga a szó.';
+    'Az 1–3. kérdés könnyű, a 4–6. közepes, a 7–9. nehéz, mindegyik más témakörből. A +1 kérdés a kirakott szóról szól.';
   var OV_LEVELS = ['Könnyű', 'Közepes', 'Nehéz'];
   // A beírt válasz kezdőbetűje (a névelőt átugorja); ezt mutatja a betűsor játék közben.
   function ovLetter(s) {
