@@ -425,8 +425,7 @@
   function nickHTML() {
     if (!STATS.on) return '';
     return '<div class="nick"><label for="nick">Becenév <small>(nem kötelező)</small></label>' +
-      '<input id="nick" maxlength="40" autocomplete="nickname" spellcheck="false" value="' + esc(STATS.nick()) + '" placeholder="pl. Csaba">' +
-      '<p class="hint">A játékok végén az eredmény statisztikához eljut a szerkesztőhöz – ha megadsz becenevet, azzal együtt.</p></div>';
+      '<input id="nick" maxlength="40" autocomplete="nickname" spellcheck="false" value="' + esc(STATS.nick()) + '" placeholder="pl. Csaba"></div>';
   }
 
   /* ---------- eredmény ---------- */
