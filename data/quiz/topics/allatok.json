@@ -583,5 +583,100 @@
     "correct": 0,
     "explanation": "A trogon a trogonalakúak rendjébe tartozó, élénk színű trópusi madár, amely Amerika, Afrika és Ázsia esőerdeiben él. Legismertebb képviselője a quetzal, Guatemala nemzeti madara.",
     "topic": "állatok"
+  },
+  {
+    "id": "állatok#45",
+    "question": "Melyik nagymacska hímjét díszíti dús sörény?",
+    "options": [
+      "oroszlán",
+      "tigris",
+      "leopárd",
+      "jaguár"
+    ],
+    "correct": 0,
+    "explanation": "A macskafélék közül csak a hím oroszlánnak van sörénye.",
+    "topic": "állatok",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#46",
+    "question": "Melyik a legnagyobb ma élő szárazföldi állat?",
+    "options": [
+      "elefánt",
+      "víziló",
+      "orrszarvú",
+      "zsiráf"
+    ],
+    "correct": 0,
+    "explanation": "A legnagyobb szárazföldi állat az afrikai szavannai elefánt.",
+    "topic": "állatok",
+    "accept": [
+      "afrikai elefánt",
+      "szavannai elefánt"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#47",
+    "question": "Milyen állat Vuk, Fekete István regényének hőse?",
+    "options": [
+      "róka",
+      "farkas",
+      "borz",
+      "nyúl"
+    ],
+    "correct": 0,
+    "explanation": "Vuk kis róka, Fekete István 1965-ös regényéből rajzfilm is készült.",
+    "topic": "állatok",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#48",
+    "question": "Melyik tengeri emlős tájékozódik ultrahanggal, és híres a játékosságáról?",
+    "options": [
+      "fóka",
+      "delfin",
+      "rozmár",
+      "lamantin"
+    ],
+    "correct": 1,
+    "explanation": "A delfinek visszhangos helymeghatározással (echolokációval) tájékozódnak.",
+    "topic": "állatok",
+    "accept": [
+      "palackorrú delfin"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#49",
+    "question": "Melyik a legnagyobb termetű macskaféle?",
+    "options": [
+      "oroszlán",
+      "jaguár",
+      "tigris",
+      "puma"
+    ],
+    "correct": 2,
+    "explanation": "A szibériai (amuri) tigris a legnagyobb élő macskaféle.",
+    "topic": "állatok",
+    "accept": [
+      "szibériai tigris",
+      "amuri tigris"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#50",
+    "question": "Melyik röpképtelen madár szerepel a kenguru mellett Ausztrália címerében?",
+    "options": [
+      "emu",
+      "kivi",
+      "strucc",
+      "kazuár"
+    ],
+    "correct": 0,
+    "explanation": "Az emu Ausztrália legnagyobb őshonos madara.",
+    "topic": "állatok",
+    "difficulty": "közepes"
   }
 ]

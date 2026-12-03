@@ -936,5 +936,192 @@
     "explanation": "A sirály - Nina Zarecsnaja, aki szerelmes Trigorin íróba, de Trigorin nem szereti őt.",
     "topic": "drámák",
     "difficulty": "nehéz"
+  },
+  {
+    "id": "irodalom#67",
+    "question": "Melyik Homérosznak tulajdonított eposz meséli el egy ithakai király hazatérését a trójai háború után?",
+    "options": [
+      "Odüsszeia",
+      "Iliász",
+      "Aeneis",
+      "Theogonia"
+    ],
+    "correct": 0,
+    "explanation": "Az Odüsszeia Odüsszeusz tízéves bolyongását és hazatérését beszéli el.",
+    "topic": "irodalom",
+    "accept": [
+      "Odysseia"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#68",
+    "question": "Melyik Petőfi-versben szólítja meg a költő a szobájában lakó tyúkot: „Ej, mi a kő! tyúkanyó, kend…”?",
+    "options": [
+      "Anyám tyúkja",
+      "Füstbement terv",
+      "A Tisza",
+      "Szeptember végén"
+    ],
+    "correct": 0,
+    "explanation": "A vers Petőfi édesanyjának tyúkjáról szól, amely a költő szobájában lakott.",
+    "topic": "irodalom",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#69",
+    "question": "Ki Júlia szerelme Shakespeare tragédiájában?",
+    "options": [
+      "Mercutio",
+      "Tybalt",
+      "Rómeó",
+      "Párisz"
+    ],
+    "correct": 2,
+    "explanation": "Rómeó Montague és Júlia Capulet szerelme a két veronai család ellenségeskedése miatt tragikus.",
+    "topic": "irodalom",
+    "accept": [
+      "Romeo",
+      "Romeó"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#70",
+    "question": "Ki fogadja meg Fazekas Mihály művében, hogy háromszor veri vissza Döbrögit?",
+    "options": [
+      "Toldi Miklós",
+      "Kukorica Jancsi",
+      "Háry János",
+      "Lúdas Matyi"
+    ],
+    "correct": 3,
+    "explanation": "Fazekas Mihály Lúdas Matyi című elbeszélő költeménye 1815-ben jelent meg.",
+    "topic": "irodalom",
+    "accept": [
+      "Matyi"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#71",
+    "question": "Melyik Petőfi-verset szavalta el a hagyomány szerint 1848. március 15-én a Nemzeti Múzeum lépcsőjén?",
+    "options": [
+      "Nemzeti dal",
+      "Szózat",
+      "Himnusz",
+      "Föltámadott a tenger"
+    ],
+    "correct": 0,
+    "explanation": "A Nemzeti dal (Talpra magyar…) a forradalom jelképe lett.",
+    "topic": "irodalom",
+    "accept": [
+      "Nemzeti dalt"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#72",
+    "question": "Kiről szól Arany János trilógiája, a nagyfalusi erős legényről?",
+    "options": [
+      "Toldi Miklós",
+      "Kinizsi Pál",
+      "Rózsa Sándor",
+      "Bence"
+    ],
+    "correct": 0,
+    "explanation": "A Toldi (1846) a trilógia első része, majd a Toldi estéje és a Toldi szerelme követte.",
+    "topic": "irodalom",
+    "accept": [
+      "Toldi"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#73",
+    "question": "Melyik mesegyűjtemény kerettörténetében mesél Seherezádé éjszakáról éjszakára a királynak?",
+    "options": [
+      "Dekameron",
+      "Canterburyi mesék",
+      "Pancsatantra",
+      "Ezeregyéjszaka"
+    ],
+    "correct": 3,
+    "explanation": "Seherezádé meséivel halogatja kivégzését; a gyűjteményben szerepel Aladdin és Ali baba története is.",
+    "topic": "irodalom",
+    "accept": [
+      "Ezeregy éjszaka",
+      "Az ezeregyéjszaka meséi"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#74",
+    "question": "Ki írta Az ember tragédiája című drámai költeményt?",
+    "options": [
+      "Vörösmarty Mihály",
+      "Madách Imre",
+      "Katona József",
+      "Kölcsey Ferenc"
+    ],
+    "correct": 1,
+    "explanation": "Madách Imre 1859–1860-ban írta művét, amelyet Arany János segítségével adtak ki.",
+    "topic": "irodalom",
+    "accept": [
+      "Madách"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#75",
+    "question": "Ki Polonius lánya a Hamletben, aki megőrül és vízbe fullad?",
+    "options": [
+      "Ophélia",
+      "Gertrúd",
+      "Cordelia",
+      "Desdemona"
+    ],
+    "correct": 0,
+    "explanation": "Ophélia Hamlet szerelme; halálát Gertrúd királyné meséli el.",
+    "topic": "irodalom",
+    "accept": [
+      "Ophelia",
+      "Ofélia"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "irodalom#76",
+    "question": "Ki írta az Egy mondat a zsarnokságról című verset?",
+    "options": [
+      "Nagy László",
+      "Illyés Gyula",
+      "Pilinszky János",
+      "Weöres Sándor"
+    ],
+    "correct": 1,
+    "explanation": "A vers 1950-ben íródott, de csak 1956. november 2-án jelent meg.",
+    "topic": "irodalom",
+    "accept": [
+      "Illyés"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "irodalom#77",
+    "question": "Melyik Kerekasztal-lovag szerette Arthur király feleségét, Guinevere-t?",
+    "options": [
+      "Lancelot",
+      "Galahad",
+      "Gawain",
+      "Parsifal"
+    ],
+    "correct": 0,
+    "explanation": "Lancelot és Guinevere szerelme Arthur birodalmának bukásához vezetett.",
+    "topic": "irodalom",
+    "accept": [
+      "Lancelot du Lac"
+    ],
+    "difficulty": "közepes"
   }
 ]

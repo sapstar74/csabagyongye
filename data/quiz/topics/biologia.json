@@ -882,5 +882,89 @@
     "correct": 2,
     "explanation": "Helyes válasz: 248 év",
     "topic": "biologia"
+  },
+  {
+    "id": "biológia#68",
+    "question": "Hogyan nevezzük azt a megelőző eljárást, amely legyengített vagy elölt kórokozóval tanítja meg az immunrendszert a védekezésre?",
+    "options": [
+      "altatás",
+      "transzfúzió",
+      "dialízis",
+      "oltás"
+    ],
+    "correct": 3,
+    "explanation": "A védőoltás (vakcina) a szervezet saját immunválaszát készíti fel a kórokozóra.",
+    "topic": "biológia",
+    "accept": [
+      "védőoltás",
+      "vakcina",
+      "vakcináció"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "biológia#69",
+    "question": "Melyik gyógyszercsoportba tartozik a penicillin?",
+    "options": [
+      "fájdalomcsillapító",
+      "antihisztamin",
+      "antibiotikum",
+      "vakcina"
+    ],
+    "correct": 2,
+    "explanation": "A penicillin az első széles körben használt antibiotikum, Alexander Fleming fedezte fel 1928-ban.",
+    "topic": "biológia",
+    "accept": [
+      "antibiotikumok"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "biológia#70",
+    "question": "Melyik hasnyálmirigy-hormon hiánya okozza az 1-es típusú cukorbetegséget?",
+    "options": [
+      "adrenalin",
+      "inzulin",
+      "tiroxin",
+      "kortizol"
+    ],
+    "correct": 1,
+    "explanation": "Az inzulin csökkenti a vércukorszintet; a hasnyálmirigy Langerhans-szigeteiben termelődik.",
+    "topic": "biológia",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "biológia#71",
+    "question": "Hogyan nevezzük a madarakkal foglalkozó tudományágat?",
+    "options": [
+      "herpetológia",
+      "entomológia",
+      "ichtiológia",
+      "ornitológia"
+    ],
+    "correct": 3,
+    "explanation": "Az ornitológia a görög ornisz (madár) szóból kapta nevét.",
+    "topic": "biológia",
+    "accept": [
+      "madártan"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "biológia#72",
+    "question": "Mi a neve az emberi test legnagyobb artériájának, amely a bal kamrából indul?",
+    "options": [
+      "vena cava",
+      "tüdőartéria",
+      "nyaki verőér",
+      "aorta"
+    ],
+    "correct": 3,
+    "explanation": "Az aorta (főverőér) szállítja az oxigéndús vért a szívből a nagy vérkörbe.",
+    "topic": "biológia",
+    "accept": [
+      "főverőér"
+    ],
+    "difficulty": "közepes"
   }
 ]

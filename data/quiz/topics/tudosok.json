@@ -600,5 +600,94 @@
     "explanation": "Karikó Katalin orvostudományi Nobel-díjat kapott.",
     "topic": "tudósok",
     "difficulty": "könnyű"
+  },
+  {
+    "id": "tudósok#43",
+    "question": "Melyik díjat alapította végrendeletében a dinamit feltalálója?",
+    "options": [
+      "Pulitzer-díj",
+      "Kossuth-díj",
+      "Wolf-díj",
+      "Nobel-díj"
+    ],
+    "correct": 3,
+    "explanation": "Alfred Nobel 1895-ös végrendelete alapján 1901 óta adják ki a díjakat.",
+    "topic": "tudósok",
+    "accept": [
+      "Nobel díj",
+      "Nobel"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "tudósok#44",
+    "question": "Melyik magyar fizikus szerkesztette a torziós ingát?",
+    "options": [
+      "Jedlik Ányos",
+      "Bolyai Farkas",
+      "Eötvös Loránd",
+      "Than Károly"
+    ],
+    "correct": 2,
+    "explanation": "Eötvös Loránd torziós ingája a nehézségi erő kis változásait méri; geofizikai kutatásra is használták.",
+    "topic": "tudósok",
+    "accept": [
+      "Eötvös"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#45",
+    "question": "Melyik szirakúzai tudós kiáltotta fürdés közben a híres „Heuréka!” szót?",
+    "options": [
+      "Eukleidész",
+      "Arkhimédész",
+      "Thalész",
+      "Hérón"
+    ],
+    "correct": 1,
+    "explanation": "A legenda szerint Arkhimédész a felhajtóerő elvére jött rá a fürdőkádban.",
+    "topic": "tudósok",
+    "accept": [
+      "Archimédész",
+      "Archimedes",
+      "Arkhimédesz"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#46",
+    "question": "Melyik milétoszi filozófus tanította, hogy minden dolog őseleme a víz?",
+    "options": [
+      "Anaximandrosz",
+      "Hérakleitosz",
+      "Démokritosz",
+      "Thalész"
+    ],
+    "correct": 3,
+    "explanation": "Milétoszi Thalészt tartják az első görög filozófusnak.",
+    "topic": "tudósok",
+    "accept": [
+      "Thalesz",
+      "Thales"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#47",
+    "question": "Melyik 16. századi francia orvos és asztrológus írta négysoros jóslatait a Próféciák című kötetbe?",
+    "options": [
+      "Nostradamus",
+      "Paracelsus",
+      "Kopernikusz",
+      "Tycho Brahe"
+    ],
+    "correct": 0,
+    "explanation": "Michel de Nostredame Próféciák című műve 1555-ben jelent meg.",
+    "topic": "tudósok",
+    "accept": [
+      "Michel de Nostredame"
+    ],
+    "difficulty": "közepes"
   }
 ]

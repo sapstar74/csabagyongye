@@ -1766,5 +1766,195 @@
     "correct": 1,
     "explanation": "Helyes válasz: lengyel",
     "topic": "természettudomány"
+  },
+  {
+    "id": "természettudomány#136",
+    "question": "Melyik a Föld legnagyobb területű országa?",
+    "options": [
+      "Kanada",
+      "Kína",
+      "Oroszország",
+      "Egyesült Államok"
+    ],
+    "correct": 2,
+    "explanation": "Oroszország területe mintegy 17 millió km², ezzel messze a legnagyobb ország.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#137",
+    "question": "Melyik kémiai elem adja a levegő mintegy ötödét, és nélkülözhetetlen a légzéshez?",
+    "options": [
+      "nitrogén",
+      "oxigén",
+      "hidrogén",
+      "argon"
+    ],
+    "correct": 1,
+    "explanation": "A levegő kb. 21%-a oxigén (vegyjele O), a légzéshez és az égéshez szükséges.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#138",
+    "question": "Melyik hegységben emelkedik a Mont Blanc?",
+    "options": [
+      "Pireneusok",
+      "Alpok",
+      "Kárpátok",
+      "Appenninek"
+    ],
+    "correct": 1,
+    "explanation": "A Mont Blanc (kb. 4800 m) az Alpok és Nyugat-Európa legmagasabb csúcsa.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#139",
+    "question": "Hogy hívták a kutyát, amely 1957-ben a Szputnyik–2 fedélzetén elsőként jutott Föld körüli pályára?",
+    "options": [
+      "Belka",
+      "Sztrelka",
+      "Lajka",
+      "Muska"
+    ],
+    "correct": 2,
+    "explanation": "Lajka szovjet űrkutya volt; a repülést nem élte túl.",
+    "topic": "természettudomány",
+    "accept": [
+      "Laika"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#140",
+    "question": "Ki lépett elsőként a Hold felszínére 1969-ben?",
+    "options": [
+      "Buzz Aldrin",
+      "Jurij Gagarin",
+      "Neil Armstrong",
+      "Michael Collins"
+    ],
+    "correct": 2,
+    "explanation": "Az Apollo–11 parancsnoka 1969. július 21-én (UTC) lépett a Holdra.",
+    "topic": "természettudomány",
+    "accept": [
+      "Armstrong"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#141",
+    "question": "Melyik folyó szeli ketté Budapestet?",
+    "options": [
+      "Duna",
+      "Tisza",
+      "Dráva",
+      "Rába"
+    ],
+    "correct": 0,
+    "explanation": "A Duna Európa második leghosszabb folyója, Budán és Pesten át folyik.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#142",
+    "question": "Melyik Európa legmagasabb működő vulkánja, Szicília keleti partján?",
+    "options": [
+      "Vezúv",
+      "Stromboli",
+      "Etna",
+      "Hekla"
+    ],
+    "correct": 2,
+    "explanation": "Az Etna kb. 3300 méter magas, és Európa egyik legaktívabb vulkánja.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#143",
+    "question": "Melyik kontinensen található a Déli-sark?",
+    "options": [
+      "Ausztrália",
+      "Dél-Amerika",
+      "Antarktisz",
+      "Afrika"
+    ],
+    "correct": 2,
+    "explanation": "Az Antarktisz a Föld leghidegebb és legszelesebb kontinense; állandó lakossága nincs.",
+    "topic": "természettudomány",
+    "accept": [
+      "Antarktika",
+      "Antarktida"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#144",
+    "question": "Melyik német fizikusról nevezték el az elektromos ellenállás mértékegységét?",
+    "options": [
+      "Volta",
+      "Ohm",
+      "Ampère",
+      "Siemens"
+    ],
+    "correct": 1,
+    "explanation": "Georg Simon Ohm fogalmazta meg a feszültség, az áram és az ellenállás összefüggését (Ohm-törvény).",
+    "topic": "természettudomány",
+    "accept": [
+      "Georg Ohm",
+      "Georg Simon Ohm"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#145",
+    "question": "Melyik görög matematikus foglalta össze a geometriát az Elemek című művében?",
+    "options": [
+      "Püthagorasz",
+      "Arkhimédész",
+      "Eukleidész",
+      "Thalész"
+    ],
+    "correct": 2,
+    "explanation": "Eukleidész (Euklidész) Elemek című munkája két évezredig a geometria tankönyve volt.",
+    "topic": "természettudomány",
+    "accept": [
+      "Euklidész",
+      "Euklides",
+      "Euclid"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#146",
+    "question": "Melyik szigetországban található a Geysir hőforrás és a Vatnajökull gleccser?",
+    "options": [
+      "Norvégia",
+      "Izland",
+      "Új-Zéland",
+      "Grönland"
+    ],
+    "correct": 1,
+    "explanation": "Izland vulkanikus sziget; a gejzír szó is az izlandi Geysir nevéből ered.",
+    "topic": "természettudomány",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#147",
+    "question": "Mi Izland fővárosa?",
+    "options": [
+      "Akureyri",
+      "Tórshavn",
+      "Reykjavík",
+      "Nuuk"
+    ],
+    "correct": 2,
+    "explanation": "Reykjavík a világ legészakibb fővárosa.",
+    "topic": "természettudomány",
+    "accept": [
+      "Reykjavik"
+    ],
+    "difficulty": "közepes"
   }
 ]

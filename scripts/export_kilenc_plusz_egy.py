@@ -196,7 +196,7 @@ def resolve_bank(games: list[dict]) -> list[str]:
             if q.topic in OV_EXCLUDED:
                 errors.append(f"{g['id']}: a(z) {meta.name if meta else q.topic} témakörből nem lehet kérdés: {ref}")
             answer = q.correct_text
-            accepted = [answer, re.sub(r"\s*\([^)]*\)", "", answer)] + it.pop("alts")
+            accepted = [answer, re.sub(r"\s*\([^)]*\)", "", answer)] + q.aliases.get(answer, []) + it.pop("alts")
             seen: set[str] = set()
             it["a"] = [a for a in accepted if a and not (normalize(a) in seen or seen.add(normalize(a)))]
             it["q"] = it["q"] or q.text

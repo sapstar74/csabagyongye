@@ -908,5 +908,40 @@
     "correct": 0,
     "explanation": "Porkoláb Miklós (1937–) magyar származású fizikus, Budapesten született. A MIT professzora, a fúziós energia kutatásának világszínvonalú szakértője, 2016-ban a Magyar Tudományos Akadémia külső tagjává választották.",
     "topic": "híres_magyarok"
+  },
+  {
+    "id": "híres magyarok#70",
+    "question": "Ki szerezte a magyar Himnusz zenéjét?",
+    "options": [
+      "Liszt Ferenc",
+      "Erkel Ferenc",
+      "Kodály Zoltán",
+      "Egressy Béni"
+    ],
+    "correct": 1,
+    "explanation": "Kölcsey Ferenc versét Erkel Ferenc zenésítette meg 1844-ben.",
+    "topic": "híres magyarok",
+    "accept": [
+      "Erkel"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "híres magyarok#71",
+    "question": "Melyik főúri család kastélya áll Fertődön, a „magyar Versailles”-ban?",
+    "options": [
+      "Batthyány",
+      "Esterházy",
+      "Festetics",
+      "Pálffy"
+    ],
+    "correct": 1,
+    "explanation": "A fertődi kastélyt Esterházy „Fényes” Miklós herceg építtette ki; Haydn évtizedekig itt dolgozott.",
+    "topic": "híres magyarok",
+    "accept": [
+      "Esterházy család",
+      "Eszterházy"
+    ],
+    "difficulty": "közepes"
   }
 ]

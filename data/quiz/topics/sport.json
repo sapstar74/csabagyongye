@@ -661,5 +661,71 @@
     "correct": 0,
     "explanation": "Svédország az 1958-as hazai világbajnokság döntőjében, a solnai Råsunda Stadionban 5–2-re kikapott Brazíliától; a 17 éves Pelé kétszer volt eredményes. Ez máig a svéd válogatott legjobb VB-szereplése, és az egyetlen döntő, amelyet a rendező elveszített. (Brazília 1950-es hazai veresége, a „Maracanazo” nem döntő, hanem a négyes döntő csoport utolsó meccse volt; Svájc 1954-ben, Chile 1962-ben rendezett.)",
     "topic": "sport"
+  },
+  {
+    "id": "sport#51",
+    "question": "Melyik görögországi szentélykörzetben rendezték az ókori olimpiai játékokat Zeusz tiszteletére?",
+    "options": [
+      "Delphoi",
+      "Olümpia",
+      "Korinthosz",
+      "Spárta"
+    ],
+    "correct": 1,
+    "explanation": "Az ókori olimpiai játékok helyszíne a peloponnészoszi Olümpia volt.",
+    "topic": "sport",
+    "accept": [
+      "Olimpia",
+      "Olympia"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#52",
+    "question": "Melyik sportág foglalja magában a futó-, ugró- és dobószámokat?",
+    "options": [
+      "öttusa",
+      "torna",
+      "triatlon",
+      "atlétika"
+    ],
+    "correct": 3,
+    "explanation": "Az atlétika a futó-, ugró-, dobó- és összetett számok gyűjtőneve.",
+    "topic": "sport",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#53",
+    "question": "Melyik brazil városban rendezték a 2016-os nyári olimpiai játékokat?",
+    "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brazíliaváros",
+      "Salvador"
+    ],
+    "correct": 0,
+    "explanation": "A 2016-os nyári olimpia Dél-Amerika első olimpiája volt, Rio de Janeiróban.",
+    "topic": "sport",
+    "accept": [
+      "Rio"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#54",
+    "question": "Melyik sportágban versenyeznek egypárevezős, kétpárevezős és kormányos nyolcas hajóval?",
+    "options": [
+      "kajak-kenu",
+      "evezés",
+      "vitorlázás",
+      "sárkányhajó"
+    ],
+    "correct": 1,
+    "explanation": "Az evezésben a versenyzők háttal ülnek a haladási iránynak.",
+    "topic": "sport",
+    "accept": [
+      "evezős sport"
+    ],
+    "difficulty": "könnyű"
   }
 ]

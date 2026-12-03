@@ -1498,5 +1498,132 @@
     "topic": "mitológia",
     "sub": "japan",
     "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#100",
+    "question": "Melyik görög hős ötlete volt a trójai faló, és ki bolyongott tíz évig hazafelé Ithakába?",
+    "options": [
+      "Odüsszeusz",
+      "Akhilleusz",
+      "Agamemnón",
+      "Menelaosz"
+    ],
+    "correct": 0,
+    "explanation": "Odüsszeusz ithakai király cselével, a fa lóval esett el Trója; hazaútját az Odüsszeia meséli el.",
+    "topic": "mitológia",
+    "accept": [
+      "Odüsszeusz",
+      "Odysseus",
+      "Ulixész"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "mitológia#101",
+    "question": "Melyik görög hős egyetlen sebezhető pontja a sarka?",
+    "options": [
+      "Héraklész",
+      "Perszeusz",
+      "Akhilleusz",
+      "Thészeusz"
+    ],
+    "correct": 2,
+    "explanation": "Thetisz a Sztüx vizébe mártotta fiát, csak a sarkánál fogta – Párisz nyila ott sebezte halálra.",
+    "topic": "mitológia",
+    "accept": [
+      "Achilles",
+      "Akhilleus",
+      "Achilleusz"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "mitológia#102",
+    "question": "Melyik kígyóhajú szörny tekintete változtatta kővé azt, aki ránézett?",
+    "options": [
+      "Kharübdisz",
+      "Szküllé",
+      "Medusza",
+      "Kimaira"
+    ],
+    "correct": 2,
+    "explanation": "Medusza a gorgók egyike volt; Perszeusz vágta le a fejét.",
+    "topic": "mitológia",
+    "accept": [
+      "Medúza",
+      "Meduza"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "mitológia#103",
+    "question": "Ki zuhant a tengerbe, mert viaszból ragasztott szárnya megolvadt, amikor túl közel repült a Naphoz?",
+    "options": [
+      "Daidalosz",
+      "Phaethón",
+      "Ikarosz",
+      "Bellerophón"
+    ],
+    "correct": 2,
+    "explanation": "Ikarosz apja, Daidalosz készítette a szárnyakat a krétai menekülésükhöz.",
+    "topic": "mitológia",
+    "accept": [
+      "Ikarusz",
+      "Icarus"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "mitológia#104",
+    "question": "Melyik egyiptomi isten az alvilág ura, Ízisz férje és Hórusz apja?",
+    "options": [
+      "Ré",
+      "Ozirisz",
+      "Anubisz",
+      "Széth"
+    ],
+    "correct": 1,
+    "explanation": "Oziriszt testvére, Széth ölte meg; Ízisz támasztotta fel, és az alvilág bírája lett.",
+    "topic": "mitológia",
+    "accept": [
+      "Osiris",
+      "Oziris"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "mitológia#105",
+    "question": "Melyik legendás szigetország süllyedt el Platón szerint egyetlen nap és éjszaka alatt?",
+    "options": [
+      "Hüperbóreia",
+      "Atlantisz",
+      "Lemúria",
+      "Ogügia"
+    ],
+    "correct": 1,
+    "explanation": "Atlantiszt Platón a Timaiosz és a Kritiasz című dialógusban írja le.",
+    "topic": "mitológia",
+    "accept": [
+      "Atlantis"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "mitológia#106",
+    "question": "Melyik sziget volt Odüsszeusz hazája és királysága?",
+    "options": [
+      "Kréta",
+      "Rodosz",
+      "Szamosz",
+      "Ithaka"
+    ],
+    "correct": 3,
+    "explanation": "Odüsszeusz húsz év után tért haza Ithakára Pénelopéhoz.",
+    "topic": "mitológia",
+    "accept": [
+      "Ithaké",
+      "Itaka"
+    ],
+    "difficulty": "közepes"
   }
 ]

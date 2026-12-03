@@ -440,5 +440,22 @@
     "correct": 1,
     "explanation": "Helyes válasz: 1959",
     "topic": "politika"
+  },
+  {
+    "id": "politika#34",
+    "question": "Mi 2002 óta Németország, Franciaország és Olaszország közös pénzneme?",
+    "options": [
+      "ECU",
+      "euró",
+      "dollár",
+      "frank"
+    ],
+    "correct": 1,
+    "explanation": "Az eurót 1999-ben vezették be számlapénzként, 2002 óta van készpénzként forgalomban.",
+    "topic": "politika",
+    "accept": [
+      "euro"
+    ],
+    "difficulty": "könnyű"
   }
 ]

@@ -3036,5 +3036,233 @@
     "explanation": "Helyes válasz: soha nem fogyasztott alkoholt",
     "topic": "világtörténelem",
     "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#217",
+    "question": "Melyik birodalom foglalta el 1453-ban Konstantinápolyt?",
+    "options": [
+      "Oszmán Birodalom",
+      "Mongol Birodalom",
+      "Perzsa Birodalom",
+      "Arab Kalifátus"
+    ],
+    "correct": 0,
+    "explanation": "II. Mehmed oszmán szultán 1453-ban vette be Konstantinápolyt, véget vetve a Bizánci Birodalomnak.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Oszmán-Török Birodalom",
+      "Török Birodalom",
+      "oszmánok"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#218",
+    "question": "Melyik angol városban működik a Cambridge-dzsel vetélkedő legrégebbi angol nyelvű egyetem?",
+    "options": [
+      "Oxford",
+      "London",
+      "Bath",
+      "York"
+    ],
+    "correct": 0,
+    "explanation": "Az Oxfordi Egyetem a legrégebbi angol nyelvű egyetem; a 11–12. század óta folyik ott oktatás.",
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#219",
+    "question": "Melyik ország területén állnak a gízai piramisok?",
+    "options": [
+      "Egyiptom",
+      "Szudán",
+      "Líbia",
+      "Mexikó"
+    ],
+    "correct": 0,
+    "explanation": "A gízai piramisok Kairó mellett, Egyiptomban állnak.",
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#220",
+    "question": "Melyik várost alapította a monda szerint Romulus és Remus?",
+    "options": [
+      "Athén",
+      "Róma",
+      "Karthágó",
+      "Trója"
+    ],
+    "correct": 1,
+    "explanation": "A hagyomány szerint Rómát i. e. 753-ban alapította Romulus.",
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#221",
+    "question": "Ki vezette a bolsevikokat az 1917-es októberi orosz forradalomban?",
+    "options": [
+      "Lenin",
+      "Sztálin",
+      "Trockij",
+      "Kerenszkij"
+    ],
+    "correct": 0,
+    "explanation": "Vlagyimir Iljics Lenin vezetésével vették át a hatalmat a bolsevikok 1917 novemberében (régi naptár szerint októberben).",
+    "topic": "világtörténelem",
+    "accept": [
+      "Vlagyimir Iljics Lenin",
+      "Vlagyimir Lenin"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#222",
+    "question": "Melyik francia császár szenvedett végső vereséget Waterloonál 1815-ben?",
+    "options": [
+      "Napóleon",
+      "XIV. Lajos",
+      "III. Napóleon",
+      "Nagy Károly"
+    ],
+    "correct": 0,
+    "explanation": "I. Napóleont Waterloo után Szent Ilona szigetére száműzték.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Bonaparte Napóleon",
+      "Napóleon Bonaparte",
+      "I. Napóleon"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#223",
+    "question": "Mi a mai neve a Boszporusz partján fekvő egykori Konstantinápolynak?",
+    "options": [
+      "Isztambul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
+    ],
+    "correct": 0,
+    "explanation": "Az 1453-ban oszmán kézre került város hivatalosan 1930 óta viseli az Isztambul nevet.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Istanbul"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#224",
+    "question": "Melyik óceánjáró süllyedt el 1912-ben első útján, jéghegynek ütközve?",
+    "options": [
+      "Lusitania",
+      "Britannic",
+      "Carpathia",
+      "Titanic"
+    ],
+    "correct": 3,
+    "explanation": "A Titanic 1912. április 15-én süllyedt el; több mint 1500 ember halt meg.",
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#225",
+    "question": "Melyik angol király a harmadik keresztes hadjárat vezéralakja, akit bátorságáért neveztek el?",
+    "options": [
+      "Földnélküli János",
+      "Oroszlánszívű Richárd",
+      "Hitvalló Edward",
+      "Hódító Vilmos"
+    ],
+    "correct": 1,
+    "explanation": "I. (Oroszlánszívű) Richárd 1189–1199 között uralkodott; a harmadik keresztes hadjáratban Szaladin ellen harcolt.",
+    "topic": "világtörténelem",
+    "accept": [
+      "I. Richárd",
+      "Oroszlánszívű"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#226",
+    "question": "Melyik földközi-tengeri szigetre száműzték először Napóleont 1814-ben?",
+    "options": [
+      "Elba",
+      "Korzika",
+      "Szent Ilona",
+      "Szardínia"
+    ],
+    "correct": 0,
+    "explanation": "Napóleon 1815-ben megszökött Elbáról; a száz nap után Szent Ilonára száműzték.",
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#227",
+    "question": "Melyik német városban vonták felelősségre a náci háborús főbűnösöket 1945–1946-ban?",
+    "options": [
+      "München",
+      "Berlin",
+      "Nürnberg",
+      "Lipcse"
+    ],
+    "correct": 2,
+    "explanation": "A nürnbergi Nemzetközi Katonai Törvényszék 12 vádlottat ítélt halálra.",
+    "topic": "világtörténelem",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#228",
+    "question": "Melyik folyó mentén vívtak tizenkét csatát az első világháborúban az olasz és az osztrák–magyar hadsereg között?",
+    "options": [
+      "Piave",
+      "Pó",
+      "Isonzó",
+      "Adige"
+    ],
+    "correct": 2,
+    "explanation": "Az Isonzó-front 1915–1917 között a Monarchia egyik fő hadszíntere volt.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Isonzo",
+      "Soča"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#229",
+    "question": "Melyik szibériai csodatevő volt nagy befolyással II. Miklós cár családjára, mígnem 1916-ban meggyilkolták?",
+    "options": [
+      "Potyomkin",
+      "Raszputyin",
+      "Pobedonoszcev",
+      "Kerenszkij"
+    ],
+    "correct": 1,
+    "explanation": "Grigorij Raszputyin a vérzékeny trónörökös gyógyítójaként került a cári udvar közelébe.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Grigorij Raszputyin",
+      "Rasputin"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#230",
+    "question": "Melyik japán városra dobták le a második atombombát 1945. augusztus 9-én?",
+    "options": [
+      "Nagaszaki",
+      "Hirosima",
+      "Kokura",
+      "Oszaka"
+    ],
+    "correct": 0,
+    "explanation": "Hirosima után három nappal Nagaszakit érte atomtámadás; Japán augusztus 15-én jelentette be a kapitulációt.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Nagasaki"
+    ],
+    "difficulty": "közepes"
   }
 ]

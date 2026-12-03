@@ -1160,5 +1160,137 @@
     "explanation": "Helyes válasz: 1946-ban",
     "topic": "magyar_tortenelm",
     "difficulty": "nehéz"
+  },
+  {
+    "id": "magyar történelem#83",
+    "question": "Melyik államalakulat jött létre az 1867-es kiegyezéssel?",
+    "options": [
+      "Osztrák–Magyar Monarchia",
+      "Német-római Birodalom",
+      "Habsburg Birodalom",
+      "Magyar Királyság"
+    ],
+    "correct": 0,
+    "explanation": "Az 1867-es kiegyezés hozta létre a dualista Osztrák–Magyar Monarchiát, amely 1918-ig állt fenn.",
+    "topic": "magyar történelem",
+    "accept": [
+      "Osztrák-Magyar Monarchia",
+      "Monarchia"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#84",
+    "question": "Melyik várat védte meg Dobó István 1552-ben a török ostrom ellen?",
+    "options": [
+      "Szigetvár",
+      "Eger",
+      "Temesvár",
+      "Kőszeg"
+    ],
+    "correct": 1,
+    "explanation": "Dobó István és mintegy kétezer védő 1552-ben visszaverte a török ostromot Egerben.",
+    "topic": "magyar történelem",
+    "accept": [
+      "egri vár"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#85",
+    "question": "Mi a neve II. András 1222-ben kiadott, a nemesség jogait rögzítő oklevelének?",
+    "options": [
+      "Tripartitum",
+      "Pragmatica sanctio",
+      "Aranybulla",
+      "Ősiségi törvény"
+    ],
+    "correct": 2,
+    "explanation": "Az Aranybulla nevét aranyból készült függőpecsétjéről kapta.",
+    "topic": "magyar történelem",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#86",
+    "question": "Ki vezette az 1703–1711-es szabadságharcot a Habsburgok ellen?",
+    "options": [
+      "Thököly Imre",
+      "Rákóczi Ferenc",
+      "Bocskai István",
+      "Bethlen Gábor"
+    ],
+    "correct": 1,
+    "explanation": "II. Rákóczi Ferenc kuruc szabadságharca a szatmári békével zárult.",
+    "topic": "magyar történelem",
+    "accept": [
+      "II. Rákóczi Ferenc",
+      "Rákóczi"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#87",
+    "question": "Hol szenvedett döntő vereséget II. Lajos serege a törököktől 1526-ban?",
+    "options": [
+      "Mohács",
+      "Várna",
+      "Nikápoly",
+      "Rigómező"
+    ],
+    "correct": 0,
+    "explanation": "Az 1526. augusztus 29-i mohácsi csatában a király is életét vesztette.",
+    "topic": "magyar történelem",
+    "accept": [
+      "mohácsi csata"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#88",
+    "question": "Ki vezette az 1514-es parasztháborút?",
+    "options": [
+      "Budai Nagy Antal",
+      "Dózsa György",
+      "Hunyadi János",
+      "Kinizsi Pál"
+    ],
+    "correct": 1,
+    "explanation": "A keresztes hadból lett parasztfelkelést Szapolyai János verte le Temesvárnál.",
+    "topic": "magyar történelem",
+    "accept": [
+      "Dózsa"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#89",
+    "question": "Mi volt a neve a mai Óbuda területén állt római városnak, Pannonia Inferior székhelyének?",
+    "options": [
+      "Savaria",
+      "Scarbantia",
+      "Sopianae",
+      "Aquincum"
+    ],
+    "correct": 3,
+    "explanation": "Aquincum a 2. század elejétől Alsó-Pannonia provincia székhelye volt.",
+    "topic": "magyar történelem",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "magyar történelem#90",
+    "question": "Melyik Versailles melletti palotáról kapta nevét az első világháborút Magyarország számára lezáró 1920-as békeszerződés?",
+    "options": [
+      "Saint-Germain",
+      "Neuilly",
+      "Trianon",
+      "Sèvres"
+    ],
+    "correct": 2,
+    "explanation": "A trianoni békét 1920. június 4-én írták alá a Nagy-Trianon palotában.",
+    "topic": "magyar történelem",
+    "accept": [
+      "Nagy-Trianon"
+    ],
+    "difficulty": "közepes"
   }
 ]

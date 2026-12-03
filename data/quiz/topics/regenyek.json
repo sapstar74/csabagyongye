@@ -2260,5 +2260,74 @@
     "correct": 2,
     "explanation": "A Foucault-inga (Umberto Eco) – a tudás, az összeesküvés-elméletek és az önámítás témáit vizsgálja.",
     "topic": "regények"
+  },
+  {
+    "id": "regények#174",
+    "question": "Ki írta az Iskola a határon című regényt?",
+    "options": [
+      "Mészöly Miklós",
+      "Szabó Magda",
+      "Örkény István",
+      "Ottlik Géza"
+    ],
+    "correct": 3,
+    "explanation": "Ottlik Géza 1959-ben megjelent regénye a kőszegi katonai alreáliskolában játszódik.",
+    "topic": "regények",
+    "accept": [
+      "Ottlik"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "regények#175",
+    "question": "Ki a Nautilus tengeralattjáró parancsnoka Jules Verne regényeiben?",
+    "options": [
+      "Ahab kapitány",
+      "Hatteras kapitány",
+      "Grant kapitány",
+      "Nemo kapitány"
+    ],
+    "correct": 3,
+    "explanation": "Nemo kapitány a Nyolcvanezer mérföld a tenger alatt és A rejtelmes sziget szereplője.",
+    "topic": "regények",
+    "accept": [
+      "Nemo"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "regények#176",
+    "question": "Ki teremtette meg Hercule Poirot és Miss Marple alakját?",
+    "options": [
+      "Dorothy L. Sayers",
+      "Arthur Conan Doyle",
+      "Agatha Christie",
+      "Georges Simenon"
+    ],
+    "correct": 2,
+    "explanation": "Agatha Christie több mint 60 detektívregényt írt; Poirot először 1920-ban tűnt fel.",
+    "topic": "regények",
+    "accept": [
+      "Christie"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "regények#177",
+    "question": "Ki írta az Anna Karenina és a Háború és béke című regényeket?",
+    "options": [
+      "Dosztojevszkij",
+      "Turgenyev",
+      "Csehov",
+      "Tolsztoj"
+    ],
+    "correct": 3,
+    "explanation": "Lev Tolsztoj a 19. századi orosz realista próza kiemelkedő alakja.",
+    "topic": "regények",
+    "accept": [
+      "Lev Tolsztoj",
+      "Lev Nyikolajevics Tolsztoj"
+    ],
+    "difficulty": "közepes"
   }
 ]

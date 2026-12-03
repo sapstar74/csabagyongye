@@ -1438,5 +1438,184 @@
     "topic": "vallás_egyháztörténet",
     "sub": "vilagvallasok",
     "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#96",
+    "question": "Melyik város a magyar katolikus egyház központja, az ország legnagyobb bazilikájával?",
+    "options": [
+      "Kalocsa",
+      "Eger",
+      "Pannonhalma",
+      "Esztergom"
+    ],
+    "correct": 3,
+    "explanation": "Esztergom az esztergom-budapesti érsek székhelye; bazilikája az ország legnagyobb temploma.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#97",
+    "question": "Melyik hegyen feneklett meg a Biblia szerint Noé bárkája?",
+    "options": [
+      "Sínai-hegy",
+      "Tábor-hegy",
+      "Olajfák hegye",
+      "Ararát"
+    ],
+    "correct": 3,
+    "explanation": "A Teremtés könyve szerint a bárka az özönvíz után Ararát hegyein állt meg.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Ararat"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#98",
+    "question": "Ki tette közzé 95 tételét Wittenbergben 1517-ben, elindítva a reformációt?",
+    "options": [
+      "Kálvin János",
+      "Husz János",
+      "Luther Márton",
+      "Zwingli Ulrich"
+    ],
+    "correct": 2,
+    "explanation": "Luther Márton a búcsúcédulák árusítása ellen írta tételeit.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Luther",
+      "Martin Luther"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#99",
+    "question": "Melyik folyó partján, sásban találták meg a kosárba tett csecsemő Mózest?",
+    "options": [
+      "Jordán",
+      "Eufrátesz",
+      "Tigris",
+      "Nílus"
+    ],
+    "correct": 3,
+    "explanation": "A fáraó lánya a Nílus partján találta meg a kis Mózest.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#100",
+    "question": "Ki kapta Istentől a tízparancsolatot a Sínai-hegyen?",
+    "options": [
+      "Ábrahám",
+      "Áron",
+      "Mózes",
+      "Józsué"
+    ],
+    "correct": 2,
+    "explanation": "Mózes kőtáblákon hozta le a tízparancsolatot a Sínai-hegyről.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#101",
+    "question": "Melyik ifjú pásztor győzte le parittyával az óriás Góliátot?",
+    "options": [
+      "Dávid",
+      "Sámson",
+      "Salamon",
+      "Saul"
+    ],
+    "correct": 0,
+    "explanation": "Dávid később Izrael királya lett.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Dávid király"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#102",
+    "question": "Melyik Jeruzsálem melletti hegyen, a Getszemáni-kertben imádkozott Jézus elfogatása előtt?",
+    "options": [
+      "Golgota",
+      "Sion-hegy",
+      "Olajfák hegye",
+      "Tábor-hegy"
+    ],
+    "correct": 2,
+    "explanation": "A Getszemáni-kert az Olajfák hegyének lábánál fekszik, a Kidron-völgy túloldalán.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Olajfák-hegye",
+      "Olajfák hegyén"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#103",
+    "question": "Melyik humanista tudós írta A balgaság dicsérete című művet?",
+    "options": [
+      "Morus Tamás",
+      "Erasmus",
+      "Petrarca",
+      "Melanchthon"
+    ],
+    "correct": 1,
+    "explanation": "Rotterdami Erasmus 1509-ben írta a művet barátja, Morus Tamás házában.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Rotterdami Erasmus",
+      "Rotterdami Erazmus",
+      "Erazmus"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#104",
+    "question": "Melyik umbriai városból származott Szent Ferenc, a ferences rend alapítója?",
+    "options": [
+      "Assisi",
+      "Perugia",
+      "Siena",
+      "Padova"
+    ],
+    "correct": 0,
+    "explanation": "Assisi Szent Ferenc (1181/82–1226) a kolduló rendek egyik alapítója.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Assisi Szent Ferenc"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#105",
+    "question": "Hogyan nevezik az ortodox egyház fatáblára festett szentképeit?",
+    "options": [
+      "oltárkép",
+      "ikon",
+      "freskó",
+      "triptichon"
+    ],
+    "correct": 1,
+    "explanation": "Az ikon görög szó, jelentése kép; az ortodox liturgia fontos része.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "ikonok"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#106",
+    "question": "Melyik dél-francia kegyhelyen jelent meg 1858-ban a Szűzanya Bernadette Soubirous-nak?",
+    "options": [
+      "Fátima",
+      "Lisieux",
+      "Avignon",
+      "Lourdes"
+    ],
+    "correct": 3,
+    "explanation": "Lourdes a világ egyik legnagyobb Mária-zarándokhelye.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "közepes"
   }
 ]

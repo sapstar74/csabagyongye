@@ -1573,5 +1573,96 @@
     "topic": "művészet",
     "sub": "kepzomuveszet",
     "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#105",
+    "question": "Melyik az amerikai filmakadémia évente kiosztott díja, amelynek szobrocskája aranyozott férfialak?",
+    "options": [
+      "Golden Globe",
+      "Oscar-díj",
+      "Emmy-díj",
+      "Arany Pálma"
+    ],
+    "correct": 1,
+    "explanation": "Az Oscar-díjat (Academy Award) 1929 óta adja át az amerikai filmakadémia.",
+    "topic": "művészet",
+    "accept": [
+      "Oscar",
+      "Oszkár-díj"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#106",
+    "question": "Melyik párizsi vasszerkezetes tornyot építették az 1889-es világkiállításra?",
+    "options": [
+      "Montparnasse-torony",
+      "Eiffel-torony",
+      "Diadalív",
+      "Sacré-Cœur"
+    ],
+    "correct": 1,
+    "explanation": "Gustave Eiffel cége építette a világkiállításra; 1930-ig a világ legmagasabb építménye volt.",
+    "topic": "művészet",
+    "accept": [
+      "Eiffel torony",
+      "Eiffel"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#107",
+    "question": "Melyik budapesti Duna-híd épült Széchenyi István kezdeményezésére, Clark Ádám irányításával?",
+    "options": [
+      "Erzsébet híd",
+      "Margit híd",
+      "Lánchíd",
+      "Szabadság híd"
+    ],
+    "correct": 2,
+    "explanation": "A Széchenyi lánchíd 1849-ben készült el; ez volt az első állandó híd Pest és Buda között.",
+    "topic": "művészet",
+    "accept": [
+      "Széchenyi lánchíd",
+      "Széchenyi Lánchíd"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#108",
+    "question": "Melyik egyiptomi királyné festett mészkő mellszobra a berlini Neues Museum legismertebb darabja?",
+    "options": [
+      "Kleopátra",
+      "Hatsepszut",
+      "Nofretete",
+      "Nefertari"
+    ],
+    "correct": 2,
+    "explanation": "A mellszobrot 1912-ben Amarnában találták meg; Ehnaton fáraó feleségét ábrázolja.",
+    "topic": "művészet",
+    "accept": [
+      "Nefertiti",
+      "Nofertiti"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#109",
+    "question": "Melyik kőtábla háromféle írása segítségével fejtette meg Champollion az egyiptomi hieroglifákat?",
+    "options": [
+      "Hammurapi sztéléje",
+      "Rosette-i kő",
+      "Behisztuni felirat",
+      "Palermói kő"
+    ],
+    "correct": 1,
+    "explanation": "A kőtáblát 1799-ben találták a Nílus-delta Rosette (Rasíd) városánál; ma a British Museumban van.",
+    "topic": "művészet",
+    "accept": [
+      "Rosetta-kő",
+      "Rosetta kő",
+      "rosettai kő"
+    ],
+    "difficulty": "közepes"
   }
 ]
