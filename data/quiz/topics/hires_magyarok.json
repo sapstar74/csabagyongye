@@ -170,15 +170,15 @@
   },
   {
     "id": "híres magyarok#13",
-    "question": "Magyar zeneszerző, a 19. század egyik legnagyobb romantikus zeneszerzője. A zongoraművészet és a szimfonikus költemény úttörője.",
+    "question": "Keszthelyen született, Bécsben alkotó magyar zeneszerző, a Sába királynője című opera és a Falusi lakodalom szimfónia szerzője. Ki ő?",
     "options": [
       "Goldmark Károly",
-      "Bartók Béla",
+      "Mosonyi Mihály",
       "Liszt Ferenc",
-      "Puskás Tivadar"
+      "Erkel Ferenc"
     ],
     "correct": 0,
-    "explanation": "Goldmark Károly (1830–1915) magyar zeneszerző, a Sakuntala és a Sába királynője operák szerzője. A bécsi konzervatórium tanára volt.",
+    "explanation": "Goldmark Károly (1830–1915) Keszthelyen született, pályája nagy részét Bécsben töltötte. Legismertebb műve a Sába királynője (1875) című opera; ismert még a Falusi lakodalom szimfóniája és a Sakuntala-nyitánya.",
     "topic": "híres_magyarok"
   },
   {
