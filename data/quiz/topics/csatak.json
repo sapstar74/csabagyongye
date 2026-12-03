@@ -17,7 +17,8 @@
     "accept": [
       "Kádes",
       "Kadesh"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#1",
@@ -30,7 +31,8 @@
     ],
     "correct": 1,
     "explanation": "Kádesi csata: i. e. 1274 körül. A kádesi csata (i. e. 1274 körül) II. Ramszesz és a hettita II. Muvatallisz serege között dőlt el – döntetlennel. Később a két birodalom megkötötte a legrégebbi ismert írásos békeszerződést.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#2",
@@ -43,7 +45,8 @@
     ],
     "correct": 0,
     "explanation": "A kádesi csata (i. e. 1274 körül) II. Ramszesz és a hettita II. Muvatallisz serege között dőlt el – döntetlennel. Később a két birodalom megkötötte a legrégebbi ismert írásos békeszerződést.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#3",
@@ -64,7 +67,8 @@
       "Marathón",
       "Maratoni csata",
       "Marathon"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#4",
@@ -77,7 +81,8 @@
     ],
     "correct": 3,
     "explanation": "Marathóni csata: i. e. 490. I. e. 490-ben Miltiadész athéni és plataiai hoplitái legyőzték I. Dareiosz partra szállt perzsa seregét. A legenda szerint a győzelem hírét egy futár vitte Athénba – innen a maratoni futás.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#5",
@@ -90,7 +95,8 @@
     ],
     "correct": 0,
     "explanation": "I. e. 490-ben Miltiadész athéni és plataiai hoplitái legyőzték I. Dareiosz partra szállt perzsa seregét. A legenda szerint a győzelem hírét egy futár vitte Athénba – innen a maratoni futás.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#6",
@@ -111,7 +117,8 @@
       "Thermopülai",
       "Thermopylae",
       "Thermopüle"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#7",
@@ -124,7 +131,8 @@
     ],
     "correct": 2,
     "explanation": "Thermopülai csata: i. e. 480. I. e. 480-ban Leónidasz kis serege napokig tartotta a szorost Xerxész perzsa hadával szemben, míg egy áruló egy hegyi ösvényen a hátukba nem vezette a perzsákat.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#8",
@@ -137,7 +145,8 @@
     ],
     "correct": 0,
     "explanation": "I. e. 480-ban Leónidasz kis serege napokig tartotta a szorost Xerxész perzsa hadával szemben, míg egy áruló egy hegyi ösvényen a hátukba nem vezette a perzsákat.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#9",
@@ -158,7 +167,8 @@
       "Gaugaméla",
       "Gaugamela",
       "Arbélai csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#10",
@@ -171,7 +181,8 @@
     ],
     "correct": 2,
     "explanation": "Gaugamélai csata: i. e. 331. I. e. 331-ben Nagy Sándor Gaugamélánál döntő győzelmet aratott III. Dareiosz perzsa király felett, ezzel az Akhaimenida Birodalom sorsa megpecsételődött.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#11",
@@ -184,7 +195,8 @@
     ],
     "correct": 3,
     "explanation": "I. e. 331-ben Nagy Sándor Gaugamélánál döntő győzelmet aratott III. Dareiosz perzsa király felett, ezzel az Akhaimenida Birodalom sorsa megpecsételődött.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#12",
@@ -204,7 +216,8 @@
     "accept": [
       "Cannae",
       "Cannaei csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#13",
@@ -217,7 +230,8 @@
     ],
     "correct": 1,
     "explanation": "Cannae-i csata: i. e. 216. I. e. 216-ban Hannibál a második pun háborúban kettős átkarolással semmisítette meg a számbeli fölényben lévő római sereget. A csata a hadművészet egyik legtöbbet tanulmányozott példája.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#14",
@@ -230,7 +244,8 @@
     ],
     "correct": 1,
     "explanation": "I. e. 216-ban Hannibál a második pun háborúban kettős átkarolással semmisítette meg a számbeli fölényben lévő római sereget. A csata a hadművészet egyik legtöbbet tanulmányozott példája.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#15",
@@ -249,7 +264,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Anghiari_Master_-_The_Battle_of_Zama_-_65.2.1_-_Minneapolis_Institute_of_Arts.jpg",
     "accept": [
       "Zama"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#16",
@@ -262,7 +278,8 @@
     ],
     "correct": 1,
     "explanation": "Zamai csata: i. e. 202. I. e. 202-ben Scipio Africanus Zamánál legyőzte Hannibált, Karthágó pedig békét kért – ezzel ért véget a második pun háború.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#17",
@@ -275,7 +292,8 @@
     ],
     "correct": 3,
     "explanation": "I. e. 202-ben Scipio Africanus Zamánál legyőzte Hannibált, Karthágó pedig békét kért – ezzel ért véget a második pun háború.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#18",
@@ -295,7 +313,8 @@
     "accept": [
       "Alesia",
       "Alesia ostroma"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#19",
@@ -308,7 +327,8 @@
     ],
     "correct": 0,
     "explanation": "Alesiai csata: i. e. 52. I. e. 52-ben Caesar kettős sáncgyűrűvel zárta körül Alesiát, visszaverte a felmentő gall sereget, és Vercingetorix megadta magát. Gallia végleg római uralom alá került.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#20",
@@ -321,7 +341,8 @@
     ],
     "correct": 0,
     "explanation": "I. e. 52-ben Caesar kettős sáncgyűrűvel zárta körül Alesiát, visszaverte a felmentő gall sereget, és Vercingetorix megadta magát. Gallia végleg római uralom alá került.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#21",
@@ -341,7 +362,8 @@
     "accept": [
       "Actium",
       "Aktioni csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#22",
@@ -354,7 +376,8 @@
     ],
     "correct": 0,
     "explanation": "Actiumi csata: i. e. 31. I. e. 31-ben Octavianus flottája Agrippa vezetésével legyőzte Antonius és Kleopátra hajóhadát. Octavianus lett Róma egyeduralkodója – a későbbi Augustus császár.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#23",
@@ -367,7 +390,8 @@
     ],
     "correct": 0,
     "explanation": "I. e. 31-ben Octavianus flottája Agrippa vezetésével legyőzte Antonius és Kleopátra hajóhadát. Octavianus lett Róma egyeduralkodója – a későbbi Augustus császár.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#24",
@@ -388,7 +412,8 @@
       "Teutoburgi csata",
       "Teutoburgi erdő",
       "Varus-csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#25",
@@ -401,7 +426,8 @@
     ],
     "correct": 2,
     "explanation": "Teutoburgi erdei csata: i. sz. 9. I. sz. 9-ben Arminius csapdába csalta Publius Quinctilius Varus három légióját. A vereség után Róma lemondott a Rajnától keletre eső területek meghódításáról.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#26",
@@ -414,7 +440,8 @@
     ],
     "correct": 3,
     "explanation": "I. sz. 9-ben Arminius csapdába csalta Publius Quinctilius Varus három légióját. A vereség után Róma lemondott a Rajnától keletre eső területek meghódításáról.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#27",
@@ -435,7 +462,8 @@
       "Vörös-szikla",
       "Csibi csata",
       "Chibi"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#28",
@@ -448,7 +476,8 @@
     ],
     "correct": 1,
     "explanation": "Vörös-sziklai csata: i. sz. 208. 208-ban, a Jangce mentén vívott ütközetben a déli szövetségesek tűzhajókkal verték meg Cao Cao flottáját – ez vezetett a Három királyság korához.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#29",
@@ -461,7 +490,8 @@
     ],
     "correct": 3,
     "explanation": "208-ban, a Jangce mentén vívott ütközetben a déli szövetségesek tűzhajókkal verték meg Cao Cao flottáját – ez vezetett a Három királyság korához.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#30",
@@ -482,7 +512,8 @@
       "Milvius-híd",
       "Milviusi csata",
       "Pons Milvius"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#31",
@@ -495,7 +526,8 @@
     ],
     "correct": 2,
     "explanation": "Milvius-hídi csata: i. sz. 312. 312-ben Constantinus Róma kapujában legyőzte riválisát, Maxentiust. A hagyomány szerint előtte látomásában a keresztet látta „E jelben győzni fogsz” felirattal.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#32",
@@ -508,7 +540,8 @@
     ],
     "correct": 2,
     "explanation": "312-ben Constantinus Róma kapujában legyőzte riválisát, Maxentiust. A hagyomány szerint előtte látomásában a keresztet látta „E jelben győzni fogsz” felirattal.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#33",
@@ -529,7 +562,8 @@
       "Catalaunumi",
       "Châlons-i csata",
       "Catalaunumi síkon vívott csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#34",
@@ -542,7 +576,8 @@
     ],
     "correct": 2,
     "explanation": "Catalaunumi csata: i. sz. 451. 451-ben Flavius Aëtius római és vizigót szövetségesei Galliában feltartóztatták Attila hun seregét, amely ezután visszavonult.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#35",
@@ -555,7 +590,8 @@
     ],
     "correct": 2,
     "explanation": "451-ben Flavius Aëtius római és vizigót szövetségesei Galliában feltartóztatták Attila hun seregét, amely ezután visszavonult.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#36",
@@ -575,7 +611,8 @@
     "accept": [
       "Jarmuk",
       "Yarmouk"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#37",
@@ -588,7 +625,8 @@
     ],
     "correct": 2,
     "explanation": "Jarmuki csata: 636. 636-ban a Rasidun kalifátus serege Khálid ibn al-Valíd vezetésével legyőzte a bizánciakat; Szíria és Palesztina az arabok kezére került.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#38",
@@ -601,7 +639,8 @@
     ],
     "correct": 0,
     "explanation": "636-ban a Rasidun kalifátus serege Khálid ibn al-Valíd vezetésével legyőzte a bizánciakat; Szíria és Palesztina az arabok kezére került.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#39",
@@ -623,7 +662,8 @@
       "Toursi csata",
       "Tours",
       "Poitiers"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#40",
@@ -636,7 +676,8 @@
     ],
     "correct": 1,
     "explanation": "Poitiers-i (toursi) csata: 732. 732-ben a frank majordomus, Martell Károly Tours és Poitiers között legyőzte Abd ar-Rahmán al-Gháfiki seregét, megállítva az arab terjeszkedést Nyugat-Európában.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#41",
@@ -649,7 +690,8 @@
     ],
     "correct": 3,
     "explanation": "732-ben a frank majordomus, Martell Károly Tours és Poitiers között legyőzte Abd ar-Rahmán al-Gháfiki seregét, megállítva az arab terjeszkedést Nyugat-Európában.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#42",
@@ -668,7 +710,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
     "accept": [
       "Hastings"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#43",
@@ -681,7 +724,8 @@
     ],
     "correct": 2,
     "explanation": "Hastingsi csata: 1066. 1066-ban Vilmos normandiai herceg legyőzte II. Harold angol királyt, aki elesett. Vilmos Anglia királya lett – a csatát a bayeux-i kárpit örökítette meg.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#44",
@@ -694,7 +738,8 @@
     ],
     "correct": 1,
     "explanation": "1066-ban Vilmos normandiai herceg legyőzte II. Harold angol királyt, aki elesett. Vilmos Anglia királya lett – a csatát a bayeux-i kárpit örökítette meg.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#45",
@@ -714,7 +759,8 @@
     "accept": [
       "Hattin",
       "Hattini csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#46",
@@ -727,7 +773,8 @@
     ],
     "correct": 2,
     "explanation": "Hattíni csata: 1187. 1187-ben Szaladin megsemmisítette Guy de Lusignan seregét, és még abban az évben bevette Jeruzsálemet. Erre válaszul indult a harmadik keresztes hadjárat.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#47",
@@ -740,7 +787,8 @@
     ],
     "correct": 2,
     "explanation": "1187-ben Szaladin megsemmisítette Guy de Lusignan seregét, és még abban az évben bevette Jeruzsálemet. Erre válaszul indult a harmadik keresztes hadjárat.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#48",
@@ -753,7 +801,8 @@
     ],
     "correct": 2,
     "explanation": "Ain Dzsálút-i csata: 1260. 1260-ban Kutuz szultán és Bajbarsz mamlúk serege Palesztinában legyőzte Kitbuka mongol seregét – ez volt a mongolok első jelentős veresége a Közel-Keleten.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#49",
@@ -766,7 +815,8 @@
     ],
     "correct": 2,
     "explanation": "1260-ban Kutuz szultán és Bajbarsz mamlúk serege Palesztinában legyőzte Kitbuka mongol seregét – ez volt a mongolok első jelentős veresége a Közel-Keleten.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#50",
@@ -785,7 +835,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Bannockburn.jpg",
     "accept": [
       "Bannockburn"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#51",
@@ -798,7 +849,8 @@
     ],
     "correct": 3,
     "explanation": "Bannockburni csata: 1314. 1314-ben Robert the Bruce skótjai súlyos vereséget mértek II. Edward jóval nagyobb seregére – a skót függetlenségi háborúk kulcsfontosságú győzelme.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#52",
@@ -811,7 +863,8 @@
     ],
     "correct": 3,
     "explanation": "1314-ben Robert the Bruce skótjai súlyos vereséget mértek II. Edward jóval nagyobb seregére – a skót függetlenségi háborúk kulcsfontosságú győzelme.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#53",
@@ -832,7 +885,8 @@
       "Crécy",
       "Crecy",
       "Crécy-i csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#54",
@@ -845,7 +899,8 @@
     ],
     "correct": 3,
     "explanation": "Crécyi csata: 1346. 1346-ban, a százéves háborúban III. Edward angol hosszúíjászai tizedelték meg VI. Fülöp francia lovagságát.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#55",
@@ -858,7 +913,8 @@
     ],
     "correct": 3,
     "explanation": "1346-ban, a százéves háborúban III. Edward angol hosszúíjászai tizedelték meg VI. Fülöp francia lovagságát.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#56",
@@ -879,7 +935,8 @@
       "Konstantinápoly ostroma",
       "Konstantinápoly",
       "Konstantinápoly bevétele"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#57",
@@ -892,7 +949,8 @@
     ],
     "correct": 0,
     "explanation": "Konstantinápoly eleste: 1453. 1453. május 29-én II. (Hódító) Mehmed serege bevette a várost; az utolsó bizánci császár, XI. Konstantin elesett. Ezzel véget ért a Bizánci Birodalom.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#58",
@@ -905,7 +963,8 @@
     ],
     "correct": 0,
     "explanation": "1453. május 29-én II. (Hódító) Mehmed serege bevette a várost; az utolsó bizánci császár, XI. Konstantin elesett. Ezzel véget ért a Bizánci Birodalom.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#59",
@@ -925,7 +984,8 @@
     "accept": [
       "Szekigahara",
       "Sekigahara"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#60",
@@ -938,7 +998,8 @@
     ],
     "correct": 3,
     "explanation": "Szekigaharai csata: 1600. 1600-ban Tokugava Iejaszu keleti serege legyőzte Isida Micunari nyugati szövetségét. 1603-ban sógun lett, a Tokugava-sógunátus 1868-ig állt fenn.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#61",
@@ -951,7 +1012,8 @@
     ],
     "correct": 0,
     "explanation": "1600-ban Tokugava Iejaszu keleti serege legyőzte Isida Micunari nyugati szövetségét. 1603-ban sógun lett, a Tokugava-sógunátus 1868-ig állt fenn.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#62",
@@ -973,7 +1035,8 @@
       "Bécs felmentése",
       "Bécs ostroma",
       "Kahlenbergi csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#63",
@@ -986,7 +1049,8 @@
     ],
     "correct": 1,
     "explanation": "Bécsi csata (Bécs felmentése): 1683. 1683. szeptember 12-én Sobieski János egyesített keresztény serege a Kahlenbergről lerohanva legyőzte Kara Musztafa nagyvezír oszmán hadát – ez indította el a török kiűzését Magyarországról.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#64",
@@ -999,7 +1063,8 @@
     ],
     "correct": 3,
     "explanation": "1683. szeptember 12-én Sobieski János egyesített keresztény serege a Kahlenbergről lerohanva legyőzte Kara Musztafa nagyvezír oszmán hadát – ez indította el a török kiűzését Magyarországról.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#65",
@@ -1018,7 +1083,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Marten%27s_Poltava.jpg",
     "accept": [
       "Poltava"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#66",
@@ -1031,7 +1097,8 @@
     ],
     "correct": 2,
     "explanation": "Poltavai csata: 1709. 1709-ben, a nagy északi háborúban Nagy Péter serege szétverte XII. Károly svéd hadát. Svédország nagyhatalmi kora véget ért, Oroszország felemelkedett.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#67",
@@ -1044,7 +1111,8 @@
     ],
     "correct": 3,
     "explanation": "1709-ben, a nagy északi háborúban Nagy Péter serege szétverte XII. Károly svéd hadát. Svédország nagyhatalmi kora véget ért, Oroszország felemelkedett.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#68",
@@ -1064,7 +1132,8 @@
     "accept": [
       "Yorktown",
       "Yorktowni csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#69",
@@ -1077,7 +1146,8 @@
     ],
     "correct": 1,
     "explanation": "Yorktowni ostrom: 1781. 1781-ben Washington amerikai és Rochambeau francia csapatai körülzárták Yorktownt, a francia flotta pedig elvágta az utánpótlást. Cornwallis kapitulációja lényegében eldöntötte a függetlenségi háborút.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#70",
@@ -1090,7 +1160,8 @@
     ],
     "correct": 2,
     "explanation": "1781-ben Washington amerikai és Rochambeau francia csapatai körülzárták Yorktownt, a francia flotta pedig elvágta az utánpótlást. Cornwallis kapitulációja lényegében eldöntötte a függetlenségi háborút.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#71",
@@ -1109,7 +1180,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Trafalgar_by_William_Clarkson_Stanfield.jpg",
     "accept": [
       "Trafalgar"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#72",
@@ -1122,7 +1194,8 @@
     ],
     "correct": 2,
     "explanation": "Trafalgari csata: 1805. 1805-ben Nelson flottája Spanyolország partjainál legyőzte a francia–spanyol egyesített hajóhadat; Nelsont egy mesterlövész golyója ölte meg. Brit tengeri fölény egy évszázadra.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#73",
@@ -1135,7 +1208,8 @@
     ],
     "correct": 1,
     "explanation": "1805-ben Nelson flottája Spanyolország partjainál legyőzte a francia–spanyol egyesített hajóhadat; Nelsont egy mesterlövész golyója ölte meg. Brit tengeri fölény egy évszázadra.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#74",
@@ -1156,7 +1230,8 @@
       "Austerlitz",
       "Három császár csatája",
       "Slavkovi csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#75",
@@ -1169,7 +1244,8 @@
     ],
     "correct": 0,
     "explanation": "Austerlitzi csata: 1805. 1805. december 2-án Napóleon legyőzte a szövetséges orosz–osztrák sereget, amelyben I. Sándor cár és I. Ferenc osztrák császár is jelen volt – Napóleon egyik legnagyobb győzelme.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#76",
@@ -1182,7 +1258,8 @@
     ],
     "correct": 3,
     "explanation": "1805. december 2-án Napóleon legyőzte a szövetséges orosz–osztrák sereget, amelyben I. Sándor cár és I. Ferenc osztrák császár is jelen volt – Napóleon egyik legnagyobb győzelme.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#77",
@@ -1201,7 +1278,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Battle_of_Waterloo_1815.PNG",
     "accept": [
       "Waterloo"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#78",
@@ -1214,7 +1292,8 @@
     ],
     "correct": 1,
     "explanation": "Waterlooi csata: 1815. 1815. június 18-án Wellington brit–szövetséges és Blücher porosz serege döntő vereséget mért Napóleonra. A császárt Szent Ilona szigetére száműzték.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#79",
@@ -1227,7 +1306,8 @@
     ],
     "correct": 2,
     "explanation": "1815. június 18-án Wellington brit–szövetséges és Blücher porosz serege döntő vereséget mért Napóleonra. A császárt Szent Ilona szigetére száműzték.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#80",
@@ -1246,7 +1326,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_%28cropped%29.jpg",
     "accept": [
       "Gettysburg"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#81",
@@ -1259,7 +1340,8 @@
     ],
     "correct": 3,
     "explanation": "Gettysburgi csata: 1863. 1863 júliusában Meade uniós serege visszaverte Robert E. Lee déli hadát. Lincoln itt mondta el híres gettysburgi beszédét.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#82",
@@ -1272,7 +1354,8 @@
     ],
     "correct": 2,
     "explanation": "1863 júliusában Meade uniós serege visszaverte Robert E. Lee déli hadát. Lincoln itt mondta el híres gettysburgi beszédét.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#83",
@@ -1293,7 +1376,8 @@
       "Csuszima",
       "Tsushima",
       "Tsusimai csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#84",
@@ -1306,7 +1390,8 @@
     ],
     "correct": 1,
     "explanation": "Csuszimai csata: 1905. 1905-ben Togó Heihacsiró admirális japán flottája szinte teljesen megsemmisítette a Balti-tengerről odahajózott orosz flottát – ez döntötte el az orosz–japán háborút.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#85",
@@ -1319,7 +1404,8 @@
     ],
     "correct": 2,
     "explanation": "1905-ben Togó Heihacsiró admirális japán flottája szinte teljesen megsemmisítette a Balti-tengerről odahajózott orosz flottát – ez döntötte el az orosz–japán háborút.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#86",
@@ -1340,7 +1426,8 @@
       "Marne-i csata",
       "Marne",
       "Első marnei csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#87",
@@ -1353,7 +1440,8 @@
     ],
     "correct": 0,
     "explanation": "Első marne-i csata: 1914. 1914 szeptemberében a francia és brit csapatok Párizs előtt megállították a német előrenyomulást (a legenda szerint párizsi taxik is vittek katonákat a frontra). Kezdetét vette az állóháború.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#88",
@@ -1366,7 +1454,8 @@
     ],
     "correct": 2,
     "explanation": "1914 szeptemberében a francia és brit csapatok Párizs előtt megállították a német előrenyomulást (a legenda szerint párizsi taxik is vittek katonákat a frontra). Kezdetét vette az állóháború.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#89",
@@ -1388,7 +1477,8 @@
       "Gallipoli csata",
       "Dardanellák",
       "Dardanellai hadjárat"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#90",
@@ -1401,7 +1491,8 @@
     ],
     "correct": 0,
     "explanation": "Gallipoli hadjárat: 1915. 1915–16-ban az antant (brit, ausztrál–új-zélandi ANZAC és francia) csapatai sikertelenül próbálták elfoglalni a Dardanellákat. Musztafa Kemal – a későbbi Atatürk – itt szerzett hírnevet.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#91",
@@ -1414,7 +1505,8 @@
     ],
     "correct": 3,
     "explanation": "1915–16-ban az antant (brit, ausztrál–új-zélandi ANZAC és francia) csapatai sikertelenül próbálták elfoglalni a Dardanellákat. Musztafa Kemal – a későbbi Atatürk – itt szerzett hírnevet.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#92",
@@ -1435,7 +1527,8 @@
       "Jütland",
       "Skagerraki csata",
       "Skagerrak"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#93",
@@ -1448,7 +1541,8 @@
     ],
     "correct": 3,
     "explanation": "Jütlandi csata: 1916. 1916 májusában a brit Grand Fleet (Jellicoe, Beatty) és a német Nyílttengeri Flotta (Scheer, Hipper) csapott össze. A britek több hajót vesztettek, de a német flotta többé nem merte vállalni a nyílt csatát.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#94",
@@ -1461,7 +1555,8 @@
     ],
     "correct": 0,
     "explanation": "1916 májusában a brit Grand Fleet (Jellicoe, Beatty) és a német Nyílttengeri Flotta (Scheer, Hipper) csapott össze. A britek több hajót vesztettek, de a német flotta többé nem merte vállalni a nyílt csatát.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#95",
@@ -1481,7 +1576,8 @@
     "accept": [
       "Verdun",
       "Verdun-i csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#96",
@@ -1494,7 +1590,8 @@
     ],
     "correct": 0,
     "explanation": "Verduni csata: 1916. Az 1916-os verduni csata 300 napig tartott, mindkét oldalon több százezer áldozattal. A német támadást Falkenhayn indította, a francia védelmet Pétain tábornok szervezte meg – a „Nem jutnak át!” jelszót utódjához, Nivelle-hez kötik.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#97",
@@ -1507,7 +1604,8 @@
     ],
     "correct": 1,
     "explanation": "Az 1916-os verduni csata 300 napig tartott, mindkét oldalon több százezer áldozattal. A német támadást Falkenhayn indította, a francia védelmet Pétain tábornok szervezte meg – a „Nem jutnak át!” jelszót utódjához, Nivelle-hez kötik.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#98",
@@ -1528,7 +1626,8 @@
       "Battle of Britain",
       "Brit csata",
       "Anglia légi csatája"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#99",
@@ -1541,7 +1640,8 @@
     ],
     "correct": 1,
     "explanation": "Angliai csata: 1940. 1940 nyarán és őszén a Luftwaffe megpróbálta kivívni a légi fölényt egy angliai partraszálláshoz. A RAF győzelme után Hitler elhalasztotta az inváziót. Churchill szerint soha ennyien nem köszönhettek ilyen sokat ilyen keveseknek.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#100",
@@ -1554,7 +1654,8 @@
     ],
     "correct": 2,
     "explanation": "1940 nyarán és őszén a Luftwaffe megpróbálta kivívni a légi fölényt egy angliai partraszálláshoz. A RAF győzelme után Hitler elhalasztotta az inváziót. Churchill szerint soha ennyien nem köszönhettek ilyen sokat ilyen keveseknek.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#101",
@@ -1576,7 +1677,8 @@
       "El Alamein",
       "El-alameini csata",
       "Alameini csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#102",
@@ -1589,7 +1691,8 @@
     ],
     "correct": 3,
     "explanation": "Második el-alameini csata: 1942. 1942 októberében–novemberében Montgomery legyőzte Erwin Rommel német–olasz seregét Egyiptomban – ez volt az észak-afrikai hadszíntér fordulópontja.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#103",
@@ -1602,7 +1705,8 @@
     ],
     "correct": 0,
     "explanation": "1942 októberében–novemberében Montgomery legyőzte Erwin Rommel német–olasz seregét Egyiptomban – ez volt az észak-afrikai hadszíntér fordulópontja.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#104",
@@ -1622,7 +1726,8 @@
     "accept": [
       "Midway",
       "Midway-i csata"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#105",
@@ -1635,7 +1740,8 @@
     ],
     "correct": 3,
     "explanation": "Midwayi csata: 1942. 1942 júniusában az amerikai haditengerészet (Nimitz, Spruance) a japán rejtjelek megfejtésére építve négy japán anyahajót süllyesztett el – fordulópont a csendes-óceáni háborúban.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#106",
@@ -1648,7 +1754,8 @@
     ],
     "correct": 2,
     "explanation": "1942 júniusában az amerikai haditengerészet (Nimitz, Spruance) a japán rejtjelek megfejtésére építve négy japán anyahajót süllyesztett el – fordulópont a csendes-óceáni háborúban.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#107",
@@ -1669,7 +1776,8 @@
       "Sztálingrád",
       "Stalingrad",
       "Sztálingrádi ütközet"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#108",
@@ -1682,7 +1790,8 @@
     ],
     "correct": 3,
     "explanation": "Sztálingrádi csata: 1942–1943. A szovjet csapatok 1942 novemberében bekerítették a várost ostromló német erőket; Friedrich Paulus 1943. február 2-án tette le a fegyvert. A második világháború egyik fordulópontja.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#109",
@@ -1695,7 +1804,8 @@
     ],
     "correct": 3,
     "explanation": "A szovjet csapatok 1942 novemberében bekerítették a várost ostromló német erőket; Friedrich Paulus 1943. február 2-án tette le a fegyvert. A második világháború egyik fordulópontja.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#110",
@@ -1717,7 +1827,8 @@
       "Kursk",
       "Kurszki ütközet",
       "Citadella hadművelet"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#111",
@@ -1730,7 +1841,8 @@
     ],
     "correct": 3,
     "explanation": "Kurszki csata: 1943. 1943 júliusában a Citadella hadművelet a kurszki kiszögellés bekerítését célozta. A szovjet védelem kitartott; Prohorovkánál zajlott a történelem egyik legnagyobb harckocsiütközete.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#112",
@@ -1743,7 +1855,8 @@
     ],
     "correct": 3,
     "explanation": "1943 júliusában a Citadella hadművelet a kurszki kiszögellés bekerítését célozta. A szovjet védelem kitartott; Prohorovkánál zajlott a történelem egyik legnagyobb harckocsiütközete.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#113",
@@ -1766,7 +1879,8 @@
       "Overlord",
       "Overlord hadművelet",
       "Normandiai invázió"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#114",
@@ -1779,7 +1893,8 @@
     ],
     "correct": 2,
     "explanation": "Normandiai partraszállás: 1944. 1944. június 6-án, a D-napon a szövetséges csapatok Eisenhower főparancsnoksága alatt öt partszakaszon szálltak partra – megnyílt a nyugati front.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#115",
@@ -1792,7 +1907,8 @@
     ],
     "correct": 0,
     "explanation": "1944. június 6-án, a D-napon a szövetséges csapatok Eisenhower főparancsnoksága alatt öt partszakaszon szálltak partra – megnyílt a nyugati front.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#116",
@@ -1813,7 +1929,8 @@
       "Dien Bien Phu",
       "Điện Biên Phủ",
       "Dienbienphu"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#117",
@@ -1826,7 +1943,8 @@
     ],
     "correct": 3,
     "explanation": "Dien Bien Phu-i csata: 1954. 1954-ben Võ Nguyên Giáp tábornok Viet Minh csapatai bekerítették és megadásra kényszerítették a francia erődrendszert. Franciaország kivonult Indokínából, Vietnamot kettéosztották.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   },
   {
     "id": "csaták#118",
@@ -1839,6 +1957,7 @@
     ],
     "correct": 2,
     "explanation": "1954-ben Võ Nguyên Giáp tábornok Viet Minh csapatai bekerítették és megadásra kényszerítették a francia erődrendszert. Franciaország kivonult Indokínából, Vietnamot kettéosztották.",
-    "topic": "csaták"
+    "topic": "csaták",
+    "difficulty": "nehéz"
   }
 ]

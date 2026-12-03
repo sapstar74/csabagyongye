@@ -30,7 +30,8 @@ Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyható
 
 A bankból jön a válasz (a helyes lehetőség), a kép, a magyarázat és – ha van – a nehézség; a kérdés
 szövege átírható (üresen a bank szövege marad). Az 1–3. kérdés könnyű, a 4–6.
-közepes, a 7–9. nehéz – ebben a sorrendben kell felírni; ha a kérdésnek a bankban van
+közepes, a 7–9. nehéz – ebben a sorrendben kell felírni. A Zászlók, a Zászlórészletek,
+a Labdarúgó-pályafutások és a Sportlogók témakörből nem lehet kérdés (a nehéz zászlórészletből igen); ha a kérdésnek a bankban van
 nehézsége ("difficulty"), annak egyeznie kell a helyével. Zenei kérdés nem lehet, és egy
 játékon belül minden kérdés más témakörből jöjjön. Az idióta szavak témakör kérdése csak a
 7–9. (nehéz) helyen állhat. A +1 kérdés a „kirakott szóra” hivatkozik.
@@ -87,6 +88,8 @@ def hu_letters(s: str) -> list[str]:
 LEVELS = ("könnyű", "közepes", "nehéz")
 # Ezekből a témakörökből jövő kérdés bármelyik betűnél csak nehéz (7–9.) lehet.
 HARD_ONLY = ("idióta_szavak#",)
+# Ezekből a témakörökből nem kerülhet kérdés az Összeolvasvába (a kvízben megmaradnak).
+OV_EXCLUDED = ("zászlók", "zászlórészlet", "labdarugo_palyafutas", "sport_logók")
 
 
 def normalize(text: str) -> str:
@@ -190,6 +193,8 @@ def resolve_bank(games: list[dict]) -> list[str]:
             meta = TOPIC_BY_KEY.get(q.topic)
             if q.audio or (meta and meta.group == "Zene"):
                 errors.append(f"{g['id']}: zenei kérdés nem lehet: {ref}")
+            if q.topic in OV_EXCLUDED:
+                errors.append(f"{g['id']}: a(z) {meta.name if meta else q.topic} témakörből nem lehet kérdés: {ref}")
             answer = q.correct_text
             accepted = [answer, re.sub(r"\s*\([^)]*\)", "", answer)] + it.pop("alts")
             seen: set[str] = set()

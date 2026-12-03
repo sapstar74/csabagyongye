@@ -14,7 +14,8 @@
     "accept": [
       "Luna 2",
       "Lunyik–2"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#1",
@@ -31,7 +32,8 @@
     "accept": [
       "Luna 3",
       "Lunyik–3"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#2",
@@ -47,7 +49,8 @@
     "topic": "űrszondák",
     "accept": [
       "Luna 9"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#3",
@@ -64,7 +67,8 @@
     "accept": [
       "Lunohod 1",
       "Lunokhod 1"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#4",
@@ -82,7 +86,8 @@
       "Chang'e 4",
       "Change 4",
       "Csango 4"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#5",
@@ -96,7 +101,8 @@
     "correct": 3,
     "explanation": "A Csandrajáan–3 Vikram leszállóegysége 2023. augusztus 23-án ért le; néhány nappal korábban az orosz Luna–25 lezuhant.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#6",
@@ -112,7 +118,8 @@
     "topic": "űrszondák",
     "accept": [
       "Luna 16"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#7",
@@ -126,7 +133,8 @@
     "correct": 0,
     "explanation": "Az Apollo–12 néhány száz méterre szállt le a két és fél éve ott álló szondától. A kamerája és más alkatrészei alapján vizsgálták, hogyan hat az eszközökre a holdi környezet.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#8",
@@ -143,7 +151,8 @@
     "accept": [
       "Chandrayaan-1",
       "Csandrajaan 1"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#9",
@@ -157,7 +166,8 @@
     "correct": 3,
     "explanation": "A SLIM 100 méteren belül landolt a kijelölt ponttól, ezért „holdi mesterlövésznek” is hívták, de egy hajtómű kiesése miatt felborult.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#10",
@@ -171,7 +181,8 @@
     "correct": 0,
     "explanation": "A Firefly Aerospace egysége 2025. március 2-án szállt le a Válságok tengerén, és minden célját teljesítette. Az Odysseus egy évvel korábban leszállt, de feldőlt; a Beresheet (2019) és a Hakuto-R (2023) lezuhant.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#11",
@@ -185,7 +196,8 @@
     "correct": 1,
     "explanation": "A Mariner 2 kimutatta, hogy a Vénusz felszíne rendkívül forró. Elődje, a Mariner 1 a startnál megsemmisült, a szovjet Venyera–1-gyel útközben megszakadt a kapcsolat.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#12",
@@ -202,7 +214,8 @@
     "accept": [
       "Venyera 7",
       "Venera 7"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#13",
@@ -219,7 +232,8 @@
     "accept": [
       "Magellan",
       "Fernão de Magalhães"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#14",
@@ -233,7 +247,8 @@
     "correct": 2,
     "explanation": "A Mariner 10 1974–75-ben háromszor repült el a Merkúr mellett; a következő Merkúr-szonda (MESSENGER) csak 2008-ban érkezett.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#15",
@@ -247,7 +262,8 @@
     "correct": 3,
     "explanation": "A Mariner 4 21 képe kráterekkel borított, holdszerű tájat mutatott. A Mariner 9 1971-ben elsőként állt Mars körüli pályára.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#16",
@@ -261,7 +277,8 @@
     "correct": 2,
     "explanation": "A biológiai kísérletek eredménye máig vitatott, de a többség szerint nem mutattak ki életet.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#17",
@@ -275,7 +292,8 @@
     "correct": 3,
     "explanation": "A mindössze 10,6 kg-os, mikrohullámú sütő méretű járgány közel három hónapig működött.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#18",
@@ -289,7 +307,8 @@
     "correct": 1,
     "explanation": "Az Opportunity több mint 45 km-t tett meg; egy bolygószintű porvihar vetett véget működésének. Ikertestvére, a Spirit 2010-ig bírta.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#19",
@@ -305,7 +324,8 @@
     "topic": "űrszondák",
     "accept": [
       "Gale"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#20",
@@ -319,7 +339,8 @@
     "correct": 0,
     "explanation": "Az Ingenuity eredetileg öt próbarepülésre készült, végül 72-szer emelkedett fel.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#21",
@@ -333,7 +354,8 @@
     "correct": 3,
     "explanation": "A Tienven–1 küldetés Csurung marsjárója az Utopia Planitia síkságon szállt le.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#22",
@@ -349,7 +371,8 @@
     "topic": "űrszondák",
     "accept": [
       "Beagle 2"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#23",
@@ -366,7 +389,8 @@
     "accept": [
       "Venyera 9",
       "Venera 9"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#24",
@@ -383,7 +407,8 @@
     "accept": [
       "Vega",
       "Vega 1 és Vega 2"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#25",
@@ -399,7 +424,8 @@
     "topic": "űrszondák",
     "accept": [
       "Akatsuki"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#26",
@@ -415,7 +441,8 @@
     "topic": "űrszondák",
     "accept": [
       "Messenger"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#27",
@@ -431,7 +458,8 @@
     "topic": "űrszondák",
     "accept": [
       "Bepi Colombo"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#28",
@@ -447,7 +475,8 @@
     "topic": "űrszondák",
     "accept": [
       "Mars 3"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#29",
@@ -461,7 +490,8 @@
     "correct": 2,
     "explanation": "A hajtóműimpulzus fontsúly-másodpercben érkezett, a navigáció newtonmásodpercet várt. A szonda emiatt túl mélyen lépett a Mars légkörébe.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#30",
@@ -475,7 +505,8 @@
     "correct": 3,
     "explanation": "A robotkar által kikapart fehér darabkák néhány nap alatt elszublimáltak – ez bizonyította, hogy jég volt, nem só.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#31",
@@ -489,7 +520,8 @@
     "correct": 2,
     "explanation": "Szeizmométere 2022-ig több mint 1300 marsrengést rögzített, ezekből határozták meg a kéreg, a köpeny és a mag méretét. Hőszondája, a „vakond” nem tudott lefúrni a laza talajba.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#32",
@@ -503,7 +535,8 @@
     "correct": 2,
     "explanation": "A Mangaljáan (Mars Orbiter Mission) kb. 74 millió dollárba került – kevesebbe, mint a Gravitáció című film. Ázsiából ez volt az első sikeres Mars-szonda.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#33",
@@ -520,7 +553,8 @@
     "accept": [
       "Emírségek",
       "EAE"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#34",
@@ -534,7 +568,8 @@
     "correct": 0,
     "explanation": "Egy érzékelő rövid ideig túltelítődött, és a számítógép emiatt azt hitte, a szonda már a felszínen van. Az anyaszonda (TGO) ma is kering. A ki nem nyílt napelem a Beagle 2 balszerencséje volt.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#35",
@@ -548,7 +583,8 @@
     "correct": 2,
     "explanation": "A Blue és Gold nevű ikerpár 2025 novemberében a Blue Origin New Glenn rakétájával indult. Két pontból egyszerre mérik majd, hogyan fosztja meg a napszél a Mars légkörét.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#36",
@@ -562,7 +598,8 @@
     "correct": 3,
     "explanation": "A Pioneer 10 elsőként haladt át a kisbolygóövön is. Testvérszondája, a Pioneer 11 ugyanilyen táblát visz.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#37",
@@ -576,7 +613,8 @@
     "correct": 0,
     "explanation": "Az 1977-ben indított Voyager 1 2012-ben elsőként lépett ki a csillagközi térbe; ma már több mint 24 milliárd km-re jár.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#38",
@@ -590,7 +628,8 @@
     "correct": 2,
     "explanation": "A Voyager 2 1986-ban az Uránusz, 1989-ben a Neptunusz mellett repült el – a bolygók ritka együttállását kihasználva.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#39",
@@ -604,7 +643,8 @@
     "correct": 2,
     "explanation": "A lemezen 55 nyelvű köszöntés, zene (Bachtól Chuck Berryig), természeti hangok és kódolt képek vannak; az összeállítást Carl Sagan vezette.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#40",
@@ -618,7 +658,8 @@
     "correct": 0,
     "explanation": "A Galileo légköri szondát is ledobott a Jupiterbe, és jeget, alatta valószínűleg óceánt talált az Europa holdon.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#41",
@@ -632,7 +673,8 @@
     "correct": 3,
     "explanation": "A Juno az első napelemes szonda a Jupiternél – a valaha legmesszebb működő napelemes űreszköz.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#42",
@@ -646,7 +688,8 @@
     "correct": 3,
     "explanation": "A Szaturnusz legnagyobb holdján ez a legtávolabbi leszállás, amit valaha végrehajtottak. A Huygens a Cassini szondával érkezett.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#43",
@@ -660,7 +703,8 @@
     "correct": 2,
     "explanation": "Így biztosították, hogy a földi mikrobák ne fertőzhessék meg a Szaturnusz potenciálisan lakható holdjait.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#44",
@@ -678,7 +722,8 @@
       "Ganymedes",
       "Ganymede",
       "Ganimédesz"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#45",
@@ -692,7 +737,8 @@
     "correct": 3,
     "explanation": "Napelemszárnyainak fesztávolsága kb. 30 méter. 2030-ban érkezik, és csaknem 50 közeli elrepüléssel vizsgálja az Europa jégkérge alatti óceánt.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#46",
@@ -706,7 +752,8 @@
     "correct": 1,
     "explanation": "A Titán sűrű légköre és kis gravitációja ideális a repüléshez. Az indítást 2028-ra tervezik, a megérkezést 2034-re.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#47",
@@ -720,7 +767,8 @@
     "correct": 0,
     "explanation": "A szonda 2026. november 18-án kerül egy fénynapnyira (kb. 26 milliárd km-re) a Földtől. Egy parancs és a rá érkező válasz így két napig tart.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#48",
@@ -734,7 +782,8 @@
     "correct": 1,
     "explanation": "A felvételeken a szív alakú, nitrogénjéggel borított Tombaugh-régió lett a küldetés jelképe.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#49",
@@ -750,7 +799,8 @@
     "topic": "űrszondák",
     "accept": [
       "Ultima Thule"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#50",
@@ -764,7 +814,8 @@
     "correct": 0,
     "explanation": "A Giotto mintegy 600 km-re közelítette meg az üstökösmagot. A nevét Giotto di Bondone festőről kapta, aki a Halley-üstököst csillagként festette meg.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#51",
@@ -781,7 +832,8 @@
     "accept": [
       "Churyumov–Gerasimenko",
       "Csurjumov-Geraszimenko"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#52",
@@ -797,7 +849,8 @@
     "topic": "űrszondák",
     "accept": [
       "Ceres és Vesta"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#53",
@@ -811,7 +864,8 @@
     "correct": 1,
     "explanation": "Elődje, a Hayabusa 2010-ben hozta az első kisbolygómintát (Itokawa).",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#54",
@@ -825,7 +879,8 @@
     "correct": 3,
     "explanation": "A minta kapszulája 2023. szeptember 24-én ért földet Utah sivatagában; a legnagyobb kisbolygóminta, amelyet valaha a Földre hoztak.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#55",
@@ -839,7 +894,8 @@
     "correct": 2,
     "explanation": "Az első bolygóvédelmi teszt sikerült: a becsapódás 32 perccel rövidítette a Dimorphos keringési idejét a Didymos körül.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#56",
@@ -853,7 +909,8 @@
     "correct": 2,
     "explanation": "A trójaiak a Jupiter pályáján, előtte és mögötte keringenek. A szonda nevét a híres „Lucy” ősemberleletről kapta.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#57",
@@ -867,7 +924,8 @@
     "correct": 1,
     "explanation": "A két nézőpontból térhatású képet kaptak a Napról és a napkitörésekről – innen a küldetés neve.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#58",
@@ -884,7 +942,8 @@
     "accept": [
       "STEREO-A és STEREO-B",
       "Stereo"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#59",
@@ -898,7 +957,8 @@
     "correct": 3,
     "explanation": "Az Ulysses a Jupiter gravitációjával lendült ki a bolygók síkjából, hogy a Nap fölött és alatt is elhaladhasson.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#60",
@@ -914,7 +974,8 @@
     "topic": "űrszondák",
     "accept": [
       "Parker"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#61",
@@ -930,7 +991,8 @@
     "topic": "űrszondák",
     "accept": [
       "NEAR"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#62",
@@ -944,7 +1006,8 @@
     "correct": 2,
     "explanation": "A Wild 2 üstökös porát aerogélbe fogta be, a kapszula Utah-ban ért földet. A mintában a Naprendszer belsejében, magas hőmérsékleten keletkezett kristályokat is találtak.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#63",
@@ -958,7 +1021,8 @@
     "correct": 1,
     "explanation": "A becsapódás a Tempel 1 üstökösbe július 4-én történt. A kidobott anyagfelhőt a szonda az elrepülés közben fényképezte.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#64",
@@ -972,7 +1036,8 @@
     "correct": 0,
     "explanation": "A kapszula napszélrészecskéket hozott. A sérült mintából így is sikerült értékes eredményeket kinyerni.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#65",
@@ -986,7 +1051,8 @@
     "correct": 2,
     "explanation": "Egy ősbolygó szabaddá vált fémmagja lehet. A 2023 októberében indult szonda Hall-effektusú ionhajtóművekkel halad.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#66",
@@ -1000,7 +1066,8 @@
     "correct": 2,
     "explanation": "A tervek szerint 2026 novemberében érkezik a Didymos–Dimorphos kettőshöz, két kis kísérőműholddal (Milani, Juventas). Útközben, 2025 márciusában a Mars mellett is elrepült.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#67",
@@ -1017,7 +1084,8 @@
     "accept": [
       "Tianwen-2",
       "Tienven 2"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#68",
@@ -1031,7 +1099,8 @@
     "correct": 3,
     "explanation": "Az 1995-ben indult európai–amerikai szonda koronagráfja a Nap közelébe érő üstökösöket rögzíti. A felfedezések nagy részét önkéntes amatőrök tették a nyilvános képeken. Az eredetileg kétévesre tervezett küldetés évtizedek óta működik.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "űrszondák#69",
@@ -1045,6 +1114,7 @@
     "correct": 1,
     "explanation": "A Vénusz gravitációjával fokozatosan billenti ki pályáját a bolygók síkjából. Az Ulysses korábban átrepült a pólusok fölött, de kamera nem volt rajta.",
     "topic": "űrszondák",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   }
 ]

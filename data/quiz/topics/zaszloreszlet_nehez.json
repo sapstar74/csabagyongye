@@ -13,7 +13,8 @@
     "explanation": "Ez Mali zászlójának egy részlete. Zöld a bal oldalon, a sárga sáv közepe üres – Szenegálnál ott zöld csillag lenne, Guineánál balra piros áll.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Mali"
+    "_country_name": "Mali",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#1",
@@ -29,7 +30,8 @@
     "explanation": "Ez Guinea zászlójának egy részlete. Piros balra, sárga jobbra, a piros sáv közepén nincs csillag – Kamerunnál a piros középső sávban sárga csillag van, Malinál fordított a sorrend.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Guinea"
+    "_country_name": "Guinea",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#2",
@@ -45,7 +47,8 @@
     "explanation": "Ez Senegal zászlójának egy részlete. Zöld csillag a sárga sávon – Kamerun csillaga sárga a piros sávon.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Senegal"
+    "_country_name": "Senegal",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#3",
@@ -61,7 +64,8 @@
     "explanation": "Ez Cameroon zászlójának egy részlete. Sárga csillag a piros középső sávon, balra zöld – Szenegálnál a csillag zöld a sárgán.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Cameroon"
+    "_country_name": "Cameroon",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#4",
@@ -77,7 +81,8 @@
     "explanation": "Ez Ghana zászlójának egy részlete. Vízszintes piros sáv a sárga fölött, rajta fekete csillag – São Tomén felül zöld van, Bissau-Guineában a piros függőleges.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Ghana"
+    "_country_name": "Ghana",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#5",
@@ -93,7 +98,8 @@
     "explanation": "Ez Guinea-Bissau zászlójának egy részlete. Függőleges piros sáv fekete csillaggal, mellette sárga a zöld fölött – Beninnél a függőleges sáv zöld, alul piros.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Guinea-Bissau"
+    "_country_name": "Guinea-Bissau",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#6",
@@ -109,7 +115,8 @@
     "explanation": "Ez São Tomé and Príncipe zászlójának egy részlete. Két fekete csillag a sárga sávon, felül és alul zöld – Ghánán egy csillag van, felül piros.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "São Tomé and Príncipe"
+    "_country_name": "São Tomé and Príncipe",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#7",
@@ -125,7 +132,8 @@
     "explanation": "Ez Togo zászlójának egy részlete. Piros négyzet fehér csillaggal, mellette zöld–sárga csíkok – a többi hasonmásnál a csillag fekete.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Togo"
+    "_country_name": "Togo",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#8",
@@ -141,7 +149,8 @@
     "explanation": "Ez Benin zászlójának egy részlete. Függőleges zöld sáv, mellette sárga a piros fölött – Madagaszkárnál fehér a függőleges sáv, és piros van felül.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Benin"
+    "_country_name": "Benin",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#9",
@@ -157,7 +166,8 @@
     "explanation": "Ez Côte d'Ivoire (Ivory Coast) zászlójának egy részlete. Narancs balra, fehér jobbra – Írországnál a narancs a jobb oldalon van.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Côte d'Ivoire (Ivory Coast)"
+    "_country_name": "Côte d'Ivoire (Ivory Coast)",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#10",
@@ -173,7 +183,8 @@
     "explanation": "Ez Niger zászlójának egy részlete. Narancs korong a fehér sávban – Indiánál ott kék kerék van.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Niger"
+    "_country_name": "Niger",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#11",
@@ -189,7 +200,8 @@
     "explanation": "Ez Nigeria zászlójának egy részlete. Zöld–fehér–zöld, a fehér sáv üres – a Norfolk-szigeteknél ott fenyő áll.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Nigeria"
+    "_country_name": "Nigeria",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#12",
@@ -205,7 +217,8 @@
     "explanation": "Ez Republic of the Congo zászlójának egy részlete. Sárga átló zöld és piros között, szegély nélkül – Tanzániánál és a KDK-nál szegélyezett sáv fut.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Republic of the Congo"
+    "_country_name": "Republic of the Congo",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#13",
@@ -221,7 +234,8 @@
     "explanation": "Ez DR Congo zászlójának egy részlete. Sárga szegélyű piros átló világoskék mezőn – Namíbiánál a szegély fehér.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "DR Congo"
+    "_country_name": "DR Congo",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#14",
@@ -237,7 +251,8 @@
     "explanation": "Ez Tanzania zászlójának egy részlete. Sárga szegélyű fekete átló zöld és kék között – Trinidad és Tobagónál fehér szegélyű fekete sáv fut pirosban.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Tanzania"
+    "_country_name": "Tanzania",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#15",
@@ -253,7 +268,8 @@
     "explanation": "Ez Namibia zászlójának egy részlete. Fehér szegélyű piros átló kék és zöld között – Tanzániánál sárga szegélyű fekete.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Namibia"
+    "_country_name": "Namibia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#16",
@@ -269,7 +285,8 @@
     "explanation": "Ez Ethiopia zászlójának egy részlete. Zöld felül, sárga középen és a kék korong széle – Litvániánál sárga van felül.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Ethiopia"
+    "_country_name": "Ethiopia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#17",
@@ -285,7 +302,8 @@
     "explanation": "Ez Gabon zászlójának egy részlete. Zöld–sárga–kék fentről lefelé – Sierra Leonénál a középső sáv fehér, Ruandánál fordított a sorrend.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Gabon"
+    "_country_name": "Gabon",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#18",
@@ -301,7 +319,8 @@
     "explanation": "Ez Sierra Leone zászlójának egy részlete. Zöld–fehér–kék – Gabonnál a középső sáv sárga.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Sierra Leone"
+    "_country_name": "Sierra Leone",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#19",
@@ -317,7 +336,8 @@
     "explanation": "Ez Rwanda zászlójának egy részlete. Kék felül, alatta keskeny sárga, alul zöld – Litvániánál nincs kék, Gabonnál a kék alul van.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Rwanda"
+    "_country_name": "Rwanda",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#20",
@@ -333,7 +353,8 @@
     "explanation": "Ez Burkina Faso zászlójának egy részlete. Vízszintes piros a zöld fölött, a határon sárga csillag – a többi hasonmás csíkjai függőlegesek vagy hármasak.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Burkina Faso"
+    "_country_name": "Burkina Faso",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#21",
@@ -349,7 +370,8 @@
     "explanation": "Ez Mauritania zászlójának egy részlete. Zöld mező, arany félhold és csillag, felül piros csík – Algériánál a félhold piros.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Mauritania"
+    "_country_name": "Mauritania",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#22",
@@ -365,7 +387,8 @@
     "explanation": "Ez Jordan zászlójának egy részlete. Fehér hétágú csillag a piros háromszögben – Palesztina háromszöge üres.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Jordan"
+    "_country_name": "Jordan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#23",
@@ -381,7 +404,8 @@
     "explanation": "Ez Palestine zászlójának egy részlete. Piros háromszög csillag nélkül, a fehér sáv is üres – Jordániánál csillag, Nyugat-Szaharánál piros félhold lenne.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Palestine"
+    "_country_name": "Palestine",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#24",
@@ -397,7 +421,8 @@
     "explanation": "Ez Sudan zászlójának egy részlete. Zöld háromszög, felül piros sáv – a hasonmásoknál a háromszög piros, felül fekete.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Sudan"
+    "_country_name": "Sudan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#25",
@@ -413,7 +438,8 @@
     "explanation": "Ez Western Sahara zászlójának egy részlete. Piros félhold és csillag a fehér sáv közepén.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Western Sahara"
+    "_country_name": "Western Sahara",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#26",
@@ -429,7 +455,8 @@
     "explanation": "Ez United Arab Emirates zászlójának egy részlete. Egyenes szélű függőleges piros sáv, mellette zöld a fehér fölött – Kuvaitnál fekete trapéz, Ománnál fehér a felső sáv.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "United Arab Emirates"
+    "_country_name": "United Arab Emirates",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#27",
@@ -445,7 +472,8 @@
     "explanation": "Ez Kuwait zászlójának egy részlete. Ferde szélű fekete trapéz a rúdnál – az Emírségeknél egyenes piros sáv.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Kuwait"
+    "_country_name": "Kuwait",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#28",
@@ -461,7 +489,8 @@
     "explanation": "Ez Oman zászlójának egy részlete. Piros függőleges sáv, mellette fehér–piros–zöld – az Emírségeknél zöld–fehér–fekete.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Oman"
+    "_country_name": "Oman",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#29",
@@ -477,7 +506,8 @@
     "explanation": "Ez Egypt zászlójának egy részlete. Arany sas a fehér sávban – Iraknál zöld írás, Jemennél üres.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Egypt"
+    "_country_name": "Egypt",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#30",
@@ -493,7 +523,8 @@
     "explanation": "Ez Iraq zászlójának egy részlete. Zöld kúfi írás a fehér sávban – Szaúd-Arábiánál fehér írás zöld mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Iraq"
+    "_country_name": "Iraq",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#31",
@@ -509,7 +540,8 @@
     "explanation": "Ez Qatar zászlójának egy részlete. Fűrészfogas fehér szél gesztenyebarna mezőn – Bahrein élénkpiros, és csak öt foga van.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Qatar"
+    "_country_name": "Qatar",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#32",
@@ -525,7 +557,8 @@
     "explanation": "Ez Bahrain zászlójának egy részlete. Széles fogak élénkpiros mezőn – Katar sötét gesztenyebarna, sűrűbb fogakkal.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Bahrain"
+    "_country_name": "Bahrain",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#33",
@@ -541,7 +574,8 @@
     "explanation": "Ez Algeria zászlójának egy részlete. Piros félhold a zöld–fehér határon – Tunéziánál fehér korongban, piros mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Algeria"
+    "_country_name": "Algeria",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#34",
@@ -557,7 +591,8 @@
     "explanation": "Ez Tunisia zászlójának egy részlete. Fehér korong, benne piros félhold – Törökországnál a félhold maga fehér.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Tunisia"
+    "_country_name": "Tunisia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#35",
@@ -573,7 +608,8 @@
     "explanation": "Ez Morocco zászlójának egy részlete. Zöld körvonalas ötágú csillag piros mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Morocco"
+    "_country_name": "Morocco",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#36",
@@ -589,7 +625,8 @@
     "explanation": "Ez Saudi Arabia zászlójának egy részlete. Fehér kard zöld mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Saudi Arabia"
+    "_country_name": "Saudi Arabia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#37",
@@ -605,7 +642,8 @@
     "explanation": "Ez Libya zászlójának egy részlete. Fehér félhold és csillag fekete sávban, felül piros.",
     "topic": "zászlórészlet_nehéz",
     "region": "Arab világ",
-    "_country_name": "Libya"
+    "_country_name": "Libya",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#38",
@@ -621,7 +659,8 @@
     "explanation": "Ez El Salvador zászlójának egy részlete. A háromszög mögött kék-fehér zászlók, alatta babérág és szalag – Nicaraguánál a háromszög üresen áll, benne szivárvány.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "El Salvador"
+    "_country_name": "El Salvador",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#39",
@@ -637,7 +676,8 @@
     "explanation": "Ez Nicaragua zászlójának egy részlete. Háromszög öt vulkánnal és szivárvánnyal, körülötte semmi – Salvadornál zászlók és babérág övezi.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Nicaragua"
+    "_country_name": "Nicaragua",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#40",
@@ -653,7 +693,8 @@
     "explanation": "Ez Honduras zászlójának egy részlete. Türkizkék csillagok a fehér sávban, címer nélkül – a többi kék-fehér-kék zászló közepén címer vagy nap van.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Honduras"
+    "_country_name": "Honduras",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#41",
@@ -669,7 +710,8 @@
     "explanation": "Ez Guatemala zászlójának egy részlete. Függőleges égszínkék sáv, mellette a címer széle – a hasonmások kék-fehér sávjai vízszintesek.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Guatemala"
+    "_country_name": "Guatemala",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#42",
@@ -685,7 +727,8 @@
     "explanation": "Ez Costa Rica zászlójának egy részlete. Kék kívül, széles piros középen, fehér csíkokkal – Thaiföldnél fordítva: piros kívül, kék középen.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Costa Rica"
+    "_country_name": "Costa Rica",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#43",
@@ -701,7 +744,8 @@
     "explanation": "Ez Panama zászlójának egy részlete. Fehér mező kék csillaggal, mellette piros, alatta kék negyed – Chilénél fehér csillag a kék négyzetben.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Panama"
+    "_country_name": "Panama",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#44",
@@ -717,7 +761,8 @@
     "explanation": "Ez Belize zászlójának egy részlete. Keskeny piros csík felül, sötétkék mező és zöld lombkoszorú – Haitinél fehér négyzetben van a címer.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Belize"
+    "_country_name": "Belize",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#45",
@@ -733,7 +778,8 @@
     "explanation": "Ez Mexico zászlójának egy részlete. Kaktuszon ülő sas a fehér sávban, balra zöld – Olaszországnál a fehér üres.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Mexico"
+    "_country_name": "Mexico",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#46",
@@ -749,7 +795,8 @@
     "explanation": "Ez Cuba zászlójának egy részlete. Piros háromszög, kék csíkok – Puerto Ricónál pont fordítva: kék háromszög, piros csíkok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Cuba"
+    "_country_name": "Cuba",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#47",
@@ -765,7 +812,8 @@
     "explanation": "Ez Puerto Rico zászlójának egy részlete. Kék háromszög, piros csíkok – Kubánál piros háromszög, kék csíkok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Puerto Rico"
+    "_country_name": "Puerto Rico",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#48",
@@ -781,7 +829,8 @@
     "explanation": "Ez Dominican Republic zászlójának egy részlete. Fehér kereszt, kék és piros negyedek, középen címer – a Dominikai Közösség (Dominika) egészen más: zöld mező papagájjal.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Dominican Republic"
+    "_country_name": "Dominican Republic",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#49",
@@ -797,7 +846,8 @@
     "explanation": "Ez Dominica zászlójának egy részlete. Piros korongban császáramazon (papagáj), körülötte zöld csillagok, sárga-fekete-fehér kereszt.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Dominica"
+    "_country_name": "Dominica",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#50",
@@ -813,7 +863,8 @@
     "explanation": "Ez Haiti zászlójának egy részlete. Fehér négyzetben pálmafa és ágyúk, felül kék, alul piros – Liechtensteinnél korona van a felső sarokban.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Haiti"
+    "_country_name": "Haiti",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#51",
@@ -829,7 +880,8 @@
     "explanation": "Ez Jamaica zászlójának egy részlete. Sárga átlós kereszt, a rúdnál fekete, felül zöld.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Jamaica"
+    "_country_name": "Jamaica",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#52",
@@ -845,7 +897,8 @@
     "explanation": "Ez Bahamas zászlójának egy részlete. Fekete háromszög a rúdnál, akvamarin–arany–akvamarin sávok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Bahamas"
+    "_country_name": "Bahamas",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#53",
@@ -861,7 +914,8 @@
     "explanation": "Ez Barbados zászlójának egy részlete. Fekete háromágú szigony a sárga sávban, két oldalt kék – Saint Vincentnél jobbra zöld, középen zöld rombuszok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Barbados"
+    "_country_name": "Barbados",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#54",
@@ -877,7 +931,8 @@
     "explanation": "Ez Saint Vincent and the Grenadines zászlójának egy részlete. Három zöld rombusz V alakban a sárga sávon, balra kék, jobbra zöld.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Saint Vincent and the Grenadines"
+    "_country_name": "Saint Vincent and the Grenadines",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#55",
@@ -893,7 +948,8 @@
     "explanation": "Ez Saint Lucia zászlójának egy részlete. Fekete és sárga háromszög fehér szegéllyel, világoskék mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Saint Lucia"
+    "_country_name": "Saint Lucia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#56",
@@ -909,7 +965,8 @@
     "explanation": "Ez Antigua and Barbuda zászlójának egy részlete. Felkelő arany nap fekete sávon, alatta kék és fehér, két oldalt piros ék.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Antigua and Barbuda"
+    "_country_name": "Antigua and Barbuda",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#57",
@@ -925,7 +982,8 @@
     "explanation": "Ez Saint Kitts and Nevis zászlójának egy részlete. Sárga szegélyű fekete átló két fehér csillaggal, zöld és piros között – Tanzániánál nincs csillag, alul kék.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Saint Kitts and Nevis"
+    "_country_name": "Saint Kitts and Nevis",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#58",
@@ -941,7 +999,8 @@
     "explanation": "Ez Grenada zászlójának egy részlete. Piros keret sárga csillagokkal, középen piros korongban sárga csillag, sárga-zöld háromszögek.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Grenada"
+    "_country_name": "Grenada",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#59",
@@ -957,7 +1016,8 @@
     "explanation": "Ez Trinidad and Tobago zászlójának egy részlete. Fehér szegélyű fekete átló piros mezőn – Tanzániánál sárga szegély, zöld és kék mező.",
     "topic": "zászlórészlet_nehéz",
     "region": "Közép-Amerika",
-    "_country_name": "Trinidad and Tobago"
+    "_country_name": "Trinidad and Tobago",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#60",
@@ -973,7 +1033,8 @@
     "explanation": "Ez Tuvalu zászlójának egy részlete. Sárga csillagok világoskék mezőn – a Cook-szigetek csillagai fehérek, sötétkéken.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Tuvalu"
+    "_country_name": "Tuvalu",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#61",
@@ -989,7 +1050,8 @@
     "explanation": "Ez Fiji zászlójának egy részlete. Címerpajzs teteje világoskék mezőn – Tuvalunál csillagok lennének.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Fiji"
+    "_country_name": "Fiji",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#62",
@@ -1005,7 +1067,8 @@
     "explanation": "Ez Cook Islands zászlójának egy részlete. Fehér csillagok körben, sötétkék mezőn – Mikronéziánál világoskék a mező.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Cook Islands"
+    "_country_name": "Cook Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#63",
@@ -1021,7 +1084,8 @@
     "explanation": "Ez Micronesia zászlójának egy részlete. Több kisebb fehér csillag világoskéken – Szomáliánál egyetlen nagy csillag van.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Micronesia"
+    "_country_name": "Micronesia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#64",
@@ -1037,7 +1101,8 @@
     "explanation": "Ez Niue zászlójának egy részlete. Sárga csillagok a Union Jackben és sárga mező – egyedül Niue ilyen.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Niue"
+    "_country_name": "Niue",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#65",
@@ -1053,7 +1118,8 @@
     "explanation": "Ez Nauru zászlójának egy részlete. Keskeny sárga vízszintes csík, alatta fehér tizenkétágú csillag sötétkéken.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Nauru"
+    "_country_name": "Nauru",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#66",
@@ -1069,7 +1135,8 @@
     "explanation": "Ez Marshall Islands zászlójának egy részlete. Narancs és fehér, szélesedő átlós sugár kéken.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Marshall Islands"
+    "_country_name": "Marshall Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#67",
@@ -1085,7 +1152,8 @@
     "explanation": "Ez Solomon Islands zászlójának egy részlete. Keskeny sárga átló, felette kék, alatta zöld – Tanzániánál a sárga egy fekete sávot szegélyez.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Solomon Islands"
+    "_country_name": "Solomon Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#68",
@@ -1101,7 +1169,8 @@
     "explanation": "Ez Palau zászlójának egy részlete. Sárga korong világoskék mezőn, kissé a rúd felé tolva.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Palau"
+    "_country_name": "Palau",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#69",
@@ -1117,7 +1186,8 @@
     "explanation": "Ez Kiribati zászlójának egy részlete. Kék–fehér hullámok, felettük a lemenő nap sugarai.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Kiribati"
+    "_country_name": "Kiribati",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#70",
@@ -1133,7 +1203,8 @@
     "explanation": "Ez French Polynesia zászlójának egy részlete. Piros–fehér–piros sávok, középen a kenus, napos jelvény széle.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "French Polynesia"
+    "_country_name": "French Polynesia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#71",
@@ -1149,7 +1220,8 @@
     "explanation": "Ez Tokelau zászlójának egy részlete. Sárga kenu vitorlája sötétkék mezőn, fehér csillagokkal.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Tokelau"
+    "_country_name": "Tokelau",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#72",
@@ -1165,7 +1237,8 @@
     "explanation": "Ez Wallis and Futuna zászlójának egy részlete. Fehér négyzet piros X-szel, piros mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Wallis and Futuna"
+    "_country_name": "Wallis and Futuna",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#73",
@@ -1181,7 +1254,8 @@
     "explanation": "Ez Tonga zászlójának egy részlete. Fehér négyzet piros kereszttel, körülötte piros mező – Grúziánál a mező fehér.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Tonga"
+    "_country_name": "Tonga",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#74",
@@ -1197,7 +1271,8 @@
     "explanation": "Ez Samoa zászlójának egy részlete. Kék sarok több fehér csillaggal (Dél Keresztje), piros mező – Tajvannál nap, Chilénél egy csillag.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Samoa"
+    "_country_name": "Samoa",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#75",
@@ -1213,7 +1288,8 @@
     "explanation": "Ez Vanuatu zászlójának egy részlete. Fekete szegélyű sárga sáv piros és zöld között – a Dél-afrikai Köztársaságnál fehér szegély és zöld Y.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Vanuatu"
+    "_country_name": "Vanuatu",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#76",
@@ -1229,7 +1305,8 @@
     "explanation": "Ez Papua New Guinea zászlójának egy részlete. Fekete–piros átlós határ, fehér csillagok és a paradicsommadár részlete.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Papua New Guinea"
+    "_country_name": "Papua New Guinea",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#77",
@@ -1245,7 +1322,8 @@
     "explanation": "Ez Norfolk Island zászlójának egy részlete. Fenyő a fehér sávban, két oldalt zöld – Libanonnál a cédrus vízszintes piros sávok között áll.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "Norfolk Island"
+    "_country_name": "Norfolk Island",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#78",
@@ -1261,7 +1339,8 @@
     "explanation": "Ez New Caledonia zászlójának egy részlete. Kék–piros–zöld sávok és sárga korong – a kanak zászló.",
     "topic": "zászlórészlet_nehéz",
     "region": "Óceánia",
-    "_country_name": "New Caledonia"
+    "_country_name": "New Caledonia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#79",
@@ -1277,7 +1356,8 @@
     "explanation": "Ez Andorra zászlójának egy részlete. Négyrészes pajzs püspöksüveggel, két tehénnel és piros-sárga pólyákkal – Moldovánál sas tartja a pajzsot.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Andorra"
+    "_country_name": "Andorra",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#80",
@@ -1293,7 +1373,8 @@
     "explanation": "Ez Moldova zászlójának egy részlete. Barna sas, csőrében kereszt, mellén bölényfejes pajzs – Andorránál két tehén és püspöksüveg.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Moldova"
+    "_country_name": "Moldova",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#81",
@@ -1309,7 +1390,8 @@
     "explanation": "Ez Albania zászlójának egy részlete. Fekete kétfejű sas vörös mezőn, pajzs és korona nélkül – Montenegró sasa arany, Szerbiáé fehér.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Albania"
+    "_country_name": "Albania",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#82",
@@ -1325,7 +1407,8 @@
     "explanation": "Ez Montenegro zászlójának egy részlete. Arany koronás kétfejű sas, mellén oroszlános pajzs, a zászló szélén arany keret.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Montenegro"
+    "_country_name": "Montenegro",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#83",
@@ -1341,7 +1424,8 @@
     "explanation": "Ez Serbia zászlójának egy részlete. Vörös pajzson fehér kétfejű sas, mellén kereszt négy tűzacéllal, felette korona – Albánia sasa fekete, Montenegróé arany.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Serbia"
+    "_country_name": "Serbia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#84",
@@ -1357,7 +1441,8 @@
     "explanation": "Ez Croatia zászlójának egy részlete. Piros-fehér sakktábla, felette öt kis pajzsból álló korona – Szlovákiánál kettős kereszt, Szerbiánál sas.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Croatia"
+    "_country_name": "Croatia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#85",
@@ -1373,7 +1458,8 @@
     "explanation": "Ez Slovakia zászlójának egy részlete. Fehér kettős kereszt piros pajzson, alatta három kék halom – Szlovéniánál a Triglav csúcsai és csillagok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Slovakia"
+    "_country_name": "Slovakia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#86",
@@ -1389,7 +1475,8 @@
     "explanation": "Ez Slovenia zászlójának egy részlete. Kék pajzson a Triglav fehér hármas csúcsa, felette három sárga csillag, piros szegély – Szlovákiánál kettős kereszt.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Slovenia"
+    "_country_name": "Slovenia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#87",
@@ -1405,7 +1492,8 @@
     "explanation": "Ez Spain zászlójának egy részlete. Herkules oszlopai, koronás pajzs Kasztília várával és León oroszlánjával – Portugáliánál armilláris gömb.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Spain"
+    "_country_name": "Spain",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#88",
@@ -1421,7 +1509,8 @@
     "explanation": "Ez Portugal zászlójának egy részlete. Sárga armilláris gömb, rajta fehér pajzs öt kék kis pajzzsal és hét várral – Spanyolországnál Herkules oszlopai.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Portugal"
+    "_country_name": "Portugal",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#89",
@@ -1437,7 +1526,8 @@
     "explanation": "Ez San Marino zászlójának egy részlete. Három tornyos hegy (Titano) koronás pajzson, babér- és tölgyág, LIBERTAS szalag, fehér és világoskék mező.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "San Marino"
+    "_country_name": "San Marino",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#90",
@@ -1453,7 +1543,8 @@
     "explanation": "Ez Vatican City zászlójának egy részlete. Keresztbe tett arany és ezüst kulcs, felettük pápai tiara a fehér mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Vatican City"
+    "_country_name": "Vatican City",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#91",
@@ -1469,7 +1560,8 @@
     "explanation": "Ez Liechtenstein zászlójának egy részlete. Arany fejedelmi korona a kék felső sávban – Haitinél fehér négyzetben címer van középen.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Liechtenstein"
+    "_country_name": "Liechtenstein",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#92",
@@ -1485,7 +1577,8 @@
     "explanation": "Ez Malta zászlójának egy részlete. Ezüst György-kereszt piros szegéllyel a fehér mező sarkában.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Malta"
+    "_country_name": "Malta",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#93",
@@ -1501,7 +1594,8 @@
     "explanation": "Ez Cyprus zászlójának egy részlete. Rézszínű szigettérkép, alatta két zöld olajág fehér mezőn – Eritreánál az olajág arany, piros háromszögön.",
     "topic": "zászlórészlet_nehéz",
     "region": "Európa",
-    "_country_name": "Cyprus"
+    "_country_name": "Cyprus",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#94",
@@ -1517,7 +1611,8 @@
     "explanation": "Ez Afghanistan zászlójának egy részlete. Fehér mecset mihrábbal és minbarral, búzakoszorú, fekete-piros-zöld függőleges sávok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Afghanistan"
+    "_country_name": "Afghanistan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#95",
@@ -1533,7 +1628,8 @@
     "explanation": "Ez Bhutan zászlójának egy részlete. Fehér sárkány drágakövekkel a karmában, sárga-narancs átlós mező.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Bhutan"
+    "_country_name": "Bhutan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#96",
@@ -1549,7 +1645,8 @@
     "explanation": "Ez Cambodia zászlójának egy részlete. Fehér, háromtornyos templom (Angkor Wat) a piros sávban – Thaiföldnél és Laosznál nincs épület.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Cambodia"
+    "_country_name": "Cambodia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#97",
@@ -1565,7 +1662,8 @@
     "explanation": "Ez Sri Lanka zászlójának egy részlete. Arany oroszlán karddal gesztenyebarna mezőn, a sarkokban bódhifa-levelek.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Sri Lanka"
+    "_country_name": "Sri Lanka",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#98",
@@ -1581,7 +1679,8 @@
     "explanation": "Ez Iran zászlójának egy részlete. Piros stilizált jelvény a fehér sávban, a sávhatárokon fehér kúfi írás – Tádzsikisztánnál korona és csillagok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Iran"
+    "_country_name": "Iran",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#99",
@@ -1597,7 +1696,8 @@
     "explanation": "Ez India zászlójának egy részlete. Sötétkék, 24 küllős kerék (Asóka-csakra) a fehér sávban – Nigernél narancs korong.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "India"
+    "_country_name": "India",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#100",
@@ -1613,7 +1713,8 @@
     "explanation": "Ez Kyrgyzstan zászlójának egy részlete. Sárga nap 40 sugárral, közepén a jurta tetőkoszorúja (tündük) piros mezőn – Észak-Macedóniánál nyolc egyenes sugár.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Kyrgyzstan"
+    "_country_name": "Kyrgyzstan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#101",
@@ -1629,7 +1730,8 @@
     "explanation": "Ez Kazakhstan zászlójának egy részlete. Arany nap alatt szárnyaló sztyeppei sas égkék mezőn, a rúdnál arany díszítősáv.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Kazakhstan"
+    "_country_name": "Kazakhstan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#102",
@@ -1645,7 +1747,8 @@
     "explanation": "Ez Mongolia zászlójának egy részlete. Sárga szojombó jel (láng, nap, hold, háromszögek, jin-jang) a piros rúdsávon.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Mongolia"
+    "_country_name": "Mongolia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#103",
@@ -1661,7 +1764,8 @@
     "explanation": "Ez Tajikistan zászlójának egy részlete. Arany korona, fölötte félkörben hét csillag a fehér sávban – Iránnál piros jelvény és kúfi írás.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Tajikistan"
+    "_country_name": "Tajikistan",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#104",
@@ -1677,7 +1781,8 @@
     "explanation": "Ez Brunei zászlójának egy részlete. Piros állami jelvény (napernyő, szárnyak, félhold, kezek) a fekete-fehér átlós sávon, sárga mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Brunei"
+    "_country_name": "Brunei",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#105",
@@ -1693,7 +1798,8 @@
     "explanation": "Ez Lebanon zászlójának egy részlete. Zöld libanoni cédrus csúcsa a fehér sávban, felette piros – a Norfolk-szigetnél fenyő, két oldalt zöld.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Lebanon"
+    "_country_name": "Lebanon",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#106",
@@ -1709,7 +1815,8 @@
     "explanation": "Ez Hong Kong zászlójának egy részlete. Fehér ötszirmú bauhínia, minden szirmon piros csillag, piros mezőn – Makaónál lótusz zöld mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Hong Kong"
+    "_country_name": "Hong Kong",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#107",
@@ -1725,7 +1832,8 @@
     "explanation": "Ez Macao zászlójának egy részlete. Fehér lótusz híd és víz felett, öt sárga csillag ívben, zöld mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Ázsia",
-    "_country_name": "Macao"
+    "_country_name": "Macao",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#108",
@@ -1741,7 +1849,8 @@
     "explanation": "Ez Angola zászlójának egy részlete. Sárga fogaskerék-fél, bozótvágó kés és csillag piros-fekete mezőn – Mozambiknál Kalasnyikov és kapa.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Angola"
+    "_country_name": "Angola",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#109",
@@ -1757,7 +1866,8 @@
     "explanation": "Ez Mozambique zászlójának egy részlete. Kalasnyikov, kapa és nyitott könyv sárga csillagon, piros háromszögben.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Mozambique"
+    "_country_name": "Mozambique",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#110",
@@ -1773,7 +1883,8 @@
     "explanation": "Ez Kenya zászlójának egy részlete. Álló piros-fekete-fehér maszáj pajzs két keresztbe tett lándzsával – Szváziföld pajzsa vízszintesen fekszik.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Kenya"
+    "_country_name": "Kenya",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#111",
@@ -1789,7 +1900,8 @@
     "explanation": "Ez Eswatini (Swaziland) zászlójának egy részlete. Fekvő fekete-fehér nguni pajzs, lándzsák és tollbojtok, kék-sárga-piros sávok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Eswatini (Swaziland)"
+    "_country_name": "Eswatini (Swaziland)",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#112",
@@ -1805,7 +1917,8 @@
     "explanation": "Ez Lesotho zászlójának egy részlete. Fekete basotho kalap (mokorotlo) a fehér sávban, kék és zöld között.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Lesotho"
+    "_country_name": "Lesotho",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#113",
@@ -1821,7 +1934,8 @@
     "explanation": "Ez Uganda zászlójának egy részlete. Koronás daru fehér korongban, fekete-sárga-piros sávokon.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Uganda"
+    "_country_name": "Uganda",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#114",
@@ -1837,7 +1951,8 @@
     "explanation": "Ez Zambia zászlójának egy részlete. Narancs halászsas kiterjesztett szárnnyal a zöld mező jobb felső részén, alatta piros-fekete-narancs sávok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Zambia"
+    "_country_name": "Zambia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#115",
@@ -1853,7 +1968,8 @@
     "explanation": "Ez Zimbabwe zászlójának egy részlete. Sárga zimbabwei kőmadár piros csillagon, fehér háromszögben.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Zimbabwe"
+    "_country_name": "Zimbabwe",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#116",
@@ -1869,7 +1985,8 @@
     "explanation": "Ez Equatorial Guinea zászlójának egy részlete. Ezüst pajzs selyemgyapotfával, felette hat sárga csillag, a fehér sávban.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Equatorial Guinea"
+    "_country_name": "Equatorial Guinea",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#117",
@@ -1885,7 +2002,8 @@
     "explanation": "Ez Eritrea zászlójának egy részlete. Arany olajág, körülötte olajág-koszorú, piros háromszögön.",
     "topic": "zászlórészlet_nehéz",
     "region": "Afrika",
-    "_country_name": "Eritrea"
+    "_country_name": "Eritrea",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#118",
@@ -1901,7 +2019,8 @@
     "explanation": "Ez Argentina zászlójának egy részlete. Arcos Május-nap a fehér sáv közepén, égkék sávok fent-lent – Uruguaynál a nap a bal felső sarokban áll.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Argentina"
+    "_country_name": "Argentina",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#119",
@@ -1917,7 +2036,8 @@
     "explanation": "Ez Uruguay zászlójának egy részlete. Arcos nap a bal felső fehér négyzetben, mellette kék-fehér csíkok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Uruguay"
+    "_country_name": "Uruguay",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#120",
@@ -1933,7 +2053,8 @@
     "explanation": "Ez Brazil zászlójának egy részlete. Sötétkék égi gömb fehér csillagképekkel, sárga rombusz és zöld mező széle.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Brazil"
+    "_country_name": "Brazil",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#121",
@@ -1949,7 +2070,8 @@
     "explanation": "Ez Canada zászlójának egy részlete. Piros juharlevél csúcsai a fehér négyzetben – Perunál a fehér sáv üres.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Canada"
+    "_country_name": "Canada",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#122",
@@ -1965,7 +2087,8 @@
     "explanation": "Ez Ecuador zászlójának egy részlete. Kondor a címer tetején, alatta Chimborazo és gőzhajó – Kolumbia zászlaján nincs címer.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Ecuador"
+    "_country_name": "Ecuador",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#123",
@@ -1981,7 +2104,8 @@
     "explanation": "Ez Bolivia zászlójának egy részlete. Címer a sárga sávban: Potosí-hegy, alpaka, kenyérfa, fölötte kondor – Ecuadornál sárga-kék-piros a sávok rendje.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Bolivia"
+    "_country_name": "Bolivia",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#124",
@@ -1997,7 +2121,8 @@
     "explanation": "Ez Paraguay zászlójának egy részlete. Sárga csillag pálma- és olajág-koszorúban, a pecsét közepén – Hollandiánál nincs jelvény.",
     "topic": "zászlórészlet_nehéz",
     "region": "Amerika",
-    "_country_name": "Paraguay"
+    "_country_name": "Paraguay",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#125",
@@ -2013,7 +2138,8 @@
     "explanation": "Ez Cayman Islands zászlójának egy részlete. Zöld teknős a sisakdíszen, alatta oroszlán, hullámok és három zöld csillag.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Cayman Islands"
+    "_country_name": "Cayman Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#126",
@@ -2029,7 +2155,8 @@
     "explanation": "Ez Bermuda zászlójának egy részlete. Piros mezőn vörös oroszlán, kezében a Sea Venture hajótörésének képe.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Bermuda"
+    "_country_name": "Bermuda",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#127",
@@ -2045,7 +2172,8 @@
     "explanation": "Ez Montserrat zászlójának egy részlete. Zöld ruhás nő hárfával, keresztet ölelve, kék-barna pajzson.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Montserrat"
+    "_country_name": "Montserrat",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#128",
@@ -2061,7 +2189,8 @@
     "explanation": "Ez British Virgin Islands zászlójának egy részlete. Fehér ruhás Szent Orsolya lámpásokkal zöld pajzson, alatta VIGILATE szalag.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "British Virgin Islands"
+    "_country_name": "British Virgin Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#129",
@@ -2077,7 +2206,8 @@
     "explanation": "Ez Turks and Caicos Islands zászlójának egy részlete. Sárga pajzs kagylóval, homárral és kaktusszal.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Turks and Caicos Islands"
+    "_country_name": "Turks and Caicos Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#130",
@@ -2093,7 +2223,8 @@
     "explanation": "Ez Anguilla zászlójának egy részlete. Három narancssárga delfin körben fehér pajzson, alul kék sáv.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Anguilla"
+    "_country_name": "Anguilla",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#131",
@@ -2109,7 +2240,8 @@
     "explanation": "Ez Falkland Islands zászlójának egy részlete. Kos a pajzs felső részén, alatta a Desire vitorlás és hullámok.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Falkland Islands"
+    "_country_name": "Falkland Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#132",
@@ -2125,7 +2257,8 @@
     "explanation": "Ez South Georgia and the South Sandwich Islands zászlójának egy részlete. Fóka és pingvin tartja a pajzsot, tetején rénszarvas.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "South Georgia and the South Sandwich Islands"
+    "_country_name": "South Georgia and the South Sandwich Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#133",
@@ -2141,7 +2274,8 @@
     "explanation": "Ez Pitcairn Islands zászlójának egy részlete. Zöld pajzs horgonnyal és Bibliával, felette talicska és miro-ág.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Pitcairn Islands"
+    "_country_name": "Pitcairn Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#134",
@@ -2157,7 +2291,8 @@
     "explanation": "Ez Saint Helena zászlójának egy részlete. A pajzs felső részén lilemadár sárga mezőn, alatta vitorlás és sziklás part.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Saint Helena"
+    "_country_name": "Saint Helena",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#135",
@@ -2173,7 +2308,8 @@
     "explanation": "Ez British Indian Ocean Territory zászlójának egy részlete. Pálmafa és korona hullámzó kék-fehér csíkokon.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "British Indian Ocean Territory"
+    "_country_name": "British Indian Ocean Territory",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#136",
@@ -2189,7 +2325,8 @@
     "explanation": "Ez U.S. Virgin Islands zászlójának egy részlete. Sárga sas csillagsávos pajzzsal, karmában olajág és nyilak, két oldalt V és I betű.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "U.S. Virgin Islands"
+    "_country_name": "U.S. Virgin Islands",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#137",
@@ -2205,7 +2342,8 @@
     "explanation": "Ez American Samoa zászlójának egy részlete. Fehérfejű rétisas, karmában szamoai harci bot és légycsapó, fehér háromszögben.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "American Samoa"
+    "_country_name": "American Samoa",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#138",
@@ -2221,7 +2359,8 @@
     "explanation": "Ez Guam zászlójának egy részlete. Pecsét alja: kenu vitorlával, pálmatörzs és homokos part, piros keret kék mezőn.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Guam"
+    "_country_name": "Guam",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#139",
@@ -2237,7 +2376,8 @@
     "explanation": "Ez Sint Maarten zászlójának egy részlete. Pajzs a philipsburgi bírósági épülettel, mögötte nap és pelikán, fehér háromszögben.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Sint Maarten"
+    "_country_name": "Sint Maarten",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#140",
@@ -2253,7 +2393,8 @@
     "explanation": "Ez Saint Pierre and Miquelon zászlójának egy részlete. Sárga vitorlás hajó kék hullámokon, a rúdnál baszk, breton és normann jelvény.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Saint Pierre and Miquelon"
+    "_country_name": "Saint Pierre and Miquelon",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#141",
@@ -2269,7 +2410,8 @@
     "explanation": "Ez Guadeloupe zászlójának egy részlete. Sárga nap cukornáddal fekete mezőn, felette kék sáv arany liliomokkal.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Guadeloupe"
+    "_country_name": "Guadeloupe",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#142",
@@ -2285,7 +2427,8 @@
     "explanation": "Ez Saint Barthélemy zászlójának egy részlete. Liliomok, máltai kereszt és koronák a pajzson, fölötte várkorona, két pelikán, OUANALAO szalag.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Saint Barthélemy"
+    "_country_name": "Saint Barthélemy",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#143",
@@ -2301,7 +2444,8 @@
     "explanation": "Ez Mayotte zászlójának egy részlete. Két csikóhal tartja a pajzsot holdsarlóval és piros virágokkal.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Mayotte"
+    "_country_name": "Mayotte",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#144",
@@ -2317,7 +2461,8 @@
     "explanation": "Ez Christmas Island zászlójának egy részlete. Arany fregattmadár zöld mezőn, a sárga korongban a sziget zöld térképe.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Christmas Island"
+    "_country_name": "Christmas Island",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#145",
@@ -2333,7 +2478,8 @@
     "explanation": "Ez Gibraltar zászlójának egy részlete. Piros háromtornyú vár fehér mezőn, alatta lógó arany kulcs.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Gibraltar"
+    "_country_name": "Gibraltar",
+    "difficulty": "nehéz"
   },
   {
     "id": "zászlórészlet_nehéz#146",
@@ -2349,6 +2495,7 @@
     "explanation": "Ez Jersey zászlójának egy részlete. Piros pajzs három arany leopárddal, felette korona, a piros András-kereszt tetején.",
     "topic": "zászlórészlet_nehéz",
     "region": "Területek",
-    "_country_name": "Jersey"
+    "_country_name": "Jersey",
+    "difficulty": "nehéz"
   }
 ]

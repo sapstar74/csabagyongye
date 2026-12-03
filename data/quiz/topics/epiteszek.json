@@ -14,7 +14,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallingwater3.jpg?width=900",
     "credit": "Fotó: lachrimae72 · CC0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Fallingwater3.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#1",
@@ -31,7 +32,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg?width=900",
     "credit": "Fotó: Ajay Suresh · CC BY 2.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Solomon_R._Guggenheim_Museum_%2848059131351%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#2",
@@ -48,7 +50,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa_Mil%C3%A0%2C_general_view.jpg?width=900",
     "credit": "Fotó: Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0%2C_general_view.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#3",
@@ -65,7 +68,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg?width=900",
     "credit": "Fotó: A. Savin · FAL · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Dessau_Bauhaus-Geb%C3%A4ude_asv2024-06_img1.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#4",
@@ -85,7 +89,8 @@
     "accept": [
       "Mies van der Rohe",
       "Mies"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#5",
@@ -105,7 +110,8 @@
     "accept": [
       "Mies van der Rohe",
       "Mies"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#6",
@@ -122,7 +128,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Australia._%2821339175489%29.jpg?width=900",
     "credit": "Fotó: Bernard Spragg · CC0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Sydney_Australia._%2821339175489%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#7",
@@ -139,7 +146,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_Metropolitana_de_Brasilia.jpg?width=900",
     "credit": "Fotó: Tissiana de A. de Souza · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Catedral_Metropolitana_de_Brasilia.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#8",
@@ -156,7 +164,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?width=900",
     "credit": "Fotó: Naotake Murayama · CC BY 2.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#9",
@@ -173,7 +182,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lloyds_building_taken_2011.jpg?width=900",
     "credit": "Fotó: Stephen Richards · CC BY-SA 2.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Lloyds_building_taken_2011.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#10",
@@ -190,7 +200,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Potsdam_Telegrafenberg_asv2023-09_img4.jpg?width=900",
     "credit": "Fotó: A. Savin · FAL · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Potsdam_Telegrafenberg_asv2023-09_img4.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#11",
@@ -207,7 +218,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Finlandia_Hall-7141.jpg?width=900",
     "credit": "Fotó: Matthias Süßen · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Finlandia_Hall-7141.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#12",
@@ -224,7 +236,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Looshaus_Michaelerplatz.JPG?width=900",
     "credit": "Fotó: Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Looshaus_Michaelerplatz.JPG",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#13",
@@ -241,7 +254,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/P.S.K._Vienna_August_2006_030.jpg?width=900",
     "credit": "Fotó: Gryffindor · CC BY 2.5 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:P.S.K._Vienna_August_2006_030.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#14",
@@ -260,7 +274,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_%2803%29.JPG",
     "accept": [
       "Hundertwasser"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#15",
@@ -277,7 +292,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg?width=900",
     "credit": "Fotó: Calips · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Baden-W%C3%BCrttemberg_Weil_am_Rhein_Vitra_Fire_station_01.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#16",
@@ -297,7 +313,8 @@
     "accept": [
       "Pei",
       "Ieoh Ming Pei"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#17",
@@ -314,7 +331,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin_reichstag_west_panorama_2.jpg?width=900",
     "credit": "Fotó: Matthew Field · GFDL 1.2 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#18",
@@ -331,7 +349,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/St_Louis_night_expblend_cropped.jpg?width=900",
     "credit": "Fotó: Daniel Schwen · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#19",
@@ -351,7 +370,8 @@
     "accept": [
       "Marcel Breuer",
       "Breuer"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#20",
@@ -368,7 +388,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Goetheanum_Dornach2.jpg?width=900",
     "credit": "Fotó: Wladyslaw · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Goetheanum_Dornach2.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#21",
@@ -385,7 +406,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg?width=900",
     "credit": "Fotó: Arne Müseler · CC BY-SA 3.0 de · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Kokuritsu_Yoyogi_Ky%C5%8Dgij%C5%8D_1.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#22",
@@ -402,7 +424,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Habitat_67_2019_dllu_01.jpg?width=900",
     "credit": "Fotó: Dllu · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Habitat_67_2019_dllu_01.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#23",
@@ -422,7 +445,8 @@
     "accept": [
       "Lamb",
       "Shreve, Lamb & Harmon"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#24",
@@ -439,7 +463,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Hungarian_State_Treasury_building_%2803%29.jpg?width=900",
     "credit": "Fotó: Vasyatka1 · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:View_of_Hungarian_State_Treasury_building_%2803%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#25",
@@ -456,7 +481,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gresham_Palace_-_Stierch_01.jpg?width=900",
     "credit": "Fotó: Sarah Stierch · CC BY 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Gresham_Palace_-_Stierch_01.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#26",
@@ -473,7 +499,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Sz%C3%A9chenyi_Baths_R01.jpg?width=900",
     "credit": "Fotó: Marc Ryckaert · CC BY 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R01.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#27",
@@ -490,7 +517,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest_Gell%C3%A9rtbad_1.JPG?width=900",
     "credit": "Fotó: Zairon · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Budapest_Gell%C3%A9rtbad_1.JPG",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#28",
@@ -507,7 +535,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cifra_Palota.jpg?width=900",
     "credit": "Fotó: Bali22 · közkincs · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Cifra_Palota.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#29",
@@ -524,7 +553,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Re%C3%B6k_Palace.jpg?width=900",
     "credit": "Fotó: Kalyob · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Re%C3%B6k_Palace.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#30",
@@ -541,7 +571,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagymah%C3%A1z.JPG?width=900",
     "credit": "Fotó: Burrows · közkincs · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Hagymah%C3%A1z.JPG",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#31",
@@ -558,7 +589,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Szentl%C3%A9lek_templom%2C_Makoveczpaks.jpg?width=900",
     "credit": "Fotó: Osbi · közkincs · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Szentl%C3%A9lek_templom%2C_Makoveczpaks.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#32",
@@ -575,7 +607,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel_Budapest_Korszallo_-_Exterior_%284%29.jpg?width=900",
     "credit": "Fotó: Illustratedjc · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Hotel_Budapest_Korszallo_-_Exterior_%284%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#33",
@@ -595,7 +628,8 @@
     "accept": [
       "Komor és Jakab",
       "Komor Marcell, Jakab Dezső"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#34",
@@ -616,7 +650,8 @@
       "Árkay",
       "Árkay Aladár és Bertalan",
       "Árkayak"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#35",
@@ -633,7 +668,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/London%2C_England_%2815513446165%29.jpg?width=900",
     "credit": "Fotó: Rick Ligthelm · CC BY 2.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:London%2C_England_%2815513446165%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#36",
@@ -650,7 +686,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/30_St_Mary_Axe%2C_%27Gherkin%27.JPG?width=900",
     "credit": "Fotó: Paste · közkincs · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe%2C_%27Gherkin%27.JPG",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#37",
@@ -667,7 +704,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Shard_at_sunset_2017_%28cropped%29.jpg?width=900",
     "credit": "Fotó: Colin · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:The_Shard_at_sunset_2017_%28cropped%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#38",
@@ -684,7 +722,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg?width=900",
     "credit": "Fotó: jjron · GFDL 1.2 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#39",
@@ -701,7 +740,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle_Library_01.jpg?width=900",
     "credit": "Fotó: Ɱ · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Seattle_Library_01.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#40",
@@ -718,7 +758,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Turning_Torso2.jpg?width=900",
     "credit": "Fotó: Amjad Sheikh · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Turning_Torso2.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#41",
@@ -735,7 +776,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre_Agbar_-_Barcelona%2C_Spain_-_Jan_2007.jpg?width=900",
     "credit": "Fotó: Diliff · CC BY 2.5 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Torre_Agbar_-_Barcelona%2C_Spain_-_Jan_2007.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#42",
@@ -752,7 +794,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Marina_Bay_Sands_%28I%29.jpg?width=900",
     "credit": "Fotó: Supanut Arunoprayote · CC BY 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Sands_%28I%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#43",
@@ -771,7 +814,8 @@
     "credit_url": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
     "accept": [
       "Snohetta"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#44",
@@ -791,7 +835,8 @@
     "accept": [
       "Herzog és de Meuron",
       "Herzog de Meuron"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#45",
@@ -811,7 +856,8 @@
     "accept": [
       "Herzog és de Meuron",
       "Herzog de Meuron"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#46",
@@ -828,7 +874,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/VIA_57_West_-_exterior.jpg?width=900",
     "credit": "Fotó: Razvan Dinu · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:VIA_57_West_-_exterior.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#47",
@@ -845,7 +892,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Japan_National_Stadium_C-gate_on_2021_July_28.jpg?width=900",
     "credit": "Fotó: Syced · CC0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Japan_National_Stadium_C-gate_on_2021_July_28.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#48",
@@ -866,7 +914,8 @@
       "Lee",
       "C.Y. Lee",
       "Lee Zuyuan"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#49",
@@ -883,7 +932,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20J%C3%BCdisches%20Museum%20und%20der%20Libeskind-Bau%20%28cropped%29.jpg?width=900",
     "credit": "Fotó: Marek Śliwecki · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin%20J%C3%BCdisches%20Museum%20und%20der%20Libeskind-Bau%20%28cropped%29.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#50",
@@ -900,7 +950,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/One%20World%20Trade%20Center%20from%20New%20York%20Harbor%2C%20New%20York%20City.jpg?width=900",
     "credit": "Fotó: Christian David · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:One%20World%20Trade%20Center%20from%20New%20York%20Harbor%2C%20New%20York%20City.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#51",
@@ -917,7 +968,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nemzeti-Szinhaz-P5120700.jpg?width=900",
     "credit": "Fotó: Misibacsi · CC BY-SA 3.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Nemzeti-Szinhaz-P5120700.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#52",
@@ -937,7 +989,8 @@
     "accept": [
       "Oosterhuis",
       "ONL"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#53",
@@ -954,7 +1007,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg?width=900",
     "credit": "Fotó: Pasztilla aka Attila Terbócs · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#54",
@@ -974,7 +1028,8 @@
     "accept": [
       "Fujimoto",
       "Sou Fujimoto"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#55",
@@ -991,7 +1046,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pusk%C3%A1s_Ar%C3%A9na_05.jpg?width=900",
     "credit": "Fotó: OD Pictures · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Pusk%C3%A1s_Ar%C3%A9na_05.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#56",
@@ -1008,7 +1064,8 @@
     "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mol_Campus.jpg?width=900",
     "credit": "Fotó: Levairichard · CC BY-SA 4.0 · Wikimedia Commons",
     "credit_url": "https://commons.wikimedia.org/wiki/File:Mol_Campus.jpg",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#57",
@@ -1025,7 +1082,8 @@
     "accept": [
       "Mies van der Rohe",
       "Mies"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#58",
@@ -1039,7 +1097,8 @@
     "correct": 2,
     "explanation": "Walter Gropius alapította; az iskola 1925-ben Dessauba, 1932-ben Berlinbe költözött.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#59",
@@ -1053,7 +1112,8 @@
     "correct": 1,
     "explanation": "Le Corbusier svájci születésű francia építész, a modern építészet egyik atyja.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#60",
@@ -1067,7 +1127,8 @@
     "correct": 3,
     "explanation": "Le Corbusier az 1950-es években dolgozott Chandigarh-on.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#61",
@@ -1081,7 +1142,8 @@
     "correct": 3,
     "explanation": "Oscar Niemeyer; a város alaprajzát Lúcio Costa készítette.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#62",
@@ -1095,7 +1157,8 @@
     "correct": 2,
     "explanation": "Philip Johnson, a New Canaan-i Üvegház tervezője.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#63",
@@ -1109,7 +1172,8 @@
     "correct": 3,
     "explanation": "Zaha Hadid iraki születésű brit építész.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#64",
@@ -1123,7 +1187,8 @@
     "correct": 3,
     "explanation": "Gaudít ruházata miatt csavargónak nézték, és csak napokkal később azonosították.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#65",
@@ -1137,7 +1202,8 @@
     "correct": 2,
     "explanation": "Le Corbusier 1948-ban tette közzé a Modulort.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#66",
@@ -1154,7 +1220,8 @@
     "accept": [
       "Marcel Breuer",
       "Breuer"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#67",
@@ -1168,7 +1235,8 @@
     "correct": 2,
     "explanation": "Lechner Ödön – „a magyar formanyelv” megalkotója, a Zsolnay-kerámia építészeti használatának úttörője.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#68",
@@ -1182,7 +1250,8 @@
     "correct": 1,
     "explanation": "Makovecz Imre; legismertebb művei a paksi templom, a makói Hagymaház és a piliscsabai Stephaneum.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#69",
@@ -1196,7 +1265,8 @@
     "correct": 0,
     "explanation": "Kós Károly 1910-ben építette Sztánán saját házát, a Varjúvárat.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#70",
@@ -1210,7 +1280,8 @@
     "correct": 2,
     "explanation": "Kós Károly és Zrumeczky Dezső tervezte az állatkert népies stílusú épületeit.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#71",
@@ -1224,7 +1295,8 @@
     "correct": 3,
     "explanation": "Molnár Farkas a magyar modernizmus egyik vezéralakja volt.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#72",
@@ -1238,7 +1310,8 @@
     "correct": 1,
     "explanation": "Medgyaszay István a vasbeton és a népi formakincs ötvözésének úttörője.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#73",
@@ -1252,7 +1325,8 @@
     "correct": 1,
     "explanation": "Zaha Hadid; az épületen egyetlen hullámzó felület fut végig, egyenes vonalak nélkül.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#74",
@@ -1266,7 +1340,8 @@
     "correct": 3,
     "explanation": "Zaha Hadid; a MAXXI-ért 2010-ben Stirling-díjat kapott.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#75",
@@ -1280,7 +1355,8 @@
     "correct": 0,
     "explanation": "Adrian Smith, a Skidmore, Owings & Merrill munkatársaként (átadás: 2010).",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#76",
@@ -1297,7 +1373,8 @@
     "accept": [
       "Gherkin",
       "Uborka"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#77",
@@ -1311,7 +1388,8 @@
     "correct": 2,
     "explanation": "Alejandro Aravena „félkész házai” a lakók által bővíthetők.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "építészek#78",
@@ -1325,6 +1403,7 @@
     "correct": 0,
     "explanation": "Zoboki Gábor; a Bartók Béla Nemzeti Hangversenyterem akusztikája nemzetközi hírű.",
     "topic": "építészek",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   }
 ]

@@ -11,7 +11,8 @@
     "correct": 0,
     "explanation": "A flotta három hajója a Santa María, a Pinta és a Niña volt. A Santa María karácsonykor zátonyra futott Hispaniolánál.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#1",
@@ -25,7 +26,8 @@
     "correct": 3,
     "explanation": "Kolumbusz Indiát, Kínát és Japánt (Cipangót) akarta elérni nyugat felé hajózva – haláláig úgy hitte, Ázsia partjainál járt.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#2",
@@ -39,7 +41,8 @@
     "correct": 1,
     "explanation": "A São Gabriel mellett a São Rafael, a Berrio és egy ellátóhajó tartozott a flottához.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#3",
@@ -56,7 +59,8 @@
     "accept": [
       "Calicut",
       "Kozhikode"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#4",
@@ -70,7 +74,8 @@
     "correct": 1,
     "explanation": "Dias a „Viharok fokának” nevezte el; II. János portugál király keresztelte át Jóreménység fokára.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#5",
@@ -84,7 +89,8 @@
     "correct": 2,
     "explanation": "Cabral flottája a szélrendszereket kihasználva messze nyugatra kanyarodott, így bukkant Brazíliára, majd továbbhajózott Indiába.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#6",
@@ -98,7 +104,8 @@
     "correct": 0,
     "explanation": "Martin Waldseemüller 1507-es térképe nevezte el az új földrészt Vespucciról, aki elsőként írta le, hogy új kontinensről van szó.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#7",
@@ -112,7 +119,8 @@
     "correct": 0,
     "explanation": "A cél a Molukkák (Fűszer-szigetek) elérése volt nyugat felé, Spanyolország számára. A Föld megkerülése ennek lett a következménye.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#8",
@@ -126,7 +134,8 @@
     "correct": 2,
     "explanation": "A Trinidad volt a zászlóshajó, a San Antonio megszökött és hazatért, a Concepciónt felégették, a Santiago hajótörést szenvedett. A Victoria 18 túlélővel ért haza.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#9",
@@ -140,7 +149,8 @@
     "correct": 3,
     "explanation": "Magellán 1521-ben a Fülöp-szigeteken, Mactan szigetén esett el. Pigafetta a krónikása volt, ő is túlélte az utat.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#10",
@@ -157,7 +167,8 @@
     "accept": [
       "Golden Hinde",
       "Pelican"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#11",
@@ -174,7 +185,8 @@
     "accept": [
       "Sir Walter Raleigh",
       "Raleigh"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#12",
@@ -188,7 +200,8 @@
     "correct": 3,
     "explanation": "Második és harmadik útján a Resolution volt Cook hajója. Az Endeavour nevét később egy amerikai űrsikló is viselte.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#13",
@@ -202,7 +215,8 @@
     "correct": 2,
     "explanation": "Az 1769-es Vénusz-átvonulásból a Nap–Föld távolságot akarták kiszámolni. A titkos utasítás a feltételezett déli kontinens felkutatása volt.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#14",
@@ -216,7 +230,8 @@
     "correct": 0,
     "explanation": "A Kealakekua-öbölben, egy ellopott csónak miatt kirobbant összecsapásban ölték meg harmadik útja során.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#15",
@@ -232,7 +247,8 @@
     "topic": "felfedezők",
     "accept": [
       "HMS Beagle"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#16",
@@ -246,7 +262,8 @@
     "correct": 3,
     "explanation": "FitzRoy később meteorológusként lett híres: ő vezette be az időjárás-előrejelzést a brit sajtóban.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#17",
@@ -260,7 +277,8 @@
     "correct": 1,
     "explanation": "A kenyérfát a karibi ültetvények rabszolgáinak olcsó élelmeként akarták meghonosítani.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#18",
@@ -274,7 +292,8 @@
     "correct": 2,
     "explanation": "Fletcher Christian volt a lázadás vezetője. Bligh 18 emberével mintegy 6700 km-t tett meg a nyitott csónakban Timorig.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#19",
@@ -288,7 +307,8 @@
     "correct": 2,
     "explanation": "Nansen elmélete szerint a tengeráramlás a sark felé sodorja a jeget. A hajó nem jutott el a sarkig, ezért Nansen kutyaszánon indult tovább, és 86°14′-ig jutott – akkor ez volt a rekord.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#20",
@@ -302,7 +322,8 @@
     "correct": 1,
     "explanation": "A hajót eredetileg egy északi-sarki jégsodródásos expedícióhoz építették. Amundsen 1911. december 14-én érte el a Déli-sarkot, öt héttel Scott előtt.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#21",
@@ -318,7 +339,8 @@
     "topic": "felfedezők",
     "accept": [
       "Gjoa"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#22",
@@ -332,7 +354,8 @@
     "correct": 0,
     "explanation": "Scott és négy társa 1912 januárjában érte el a sarkot, de a visszaúton mind életüket vesztették. Első expedícióján a Discovery volt a hajója.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#23",
@@ -346,7 +369,8 @@
     "correct": 2,
     "explanation": "Az Endurance 1915-ben a Weddell-tengeren süllyedt el; roncsát 2022-ben, 3000 méter mélyen találták meg. A legénység mind túlélte.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#24",
@@ -360,7 +384,8 @@
     "correct": 0,
     "explanation": "A Déli-sarkot ekkor már Amundsen és Scott is elérte; Shackleton a kontinens gyalogos átszelését tűzte ki célul.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#25",
@@ -377,7 +402,8 @@
     "accept": [
       "Erebus, Terror",
       "Terror és Erebus"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#26",
@@ -394,7 +420,8 @@
     "accept": [
       "Halve Maen",
       "Félhold"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#27",
@@ -408,7 +435,8 @@
     "correct": 3,
     "explanation": "Előbb az Északi-sarkon át, majd északkeleti és északnyugati irányban kereste az átjárót Kína felé. Utolsó útján legénysége fellázadt és kitette.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#28",
@@ -422,7 +450,8 @@
     "correct": 1,
     "explanation": "Az olasz születésű Giovanni Caboto angol megbízásból, Ázsiát keresve hajózott nyugatra.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#29",
@@ -436,7 +465,8 @@
     "correct": 2,
     "explanation": "A „kanata” irokéz szó, jelentése falu; Cartier az egész vidéket nevezte így. Champlain 1608-ban alapította Québecet.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#30",
@@ -453,7 +483,8 @@
     "accept": [
       "Ponce de León",
       "Ponce"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#31",
@@ -467,7 +498,8 @@
     "correct": 0,
     "explanation": "Orellana Gonzalo Pizarro expedíciójából vált ki. Az amazon nevet az állítólag velük harcoló harcos nőkről adta a folyónak.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#32",
@@ -484,7 +516,8 @@
     "accept": [
       "Zheng He",
       "Cseng Ho"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#33",
@@ -502,7 +535,8 @@
       "Leif Ericson",
       "Leifur Eiríksson",
       "Szerencsés Leif"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#34",
@@ -516,7 +550,8 @@
     "correct": 3,
     "explanation": "Az Északkeleti átjárót kereste; hajója befagyott, ő maga a visszaúton halt meg.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#35",
@@ -530,7 +565,8 @@
     "correct": 1,
     "explanation": "A Holland Kelet-indiai Társaság megbízásából hajózott; Új-Zélandon a maorikkal vívott összecsapás után nem szállt partra.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#36",
@@ -544,7 +580,8 @@
     "correct": 2,
     "explanation": "Bering 1728-ban hajózott át a szoroson; második expedícióján, 1741-ben, egy szigeten halt meg, amely szintén az ő nevét viseli.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#37",
@@ -558,7 +595,8 @@
     "correct": 3,
     "explanation": "Teleki Sámuel gróf Ludwig von Höhnel osztrák tengerésztiszttel fedezte fel a tavat, amelyet Rudolf trónörökösről nevezett el.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#38",
@@ -575,7 +613,8 @@
     "accept": [
       "Kon Tiki",
       "Kontiki"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#39",
@@ -589,7 +628,8 @@
     "correct": 2,
     "explanation": "A 101 napos, mintegy 7000 km-es út sikerült, de a mai genetikai kutatások szerint Polinézia lakói Ázsia felől érkeztek.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#40",
@@ -603,7 +643,8 @@
     "correct": 2,
     "explanation": "A Calypso egykori brit aknaszedőből lett úszó laboratórium; a fedélzetén forgatott filmekkel Cousteau megismertette a világgal a tenger alatti életet.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#41",
@@ -617,7 +658,8 @@
     "correct": 0,
     "explanation": "A Suhailival Robin Knox-Johnston 1969-ben elsőként kerülte meg a Földet egyedül, megállás nélkül; a Gipsy Moth IV Francis Chichesteré volt.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#42",
@@ -633,7 +675,8 @@
     "topic": "felfedezők",
     "accept": [
       "May Flower"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#43",
@@ -649,7 +692,8 @@
     "topic": "felfedezők",
     "accept": [
       "Plymouth"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#44",
@@ -663,7 +707,8 @@
     "correct": 1,
     "explanation": "A hajó Belfastban épült, és Liverpoolban volt bejegyezve. Southamptonból indult, Cherbourgban és Queenstownban állt meg utasokért.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#45",
@@ -679,7 +724,8 @@
     "topic": "felfedezők",
     "accept": [
       "RMS Carpathia"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#46",
@@ -695,7 +741,8 @@
     "topic": "felfedezők",
     "accept": [
       "RMS Lusitania"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#47",
@@ -711,7 +758,8 @@
     "topic": "felfedezők",
     "accept": [
       "HMS Victory"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#48",
@@ -727,7 +775,8 @@
     "topic": "felfedezők",
     "accept": [
       "HMS Hood"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#49",
@@ -741,7 +790,8 @@
     "correct": 3,
     "explanation": "Az Ark Royal anyahajóról felszálló Swordfish gép találata után a hajó csak körözni tudott; május 27-én a brit flotta elsüllyesztette. Roncsát 1989-ben Robert Ballard találta meg.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#50",
@@ -755,7 +805,8 @@
     "correct": 3,
     "explanation": "Szinte végig norvég fjordokban rejtőzött, de puszta jelenlétével is jelentős brit erőket kötött le. Churchill „a fenevadnak” nevezte, a norvégok „Észak magányos királynőjének”.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#51",
@@ -771,7 +822,8 @@
     "topic": "felfedezők",
     "accept": [
       "Gustloff"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#52",
@@ -787,7 +839,8 @@
     "topic": "felfedezők",
     "accept": [
       "SMS Szent István"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#53",
@@ -804,7 +857,8 @@
     "accept": [
       "Potemkin",
       "Patyomkin Tavricseszkij"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#54",
@@ -820,7 +874,8 @@
     "topic": "felfedezők",
     "accept": [
       "Aurora"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#55",
@@ -834,7 +889,8 @@
     "correct": 3,
     "explanation": "A túlterhelt, instabil hajót 1961-ben emelték ki; csaknem teljes épségben maradt meg.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#56",
@@ -848,7 +904,8 @@
     "correct": 2,
     "explanation": "A Szuezi-csatorna megnyitása után a gőzösök átvették a teaszállítást, ezért a hajó később ausztrál gyapjút fuvarozott. Ma Greenwichben látható.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#57",
@@ -864,7 +921,8 @@
     "topic": "felfedezők",
     "accept": [
       "USS Nautilus"
-    ]
+    ],
+    "difficulty": "nehéz"
   },
   {
     "id": "felfedezők#58",
@@ -878,6 +936,7 @@
     "correct": 1,
     "explanation": "A hajó a francia csendes-óceáni atomkísérletek elleni tiltakozásra készült. A robbantásban egy fotós meghalt.",
     "topic": "felfedezők",
-    "accept": []
+    "accept": [],
+    "difficulty": "nehéz"
   }
 ]
