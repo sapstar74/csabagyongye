@@ -59,3 +59,20 @@ body.admin { font-size: 15px; }
 .dialog .card { width: min(100%, 520px); background: var(--ground); max-height: 90vh; overflow: auto; }
 details > summary { cursor: pointer; font-weight: 600; min-height: 36px; display: flex; align-items: center; }
 .steps { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+
+/* aktivitás */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+.kpis > div { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); padding: 10px 12px; display: flex; flex-direction: column; }
+.kpis b { font-size: 30px; color: var(--accent); line-height: 1.1; }
+.kpis span { color: var(--dim); font-size: 13px; }
+.days { height: 120px; display: flex; align-items: flex-end; gap: 2px; }
+.days i { flex: 1; min-width: 2px; background: var(--accent); border-radius: 2px 2px 0 0; opacity: 0.9; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tbl th { text-align: left; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--dim); padding: 4px 6px 6px 0; }
+.tbl td { padding: 8px 6px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
+.tbl .num { text-align: right; font-variant-numeric: tabular-nums; }
+.link { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.wl { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+.wl .cnt { font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.wl .muted { font-size: 12px; }
+.ev { padding: 8px 0; display: flex; flex-direction: column; gap: 2px; }

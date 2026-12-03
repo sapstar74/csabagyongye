@@ -163,7 +163,7 @@
       '<header class="sign"><div class="bulbs" aria-hidden="true">' + bulbs + '</div>' +
       '<div class="sign-text"><small>Ma este műsoron</small><h1 class="disp">Csabagyöngye</h1></div>' +
       '<div class="bulbs" aria-hidden="true">' + bulbs + '</div></header>' +
-      '<div class="groups">' + npHomeHTML() +
+      '<div class="groups">' + nickHTML() + npHomeHTML() +
       '<label class="mode"><input type="checkbox" id="free"' + (free ? ' checked' : '') + '><span>3. blokk – szabad szöveges válasszal</span></label>' +
       groups + '</div>' +
       '<div class="startbar"><label for="n"><span>Kérdések száma a körben</span><output class="disp" id="nout" for="n"></output></label>' +
@@ -235,7 +235,7 @@
   }
 
   function startRound(questions, isFree) {
-    round = { items: questions.map(makeItem), idx: 0, results: [], off: 0, free: !!isFree };
+    round = { items: questions.map(makeItem), idx: 0, results: [], off: 0, free: !!isFree, t0: Date.now() };
     renderQuestion();
   }
 
@@ -396,7 +396,37 @@
     advanceTimer = null;
     if (!round || round.items[round.idx].pick === null) return;
     if (round.idx < round.items.length - 1) { round.idx++; renderQuestion(); }
-    else renderResult();
+    else { logRound(); renderResult(); }
+  }
+
+  /* ---------- aktivitásnapló (stats.js) ---------- */
+  var STATS = window.CGStats || { on: false, send: function () {}, nick: function () { return ''; }, setNick: function () {} };
+  function logRound() {
+    STATS.send({
+      mode: round.free ? 'kviz_beiros' : 'kviz',
+      topics: Array.from(new Set(round.items.map(function (it) { return topicName[it.q.t] || it.q.t; }))),
+      n: round.items.length,
+      ok: round.results.filter(Boolean).length,
+      wrong: round.items.filter(function (it, i) { return !round.results[i]; }).map(function (it) { return it.q.id; }),
+      secs: (Date.now() - round.t0) / 1000
+    });
+  }
+  function logNine() {
+    var items = npItems(nine.game);
+    STATS.send({
+      mode: nine.mode,
+      game: nine.game.id,
+      n: items.length,
+      ok: nine.result.filter(Boolean).length,
+      wrong: items.map(function (it, i) { return nine.result[i] ? null : nine.game.id + '/' + npLabel(nine.game, i); }).filter(Boolean),
+      secs: (Date.now() - nine.t0) / 1000
+    });
+  }
+  function nickHTML() {
+    if (!STATS.on) return '';
+    return '<div class="nick"><label for="nick">Becenév <small>(nem kötelező)</small></label>' +
+      '<input id="nick" maxlength="40" autocomplete="nickname" spellcheck="false" value="' + esc(STATS.nick()) + '" placeholder="pl. Csaba">' +
+      '<p class="hint">A játékok végén az eredmény statisztikához eljut a szerkesztőhöz – ha megadsz becenevet, azzal együtt.</p></div>';
   }
 
   /* ---------- eredmény ---------- */
@@ -557,7 +587,7 @@
     var draft = fresh ? null : npDraft(mode);
     var game = draft ? draft.game : npPick(mode);
     var answers = npItems(game).map(function (_, i) { return draft && typeof draft.answers[i] === 'string' ? draft.answers[i] : ''; });
-    nine = { mode: mode, game: game, answers: answers, result: null, warned: false };
+    nine = { mode: mode, game: game, answers: answers, result: null, warned: false, t0: Date.now() };
     renderNine();
   }
 
@@ -664,6 +694,7 @@
     if (played.indexOf(game.id) < 0) played.push(game.id);
     store(nine.mode + '.played', played);
     store(nine.mode + '.draft', null);
+    logNine();
     renderNineResult();
   }
 
@@ -825,6 +856,7 @@
 
   app.addEventListener('change', function (ev) {
     if (ev.target.id === 'free') { free = ev.target.checked; store('free', free); return updateBar(); }
+    if (ev.target.id === 'nick') { STATS.setNick(ev.target.value); ev.target.value = STATS.nick(); return; }
     if (ev.target.id !== 'seek') return;
     scrubbing = false;
     if (isFinite(audio.duration)) audio.currentTime = Number(ev.target.value);
