@@ -335,6 +335,7 @@ button { cursor: pointer; }
   border: 2px dashed var(--line); border-radius: 8px; background: var(--panel); color: var(--ink);
   font-size: clamp(18px, 6vw, 28px); line-height: 1;
 }
+.ov-tile.multi { font-size: clamp(12px, 4vw, 20px); letter-spacing: -0.02em; }
 .ov-tile.set { border: 2px solid var(--accent); color: var(--accent); animation: pop 0.3s both; }
 .ov-tile.ok { border: 2px solid var(--pearl-deep); background: var(--ok-berry); color: var(--on-pearl); animation: pop 0.4s both; }
 .ov-tile.bad { border: 2px dashed var(--bad-border); background: var(--bad-tile); color: var(--bad-line); animation: pop 0.4s both; }

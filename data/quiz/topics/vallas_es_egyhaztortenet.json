@@ -11,7 +11,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: 2000",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#1",
@@ -25,7 +26,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: mindenki, aki a megszentelő kegyelem állapotában hal meg, de még tisztulásra van szüksége a mennyei boldogsághoz",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#2",
@@ -39,7 +41,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: általában fiatal asszonyként ábrázolják, gyerekekkel körülvéve",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#3",
@@ -53,7 +56,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Dunaszentimre",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#4",
@@ -67,7 +71,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Botticelli: Vénusz születése",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#5",
@@ -81,7 +86,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: a mai Szombathely területén",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#6",
@@ -95,7 +101,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Plymouth",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#7",
@@ -109,7 +116,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Dante: Isteni színjáték",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#8",
@@ -123,7 +131,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Szent Asztrik",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#9",
@@ -137,7 +146,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: négy",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#10",
@@ -151,7 +161,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: vámszedő",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#11",
@@ -165,7 +176,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: kb. 60 ezer",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#12",
@@ -179,7 +191,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: zene és a zenészek",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#13",
@@ -193,7 +206,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Kufstein",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#14",
@@ -207,7 +221,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: radikális, libertariánus",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#15",
@@ -221,7 +236,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: kalapos király",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#16",
@@ -235,7 +251,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Skócia",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#17",
@@ -249,7 +266,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: három",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#18",
@@ -263,7 +281,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Törökország",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#19",
@@ -277,7 +296,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: 1854",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#20",
@@ -291,7 +311,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: 17,7%",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#21",
@@ -305,7 +326,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Az ENSZ közgyűlésén az összes résztvevő egyhangúan megszavazta a nyilatkozatot, ellenszavazat és tartózkodás nélkül",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#22",
@@ -319,7 +341,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: élete vége felé áttért az iszlám hitre, ezért nem nyugodhat keresztény földben",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#23",
@@ -333,7 +356,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Fiatal Demokraták Szövetsége",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#24",
@@ -347,7 +371,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: aki ráállt a karácsonyi éjféli misén, az felismerte a boszorkányokat",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#25",
@@ -361,7 +386,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: 1982",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#26",
@@ -375,7 +401,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Temesvár",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#27",
@@ -389,7 +416,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Esztergomban",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#28",
@@ -403,7 +431,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: II. Ulászló",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#29",
@@ -417,7 +446,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: a Szovjetunióból kivándorló zsidók ellen",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#30",
@@ -431,7 +461,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: élet, élő",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#31",
@@ -445,7 +476,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: lila",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#32",
@@ -459,7 +491,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Nagy Heródes",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#33",
@@ -473,7 +506,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Karoling reneszánsz",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#34",
@@ -487,7 +521,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Horthy Miklós körtér",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#35",
@@ -501,7 +536,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Az apostolok cselekedetei",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#36",
@@ -515,7 +551,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: mecset",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#37",
@@ -529,7 +566,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Egyiptomba",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#38",
@@ -543,7 +581,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: gótikus",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#39",
@@ -557,7 +596,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: A budavári Nagyboldogasszony-templomban (Mátyás-templom)",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#40",
@@ -571,7 +611,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: 12 szem szőlőt kapnak be, minden harangkonduláskor egyet",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#41",
@@ -585,7 +626,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Lateráni Keresztelő Szent János-főszékesegyház",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#42",
@@ -599,7 +641,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Zaire",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#43",
@@ -613,7 +656,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Ilyenkor szentelik fel a szentelt vizet és a tömjént a katolikus papok",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#44",
@@ -627,7 +671,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: a helikopter feltalálása",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#45",
@@ -641,7 +686,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: háziállatok",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#46",
@@ -655,7 +701,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Avignon",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#47",
@@ -669,7 +716,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: hercegnő, fejedelemasszony",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#48",
@@ -683,7 +731,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: olvad a hó és szép napos az idő",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#49",
@@ -697,7 +746,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: a bazilika a legnagyobb egyházi épület Magyarországon",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#50",
@@ -711,7 +761,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Brazília",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#51",
@@ -725,7 +776,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Jézus Társasága (jezsuiták)",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#52",
@@ -739,7 +791,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Mert IV. Henrik lemondásra szólította fel őt",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#53",
@@ -753,7 +806,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: torokbaj",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#54",
@@ -767,7 +821,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Egy vers, a címe Weltgericht (Végítélet)",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#55",
@@ -781,7 +836,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Tom Sawyer kalandjai (The Adventures of Tom Sawyer)",
     "topic": "vallás_egyháztörténet",
-    "sub": "evfordulok"
+    "sub": "evfordulok",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#56",
@@ -795,7 +851,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: A városállam fölött tilos a légi közlekedés, sem repülők, sem helikopterek nem használhatják a légterét",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#57",
@@ -809,7 +866,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: 1054",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#58",
@@ -823,7 +881,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: 1992",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#59",
@@ -837,7 +896,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: i. e. 6. és 4. század között",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#60",
@@ -851,7 +911,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Az emberek az emlős állatokból alakultak ki, azok pedig a halakból",
     "topic": "vallás_egyháztörténet",
-    "sub": "egyhaztortenet"
+    "sub": "egyhaztortenet",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#61",
@@ -865,7 +926,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: péntek napnyugtakor. A zsidó naptárban a nap este kezdődik, ezért a szombat péntek naplementétől szombat estig, a csillagok feltűnéséig tart; a havdala szertartás zárja.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#62",
@@ -879,7 +941,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: sófárt. A sófár kosszarvból készült kürt; hangja bűnbánatra szólít, és Izsák feláldozásának történetére, a helyette feláldozott kosra is emlékeztet.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#63",
@@ -893,7 +956,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: kb. 25 órás teljes böjt, étel és ital nélkül. A hívők a napot a zsinagógában töltik imával, bűnbánattal; a záróimát (neila) a sófár hangja követi.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#64",
@@ -907,7 +971,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: az egyiptomi kivonulás utáni pusztai vándorlás ideiglenes hajlékaira. Szukkot egyben az őszi betakarítás ünnepe is; a négy növényt (etrog, pálmaág, mirtusz, fűzfaág) együtt lengetik.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#65",
@@ -921,7 +986,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: a Tóra éves felolvasási ciklusának lezárását és újrakezdését. Ilyenkor olvassák fel Mózes ötödik könyvének utolsó és az első könyv első szakaszát.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#66",
@@ -935,7 +1001,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: IV. Antiokhosz Epiphanész szeleukida királyé. Antiokhosz betiltotta a zsidó vallásgyakorlatot és meggyalázta a Szentélyt; a Júdás Makkabeus vezette felkelés visszafoglalta Jeruzsálemet.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#67",
@@ -949,7 +1016,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: kilenc. A nyolc ág mellett van egy kiemelt helyen álló szolga-gyertya (sámesz), amellyel a többit meggyújtják. A hétágú menóra a Szentély gyertyatartója volt.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#68",
@@ -963,7 +1031,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Eszter könyvét. Hámán nevének elhangzásakor kereplővel, lármával „törlik ki” a nevét; Purim a jelmezek és az ajándékozás vidám ünnepe. Rut könyvét Sávuotkor, Jónásét Jom kipurkor, az Énekek énekét Pészahkor olvassák.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#69",
@@ -977,7 +1046,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Haggada. A széder-esti vacsora rendjét a Haggada írja le; a kovásztalan kenyér arra emlékeztet, hogy a kivonuláskor nem volt idő megkeleszteni a tésztát.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#70",
@@ -991,7 +1061,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: a Tóra átadására a Sínai-hegyen. A keresztény pünkösd időpontja is ebből az ünnepből ered.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#71",
@@ -1005,7 +1076,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: mindkét jeruzsálemi Szentély lerombolására. Az elsőt i. e. 586-ban a babiloniak, a másodikat i. sz. 70-ben a rómaiak pusztították el; a napon Jeremiás Siralmait olvassák fel.",
     "topic": "vallás_egyháztörténet",
-    "sub": "zsido"
+    "sub": "zsido",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#72",
@@ -1019,7 +1091,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: a tavaszi napéjegyenlőség utáni első holdtöltét követő vasárnap. A nyugati egyházakban ezért húsvét legkorábban március 22-re, legkésőbb április 25-re eshet.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#73",
@@ -1033,7 +1106,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: mert a Julián-naptárt követik. A két naptár közötti különbség ma 13 nap; a görög, a román és a bolgár ortodox egyház viszont már december 25-én ünnepel.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#74",
@@ -1047,7 +1121,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Jézus kereszthalálára. Virágvasárnap a bevonulás, nagycsütörtök az utolsó vacsora, húsvétvasárnap a feltámadás ünnepe; nagypéntek a katolikusoknál szigorú böjtnap.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#75",
@@ -1061,7 +1136,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: a húsvét előtti negyvennapos nagyböjt kezdetét. A hamu a mulandóságra és a bűnbánatra emlékeztet; a hamvazószerdát megelőző napokkal ér véget a farsang.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#76",
@@ -1075,7 +1151,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: a 40. Ezért a mennybemenetel mindig csütörtökre esik; tíz nappal később, a húsvét utáni 50. napon következik pünkösd.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#77",
@@ -1089,7 +1166,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: a Szentlélek kiáradására az apostolokra. Az Apostolok cselekedetei szerint a Szentlélek tűznyelvek formájában szállt le, és az apostolok különféle nyelveken kezdtek beszélni.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#78",
@@ -1103,7 +1181,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Mária mennybevételére. A tanítást XII. Piusz pápa 1950-ben hirdette ki dogmaként; Szent István a hagyomány szerint Szűz Mária oltalmába ajánlotta az országot.",
     "topic": "vallás_egyháztörténet",
-    "sub": "kereszteny"
+    "sub": "kereszteny",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#79",
@@ -1117,7 +1196,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: hajnaltól napnyugtáig. Napnyugta után a böjtöt az iftár vacsorával törik meg; a ramadáni böjt az iszlám öt pillérének egyike.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#80",
@@ -1131,7 +1211,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: mert az iszlám naptár tisztán holdnaptár. Szökőhónap nincs benne, ezért az ünnepek kb. 33 év alatt végigvándorolnak az összes évszakon.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#81",
@@ -1145,7 +1226,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: Íd al-fitr, a böjtmegtörés ünnepe. Ilyenkor közös ima, ünnepi lakoma, ajándékozás és a szegényeknek adott kötelező adomány (zakát al-fitr) a szokás.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#82",
@@ -1159,7 +1241,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: Ibrahimra (Ábrahámra). Isten a fiú helyett egy kost fogadott el áldozatul; az áldozati állat húsát a család, a rokonok és a szegények között osztják szét.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#83",
@@ -1173,7 +1256,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: a Korán első kinyilatkoztatása. A jeruzsálemi éjszakai utazás (iszrá és miradzs) és a Medinába költözés (hidzsra) más-más ünnepek, illetve évfordulók.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#84",
@@ -1187,7 +1271,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Husszeiné. Kerbela ma Irakban van, a síiták egyik legfontosabb zarándokhelye; a szunniták Asurát főként önkéntes böjttel tartják.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#85",
@@ -1201,7 +1286,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: Rámáé. A Rámájana szerint Ráma tizennégy év száműzetés és Rávana démonkirály legyőzése után tért haza; Diválít a dzsainok és a szikhek is ünneplik.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#86",
@@ -1215,7 +1301,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: színes porral és festékes vízzel. Előestéjén máglyát gyújtanak (Holika dahan), ami a jó győzelmét jelképezi a gonosz felett; az ünnep Krisnához is kapcsolódik.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "könnyű"
   },
   {
     "id": "vallás és egyháztörténet#87",
@@ -1229,7 +1316,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Rávanát (gyakran testvérével és fiával együtt). Az ünnep Ráma győzelmét ünnepli; Bengálban ugyanez a nap Durgá győzelme Mahisászura felett.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#88",
@@ -1243,7 +1331,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: vízbe merítik. A visszaküldés jelképezi, hogy az isten visszatér hajlékába; Mumbaiban százezrek kísérik a szobrokat a tengerpartra.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#89",
@@ -1257,7 +1346,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: fürdés a szent folyóban. A legnagyobbat Prajágrádzsban rendezik, a Gangesz, a Jamuna és a mitikus Szaraszvatí folyó összefolyásánál.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#90",
@@ -1271,7 +1361,8 @@
     "correct": 3,
     "explanation": "Helyes válasz: az első tanítóbeszéd. Azt a szárnáthi Szarvas-ligetben mondta el, és külön ünnep, az Ászálha púdzsa emlékezik rá; a Vesakot 1999 óta az ENSZ is elismeri.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#91",
@@ -1285,7 +1376,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: az elhunyt ősökét. A vízre eresztett lámpások (tóró nagasi) a szellemeket kísérik vissza a túlvilágra.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "közepes"
   },
   {
     "id": "vallás és egyháztörténet#92",
@@ -1299,7 +1391,8 @@
     "correct": 1,
     "explanation": "Helyes válasz: a tibeti újév. A tibeti holdnaptár első napján kezdődik, általában február–márciusra esik; Bhutánban és Nepálban is ünneplik.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#93",
@@ -1313,7 +1406,8 @@
     "correct": 2,
     "explanation": "Helyes válasz: a Khálszát. Az Arany Templomot és a szent könyv első összeállítását Guru Ardzsan, Amritszárt Guru Rám Dász nevéhez kötik.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#94",
@@ -1327,7 +1421,8 @@
     "correct": 0,
     "explanation": "Helyes válasz: Guru Nának (1469–1539), a tíz szikh guru közül az első. Kabír középkori misztikus költő volt, akinek verseit a szikh szent könyv is tartalmazza.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "nehéz"
   },
   {
     "id": "vallás és egyháztörténet#95",
@@ -1341,6 +1436,7 @@
     "correct": 1,
     "explanation": "Helyes válasz: a tavaszi napéjegyenlőségkor. Ilyenkor terítik meg a haft-szín asztalt hét, perzsául „sz” betűvel kezdődő jelképes tárggyal.",
     "topic": "vallás_egyháztörténet",
-    "sub": "vilagvallasok"
+    "sub": "vilagvallasok",
+    "difficulty": "közepes"
   }
 ]

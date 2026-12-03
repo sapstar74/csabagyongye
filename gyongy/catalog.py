@@ -56,6 +56,10 @@ TOPIC_BY_KEY = {t.key: t for t in TOPICS}
 # Kérdés
 # ---------------------------------------------------------------------------
 
+# A kérdések nehézségi szintjei (a témakör-JSON "difficulty" mezője).
+DIFFICULTIES = ("könnyű", "közepes", "nehéz")
+
+
 @dataclass
 class Question:
     uid: str                      # stabil azonosító (a JSON "id" mezője)
@@ -70,6 +74,7 @@ class Question:
     credit: str = ""              # kép forrása/licence (távoli képeknél kötelező)
     credit_url: str = ""
     sub: str = ""                 # altéma kulcsa (üres: nincs)
+    difficulty: str = ""          # "könnyű" | "közepes" | "nehéz" (üres: nincs besorolva)
     aliases: dict[str, list[str]] = field(default_factory=dict)  # opció → beírásnál elfogadott más alakok
     extra: dict = field(default_factory=dict)
 
@@ -203,6 +208,7 @@ def _normalize(topic: str, i: int, raw: dict) -> Optional[Question]:
         credit=str(raw.get("credit", "") or ""),
         credit_url=str(raw.get("credit_url", "") or ""),
         sub=str(raw.get("sub", "") or ""),
+        difficulty=str(raw.get("difficulty", "") or "") if raw.get("difficulty") in DIFFICULTIES else "",
     )
 
 

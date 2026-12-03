@@ -4,14 +4,14 @@
 @zászlók#141 | Melyik ország zászlaja ez? | Romania
 @csaták#8 | | Leonidasz; Leonidas
 @regények#144
-@becenevek#15 | Melyik osztrák uralkodónőt nevezték „a jó királyasszonynak”? | Mária Terézia királynő
+@mitológia#38 | Ki a római mitológiában a bölcsesség istennője, Pallasz Athéné megfelelője?
 @felfedezők#12 | | HMS Endeavour
 @űrszondák#48
 @híres magyarok#43 | Melyik magyar származású amerikai tudós építette meg az első napenergiával fűtött lakóházat, s kapta a „Napkirálynő” nevet? | Telkes
 + Melyik francia igéből ered a kirakott szó? | parler | parle; beszélni
 
 # ov-diplomata | DIPLOMATA
-@mitológia#41 | Ki a római mitológiában a vadászat istennője, Artemisz megfelelője?
+@biológia#54 | Ki lett 2017-ben az Egyesült Államok 45. elnöke? | Trump
 @zászlók#76 | Melyik ország zászlaja ez?
 @becenevek#109 | Melyik aranycsapatbeli csatárt nevezték „Öcsinek” és „a száguldó őrnagynak”? | Puskás; Puskás Öcsi
 @építészek#67 | | Lechner
@@ -52,9 +52,9 @@
 @festmények#7 | Ki festette ezt a képet, Az éjjeli őrjáratot? | Rembrandt van Rijn
 @felfedezők#40 | Mi volt Jacques-Yves Cousteau híres kutatóhajójának neve?
 @regények#20 | | Gone with the Wind
-@mitológia#53 | Ki az északi mitológiában a csalárdság és a csel istene?
+@művészet#49 | Melyik ország állt az 1988-as lockerbie-i légi merénylet mögött, amelyben egy utasszállító robbant fel Skócia felett?
 @űrszondák#18
-@vallás és egyháztörténet#32 | Melyik király uralkodott Júdeában Jézus születésekor, aki a betlehemi gyermekgyilkosságot elrendelte? | Heródes; Nagy Heródes király
+@mitológia#80 | Ki a kínai mitológiában az emberiség teremtője, aki agyagból formálta az embereket? | Nüva; Nu Wa; Nü-va
 @csaták#26 | | Hermann
 + Mi volt a kirakott város neve a római korban? | Barcino
 
@@ -244,7 +244,7 @@
 @zászlók#178 | Melyik ország zászlaja ez? | Turkey; Türkiye
 @építészek#64 | Melyik építészt gázolta el egy villamos Barcelonában 1926-ban? | Gaudí; Gaudi
 @regények#130 | Melyik regény szereplői Jo, Meg, Beth és Amy March? | Little Women; Kisasszonyok
-@mitológia#51 | Ki az északi mitológiában az istenek atyja, aki fél szemét feláldozta a bölcsességért? | Ódin; Wotan; Wodan
+@mitológia#75 | Melyik isten hollói Huginn és Muninn, a gondolat és az emlékezet az északi mitológiában? | Ódin; Wotan
 @csaták#41 | Ki állította meg 732-ben Poitiers-nél az omajjád arab sereg előrenyomulását? | Martel Károly; Karl Martell
 @felfedezők#4 | | Bartolomeo Diaz; Dias; Diaz
 @természettudomány#42
@@ -265,10 +265,10 @@
 # ov-tarantino | TARANTINO
 @sport#27 | Melyik város rendezte a 2020-as nyári olimpiát, amelyet a járvány miatt 2021-ben tartottak meg? | Tokio; Tokyo
 @magyar történelem#56 | Melyik országtól kaptuk vissza 1978-ban a Szent Koronát? | Egyesült Államok; USA; Amerika
-@művészet#21 | Melyik városban játszódik Bruce Lee A Sárkány útja című filmje, a Colosseumban vívott híres párbajjal? | Rome
+@becenevek#102 | Kit neveztek „Sztálin legjobb tanítványának”, a hazai kommunista diktatúra vezetőjét? | Rákosi
 @mitológia#47 | Ki a rómaiak legendás ősatyja, a trójai hős, aki Trója pusztulása után Itáliába menekült? | Aineiasz; Aenéas; Éneás
 @építészek#36 | Ki tervezte ezt az épületet, a londoni 30 St Mary Axe-et („az Uborkát”)? | Foster; Sir Norman Foster
-@becenevek#99 | Melyik első világháborús miniszterelnököt nevezték „a vas Tiszának”? | Tisza
+@természettudomány#34 | | Tbilisi
 @híres magyarok#19 | Melyik magyar kémikus találta fel 1836-ban a zajtalan, robbanásmentes gyufát? | Irinyi
 @idióta_szavak#40 | Melyik akkád király uralkodott Kr. e. 2254–2218 között, és nevezte magát „a világ négy sarka királyának”? | Naram-Sin; Narám-Szín
 @csaták#115 | Mi volt a normandiai partraszállás fedőneve? | Overlord; Operation Overlord

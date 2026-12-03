@@ -116,6 +116,9 @@ Külön kártya a 9+1 alatt, saját „lejátszott” listával és félbehagyot
 - A kérdések fölött rögzített betűsor mutatja a beírt válaszok kezdőbetűit; a kiértékelés után a
   szó betűi zöldek (helyes) vagy szaggatott keretesek (hibás), és minden helyes válasz látszik a
   forrás témakörrel és a bank magyarázatával
+- A több jegyű magyar betű (cs, sz, gy, dzs…) egy betűnek számít a szóban és a válasz elején is
+  (pl. AMSZTERDAM = 9 betű, a „Szent István” Sz-et ad)
+- Ha a bankbeli kérdésnek van nehézsége (`difficulty`), annak egyeznie kell a helyével
 - Az összevetés a 3. blokké: kis- és nagybetű, ékezet, névelő nem számít, 5 betűtől egy, 10 betűtől
   két elgépelés belefér (számot tartalmazó válasznál nem)
 - Forrás: `kilenc_plusz_egy/osszeolvasva.txt`, soronként `@kérdésbank-azonosító | átírt kérdés |

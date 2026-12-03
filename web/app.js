@@ -569,11 +569,15 @@
   var OV_RULE = 'Kilenc kérdés: a válaszok kezdőbetűi felülről lefelé összeolvasva egy kilencbetűs szót adnak. ' +
     'Az 1–3. kérdés könnyű, a 4–6. közepes, a 7–9. nehéz, mindegyik más témakörből. A +1 kérdés a kirakott szóról szól.';
   var OV_LEVELS = ['Könnyű', 'Közepes', 'Nehéz'];
-  // A beírt válasz kezdőbetűje (a névelőt átugorja); ezt mutatja a betűsor játék közben.
+  // A beírt válasz kezdőbetűje (a névelőt átugorja); a több jegyű magyar betű (cs, sz, dzs…) egynek számít.
+  var OV_MULTI = ['dzs', 'cs', 'dz', 'gy', 'ly', 'ny', 'sz', 'ty', 'zs'];
   function ovLetter(s) {
-    var w = String(s).trim().replace(/^(?:a|az|the)\s+/i, '');
-    return w ? w.charAt(0).toUpperCase() : '';
+    var w = String(s).trim().replace(/^(?:a|az|the)\s+/i, ''), low = w.toLowerCase();
+    if (!w) return '';
+    var m = OV_MULTI.filter(function (d) { return low.indexOf(d) === 0; })[0];
+    return w.slice(0, m ? m.length : 1).toUpperCase();
   }
+  function ovWordLetters(game) { return game.letters || game.word.split(''); }
   function ovCorrect(given, item) {
     var g = fnorm(given);
     if (!g) return false;
@@ -588,7 +592,7 @@
   // A betűsor: játék közben a beírt válaszok kezdőbetűi, kiértékelés után a szó betűi (helyes/hibás).
   function ovStripHTML(letters, states, label) {
     return '<div class="ov-strip' + (states ? '' : ' live') + '" role="img" aria-label="' + esc(label) + '">' + letters.map(function (l, i) {
-      return '<span class="ov-tile disp' + (states ? ' ' + states[i] : l ? ' set' : '') + '" data-i="' + i + '">' + esc(l || '') + '</span>';
+      return '<span class="ov-tile disp' + (states ? ' ' + states[i] : l ? ' set' : '') + (l && l.length > 1 ? ' multi' : '') + '" data-i="' + i + '">' + esc(l || '') + '</span>';
     }).join('') + '</div>';
   }
   function ovTypedLabel() {
@@ -637,7 +641,7 @@
     if (tile) {
       var l = ovLetter(el.value);
       tile.textContent = l;
-      tile.className = 'ov-tile disp' + (l ? ' set' : '');
+      tile.className = 'ov-tile disp' + (l ? ' set' : '') + (l.length > 1 ? ' multi' : '');
       tile.parentNode.setAttribute('aria-label', ovTypedLabel());
     }
   }
@@ -668,7 +672,7 @@
     });
     var link = ov
       ? '<div class="why good"><h2 class="disp">Összeolvasva: ' + esc(game.word) + '</h2>' +
-        ovStripHTML(game.word.split(''), nine.result.slice(0, 9).map(function (ok) { return ok ? 'ok' : 'bad'; }),
+        ovStripHTML(ovWordLetters(game), nine.result.slice(0, 9).map(function (ok) { return ok ? 'ok' : 'bad'; }),
           'A szó: ' + game.word + '. Helyes betűk: ' + nine.result.slice(0, 9).filter(Boolean).length + ' a 9-ből') +
         (game.note ? '<p>' + esc(game.note) + '</p>' : '') + '</div>'
       : pairs
@@ -677,7 +681,8 @@
     var review = items.map(function (it, i) {
       var ok = nine.result[i], given = nine.answers[i].trim();
       // Összeolvasásnál a helyes válasz mindig látszik, kiemelt kezdőbetűvel, a forrás témakörrel és a magyarázattal.
-      var right = ov ? '<strong>' + esc(it.a[0].charAt(0)) + '</strong>' + esc(it.a[0].slice(1)) : esc(it.a[0]);
+      var first = ov ? ovLetter(it.a[0]).length : 0;
+      var right = ov ? '<strong>' + esc(it.a[0].slice(0, first)) + '</strong>' + esc(it.a[0].slice(first)) : esc(it.a[0]);
       return '<li><p class="rq">' + npLabel(game, i) + '. ' + rich(it.q) + '</p>' +
         '<p class="' + (ok ? 'ra' : 'rb') + '">A te válaszod: ' + (given ? esc(given) : '–') + '</p>' +
         (ok && !ov ? '' : '<p class="ra">Helyes: ' + right + '</p>') +

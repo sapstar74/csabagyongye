@@ -50,6 +50,8 @@ def main() -> None:
             item = {"id": q.uid, "t": q.topic, "q": q.text, "o": q.options, "c": q.correct, "e": q.explanation}
             if meta.subs:
                 item["s"] = sub_of[q.uid]
+            if q.difficulty:
+                item["d"] = q.difficulty
             if q.audio:
                 item["a"] = _media(q.audio)
             if q.image:

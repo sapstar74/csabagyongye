@@ -24,13 +24,14 @@ Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyható
 
 Összeolvasva (osszeolvasva.txt):
 
-    # azonosító | SZÓ | megjegyzés            fejléc (a szó kilenc betű, kétjegyű mássalhangzó nélkül)
+    # azonosító | SZÓ | megjegyzés            fejléc (a szó kilenc magyar betű; cs, sz, dzs… egynek számít)
     @kérdésbank-azonosító | kérdés | elfogadott;…   a bankból vett kérdés (pl. @regények#72)
     + kérdés | válasz | elfogadott;…          a +1 kérdés: a kirakott szóról, kevésbé ismert tényre
 
-A bankból jön a válasz (a helyes lehetőség), a kép és a magyarázat; a kérdés
+A bankból jön a válasz (a helyes lehetőség), a kép, a magyarázat és – ha van – a nehézség; a kérdés
 szövege átírható (üresen a bank szövege marad). Az 1–3. kérdés könnyű, a 4–6.
-közepes, a 7–9. nehéz – ebben a sorrendben kell felírni. Zenei kérdés nem lehet, és egy
+közepes, a 7–9. nehéz – ebben a sorrendben kell felírni; ha a kérdésnek a bankban van
+nehézsége ("difficulty"), annak egyeznie kell a helyével. Zenei kérdés nem lehet, és egy
 játékon belül minden kérdés más témakörből jöjjön. Az idióta szavak témakör kérdése csak a
 7–9. (nehéz) helyen állhat. A +1 kérdés a „kirakott szóra” hivatkozik.
 
@@ -71,8 +72,18 @@ SOURCES = [
     ("kozos_kezdet.txt", PREFIX),
     ("osszeolvasva.txt", OV),
 ]
-# Kétjegyű magyar mássalhangzók: ezek egy betűnek számítanak, ezért nem kezdhetik az egybetűs helyre szánt választ.
-DIGRAPHS = ("cs", "dz", "gy", "ly", "ny", "sz", "ty", "zs")
+# Több jegyű magyar betűk: egy betűnek számítanak (a szóban és a válasz elején is).
+MULTI = ("dzs", "cs", "dz", "gy", "ly", "ny", "sz", "ty", "zs")
+
+
+def hu_letters(s: str) -> list[str]:
+    """A szöveg magyar betűi nagybetűvel; a több jegyű betűk (cs, sz, dzs…) egynek számítanak."""
+    out, i, low = [], 0, s.lower()
+    while i < len(s):
+        n = next((len(m) for m in MULTI if low.startswith(m, i)), 1)
+        out.append(s[i:i + n].upper())
+        i += n
+    return out
 LEVELS = ("könnyű", "közepes", "nehéz")
 # Ezekből a témakörökből jövő kérdés bármelyik betűnél csak nehéz (7–9.) lehet.
 HARD_ONLY = ("idióta_szavak#",)
@@ -186,6 +197,8 @@ def resolve_bank(games: list[dict]) -> list[str]:
             it["q"] = it["q"] or q.text
             it["id"] = ref
             it["src"] = meta.name if meta else q.topic
+            if q.difficulty:
+                it["d"] = q.difficulty
             if q.explanation and not normalize(q.explanation).startswith("helyesvalasz"):
                 it["e"] = q.explanation    # a puszta „Helyes válasz: …” csak a választ ismételné
             if q.image:
@@ -201,21 +214,21 @@ def validate_ov(g: dict, err) -> None:
     """Összeolvasva: kilenc betű, a kilenc válasz kezdőbetűje sorban kiadja a szót, mindegyik más témakörből;
     a +1 a kirakott szóhoz kapcsolódó, kevésbé ismert tényre kérdez rá (a szót magát nem írhatja ki)."""
     word = g.get("word", "")
-    if len(word) != 9 or not word.isalpha() or word != word.upper():
-        err(g, f"a szó kilenc nagybetű legyen: {word!r}")
-    if any(d in word.lower() for d in DIGRAPHS):
-        err(g, f"a szóban kétjegyű mássalhangzó van (az egy betűnek számít): {word!r}")
+    letters = hu_letters(word)
+    g["letters"] = letters
+    if len(letters) != 9 or not word.isalpha() or word != word.upper():
+        err(g, f"a szó kilenc (magyar) betű, csupa nagybetű legyen: {word!r} = {'-'.join(letters)}")
     if len(g["items"]) != 9:
         err(g, f"{len(g['items'])} kérdés van 9 helyett")
-    for i, (it, letter) in enumerate(zip(g["items"], word)):
+    for i, (it, letter) in enumerate(zip(g["items"], letters)):
         a = it.get("a", [""])[0].strip()
         level = LEVELS[i // 3]
         if re.match(r"(?i)(a|az|the)\s", a) or re.match(r"[IVXLCDM]+\.\s", a) or not a[:1].isalpha():
             err(g, f"{i + 1}. ({level}): a válasz nem betűvel, névelővel vagy római számmal kezdődik: {a!r}")
-        elif a[0].upper() != letter:
-            err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűvel kezdődik")
-        elif a[:2].lower() in DIGRAPHS:
-            err(g, f"{i + 1}. ({level}): a(z) {a!r} kétjegyű betűvel ({a[:2]}) kezdődik, nem {letter}-vel")
+        elif hu_letters(a)[0] != letter:
+            err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűvel kezdődik (hanem {hu_letters(a)[0]})")
+        if it.get("d") and it["d"] != level:
+            err(g, f"{i + 1}. ({level}): a(z) {it.get('id')} a kérdésbankban {it['d']}, nem {level}")
     for i, it in enumerate(g["items"][:6]):
         if it.get("id", "").startswith(HARD_ONLY):
             err(g, f"{i + 1}. ({LEVELS[i // 3]}): a(z) {it['id']} csak a nehéz kategóriában (7–9.) szerepelhet")

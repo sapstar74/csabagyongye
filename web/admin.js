@@ -353,6 +353,9 @@
       '<label class="field"><span>Magyarázat (a válasz után jelenik meg)</span><textarea id="f-e">' + esc(q.explanation || '') + '</textarea></label>' +
       '<label class="field"><span>Témakör</span><select id="f-topic">' + topicOpts + '</select></label>' +
       '<label class="field"><span>Altéma</span><select id="f-sub">' + subOpts + '</select></label>' +
+      '<label class="field"><span>Nehézség</span><select id="f-diff">' + ['', 'könnyű', 'közepes', 'nehéz'].map(function (d) {
+        return '<option value="' + d + '"' + ((q.difficulty || '') === d ? ' selected' : '') + '>' + (d || '– nincs besorolva –') + '</option>';
+      }).join('') + '</select></label>' +
       '<details' + (q.audio_file || img || q.accept ? ' open' : '') + '><summary>Média és egyebek</summary><div class="card" style="background:none">' +
       '<label class="field"><span>Hangfájl (útvonal)</span><input type="text" id="f-audio" value="' + esc(q.audio_file || '') + '"></label>' +
       '<label class="field"><span>Hang feltöltése</span><input type="file" id="up-audio" accept="audio/*"></label>' +
@@ -382,6 +385,7 @@
     var c = root.querySelector('input[name=correct]:checked');
     if (c) q.correct = Number(c.value);
     view.target = { key: v('f-topic') || view.target.key, sub: v('f-sub') };
+    setOrDel(q, 'difficulty', v('f-diff'));
     setOrDel(q, 'audio_file', v('f-audio').trim());
     setOrDel(q, 'song_title', v('f-song').trim());
     var img = v('f-img').trim();
