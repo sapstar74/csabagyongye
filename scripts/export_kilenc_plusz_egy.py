@@ -31,7 +31,8 @@ Sorformátum (a mezőket " | " választja el, az üres záró mezők elhagyható
 A bankból jön a válasz (a helyes lehetőség), a kép és a magyarázat; a kérdés
 szövege átírható (üresen a bank szövege marad). Az 1–3. kérdés könnyű, a 4–6.
 közepes, a 7–9. nehéz – ebben a sorrendben kell felírni. Zenei kérdés nem lehet, és egy
-játékon belül minden kérdés más témakörből jöjjön. A +1 kérdés a „kirakott szóra” hivatkozik.
+játékon belül minden kérdés más témakörből jöjjön. Az idióta szavak témakör kérdése csak a
+7–9. (nehéz) helyen állhat. A +1 kérdés a „kirakott szóra” hivatkozik.
 
 "N" = nehéz kérdés (játékonként pontosan kettő). A "kapcsolat" a kiértékelés
 után jelenik meg: összetett szónál maga az összetétel, rejtett listánál a
@@ -73,6 +74,8 @@ SOURCES = [
 # Kétjegyű magyar mássalhangzók: ezek egy betűnek számítanak, ezért nem kezdhetik az egybetűs helyre szánt választ.
 DIGRAPHS = ("cs", "dz", "gy", "ly", "ny", "sz", "ty", "zs")
 LEVELS = ("könnyű", "közepes", "nehéz")
+# Ezekből a témakörökből jövő kérdés bármelyik betűnél csak nehéz (7–9.) lehet.
+HARD_ONLY = ("idióta_szavak#",)
 
 
 def normalize(text: str) -> str:
@@ -213,6 +216,9 @@ def validate_ov(g: dict, err) -> None:
             err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűvel kezdődik")
         elif a[:2].lower() in DIGRAPHS:
             err(g, f"{i + 1}. ({level}): a(z) {a!r} kétjegyű betűvel ({a[:2]}) kezdődik, nem {letter}-vel")
+    for i, it in enumerate(g["items"][:6]):
+        if it.get("id", "").startswith(HARD_ONLY):
+            err(g, f"{i + 1}. ({LEVELS[i // 3]}): a(z) {it['id']} csak a nehéz kategóriában (7–9.) szerepelhet")
     topics = [it["id"].split("#")[0] for it in g["items"] if "id" in it]
     for t in sorted({t for t in topics if topics.count(t) > 1}):
         err(g, f"egy témakörből csak egy kérdés lehet, a(z) {t} {topics.count(t)}-szer szerepel")

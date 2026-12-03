@@ -110,7 +110,7 @@ Külön játék a témaválasztó tetején, saját kártyával (a témák kijel�
 Külön kártya a 9+1 alatt, saját „lejátszott” listával és félbehagyott játékkal (`cg.ov.*`).
 
 - Kilenc beírós kérdés a kérdésbankból (zenei kérdés nem lehet, egy játékban minden kérdés más
-  témakörből), a válaszok kezdőbetűi felülről lefelé egy kilencbetűs szót adnak (köznév vagy
+  témakörből; az idióta szavak csak nehéz kérdés lehet), a válaszok kezdőbetűi felülről lefelé egy kilencbetűs szót adnak (köznév vagy
   tulajdonnév); a +1 kérdés a kirakott szóhoz kapcsolódó, kevésbé ismert tényre kérdez rá
 - Sorrend: 1–3. könnyű, 4–6. közepes, 7–9. nehéz (a felület fejlécekkel jelzi)
 - A kérdések fölött rögzített betűsor mutatja a beírt válaszok kezdőbetűit; a kiértékelés után a

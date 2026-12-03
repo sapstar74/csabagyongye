@@ -74,7 +74,7 @@
 @művészet#94 | Hogy hívják a magyar rajzfilmsorozat bajszos, kalapos kisemberét, akinek sorozata 1964-ben indult? | Gusztav
 @zászlók#182 | Melyik ország zászlaja ez?
 @mitológia#52 | Ki az északi mitológiában a mennydörgés istene, a Mjölnir kalapács gazdája?
-@idióta_szavak#22 | Hogy hívják a fekete lyuk határát, ahonnan már a fény sem szökhet meg?
+@magyar történelem#72 | Melyik történelmi országrészben vívták 1849-ben a piski csatát, amelyben Bem legyőzte Puchner császári csapatait? | Erdély
 @híres magyarok#31 | Melyik magyar származású matematikus nevét viseli a ma is használt számítógép-architektúra? | Neumann; John von Neumann
 @regények#26 | | Madame Bovary
 @űrszondák#45 | | Europa
@@ -135,7 +135,7 @@
 @zászlók#9 | Melyik ország zászlaja ez? | Austria
 @természettudomány#28 | Melyik folyó Észak-Amerika leghosszabbja? | Mississipi; Misszisszippi
 @regények#2 | Melyik regény szereplői Raszkolnyikov, Szonya és Porfirij? | Bűn és bűnhődés
-@idióta_szavak#37 | Milyen becenéven vált hírhedtté Theodore „Ted” Kaczynski, aki levélbombákat küldött egyetemeknek és légitársaságoknak?
+@biológia#59 | Melyik ország elnöke, Leonyid Kravcsuk írta alá Jelcinnel 1991 decemberében a Szovjetuniót felszámoló belovezsi egyezményt?
 @becenevek#91 | Melyik költőnket ölték meg 1944-ben az erőltetett menet során, és kinek az utolsó versei maradtak fenn a bori noteszben? | Radnóti
 @felfedezők#10 | | Golden Hinde; Pelican
 @építészek#10 | Ki tervezte ezt az épületet, a potsdami Einstein-tornyot? | Mendelsohn
@@ -147,7 +147,7 @@
 @zászlók#185 | Melyik ország zászlaja ez? | Egyesült Államok; USA; Amerika
 @becenevek#72 | Kit neveztek „a haza bölcsének”, az 1867-es kiegyezés fő alakját? | Deák
 @regények#64 | Melyik regény szereplői Clarissa, Septimus és Peter Walsh? | Mrs Dalloway
-@idióta_szavak#1 | Hogy hívják azt a japán fogalmat, amely az élet értelmét, a reggeli felkelés okát jelenti?
+@tudósok#36 | Milyen kategóriában kapott Nobel-díjat 2002-ben Kertész Imre? | irodalmi
 @művészet#35 | Milyen nemzetiségű volt Edvard Munch, A sikoly festője? | Norvégia
 @természettudomány#31 | | Tashkent
 @magyar történelem#1 | Melyik királyunkat űzték el kétszer a trónról, mert a német császár támogatásával került hatalomra? | Orseolo; Péter király
@@ -220,7 +220,7 @@
 @biológia#56 | Milyen kutyáról szól Fekete István Bogáncs című regénye?
 @becenevek#108 | Ki találta fel a telefonközpontot és a Telefonhírmondót? | Puskás
 @híres magyarok#27 | Melyik magyar származású üzletasszony alapította a róla elnevezett kozmetikai birodalmat? | Estee Lauder
-@idióta_szavak#24 | Melyik Jamaicában született vallási mozgalom tiszteli istenként Hailé Szelasszié etióp császárt? | Rasztafarianizmus; Rastafari
+@művészet#97 | Melyik vallási mozgalom híve volt Bob Marley, a reggae legismertebb zenésze? | Rasztafári; rastafari; rasztafári vallás
 @regények#138 | Melyik Virginia Woolf-regény főhőse él évszázadokon át, és férfiként indulva nővé változik?
 @csaták#106 | Hány japán repülőgép-hordozó süllyedt el az 1942-es midwayi csatában? | 4; négyet
 @mitológia#96 | Ki a japán mitológiában a halál istennője, Izanagi társa?
