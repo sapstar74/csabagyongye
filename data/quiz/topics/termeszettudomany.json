@@ -1956,5 +1956,41 @@
       "Reykjavik"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#148",
+    "question": "Melyik folyó a Tigrissel együtt Mezopotámia, a „folyamköz” névadója?",
+    "options": [
+      "Nílus",
+      "Eufrátesz",
+      "Jordán",
+      "Indus"
+    ],
+    "correct": 1,
+    "explanation": "Mezopotámia görögül „folyók közötti földet” jelent: a Tigris és az Eufrátesz közötti területet.",
+    "topic": "természettudomány",
+    "accept": [
+      "Eufrates",
+      "Euphrates"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#149",
+    "question": "Melyik hegységben emelkedik a Balkán-félsziget legmagasabb csúcsa, a 2925 méteres Muszala?",
+    "options": [
+      "Pirin",
+      "Rila",
+      "Balkán-hegység",
+      "Rodope"
+    ],
+    "correct": 1,
+    "explanation": "A Muszala a bulgáriai Rila hegységben áll; ez a Balkán-félsziget legmagasabb pontja.",
+    "topic": "természettudomány",
+    "accept": [
+      "Rila-hegység",
+      "Rila hegység"
+    ],
+    "difficulty": "nehéz"
   }
 ]

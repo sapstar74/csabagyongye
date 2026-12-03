@@ -2,7 +2,7 @@
 @világtörténelem#174 | 2015 januárjában két fegyveres támadt rá a Charlie Hebdo szatirikus lap szerkesztőségére. Melyik városban? | Paris
 @természettudomány#29 | Melyik folyó Dél-Amerika leghosszabbja? | Amazon
 @irodalom#44 | Melyik Shakespeare-drámában veszi be a lány az álomitalt, hogy halottnak higgyék? | Rómeó és Júlia; Romeo and Juliet
-@politika#23 | Ki volt a szovjet pártvezető 1969-ben, amikor Jan Palach a prágai tavasz eltiprása elleni tiltakozásul felgyújtotta magát? | Brezsnyev
+@vallás és egyháztörténet#106
 @regények#144
 @mitológia#38 | Ki a római mitológiában a bölcsesség istennője, Pallasz Athéné megfelelője?
 @felfedezők#12 | | HMS Endeavour
@@ -39,7 +39,7 @@
 @mitológia#6 | Ki a görög mitológiában a szerelem és a szépség istennője, aki a tenger habjaiból született? | Aphrodite; Afrodité; Afrodite
 @híres magyarok#39 | Melyik magyar építész-feltaláló alkotta meg 1974-ben a bűvös kockát? | Rubik
 @irodalom#47 | Melyik Shakespeare-vígjátékban hangzik el a „Színház az egész világ” kezdetű monológ? | As You Like It
-@becenevek#112 | Melyik francia forradalmárt nevezték „a megvesztegethetetlennek”? | Robespierre
+@festmények#22 | Ki festette ezt a képet?
 @tudósok#4 | Melyik tudomány művelője volt a lúdkutatásairól híres Nobel-díjas Konrad Lorenz? | etológia
 @idióta_szavak#5 | Hogy hívják a sefárd zsidók spanyol alapú nyelvét? | judeo-spanyol; judezmo
 @felfedezők#46 | | Lusitánia
@@ -78,17 +78,17 @@
 @híres magyarok#31 | Melyik magyar származású matematikus nevét viseli a ma is használt számítógép-architektúra? | Neumann; John von Neumann
 @regények#26 | | Madame Bovary
 @űrszondák#45 | | Europa
-@építészek#20 | Ki tervezte ezt az épületet, a dornachi második Goetheanumot? | Steiner
+@zászlórészlet_nehéz#19 | Melyik ország zászlajából származik ez a részlet?
 @becenevek#47 | Melyik bolgár törzsfőt nevezi Anonymus „a Bánság urának”, akit a honfoglalók legyőztek?
 + Hány soros hasábokról kapta a nevét a kirakott nevű nyomdász híres Bibliája? | 42 | negyvenkettő; 42 soros
 
 # ov-rotterdam | ROTTERDAM
 @sport#7 | Melyik spanyol klubban futballozott Puskás Ferenc 1958 és 1966 között? | Real
-@mitológia#25 | Ki a görög mitológia legendás dalnoka, aki lement az alvilágba, hogy visszahozza feleségét, Eurüdikét? | Orfeusz; Orpheus; Orfeo
+@állatok#45
 @világtörténelem#213 | Melyik amerikai államban gyilkolták meg 1963 novemberében John F. Kennedy elnököt?
 @híres magyarok#44 | Melyik magyar származású amerikai fizikust nevezték „a hidrogénbomba atyjának”? | Teller; Edward Teller
 @regények#142 | | Of Mice and Men
-@festmények#18 | Ki festette ezt a képet, Az ember fiát? | Magritte
+@mitológia#70 | Mi az északi mitológiában a világ végének neve (az istenek és a világ pusztulása)?
 @természettudomány#33 | | Dushanbe
 @magyar történelem#27 | Melyik királyunk uralkodott mindössze két évig, aki Zsigmond vejeként Ausztriából került a trónra? | Habsburg Albert; Albert király
 @csaták#5 | | Miltiadesz; Miltiades
@@ -101,7 +101,7 @@
 @természettudomány#36 | | Astana; Nur-Szultan
 @becenevek#9 | Melyik herceget nevezték „Buda felszabadítójának”, aki 1686-ban a visszafoglaló sereget vezette? | Lotaringiai Károly herceg; Károly lotaringiai herceg
 @művészet#61
-@festmények#29 | Ki festette ezt a képet, A szénásszekeret? | Constable
+@zászlórészlet_nehéz#22 | Melyik ország zászlajából származik ez a részlet?
 @idióta_szavak#14 | Hogy hívják azt a bíborost, aki a pápa halála után ideiglenesen intézi a Szentszék ügyeit? | Camerlengo
 @építészek#77 | Melyik chilei építész kapta 2016-ban a Pritzker-díjat szociális lakásprogramjaiért? | Aravena
 + Hány húrja van a kirakott hangszernek? | 3 | három
@@ -113,7 +113,7 @@
 @regények#152 | Melyik regény szereplői Hari Seldon, Salvor Hardin és Hober Mallow? | Foundation
 @becenevek#85 | Kit neveztek „a sztregovai remetének”, Az ember tragédiája szerzőjét? | Madách
 @sport#35 | Melyik ország csapatától kapott ki 5:0-ra a magyar labdarúgó-válogatott az első hivatalos mérkőzésén, 1902-ben?
-@építészek#6 | Ki tervezte ezt az épületet, a Sydney-i Operaházat? | Utzon; Jorn Utzon
+@zászlórészlet_nehéz#51 | Melyik ország zászlajából származik ez a részlet?
 @idióta_szavak#17 | Mi Angola pénzneme? | kvanza
 @híres magyarok#0 | Melyik Keszthelyen született 48-as honvéd lett az amerikai polgárháborúban uniós tábornok? | Asbóth; Asboth Sándor
 + Melyik ukrajnai városról kapta a nevét a kolomejka tánc, amelyből a kirakott szavunk ered? | Kolomija | Kolomyja; Kolomyia; Kolomea
@@ -137,8 +137,8 @@
 @regények#2 | Melyik regény szereplői Raszkolnyikov, Szonya és Porfirij? | Bűn és bűnhődés
 @biológia#59 | Melyik ország elnöke, Leonyid Kravcsuk írta alá Jelcinnel 1991 decemberében a Szovjetuniót felszámoló belovezsi egyezményt?
 @művészet#2 | Kinek a festménye az Esterházy Madonna, amelyet 1983-ban elloptak a Szépművészeti Múzeumból? | Raffaello Santi; Raffael
-@felfedezők#10 | | Golden Hinde; Pelican
-@építészek#10 | Ki tervezte ezt az épületet, a potsdami Einstein-tornyot? | Mendelsohn
+@zászlórészlet_nehéz#4 | Melyik ország zászlajából származik ez a részlet?
+@felfedezők#9
 @mitológia#99 | Ki a japán mitológiában a tenger sárkányistene, aki a mélyben palotában lakik? | Rjudzsin; Ryujin; Ryūjin
 + Melyik 1921-ben alapított amerikai lánc számít a kirakott étel első gyorsétteremláncának? | White Castle
 
@@ -159,9 +159,9 @@
 @híres magyarok#61 | Melyik magyar biokémikus kapott 2023-ban Nobel-díjat az mRNS-vakcinák alapjainak kidolgozásáért? | Karikó
 @mitológia#39 | Ki a római mitológiában a szerelem és a szépség istennője, Aphrodité megfelelője? | Vénusz; Venusz
 @természettudomány#127 | Kiről szól Franco Zeffirelli Napfivér, Holdnővér című filmje? | Szent Ferenc; Assisi Ferenc
-@magyar történelem#24 | Melyik királynőnk volt Nagy Lajos lánya, Luxemburgi Zsigmond felesége? | Mária királynő
+@biológia#42
 @regények#53
-@építészek#37 | Ki tervezte ezt az épületet, a londoni The Shardot? | Piano
+@magyar történelem#93
 @tudósok#9 | Mi a ganglion magyar neve az orvostudományban? | idegdúcok
 @idióta_szavak#21 | Hogy hívják az égbolt legalsó, a zenittel átellenes pontját? | Nadir
 + Melyik hónap születési köve a kirakott drágakő? | március | marcius; March
@@ -186,13 +186,13 @@
 @vallás és egyháztörténet#68 | Melyik bibliai könyvet olvassák fel Purimkor, a perzsiai zsidóság megmenekülésének ünnepén? | Eszter könyve; Eszter
 @becenevek#10 | Melyik hadvezért nevezték „a nemes lovagnak”, aki 1697-ben Zentánál döntő győzelmet aratott a török felett? | Savoyai Jenő; Jenő herceg
 @természettudomány#48 | | Tegucigalpa
-@híres magyarok#55 | Melyik Máramarosszigeten született, holokausztot túlélő író kapott 1986-ban Nobel-békedíjat? | Wiesel; Elie Wiesel
-@építészek#39 | Ki tervezte ezt az épületet, a Seattle-i Központi Könyvtárat? | Koolhaas
+@zászlórészlet_nehéz#117 | Melyik ország zászlajából származik ez a részlet?
+@festmények#55 | Ki festette ezt a képet?
 + Melyik magyar születésű, kirakott szóval jelölt zenész tette világhírűvé a Clevelandi Zenekart 1946 és 1970 között? | Szell György | Szell; George Szell
 
 # ov-hollandia | HOLLANDIA
 @mitológia#3 | Ki a görög mitológiában az alvilág istene, Zeusz és Poszeidón testvére? | Hádész; Hades
-@művészet#70 | Melyik angol színész játszotta Legolast A Gyűrűk Ura-filmekben?
+@művészet#105
 @festmények#11 | Ki festette ezt a képet, Az utolsó vacsorát? | Leonardo
 @vallás és egyháztörténet#31 | Melyik szín az advent liturgikus színe a katolikus egyházban? | viola; ibolya
 @regények#52 | Melyik regény szereplői Arkagyij, Bazarov és Anna? | Apák és fiúk
@@ -203,23 +203,23 @@
 + Melyik város a kirakott ország alkotmány szerinti fővárosa – noha a kormány máshol ülésezik? | Amszterdam | Amsterdam
 
 # ov-pendragon | PENDRAGON
-@becenevek#82 | Kit neveztek „a nemzet költőjének”, a Nemzeti dal szerzőjét? | Petőfi
-@festmények#2 | Ki festette ezt a képet, A sikolyt? | Munch
+@világtörténelem#185
+@becenevek#97 | Osztrák császárné, aki különösen szerette Magyarországot és a magyar nyelvet. Kit neveztek 'a Magyarok Királynéjá'-nak?
 @mitológia#36 | Ki a római mitológiában a tenger istene, Poszeidón megfelelője? | Neptun
 @regények#58 | Melyik regény szereplői David, Agnes és Uriah Heep?
-@politika#20 | Melyik amerikai elnök bukott bele a Watergate-botrányba? | Nixon
+@festmények#63 | Ki festette ezt a képet?
 @állatok#1 | Hol él vadon a tüskés ördög nevű erszényes ragadozó? | Tasmánia; Tasmania; Australia
 @híres magyarok#9 | Melyik magyar gépészmérnök volt a Ford T-modell egyik fő tervezője? | Galamb
-@építészek#61 | Melyik építész tervezte Brazíliaváros legfontosabb középületeit? | Niemeyer
+@vallás és egyháztörténet#107
 @természettudomány#62 | | Nukualofa
 + Ki volt Arthur király anyja, akit a kirakott melléknevű Uther Merlin varázslatával csábított el? | Igraine | Ygraine; Igerna; Igraina; Ygerna
 
 # ov-pepperoni | PEPPERONI
-@természettudomány#104 | Melyik állat a Linux operációs rendszer kabalája, a Tux nevű figura? | Tux
+@híres magyarok#34 | Magyar sakknagymester, a sakktörténelem legerősebb női játékosa. A legfiatalabb sakknagymester címet szerezte meg (korábban), és háromszor nyert világbajnokságot – ki ő?
 @politika#22 | Melyik mai világszervezet elődje volt az 1920-ban megalakult Népszövetség? | Egyesült Nemzetek Szervezete; Egyesült Nemzetek
 @biológia#56 | Milyen kutyáról szól Fekete István Bogáncs című regénye?
 @becenevek#108 | Ki találta fel a telefonközpontot és a Telefonhírmondót? | Puskás
-@híres magyarok#27 | Melyik magyar származású üzletasszony alapította a róla elnevezett kozmetikai birodalmat? | Estee Lauder
+@természettudomány#148
 @művészet#97 | Melyik vallási mozgalom híve volt Bob Marley, a reggae legismertebb zenésze? | Rasztafári; rastafari; rasztafári vallás
 @regények#138 | Melyik Virginia Woolf-regény főhőse él évszázadokon át, és férfiként indulva nővé változik?
 @csaták#106 | Hány japán repülőgép-hordozó süllyedt el az 1942-es midwayi csatában? | 4; négyet
@@ -228,25 +228,25 @@
 
 # ov-harmonika | HARMONIKA
 @mitológia#10 | Ki a görög mitológiában az istenek hírnöke, a kereskedők és az utazók istene? | Hermes
-@festmények#25 | Melyik pop-art művész festette ezt a képet? | Warhol
+@magyar történelem#91
 @természettudomány#101 | Melyik szót használta először Karel Čapek 1921-ben, ami ma már a mindennapjaink része?
 @becenevek#86 | Kit neveztek „a nagy palócnak”, A Szent Péter esernyője szerzőjét? | Mikszáth
 @regények#56 | Melyik regény szereplői Fagin, Nancy és Bill Sikes? | Twist Olivér
 @sport#13 | Hány gól esett 1872-ben az első hivatalos nemzetközi labdarúgó-mérkőzésen, Anglia és Skócia között? | 0; null; nulla-nulla
 @zászlórészlet_nehéz#98 | Melyik ország zászlajából származik ez a részlet?
 @építészek#69 | Melyik építész házát hívják Varjúvárnak az erdélyi Sztánán? | Kós
-@híres magyarok#38 | Melyik magyar származású amerikai nő lett Truman elnök alatt a védelmi minisztérium helyettes államtitkára? | Anna Rosenberg; Rosenberg
+@csaták#21 | Melyik csatához kapcsolódik ez a kép (római dombormű egy hadihajóval)?
 + Melyik amerikai államférfi-feltaláló alkotta meg 1761-ben a kirakott hangszer üvegből készült változatát? | Benjamin Franklin | Franklin
 
 # ov-katakomba | KATAKOMBA
 @becenevek#71 | Kit neveztek „a nemzet atyjának”, az 1849-es kormányzó-elnököt? | Kossuth
-@festmények#21 | Ki alkotta ezt a szobrot, A gondolkodót? | Rodin
+@állatok#51
 @vallás és egyháztörténet#26 | Melyik városban kezdődött 1989 decemberében a romániai forradalom, Tőkés László kilakoltatásának megakadályozásával?
 @biológia#28 | Melyik mérgező anyag miatt tiltották be a Scheele-zöld festéket? | arzen
 @regények#130 | Melyik regény szereplői Jo, Meg, Beth és Amy March? | Little Women; Kisasszonyok
 @mitológia#75 | Melyik isten hollói Huginn és Muninn, a gondolat és az emlékezet az északi mitológiában? | Ódin; Wotan
 @csaták#41 | Ki állította meg 732-ben Poitiers-nél az omajjád arab sereg előrenyomulását? | Martel Károly; Karl Martell
-@felfedezők#4 | | Bartolomeo Diaz; Dias; Diaz
+@zászlórészlet_nehéz#5 | Melyik ország zászlajából származik ez a részlet?
 @természettudomány#42
 + Melyik város alatt nyugszik mintegy hatmillió ember csontja a kirakott szóval jelölt egykori kőfejtőkben? | Párizs | Paris
 
@@ -277,12 +277,12 @@
 @festmények#6 | Ki festette ezt a képet? | Picasso
 @irodalom#68
 @természettudomány#139
-@mitológia#8 | (a kegyetlen, vérszomjas isten) Ki a görög mitológiában a háború istene?
+@mitológia#8 | Ki a görög mitológiában a háború istene (a kegyetlen, vérszomjas isten)?
 @magyar_festmenyek#2 | Ki festette ezt a képet? | Tivadar
 @vallás és egyháztörténet#105
 @zászlórészlet_nehéz#11 | Melyik ország zászlajából származik ez a részlet?
 @felfedezők#37
-@építészek#12 | Looshaus a Michaelerplatzon, Bécs, 1911 Ki tervezte ezt az épületet?
+@csaták#74 | Melyik csatához kapcsolódik ez a kép (François Gérard festménye)?
 + Melyik latin szóból ered a kirakott étel neve (a román plăcintă közvetítésével)? | placenta
 
 # ov-johannita | JOHANNITA
@@ -292,7 +292,7 @@
 @biológia#72
 @világtörténelem#227
 @regények#175
-@mitológia#17 | (Héra szolgálatában áll, az istenek hírnöke) Ki a görög mitológiában a szivárvány istennője?
+@mitológia#17 | Ki a görög mitológiában a szivárvány istennője (Héra szolgálatában áll, az istenek hírnöke)?
 @idióta_szavak#23
 @zászlórészlet_nehéz#33 | Melyik ország zászlajából származik ez a részlet?
 + Melyik szigetet adományozta V. Károly 1530-ban a kirakott rendnek, amelyről később elnevezték őket? | Málta | Malta
@@ -302,11 +302,11 @@
 @biológia#68
 @magyar történelem#86
 @világtörténelem#175
-@regények#176
+@vallás és egyháztörténet#8
 @művészet#108
 @zászlórészlet_nehéz#48 | Melyik ország zászlajából származik ez a részlet?
-@mitológia#91 | (a rizs, termékenység és rókák istennője) Ki a japán mitológiában a rizs istennője?
-@csaták#18 | (rekonstruált római ostromsánc) Melyik csatához kapcsolódik ez a kép?
+@mitológia#91 | Ki a japán mitológiában a rizs istennője (a rizs, termékenység és rókák istennője)?
+@csaták#18 | Melyik csatához kapcsolódik ez a kép (rekonstruált római ostromsánc)?
 + Melyik város híres falikárpitja ábrázolja a kirakott tartományból induló 1066-os angliai hódítást? | Bayeux | Bayeux-i kárpit
 
 # ov-hitchcock | HITCHCOCK
@@ -328,7 +328,7 @@
 @vallás és egyháztörténet#38
 @irodalom#76
 @regények#68
-@mitológia#97 | (aki Izanamival együtt teremtette a japán szigeteket) Ki a japán mitológiában a teremtés istene?
+@mitológia#97 | Ki a japán mitológiában a teremtés istene (aki Izanamival együtt teremtette a japán szigeteket)?
 @magyar_festmenyek#56 | Ki festette ezt a képet? | Béla
 @zászlórészlet_nehéz#18 | Melyik ország zászlajából származik ez a részlet?
 + Melyik dél-itáliai város mellett található a kirakott költő hagyomány szerinti sírja? | Nápoly | Napoli; Naples; Neapolis
@@ -336,11 +336,11 @@
 # ov-indonezia | INDONÉZIA
 @biológia#70
 @tudósok#43
-@regények#133
+@vallás és egyháztörténet#101
 @irodalom#75
-@mitológia#14 | (aki mindenkit sújt, akit túlzott büszkeség jellemez) Ki a görög mitológiában a bosszú istennője?
-@festmények#28 | Ki festette ezt a képet? | Manet
-@építészek#74
+@mitológia#14 | Ki a görög mitológiában a bosszú istennője (aki mindenkit sújt, akit túlzott büszkeség jellemez)?
+@regények#74
+@építészek#78
 @idióta_szavak#1
 @zászlórészlet_nehéz#81 | Melyik ország zászlajából származik ez a részlet?
 + Melyik szigeten épül a kirakott ország új fővárosa, Nusantara? | Borneó | Borneo; Kalimantan
@@ -348,12 +348,12 @@
 # ov-argentina | ARGENTÍNA
 @magyar történelem#85
 @irodalom#15
-@festmények#9 | Ki festette ezt a képet? | Klimt
+@állatok#52
 @természettudomány#25
 @világtörténelem#230
 @regények#177
 @vallás és egyháztörténet#81 | Törökül Ramazan Bayramı, magyarul cukorünnepnek is nevezik. Melyik ünnep jelzi a ramadáni böjt végét?
-@építészek#17 | A Reichstag üvegkupolája (az épület 1999-es átépítése), Berlin, 1999 Ki tervezte ezt az épületet?
+@zászlórészlet_nehéz#10 | Melyik ország zászlajából származik ez a részlet?
 @becenevek#8 | Oszmán-albán hadvezér, Eger vidékének rettegett rablója. Kit neveztek 'a Kegyetlen Pasá'-nak?
 + Melyik fém latin nevéből ered a kirakott ország neve? | ezüst | argentum
 
@@ -364,19 +364,19 @@
 @irodalom#77
 @természettudomány#144
 @híres magyarok#24 | Magyar orientalista és tibetológus. Indiában és Tibeten utazott, összeállította az első tibeti–angol szótárt, és a buddhizmus európai tanulmányozásának úttörője volt – ki ő?
-@csaták#15 | (15. századi itáliai táblakép, harci elefántokkal) Melyik csatához kapcsolódik ez a kép?
+@csaták#15 | Melyik csatához kapcsolódik ez a kép (15. századi itáliai táblakép, harci elefántokkal)?
 @zászlórészlet_nehéz#56 | Melyik ország zászlajából származik ez a részlet?
-@mitológia#15 | (az alvilág egyik istene) Ki a görög mitológiában a halál megszemélyesítője?
+@mitológia#15 | Ki a görög mitológiában a halál megszemélyesítője (az alvilág egyik istene)?
 + Melyik francia eredetű szóval nevezik a kirakott épületrészt? | fasád | façade; facade; fasszád
 
 # ov-donatello | DONATELLO
 @állatok#48
 @sport#51
 @világtörténelem#222
-@mitológia#24 | (kivételes szépségű ifjú, akit Aphrodité és Perszephoné is szeretett) Ki a görög mitológiában a szépség megtestesítője?
-@becenevek#43 | Galíciai zsidó származású újságíró, aki Budapesten született, és a zsidó-magyar identitás határán állt. Kit neveztek 'a Cionizmus Atyjá'-nak?
+@mitológia#24 | Ki a görög mitológiában a szépség megtestesítője (kivételes szépségű ifjú, akit Aphrodité és Perszephoné is szeretett)?
+@magyar történelem#90
 @természettudomány#145
-@építészek#4 | Villa Tugendhat, Brno, 1930 Ki tervezte ezt az épületet?
+@magyar_festmenyek#39 | Ki festette ezt a képet?
 @csaták#8
 @zászlórészlet_nehéz#28 | Melyik ország zászlajából származik ez a részlet?
 + Melyik városban áll a kirakott szobrász Gattamelata-lovasszobra? | Padova | Padua
@@ -389,31 +389,31 @@
 @állatok#50
 @becenevek#90 | Szatirikus, humoros életművű író, az Így írtok ti szerzője. Kit neveztek 'Tanár úr'-nak?
 @felfedezők#22
-@építészek#13 | Osztrák Postatakarékpénztár, Bécs, 1906 Ki tervezte ezt az épületet?
+@építészek#52 | Ki tervezte ezt az épületet (Bálna, Budapest, 2013)?
 @híres magyarok#68 | Magyar hegedűművész és zeneszerző, születési nevén Hoffmann Ede. Az 1848/49-es szabadságharc után emigrált, Görgey Artúr tábornok kedvenc hegedűse volt. Liszt Ferenc barátja és munkatársa – ki ő?
 + Hogyan nevezték a 17. században feltűnt üveglemezes képvetítő készüléket, a kirakott eszköz ősét? | laterna magica | laterna magika; bűvös lámpa
 
 # ov-andromeda | ANDROMEDA
 @sport#52
-@becenevek#35 | Korzikai-francia hadvezér és császár, aki a győri csatát (1809) és a schönbrunni békét is érinti Magyarország szempontjából. Kit neveztek 'a Kis Káplár'-nak és 'Európa Urá'-nak?
+@magyar történelem#92
 @természettudomány#141
 @művészet#109
 @világtörténelem#225
-@mitológia#63 | (a középső világ, ahol az emberek élnek) Mi az északi mitológiában az emberek világának neve?
+@mitológia#63 | Mi az északi mitológiában az emberek világának neve (a középső világ, ahol az emberek élnek)?
 @felfedezők#25
-@építészek#49 | Zsidó Múzeum (Libeskind-épület), Berlin, 2001 Ki tervezte ezt az épületet?
+@festmények#54 | Ki festette ezt a képet?
 @zászlórészlet_nehéz#79 | Melyik ország zászlajából származik ez a részlet?
 + Ki volt a kirakott királylány anyja, akinek dicsekvése miatt a tengeri szörnynek szánták? | Kassziopeia | Kassiopeia; Cassiopeia; Kassziopeja
 
 # ov-stockholm | STOCKHOLM
-@festmények#3 | Ki festette ezt a képet? | Dalí
+@világtörténelem#172
 @irodalom#9
 @sport#25
 @politika#10
 @híres magyarok#21 | Magyar mérnök, a villamos vasút egyik úttörője. A háromfázisú váltakozó áramú vontatás kidolgozója, a Ganz gyár mérnöke – ki ő?
 @természettudomány#124
 @idióta_szavak#2
-@építészek#24 | Postatakarékpénztár, Budapest, 1901 Ki tervezte ezt az épületet?
+@építészek#24 | Ki tervezte ezt az épületet (Postatakarékpénztár, Budapest, 1901)?
 @zászlórészlet_nehéz#107 | Melyik ország zászlajából származik ez a részlet?
 + Melyik évben rendezték a kirakott városban a nyári olimpiai játékokat? | 1912
 
@@ -421,7 +421,7 @@
 @vallás és egyháztörténet#53
 @híres magyarok#70
 @irodalom#25
-@festmények#66 | Ki festette ezt a képet? | Degas
+@becenevek#32 | Osztrák-német SS-tiszt, a magyar zsidók deportálásának szervezője 1944-ben. Kit neveztek 'a Holokauszt Logisztikusá'-nak és 'az Irodai Gyilkos'-nak?
 @művészet#47
 @regények#174
 @zászlórészlet_nehéz#64 | Melyik ország zászlajából származik ez a részlet?
@@ -430,13 +430,13 @@
 + Melyik magyar feltaláló indította el 1893-ban Budapesten a Telefonhírmondót? | Puskás Tivadar | Puskás
 
 # ov-hangszeres | HANGSZERES
-@mitológia#4 | (Zeus felesége, a nők védőistennője) Ki a görög mitológiában a házasság istennője?
+@mitológia#4 | Ki a görög mitológiában a házasság istennője (Zeus felesége, a nők védőistennője)?
 @vallás és egyháztörténet#97
-@természettudomány#140
+@biológia#73
 @regények#85
 @híres magyarok#64 | Magyar származású teniszezőnő. Kilenc Grand Slam győzelmet aratott, a világranglista első helyén állt. 2007-ben magyar állampolgárságot kapott – ki ő?
 @világtörténelem#226
-@becenevek#12 | Osztrák katonai parancsnok, aki 1683-ban tartotta Bécs ostromát a felmentő sereg megérkezéséig. Kit neveztek 'Bécs Védőjé'-nek?
+@természettudomány#149
 @zászlórészlet_nehéz#122 | Melyik ország zászlajából származik ez a részlet?
 @magyar történelem#5
 + Hogyan nevezik a kirakott eszközökkel, a hangszerekkel foglalkozó tudományágat? | organológia | hangszertan; organologia
@@ -444,9 +444,9 @@
 # ov-mesterseg | MESTERSÉG
 @magyar történelem#77
 @irodalom#73
-@festmények#5 | Ki festette ezt a képet? | Botticelli
-@világtörténelem#202
-@mitológia#20 | (akit a kígyócsípés után elvesztett, és az alvilágból próbált visszahozni) Ki volt Orpheusz felesége?
+@világtörténelem#192
+@becenevek#99 | Erős akaratú magyar miniszterelnök az I. világháború idején. Kit neveztek 'a Vas Tiszá'-nak?
+@mitológia#20 | Ki volt Orpheusz felesége (akit a kígyócsípés után elvesztett, és az alvilágból próbált visszahozni)?
 @magyar_festmenyek#47 | Ki festette ezt a képet? | József
 @felfedezők#2
 @regények#134
@@ -468,10 +468,10 @@
 # ov-lovagrend | LOVAGREND
 @vallás és egyháztörténet#98
 @irodalom#67
-@mitológia#61 | (ahol a hősi halott harcosok élnek) Mi az északi mitológiában a harcosok mennyországának neve?
+@mitológia#61 | Mi az északi mitológiában a harcosok mennyországának neve (ahol a hősi halott harcosok élnek)?
 @becenevek#98 | Arisztokrata politikus, akit a francia lapok szépnek neveztek. Kit neveztek 'a Szép Akasztott'-nak és 'a Kiegyezés miniszterelnöké'-nek? | Andrássy Gyula; id. Andrássy Gyula
 @híres magyarok#12 | Magyar származású hollywoodi színésznő, a „budapesti díva”. Számos filmben játszott, hét férjet vett el, és a sztárélet stílusának egyik ikonja volt – ki ő?
-@művészet#30
+@természettudomány#147
 @idióta_szavak#22
 @zászlórészlet_nehéz#39 | Melyik ország zászlajából származik ez a részlet?
 @regények#100
@@ -481,12 +481,12 @@
 @becenevek#68 | Lengyel tábornok, az erdélyi hadjárat vezetője a szabadságharcban. Kit neveztek 'a Lengyel apó'-nak és 'Erdély hősé'-nek?
 @állatok#46
 @vallás és egyháztörténet#96
-@mitológia#33 | (a víz és gyümölcs mindig elérhetetlen marad számára) Ki a görög mitológiában a király, akit örök éhség és szomjúság gyötör?
-@festmények#62 | Ki festette ezt a képet? | Toulouse-Lautrec
+@mitológia#33 | Ki a görög mitológiában a király, akit örök éhség és szomjúság gyötör (a víz és gyümölcs mindig elérhetetlen marad számára)?
+@világtörténelem#147 |  | 7; hét emírség
 @biológia#71
 @természettudomány#26
 @zászlórészlet_nehéz#29 | Melyik ország zászlajából származik ez a részlet?
-@csaták#113 | („A halál torkába” – Robert F. Sargent fotója) Melyik csatához kapcsolódik ez a kép?
+@csaták#113 | Melyik csatához kapcsolódik ez a kép („A halál torkába” – Robert F. Sargent fotója)?
 + Melyik városban született a kirakott zeneszerző? | Bonn
 
 # ov-boldogsag | BOLDOGSÁG
@@ -495,7 +495,7 @@
 @irodalom#70
 @becenevek#67 | Szerb származású honvéd tábornok, az 1848-as szabadságharc hőse, aradi vértanú. Kit neveztek 'az Oroszlán'-nak és 'a Szerbek rémé'-nek?
 @mitológia#104
-@festmények#61 | Ki festette ezt a képet? | Seurat
+@festmények#36 | Ki festette ezt a képet?
 @felfedezők#0
 @regények#156
 @űrszondák#44
@@ -504,13 +504,13 @@
 # ov-nicaragua | NICARAGUA
 @irodalom#71
 @világtörténelem#223
-@festmények#8 | Ki festette ezt a képet? | Monet
-@mitológia#88 | (a nap istennője, a japán császár család ősanyja) Ki a japán mitológiában a nap istennője?
+@állatok#53
+@mitológia#88 | Ki a japán mitológiában a nap istennője (a nap istennője, a japán császár család ősanyja)?
 @becenevek#91 | Költő, akit az erőltetett menet során öltek meg 1944-ben. Kit neveztek 'Mártír Költő'-nek?
 @tudósok#45
-@csaták#9 | (Pietro da Cortona festménye) Melyik csatához kapcsolódik ez a kép?
+@csaták#9 | Melyik csatához kapcsolódik ez a kép (Pietro da Cortona festménye)?
 @zászlórészlet_nehéz#119 | Melyik ország zászlajából származik ez a részlet?
-@építészek#75
+@természettudomány#23
 + Melyik költő, a spanyol nyelvű modernismo atyja, a kirakott ország nemzeti hőse? | Rubén Darío | Ruben Dario; Darío; Dario
 
 # ov-kameraman | KAMERAMAN
@@ -519,7 +519,7 @@
 @vallás és egyháztörténet#100
 @tudósok#3
 @világtörténelem#229
-@mitológia#40 | (a nap, zene, jóslás és orvoslás istene, görög eredetű) Ki a római mitológiában a nap istene?
+@mitológia#40 | Ki a római mitológiában a nap istene (a nap, zene, jóslás és orvoslás istene, görög eredetű)?
 @regények#116
 @zászlórészlet_nehéz#94 | Melyik ország zászlajából származik ez a részlet?
 @idióta_szavak#41 | A válasz **N** betűvel kezdődik. Ki volt az a babilóniai király, aki Kr. e. 605–562 között uralkodott, és aki Jeruzsálemet lerombolva a zsidókat Babilonba hurcolta fogságba?
@@ -530,11 +530,11 @@
 @magyar történelem#84
 @művészet#107
 @természettudomány#115
-@irodalom#10
+@tudósok#48
 @regények#99
 @zászlórészlet_nehéz#116 | Melyik ország zászlajából származik ez a részlet?
-@híres magyarok#37 | Magyar származású amerikai színésznő. A The Mummy és a The Constant Gardener filmekben játszott, utóbbival Oscar-díjat nyert. Brit állampolgár, magyar felmenőkkel – ki ő?
-@csaták#86 | (német katonák egy első világháborús ütközetben) Melyik csatához kapcsolódik ez a kép?
+@felfedezők#11
+@csaták#86 | Melyik csatához kapcsolódik ez a kép (német katonák egy első világháborús ütközetben)?
 + Melyik hadvezér építtette Bécsben a kirakott nevű barokk kastélyegyüttest? | Savoyai Jenő | Savoyai Eugén; Eugen von Savoyen; Savoyai
 
 # ov-cambridge | CAMBRIDGE
@@ -542,10 +542,10 @@
 @természettudomány#138
 @magyar történelem#38
 @művészet#104
-@becenevek#44 | Magyar születésű fotográfus, aki külföldön vált világhírűvé, eredeti neve Friedmann Endre. Kit neveztek 'a Leghíresebb Hadifotós'-nak?
+@sport#55
 @mitológia#106
 @magyar_festmenyek#28 | Ki festette ezt a képet? | Gyula
-@irodalom#0
+@zászlórészlet_nehéz#1 | Melyik ország zászlajából származik ez a részlet?
 @űrszondák#33
 + Melyik folyó partján fekszik a kirakott egyetemi város? | Cam | River Cam
 
@@ -564,9 +564,9 @@
 # ov-fejedelem | FEJEDELEM
 @regények#28
 @természettudomány#18
-@festmények#4 | Ki festette ezt a képet? | Vermeer
+@magyar történelem#46
 @vallás és egyháztörténet#103
-@mitológia#41 | (a vadászat és szűziesség istennője, Artemisz megfelelője) Ki a római mitológiában a vadászat istennője?
+@mitológia#41 | Ki a római mitológiában a vadászat istennője (a vadászat és szűziesség istennője, Artemisz megfelelője)?
 @híres magyarok#71
 @építészek#60
 @zászlórészlet_nehéz#9 | Melyik ország zászlajából származik ez a részlet?
@@ -577,10 +577,10 @@
 @regények#63
 @híres magyarok#28 | Magyar zeneszerző és zongoraművész, a 19. század egyik legnagyobb zeneszerzője. A szimfonikus költemény megteremtője, a zongoraművészet forradalmára – ki ő?
 @világtörténelem#221
-@mitológia#60 | (az istenek otthona, ahol Odin uralkodik) Mi az északi mitológiában a mennyország neve?
+@mitológia#60 | Mi az északi mitológiában a mennyország neve (az istenek otthona, ahol Odin uralkodik)?
 @tudósok#46
 @becenevek#110 | Az Aranycsapat csatára, aki a legtöbb fejgólt lőtte a válogatottban. Kit neveztek 'Aranyfejes Kocsis'-nak?
 @festmények#35 | Ki festette ezt a képet? | Greco
-@felfedezők#16
+@idióta_szavak#24 | Melyik jamaikai eredetű vallási mozgalom híve volt Bob Marley?
 @zászlórészlet_nehéz#7 | Melyik ország zászlajából származik ez a részlet?
 + Melyik évben nyílt meg a budapesti Fővárosi Állat- és Növénykert elődje? | 1866

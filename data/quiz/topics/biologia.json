@@ -966,5 +966,19 @@
       "főverőér"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "biológia#73",
+    "question": "Melyik növény tányérja fordul a Nap felé, és magjából étolajat sajtolnak?",
+    "options": [
+      "napraforgó",
+      "repce",
+      "tök",
+      "len"
+    ],
+    "correct": 0,
+    "explanation": "A napraforgó Magyarország egyik legfontosabb olajnövénye.",
+    "topic": "biológia",
+    "difficulty": "könnyű"
   }
 ]

@@ -678,5 +678,59 @@
     "explanation": "Az emu Ausztrália legnagyobb őshonos madara.",
     "topic": "állatok",
     "difficulty": "közepes"
+  },
+  {
+    "id": "állatok#51",
+    "question": "Melyik karcsú, rendkívül gyors vadászkutya-fajtával rendeznek versenyeket?",
+    "options": [
+      "vizsla",
+      "kopó",
+      "agár",
+      "puli"
+    ],
+    "correct": 2,
+    "explanation": "Az agarak (például az angol agár) 60–70 km/h-s sebességre is képesek.",
+    "topic": "állatok",
+    "accept": [
+      "angol agár",
+      "agarak"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#52",
+    "question": "Melyik a legnagyobb termetű emberszabású majom?",
+    "options": [
+      "orangután",
+      "csimpánz",
+      "bonobó",
+      "gorilla"
+    ],
+    "correct": 3,
+    "explanation": "A hím síkvidéki gorilla akár 200 kg-ot is nyomhat.",
+    "topic": "állatok",
+    "accept": [
+      "hegyi gorilla",
+      "síkvidéki gorilla"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#53",
+    "question": "Melyik ragadozó hal a címszereplője Steven Spielberg 1975-ös filmjének?",
+    "options": [
+      "cápa",
+      "barrakuda",
+      "piranha",
+      "harcsa"
+    ],
+    "correct": 0,
+    "explanation": "A Cápa (Jaws) egy fehér cápáról szól, és megteremtette a nyári kasszasiker-filmek műfaját.",
+    "topic": "állatok",
+    "accept": [
+      "fehér cápa",
+      "nagy fehér cápa"
+    ],
+    "difficulty": "könnyű"
   }
 ]

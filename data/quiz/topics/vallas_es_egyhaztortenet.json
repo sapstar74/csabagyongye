@@ -1617,5 +1617,19 @@
     "explanation": "Lourdes a világ egyik legnagyobb Mária-zarándokhelye.",
     "topic": "vallás és egyháztörténet",
     "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#107",
+    "question": "Melyik katolikus szervezetet alapította 1928-ban Madridban Josemaría Escrivá?",
+    "options": [
+      "Opus Dei",
+      "Szent Egyed Közösség",
+      "Fokoláre mozgalom",
+      "Neokatekumenális út"
+    ],
+    "correct": 0,
+    "explanation": "Az Opus Dei (Isten műve) 1982 óta személyi prelatúra a katolikus egyházban.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "nehéz"
   }
 ]

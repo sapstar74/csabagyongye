@@ -118,13 +118,19 @@ Külön kártya a 9+1 alatt, saját „lejátszott” listával és félbehagyot
   forrás témakörrel és a bank magyarázatával
 - A több jegyű magyar betű (cs, sz, gy, dzs…) egy betűnek számít a szóban és a válasz elején is
   (pl. AMSZTERDAM = 9 betű, a „Szent István” Sz-et ad)
+- Személyneveknél a vezetéknév kezdőbetűje számít: a magyar sorrendű névnél (Dózsa György) elöl, az
+  idegen sorrendűnél (Neil Armstrong → A) hátul áll; ezt az export a magyar utónevek listájából dönti
+  el, a kivételek (részecskés, ragadvány- és művésznevek, keleti sorrend) a `kilenc_plusz_egy/nevek.txt`-ben
+  vannak, a kétes nevet az export hibaként jelzi. A tételek betűje (`l`) és helye a válaszban (`lp`) a
+  JSON-ba kerül; a betűsor helyes válasznál ezt mutatja, az eredménynél ez a betű kiemelt, és idegen
+  sorrendű névnél a puszta vezetéknév is elfogadott válasz
 - Ha a bankbeli kérdésnek van nehézsége (`difficulty`), annak egyeznie kell a helyével
 - Az összevetés a 3. blokké: kis- és nagybetű, ékezet, névelő nem számít, 5 betűtől egy, 10 betűtől
   két elgépelés belefér (számot tartalmazó válasznál nem)
 - Forrás: `kilenc_plusz_egy/osszeolvasva.txt`, soronként `@kérdésbank-azonosító | átírt kérdés |
   további elfogadott alakok`. A válasz, a kép és a magyarázat a bankból jön. Az export ellenőrzi
-  a kezdőbetűket (ékezet szerint is), hogy a szóban és a válaszok elején ne álljon kétjegyű
-  mássalhangzó (cs, gy, sz…), hogy a kérdés ne legyen zenei és ne ismétlődjön két játék között
+  a kezdőbetűket (ékezet szerint, a több jegyű betűket egynek véve), a nehézséget, a témakörök
+  különbözőségét, hogy a kérdés ne legyen zenei és ne ismétlődjön két játék között
 
 Új játék: a `kilenc_plusz_egy/` megfelelő fájljába kell beírni (a formátum leírása a
 `scripts/export_kilenc_plusz_egy.py` elején), majd az exportot újra futtatni. Az export

@@ -727,5 +727,23 @@
       "evezős sport"
     ],
     "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#55",
+    "question": "Melyik ovális labdás sportágban lett többszörös világbajnok Új-Zéland „All Blacks” nevű válogatottja?",
+    "options": [
+      "amerikai futball",
+      "krikett",
+      "rögbi",
+      "lacrosse"
+    ],
+    "correct": 2,
+    "explanation": "Az All Blacks 1987-ben, 2011-ben és 2015-ben nyerte meg a rögbi-világbajnokságot.",
+    "topic": "sport",
+    "accept": [
+      "rugby",
+      "rögby"
+    ],
+    "difficulty": "közepes"
   }
 ]

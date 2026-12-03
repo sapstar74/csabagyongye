@@ -1,0 +1,29 @@
+# Összeolvasva – személynevek kivételei. Alapszabály: a vezetéknév kezdőbetűje számít;
+# a magyar sorrendű névnél (Dózsa György) ez elöl, az idegen sorrendűnél (Neil Armstrong) hátul áll,
+# ezt az export magától eldönti. Ide azok a nevek kerülnek, ahol ez nem működik:
+# részecskés nevek, ragadvány- és művésznevek, keleti névsorrend, vezetéknév nélküli nevek.
+# Formátum: a válasz pontosan, ahogy a bankban áll | a válasznak az a része, amelynek első betűje számít
+Vincent van Gogh | van Gogh
+Ludwig Mies van der Rohe | Mies van der Rohe
+Rüdiger von Starhemberg | Starhemberg
+Henri de Toulouse-Lautrec | Toulouse-Lautrec
+Leonardo da Vinci | Leonardo da Vinci
+Le Corbusier | Le Corbusier
+El Greco | El Greco
+Nagy Heródes | Nagy Heródes
+Tokugava Iejaszu | Tokugava Iejaszu
+Lúdas Matyi | Lúdas Matyi
+Katsushika Hokusai | Katsushika Hokusai
+Fujimoto Sou | Fujimoto Sou
+Janus Pannonius | Janus Pannonius
+Kara Musztafa | Kara Musztafa
+Musztafa Kemal | Musztafa Kemal
+Ozorai Pipo (Filippo Scolari) | Ozorai Pipo
+Cseng Ho (Zheng He) | Cseng Ho
+Csaj Seng | Csaj Seng
+Vang Mu | Vang Mu
+Csu Zsung | Csu Zsung
+Guru Nának | Nának
+Hunyadi János, Magyarország kormányzója | Hunyadi János
+Marcus Antonius és Kleopátra | Marcus Antonius és Kleopátra
+Wellington és Blücher | Wellington és Blücher

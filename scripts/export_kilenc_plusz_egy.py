@@ -85,6 +85,67 @@ def hu_letters(s: str) -> list[str]:
         out.append(s[i:i + n].upper())
         i += n
     return out
+
+# Személyneveknél a vezetéknév kezdőbetűje számít. A magyar sorrendű név (Dózsa György) elöl,
+# az idegen sorrendű (Neil Armstrong) hátul hordja a vezetéknevet; a kivételek (részecskés nevek,
+# ragadványnevek, keleti sorrend) a kilenc_plusz_egy/nevek.txt-ben vannak: „Név | a számító rész”.
+NAMES_FILE = SRC / "nevek.txt"
+PERSON_TOPICS = ("festmények", "magyar_festmenyek", "építészek", "becenevek", "híres magyarok", "tudósok")
+PARTICLES = {"van", "von", "de", "da", "der", "den", "di", "du", "le", "la", "del", "della", "dos", "das",
+             "des", "ten", "ter", "al", "el", "bin", "ibn", "y", "zu", "af", "São", "Le", "La", "El", "De", "Van", "Von"}
+HU_GIVEN = set("""István János Ferenc József László Sándor Mihály Imre Lajos Gyula Béla Károly Endre Miklós Pál Péter
+Gábor György Zoltán Attila Tivadar Ignác Kálmán Ödön Géza Jenő Frigyes Ede Árpád Loránd Mátyás Sámuel Fülöp Dénes
+Leó Lőrinc Tamás Ádám András Antal Balázs Bálint Benedek Bertalan Dániel Dezső Domokos Domonkos Elek Ernő Farkas
+Gergely Gusztáv Győző Henrik Iván Jakab Kristóf Lipót Lukács Márton Máté Menyhért Mór Móric Nándor Oszkár Ottó
+Pongrác Rezső Richárd Róbert Simon Szilveszter Tibor Titusz Viktor Vilmos Vince Zsigmond Zsolt Aladár Albert
+Alfréd Barnabás Csaba Dávid Emil Ervin Gedeon Kornél Lázár Marcell Mózes Norbert Olivér Orbán Szabolcs Tihamér
+Vazul Ányos Kelemen Kázmér Hugó Izidor Jónás Márk Artúr Bálint Rudolf Arisztid Jusztin Ákos Bence Levente Gáspár
+Boldizsár Huba Előd Botond Kund Szilárd Zsombor Ambrus Benő Dömötör Egyed Félix Flórián Fábián Gellért Gyárfás
+Mária Krisztina Katalin Erzsébet Ilona Júlia Margit Mónika Zsazsa Judit Éva Anna Ágnes Klára Terézia Veronika
+Zsófia Erika Rita Ágota Piroska Irén Emília Lenke Etelka Sarolta Gizella Vilma Noémi Magda Hajnalka Kinga Dóra
+Eszter Fanni Flóra Ida Jolán Kamilla Laura Lilla Melinda Nóra Orsolya Réka Szilvia Tímea Valéria Zita Blanka
+Beatrix Borbála Dorottya Ibolya Rozália Teréz Zsuzsanna Zsuzsa Lujza Edina Emma Hanna Kató Marianna Ilka Cecília
+Gabriella Matild Olga Antónia Karolina Ottília Natália Vera Mariska Franciska Etel Amália Ottilia
+Adolf Antonio Armand Bea Donát Kati Leo Lili Lilly Robert Tódor Ágoston Áron Ibrahim""".split())
+
+
+def load_names() -> dict[str, str]:
+    out = {}
+    if NAMES_FILE.exists():
+        for line in NAMES_FILE.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                name, part = (x.strip() for x in line.split("|", 1))
+                out[name] = part
+    return out
+
+
+def is_person(question: str, topic: str) -> bool:
+    if topic in PERSON_TOPICS:
+        return True
+    return bool(re.search(r"(^|[.?!:]\s+|–\s*|\()(Ki|Kit|Kinek|Kitől|Kiről|Kivel|Kié|Kire|Kik)\b|\bki ő\?", question))
+
+
+def ov_initial(answer: str, question: str, topic: str, names: dict[str, str]) -> tuple[str, int, str | None]:
+    """Az összeolvasásba számító betű, a helye a válaszban, és ha a név kétes, egy hibaüzenet."""
+    core = re.sub(r"\s*\([^)]*\)", "", answer).strip()
+    part = names.get(answer) or names.get(core)
+    problem = None
+    if part is None:
+        part = answer
+        tokens = core.split()
+        caps = [t for t in tokens if t[:1].isupper()]
+        if len(caps) >= 2 and is_person(question, topic):
+            if any(t in PARTICLES for t in tokens[1:]) or tokens[0] in PARTICLES:
+                problem = f"részecskés vagy kétes név, add meg a nevek.txt-ben: {answer!r}"
+            else:
+                last = caps[-1]
+                if last.rstrip(".") not in HU_GIVEN:     # idegen sorrend: a vezetéknév hátul
+                    part = answer[answer.rindex(last):]
+    pos = answer.find(part)
+    if pos < 0:
+        return hu_letters(answer)[0], 0, f"a nevek.txt-beli rész nincs a válaszban: {answer!r} / {part!r}"
+    return hu_letters(answer[pos:])[0], pos, problem
+
 LEVELS = ("könnyű", "közepes", "nehéz")
 # Ezekből a témakörökből jövő kérdés bármelyik betűnél csak nehéz (7–9.) lehet.
 HARD_ONLY = ("idióta_szavak#",)
@@ -179,6 +240,7 @@ def resolve_bank(games: list[dict]) -> list[str]:
     from gyongy.catalog import TOPIC_BY_KEY, load_bank  # noqa: E402
 
     bank = {q.uid: q for qs in load_bank().values() for q in qs}
+    names = load_names()
     errors: list[str] = []
     for g in ov:
         for it in g["items"]:
@@ -200,6 +262,11 @@ def resolve_bank(games: list[dict]) -> list[str]:
             seen: set[str] = set()
             it["a"] = [a for a in accepted if a and not (normalize(a) in seen or seen.add(normalize(a)))]
             it["q"] = it["q"] or q.text
+            it["l"], it["lp"], problem = ov_initial(answer, q.text + " " + it["q"], q.topic, names)
+            if problem:
+                errors.append(f"{g['id']}: {problem}")
+            if it["lp"] and normalize(answer[it["lp"]:]) not in {normalize(a) for a in it["a"]}:
+                it["a"].append(answer[it["lp"]:])   # idegen sorrendű névnél a puszta vezetéknév is elfogadott
             it["id"] = ref
             it["src"] = meta.name if meta else q.topic
             if q.difficulty:
@@ -230,8 +297,8 @@ def validate_ov(g: dict, err) -> None:
         level = LEVELS[i // 3]
         if re.match(r"(?i)(a|az|the)\s", a) or re.match(r"[IVXLCDM]+\.\s", a) or not a[:1].isalpha():
             err(g, f"{i + 1}. ({level}): a válasz nem betűvel, névelővel vagy római számmal kezdődik: {a!r}")
-        elif hu_letters(a)[0] != letter:
-            err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűvel kezdődik (hanem {hu_letters(a)[0]})")
+        elif it.get("l", hu_letters(a)[0]) != letter:
+            err(g, f"{i + 1}. ({level}): a(z) {a!r} nem {letter} betűt ad (hanem {it.get('l', hu_letters(a)[0])})")
         if it.get("d") and it["d"] != level:
             err(g, f"{i + 1}. ({level}): a(z) {it.get('id')} a kérdésbankban {it['d']}, nem {level}")
     for i, it in enumerate(g["items"][:6]):

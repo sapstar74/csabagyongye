@@ -1292,5 +1292,59 @@
       "Nagy-Trianon"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "magyar történelem#91",
+    "question": "Hogyan nevezzük az 1849. október 6-án kivégzett tizenhárom honvéd tisztet?",
+    "options": [
+      "pesti vértanúk",
+      "aradi vértanúk",
+      "márciusi ifjak",
+      "aradi hősök"
+    ],
+    "correct": 1,
+    "explanation": "Az aradi vértanúkat a szabadságharc leverése után, Haynau parancsára végezték ki Aradon.",
+    "topic": "magyar történelem",
+    "accept": [
+      "aradi tizenhárom",
+      "Aradi vértanúk"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#92",
+    "question": "Melyik vár 1456-os diadalához kötik a déli harangszót?",
+    "options": [
+      "Nándorfehérvár",
+      "Szigetvár",
+      "Kőszeg",
+      "Temesvár"
+    ],
+    "correct": 0,
+    "explanation": "Hunyadi János és Kapisztrán János 1456 júliusában verte vissza a török ostromot Nándorfehérvárnál (ma Belgrád).",
+    "topic": "magyar történelem",
+    "accept": [
+      "Belgrád",
+      "nándorfehérvári diadal"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#93",
+    "question": "Melyik Márvány-tenger parti városban élt száműzetésben élete végéig II. Rákóczi Ferenc?",
+    "options": [
+      "Rodostó",
+      "Isztambul",
+      "Drinápoly",
+      "Szaloniki"
+    ],
+    "correct": 0,
+    "explanation": "Rákóczi 1720-tól 1735-ös haláláig Rodostóban (ma Tekirdağ) élt; Mikes Kelemen innen írta leveleit.",
+    "topic": "magyar történelem",
+    "accept": [
+      "Tekirdağ",
+      "Tekirdag"
+    ],
+    "difficulty": "nehéz"
   }
 ]

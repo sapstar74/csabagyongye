@@ -689,5 +689,23 @@
       "Michel de Nostredame"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#48",
+    "question": "Melyik amerikai feltaláló nevéhez fűződik a fonográf 1877-ben?",
+    "options": [
+      "Edison",
+      "Bell",
+      "Tesla",
+      "Westinghouse"
+    ],
+    "correct": 0,
+    "explanation": "Thomas Alva Edison fonográfja volt az első hangrögzítő és -lejátszó készülék.",
+    "topic": "tudósok",
+    "accept": [
+      "Thomas Edison",
+      "Thomas Alva Edison"
+    ],
+    "difficulty": "közepes"
   }
 ]
