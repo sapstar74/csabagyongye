@@ -25,6 +25,7 @@
     var d = new Date(iso);
     return d.getFullYear() + '. ' + pad2(d.getMonth() + 1) + '. ' + pad2(d.getDate()) + '. ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
   }
+  function ipStr(ip) { return String(ip || '').replace(/\/(32|128)$/, ''); }
   function cut(s, n) { s = String(s); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s; }
   function dur(s) { if (s == null) return ''; s = Math.round(s); return s < 60 ? s + ' mp' : Math.floor(s / 60) + ' p ' + pad2(s % 60) + ' mp'; }
 
@@ -110,6 +111,7 @@
     rows.forEach(function (r) {
       var k = who(r), p = players[k];
       if (!p) p = players[k] = { name: whoName(r), named: !!r.nick, games: 0, ok: 0, n: 0, last: r.created_at, first: r.created_at, modes: {}, devices: {} };
+      if (r.ip && !p.ip) p.ip = ipStr(r.ip);
       p.games++; p.ok += r.ok; p.n += r.n; p.modes[r.mode] = (p.modes[r.mode] || 0) + 1; p.devices[r.device] = 1;
       if (r.created_at > p.last) p.last = r.created_at;
       if (r.created_at < p.first) p.first = r.created_at;
@@ -156,9 +158,9 @@
       var x = F.modes[m];
       return '<tr><td>' + MODES[m] + '</td><td class="num">' + x.games + '</td><td class="num">' + pct(x.ok, x.n) + '%</td></tr>';
     }).join('');
-    var players = st.who !== '*' ? '' : '<section class="card"><h2>Játékosok</h2><table class="tbl"><thead><tr><th>Név</th><th class="num">Játék</th><th class="num">Helyes</th><th>Utoljára</th></tr></thead><tbody>' +
+    var players = st.who !== '*' ? '' : '<section class="card"><h2>Játékosok</h2><table class="tbl"><thead><tr><th>Név</th><th class="num">Játék</th><th class="num">Helyes</th><th>Utoljára</th><th>IP</th></tr></thead><tbody>' +
       plist.map(function (p) {
-        return '<tr><td><button class="link" data-who="' + esc(p.key) + '">' + esc(p.name) + '</button></td><td class="num">' + p.games + '</td><td class="num">' + pct(p.ok, p.n) + '%</td><td>' + when(p.last) + '</td></tr>';
+        return '<tr><td><button class="link" data-who="' + esc(p.key) + '">' + esc(p.name) + '</button></td><td class="num">' + p.games + '</td><td class="num">' + pct(p.ok, p.n) + '%</td><td>' + when(p.last) + '</td><td class="ip">' + esc(p.ip || '') + '</td></tr>';
       }).join('') + '</tbody></table><p class="muted">Becenév nélkül eszközönként számol; ugyanaz a becenév több eszközről egy játékosnak számít.</p></section>';
     var wl = Object.keys(F.wrong).map(function (id) { return [id, F.wrong[id]]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 25);
     var wrong = '<section class="card"><h2>Legtöbbször elrontott kérdések</h2>' + (wl.length ? '<ol class="wl">' + wl.map(function (w) {
@@ -167,7 +169,7 @@
     var recent = '<section class="card"><h2>Legutóbbi játékok</h2><ul class="list">' + rows.slice(0, 60).map(function (r) {
       var what = r.game ? (tx['game:' + r.game] || r.game) : (r.topics || []).join(', ');
       return '<li class="ev"><div class="bar"><b class="grow">' + esc(whoName(r)) + '</b><span class="chip">' + esc(MODES[r.mode] || r.mode) + '</span><b>' + r.ok + '/' + r.n + '</b></div>' +
-        '<div class="muted">' + when(r.created_at) + (r.secs != null ? ' · ' + dur(r.secs) : '') + (what ? ' · ' + esc(what) : '') + '</div></li>';
+        '<div class="muted">' + when(r.created_at) + (r.secs != null ? ' · ' + dur(r.secs) : '') + (r.ip ? ' · ' + esc(ipStr(r.ip)) : '') + (what ? ' · ' + esc(what) : '') + '</div></li>';
     }).join('') + '</ul>' + (rows.length > 60 ? '<p class="muted">Az utolsó 60 látszik a ' + rows.length + ' közül.</p>' : '') + '</section>';
 
     root.innerHTML =

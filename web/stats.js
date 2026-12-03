@@ -1,7 +1,7 @@
 /* Csabagyöngye – aktivitásnapló.
    Minden befejezett kör vagy játék végén egy rövid bejegyzés megy a Supabase-adatbázisba
    (beállítás: stats-config.js, adatbázis: supabase/setup.sql). Ha nincs beállítva, nem küld semmit.
-   Küldött adat: véletlen eszközazonosító, a nem kötelező becenév, a játéktípus, a játék vagy a
+   Küldött adat: véletlen eszközazonosító, a nem kötelező becenév (az IP-címet a szerver rögzíti), a játéktípus, a játék vagy a
    témakörök, a kérdések és a jó válaszok száma, a hibás kérdések azonosítója és a játékidő.
    Hálózati hiba esetén a bejegyzés a böngészőben vár, és a következő alkalommal megy el. */
 (function () {
@@ -30,7 +30,7 @@
     return fetch(CFG.url.replace(/\/+$/, '') + '/rest/v1/events', {
       method: 'POST',
       keepalive: true,
-      headers: { 'apikey': CFG.key, 'Authorization': 'Bearer ' + CFG.key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+      headers: { 'apikey': CFG.key, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
       body: JSON.stringify(rows)
     }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); });
   }
