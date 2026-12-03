@@ -11,11 +11,11 @@
 + Melyik francia igéből ered a kirakott szó? | parler | parle; beszélni
 
 # ov-diplomata | DIPLOMATA
-@biológia#54 | Ki lett 2017-ben az Egyesült Államok 45. elnöke? | Trump
+@mitológia#12 | Ki a görög mitológiában a bor, a mámor és a színház istene? | Dionüsszosz; Dionysos
 @természettudomány#100 | Melyik országba indult 1497-ben Lisszabonból Vasco da Gama flottája?
 @becenevek#109 | Melyik aranycsapatbeli csatárt nevezték „Öcsinek” és „a száguldó őrnagynak”? | Puskás; Puskás Öcsi
 @világtörténelem#161 | Milyen nemzetiségű volt Zamenhof, az eszperantó nyelv megalkotója? | Lengyelország
-@irodalom#36 | Melyik Shakespeare-drámában öli meg féltékenységében a feleségét egy mór hadvezér?
+@biológia#30
 @regények#72 | | Moby-Dick
 @felfedezők#54 | | Aurora
 @űrszondák#42 | | Titan
@@ -29,7 +29,7 @@
 @regények#4
 @vallás és egyháztörténet#32 | Melyik király uralkodott Júdeában Jézus születésekor? | Heródes; Nagy Heródes király
 @becenevek#66 | Melyik kuruc fejedelmet, Felső-Magyarország urát nevezték „kuruc királynak” és „kis törökcsászárnak”? | Thököly; Tököly Imre; Tököli Imre
-@tudósok#12
+@zászlórészlet_nehéz#30 | Melyik ország zászlajából származik ez a részlet?
 @felfedezők#3 | | Kozhikode; Calicut
 @űrszondák#49 | | Ultima Thule
 + Melyik 1825-ös Vörösmarty-eposz a kirakott irányzat egyik első nagy magyar műve? | Zalán futása | Zalan futasa
@@ -59,13 +59,13 @@
 + Mi volt a kirakott város neve a római korban? | Barcino
 
 # ov-venezuela | VENEZUELA
-@természettudomány#21
+@festmények#1 | Ki festette ezt a képet, a Csillagos éjt? | van Gogh
 @vallás és egyháztörténet#37 | Hová menekült a Szent Család Heródes elől a betlehemi gyermekgyilkosság idején? | Egyiptom
 @mitológia#31 | Ki a görög mitológiában a szépséges ifjú, aki beleszeretett a saját tükörképébe? | Narcisszusz; Nárcisz; Narkisszosz
 @híres magyarok#8 | Melyik magyar úszónő nyert 200 méter háton három egymást követő olimpián (1988, 1992, 1996)? | Egerszegi
-@magyar történelem#62 | Ki védte Munkács várát 1685 és 1688 között a császári sereggel szemben? | Zrínyi Ilona fejedelemasszony
+@természettudomány#10
 @regények#66
-@tudósok#3 | | Leonhard Euler
+@magyar_festmenyek#30 | Ki festette ezt a képet, a Hálóvetőt? | Egry
 @űrszondák#3 | | Lunohod 1; Lunohod; Lunokhod 1; Lunokhod
 @becenevek#46 | Melyik törzsfőt, „a Maros-vidék urát” győzte le utolsóként Szent István? | Ajtony; Achtum
 + Kiről nevezték el a kirakott ország pénznemét? | Simón Bolívar | Bolívar; Bolivar
@@ -88,7 +88,7 @@
 @világtörténelem#213 | Melyik amerikai államban gyilkolták meg 1963 novemberében John F. Kennedy elnököt?
 @híres magyarok#44 | Melyik magyar származású amerikai fizikust nevezték „a hidrogénbomba atyjának”? | Teller; Edward Teller
 @regények#142 | | Of Mice and Men
-@irodalom#15 | Melyik magyar író adta ki műveit P. Howard álnéven? | Rejtő
+@festmények#18 | Ki festette ezt a képet, Az ember fiát? | Magritte
 @természettudomány#33 | | Dushanbe
 @magyar történelem#27 | Melyik királyunk uralkodott mindössze két évig, aki Zsigmond vejeként Ausztriából került a trónra? | Habsburg Albert; Albert király
 @csaták#5 | | Miltiadesz; Miltiades
@@ -100,8 +100,8 @@
 @világtörténelem#178 | Melyik városban adták át 1863-ban a világ első földalatti vasútját?
 @természettudomány#36 | | Astana; Nur-Szultan
 @becenevek#9 | Melyik herceget nevezték „Buda felszabadítójának”, aki 1686-ban a visszafoglaló sereget vezette? | Lotaringiai Károly herceg; Károly lotaringiai herceg
-@tudósok#5 | Melyik tudományterületen alkotott maradandót Kármán Tódor? | aeronautika
-@magyar történelem#46 | Ki volt Kőszeg kapitánya, aki 1532-ben maroknyi védővel feltartóztatta a Bécs felé vonuló török sereget? | Jurisics
+@művészet#61
+@festmények#29 | Ki festette ezt a képet, A szénásszekeret? | Constable
 @idióta_szavak#14 | Hogy hívják azt a bíborost, aki a pápa halála után ideiglenesen intézi a Szentszék ügyeit? | Camerlengo
 @építészek#77 | Melyik chilei építész kapta 2016-ban a Pritzker-díjat szociális lakásprogramjaiért? | Aravena
 + Hány húrja van a kirakott hangszernek? | 3 | három
@@ -124,7 +124,7 @@
 @magyar történelem#45 | Kinek a rádióbeszéde hangzott el 1956. november 4-én hajnalban a Kossuth Rádióban? | Nagy Imre miniszterelnök
 @regények#6 | Melyik regény szereplői Pierre Bezuhov, Andrej Bolkonszkij és Natasa Rosztova? | War and Peace
 @művészet#26 | Melyik filmjéért kapta Woody Allen a legjobb rendezőnek járó Oscar-díjat?
-@irodalom#9 | Melyik József Attila-vers miatt tanácsolta el a tanári pályától Horger Antal szegedi professzor?
+@világtörténelem#197
 @természettudomány#37 | | Thimpu; Timpu
 @építészek#11 | Ki tervezte ezt az épületet, a helsinki Finlandia-csarnokot? | Aalto
 @felfedezők#57 | Mi volt a neve az első atommeghajtású tengeralattjárónak, amely 1958-ban a jég alatt átkelt az Északi-sarkon?
@@ -147,7 +147,7 @@
 @világtörténelem#190 | Milyen bűncselekmény miatt sikerült 1931-ben börtönbe juttatni Al Capone gengsztert? | adóelcsalás
 @becenevek#72 | Kit neveztek „a haza bölcsének”, az 1867-es kiegyezés fő alakját? | Deák
 @regények#64 | Melyik regény szereplői Clarissa, Septimus és Peter Walsh? | Mrs Dalloway
-@tudósok#36 | Milyen kategóriában kapott Nobel-díjat 2002-ben Kertész Imre? | irodalmi
+@tudósok#12
 @művészet#35 | Milyen nemzetiségű volt Edvard Munch, A sikoly festője? | Norvégia
 @természettudomány#31 | | Tashkent
 @magyar történelem#1 | Melyik királyunkat űzték el kétszer a trónról, mert a német császár támogatásával került hatalomra? | Orseolo; Péter király
@@ -160,7 +160,7 @@
 @mitológia#39 | Ki a római mitológiában a szerelem és a szépség istennője, Aphrodité megfelelője? | Vénusz; Venusz
 @természettudomány#127 | Kiről szól Franco Zeffirelli Napfivér, Holdnővér című filmje? | Szent Ferenc; Assisi Ferenc
 @magyar történelem#24 | Melyik királynőnk volt Nagy Lajos lánya, Luxemburgi Zsigmond felesége? | Mária királynő
-@világtörténelem#199 | Melyik ország legmagasabb hegyét nevezték el Tadeusz Kościuszkóról? | Australia
+@regények#53
 @építészek#37 | Ki tervezte ezt az épületet, a londoni The Shardot? | Piano
 @tudósok#9 | Mi a ganglion magyar neve az orvostudományban? | idegdúcok
 @idióta_szavak#21 | Hogy hívják az égbolt legalsó, a zenittel átellenes pontját? | Nadir
@@ -168,7 +168,7 @@
 
 # ov-palatinus | PALATINUS
 @mitológia#29 | Ki a görög mitológiában az a titán, aki ellopta a tüzet az istenektől, és odaadta az embereknek? | Prométheus; Prometheusz
-@irodalom#3 | Melyik mai ország területén fekszik Gileád, Margaret Atwood A szolgálólány meséje című regényének helyszíne? | Egyesült Államok; USA; Amerika
+@tudósok#5 | Melyik tudományterületen alkotott maradandót Kármán Tódor? | aeronautika
 @festmények#0 | Ki festette ezt a képet, a Mona Lisát? | Leonardo
 @vallás és egyháztörténet#46 | 1309 és 1377 között melyik város volt a pápák székhelye Róma helyett?
 @becenevek#100 | Melyik miniszterelnököt nevezték „a tudós miniszterelnöknek”, aki földrajztudósként is világhírű volt? | Teleki
@@ -182,7 +182,7 @@
 @irodalom#37 | Melyik Shakespeare-drámában osztja fel országát egy idős király a három lánya között? | Lear király; Lear
 @regények#5 | Melyik Tolsztoj-regény hősnője veti magát a vonat elé?
 @mitológia#48 | Ki volt Remus ikertestvére, Róma legendás alapítója?
-@magyar történelem#38 | Melyik uralkodónőnket koronázták meg Pozsonyban 1741-ben, és uralkodott negyven évig? | Mária Terézia királynő
+@magyar_festmenyek#5 | Ki festette ezt a képet, A baba látogatóit? | Munkácsy
 @vallás és egyháztörténet#68 | Melyik bibliai könyvet olvassák fel Purimkor, a perzsiai zsidóság megmenekülésének ünnepén? | Eszter könyve; Eszter
 @becenevek#10 | Melyik hadvezért nevezték „a nemes lovagnak”, aki 1697-ben Zentánál döntő győzelmet aratott a török felett? | Savoyai Jenő; Jenő herceg
 @természettudomány#48 | | Tegucigalpa
@@ -255,7 +255,7 @@
 @mitológia#30 | Ki az első nő a görög mitológiában, aki kinyitotta a bajokkal teli szelencét? | Pandora
 @regények#120 | Melyik Walter Scott-regény címszereplője a szász lovag, aki Oroszlánszívű Richárd oldalán harcol?
 @politika#28 | Minek a megalakulását jelentette az 1992-ben aláírt maastrichti szerződés? | EU
-@irodalom#2 | Mi volt Csokonai Vitéz Mihály múzsájának, nagy szerelmének költői neve?
+@természettudomány#89 | Ki volt az első magyar (vagy magyar származású) Nobel-díjas? | Lénárd Fülöp
 @magyar történelem#67 | Melyik várost nevezik „Civitas Fortissimának”, mert 1919-ben polgárai kiverték a megszálló cseh csapatokat?
 @világtörténelem#148 | Hogy nevezik baszkul a baszk nyelvet? | euskera
 @építészek#9 | Ki tervezte ezt az épületet, a londoni Lloyd's-székházat? | Rogers
