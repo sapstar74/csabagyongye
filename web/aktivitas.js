@@ -88,8 +88,9 @@
   }
 
   /* ---------- IP-cím → hely és szolgáltató ----------
-     Minden IP-címet egyszer kérdez le (ipwho.is, tartalékként freeipapi.com), az eredményt az ip_info
-     táblába menti, így a következő megnyitáskor már az adatbázisból jön. */
+     Minden IP-címet egyszer kérdez le: a Supabase ip-lookup függvényén át az IPGeolocation.io-tól,
+     tartalékként az ipwho.is-től (majd a freeipapi.com-tól). Az eredmény az ip_info táblába kerül,
+     így a következő megnyitáskor már az adatbázisból jön. */
   function rest(s, path, opt) {
     opt = opt || {};
     var h = { 'apikey': CFG.key, 'Authorization': 'Bearer ' + s.token };
@@ -119,6 +120,14 @@
       });
     });
   }
+  // Elsőként a Supabase ip-lookup függvénye (IPGeolocation.io, titkos kulccsal), ami el is menti az
+  // eredményt; ha nem érhető el vagy nincs kulcs, az ipwho.is közvetlenül a böngészőből.
+  function serverLookup(s, ips) {
+    return fetch(BASE + '/functions/v1/ip-lookup', {
+      method: 'POST', headers: { 'apikey': CFG.key, 'Authorization': 'Bearer ' + s.token, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ips: ips })
+    }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+  }
   function lookupMissing(s) {
     var seen = {}, todo = [];
     st.rows.forEach(function (r) {
@@ -128,19 +137,29 @@
     todo = todo.slice(0, 150);
     if (!todo.length) return;
     st.lookup = { done: 0, total: todo.length, failed: 0 };
-    var i = 0, timer = null;
+    var timer = null, rest_ = [];
     function paint() { if (!timer) timer = setTimeout(function () { timer = null; render(); }, 400); }
-    function next() {
-      if (i >= todo.length) { st.lookup = null; return render(); }
-      var ip = todo[i++];
+    function batches(k) {
+      if (k >= todo.length) return Promise.resolve();
+      var part = todo.slice(k, k + 25);
+      return serverLookup(s, part).then(function (res) {
+        Object.keys(res.results || {}).forEach(function (ip) { st.ipinfo[ip] = res.results[ip]; st.lookup.done++; });
+        rest_ = rest_.concat(res.failed || []);
+      }).catch(function () { rest_ = rest_.concat(part); })
+        .then(function () { paint(); return batches(k + 25); });
+    }
+    var i = 0;
+    function fallback() {
+      if (i >= rest_.length) { st.lookup = null; return render(); }
+      var ip = rest_[i++];
       geoFetch(ip).then(function (g) {
         g.ip = ip; g.looked_up_at = new Date().toISOString();
         st.ipinfo[ip] = g;
         return rest(s, 'ip_info', { method: 'POST', body: [g] }).catch(function () { /* mentés nélkül is látszik */ });
       }).catch(function () { st.lookup.failed++; })
-        .then(function () { st.lookup.done++; paint(); setTimeout(next, 250); });
+        .then(function () { st.lookup.done++; paint(); setTimeout(fallback, 250); });
     }
-    next();
+    batches(0).then(fallback);
   }
   function place(ip, withIsp) {
     var g = st.ipinfo[ipStr(ip)];
