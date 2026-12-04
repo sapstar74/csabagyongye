@@ -79,3 +79,28 @@ create policy "admin torol" on public.events for delete to authenticated using (
 revoke all on public.events from anon, authenticated;
 grant insert (played_at, device, nick, mode, game, topics, n, ok, wrong, secs) on public.events to anon, authenticated;
 grant select, delete on public.events to authenticated;
+
+-- IP-cím → hely és szolgáltató gyorsítótár: az aktivitás oldal tölti fel (ipwho.is / freeipapi.com),
+-- így minden címet csak egyszer kell lekérdezni. Csak az admin olvashatja és írhatja.
+create table if not exists public.ip_info (
+  ip            inet primary key,
+  country       text,
+  country_code  text,
+  region        text,
+  city          text,
+  isp           text,
+  org           text,
+  source        text,
+  looked_up_at  timestamptz not null default now()
+);
+alter table public.ip_info enable row level security;
+revoke all on public.ip_info from anon, authenticated;
+grant select, insert, update, delete on public.ip_info to authenticated;
+drop policy if exists "admin ipinfo olvas" on public.ip_info;
+create policy "admin ipinfo olvas" on public.ip_info for select to authenticated using ((select private.is_stat_admin()));
+drop policy if exists "admin ipinfo ir" on public.ip_info;
+create policy "admin ipinfo ir" on public.ip_info for insert to authenticated with check ((select private.is_stat_admin()));
+drop policy if exists "admin ipinfo modosit" on public.ip_info;
+create policy "admin ipinfo modosit" on public.ip_info for update to authenticated using ((select private.is_stat_admin())) with check ((select private.is_stat_admin()));
+drop policy if exists "admin ipinfo torol" on public.ip_info;
+create policy "admin ipinfo torol" on public.ip_info for delete to authenticated using ((select private.is_stat_admin()));

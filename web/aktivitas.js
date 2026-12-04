@@ -9,7 +9,7 @@
   var root = document.getElementById('adm');
   var MODES = { kviz: 'Kvíz', kviz_beiros: 'Kvíz · 3. blokk', np: '9+1', ov: 'Összeolvasva' };
   var PERIODS = [['7', '7 nap'], ['30', '30 nap'], ['90', '90 nap'], ['all', 'Mind']];
-  var st = { period: load('period', '30'), who: '*', rows: null, qtext: null };
+  var st = { period: load('period', '30'), who: '*', rows: null, qtext: null, ipinfo: {}, lookup: null };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -87,6 +87,74 @@
     ]).then(function () { st.qtext = m; return m; });
   }
 
+  /* ---------- IP-cím → hely és szolgáltató ----------
+     Minden IP-címet egyszer kérdez le (ipwho.is, tartalékként freeipapi.com), az eredményt az ip_info
+     táblába menti, így a következő megnyitáskor már az adatbázisból jön. */
+  function rest(s, path, opt) {
+    opt = opt || {};
+    var h = { 'apikey': CFG.key, 'Authorization': 'Bearer ' + s.token };
+    if (opt.body) { h['Content-Type'] = 'application/json'; h['Prefer'] = 'resolution=merge-duplicates,return=minimal'; }
+    return fetch(BASE + '/rest/v1/' + path, { method: opt.method || 'GET', headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return opt.body ? null : r.json(); });
+  }
+  function loadIpInfo(s) {
+    return rest(s, 'ip_info?select=*').then(function (rows) {
+      rows.forEach(function (r) { st.ipinfo[ipStr(r.ip)] = r; });
+    }).catch(function () { /* a tábla nélkül is működik */ });
+  }
+  function isPublicIp(ip) {
+    return ip && !/^(10\.|127\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.|::1$|f[cd]|fe80)/i.test(ip);
+  }
+  function geoFetch(ip) {
+    return fetch('https://ipwho.is/' + encodeURIComponent(ip)).then(function (r) { return r.json(); }).then(function (j) {
+      if (!j || j.success === false) throw new Error((j && j.message) || 'ipwho.is hiba');
+      var c = j.connection || {};
+      return { country: j.country, country_code: j.country_code, region: j.region, city: j.city, isp: c.isp || null, org: c.org || null, source: 'ipwho.is' };
+    }).catch(function () {
+      return fetch('https://free.freeipapi.com/api/json/' + encodeURIComponent(ip)).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status); return r.json();
+      }).then(function (j) {
+        return { country: j.countryName, country_code: j.countryCode, region: j.regionName, city: j.cityName,
+          isp: j.asnOrganization || j.isp || null, org: null, source: 'freeipapi.com' };
+      });
+    });
+  }
+  function lookupMissing(s) {
+    var seen = {}, todo = [];
+    st.rows.forEach(function (r) {
+      var ip = ipStr(r.ip);
+      if (isPublicIp(ip) && !st.ipinfo[ip] && !seen[ip]) { seen[ip] = 1; todo.push(ip); }
+    });
+    todo = todo.slice(0, 150);
+    if (!todo.length) return;
+    st.lookup = { done: 0, total: todo.length, failed: 0 };
+    var i = 0, timer = null;
+    function paint() { if (!timer) timer = setTimeout(function () { timer = null; render(); }, 400); }
+    function next() {
+      if (i >= todo.length) { st.lookup = null; return render(); }
+      var ip = todo[i++];
+      geoFetch(ip).then(function (g) {
+        g.ip = ip; g.looked_up_at = new Date().toISOString();
+        st.ipinfo[ip] = g;
+        return rest(s, 'ip_info', { method: 'POST', body: [g] }).catch(function () { /* mentés nélkül is látszik */ });
+      }).catch(function () { st.lookup.failed++; })
+        .then(function () { st.lookup.done++; paint(); setTimeout(next, 250); });
+    }
+    next();
+  }
+  function place(ip, withIsp) {
+    var g = st.ipinfo[ipStr(ip)];
+    if (!g) return '';
+    var loc = [g.city, g.country].filter(Boolean).filter(function (x, k, a) { return a.indexOf(x) === k; }).join(', ');
+    var isp = withIsp ? (g.isp || g.org || '') : '';
+    return [loc, isp].filter(Boolean).join(' · ');
+  }
+  function ipCell(ip) {
+    if (!ip) return '';
+    var pl = place(ip, true);
+    return esc(ipStr(ip)) + (pl ? '<br><span class="pl">' + esc(pl) + '</span>' : '');
+  }
+
   /* ---------- nézetek ---------- */
   function who(r) { return r.nick ? 'n:' + r.nick.trim().toLowerCase() : 'd:' + r.device; }
   function whoName(r) { return r.nick ? r.nick.trim() : 'Névtelen · ' + String(r.device).slice(0, 4); }
@@ -137,6 +205,25 @@
     }).join('') + '</div><div class="bar muted"><span class="grow">' + list[0][0] + '</span><span>ma</span></div>';
   }
 
+  function placesHTML(rows) {
+    var c = {}, unknown = 0;
+    rows.forEach(function (r) {
+      var g = r.ip && st.ipinfo[ipStr(r.ip)];
+      if (!g) { unknown++; return; }
+      var k = [g.city, g.country].filter(Boolean).join(', ') || 'ismeretlen';
+      c[k] = (c[k] || 0) + 1;
+    });
+    var list = Object.keys(c).map(function (k) { return [k, c[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
+    var status = st.lookup ? '<p class="muted">IP-címek lekérdezése: ' + st.lookup.done + '/' + st.lookup.total + (st.lookup.failed ? ', ' + st.lookup.failed + ' sikertelen' : '') + '…</p>' : '';
+    if (!list.length && !status) return '';
+    return '<section class="card"><h2>Helyek (IP alapján)</h2>' + status +
+      (list.length ? '<table class="tbl"><thead><tr><th>Település, ország</th><th class="num">Játék</th></tr></thead><tbody>' +
+        list.slice(0, 30).map(function (x) { return '<tr><td>' + esc(x[0]) + '</td><td class="num">' + x[1] + '</td></tr>'; }).join('') +
+        '</tbody></table>' : '') +
+      (unknown && !st.lookup ? '<p class="muted">' + unknown + ' játéknál nincs helyadat (hiányzó vagy nem lekérdezhető IP-cím).</p>' : '') +
+      '<p class="muted">Az IP-alapú hely tájékoztató jellegű: mobilnetnél gyakran a szolgáltató központja (pl. Budapest) látszik.</p></section>';
+  }
+
   function render() {
     var all = st.rows, rows = st.who === '*' ? all : all.filter(function (r) { return who(r) === st.who; });
     var A = aggregate(all), F = st.who === '*' ? A : aggregate(rows);
@@ -158,9 +245,9 @@
       var x = F.modes[m];
       return '<tr><td>' + MODES[m] + '</td><td class="num">' + x.games + '</td><td class="num">' + pct(x.ok, x.n) + '%</td></tr>';
     }).join('');
-    var players = st.who !== '*' ? '' : '<section class="card"><h2>Játékosok</h2><table class="tbl"><thead><tr><th>Név</th><th class="num">Játék</th><th class="num">Helyes</th><th>Utoljára</th><th>IP</th></tr></thead><tbody>' +
+    var players = st.who !== '*' ? '' : '<section class="card"><h2>Játékosok</h2><table class="tbl"><thead><tr><th>Név</th><th class="num">Játék</th><th class="num">Helyes</th><th>Utoljára</th><th>IP · hely</th></tr></thead><tbody>' +
       plist.map(function (p) {
-        return '<tr><td><button class="link" data-who="' + esc(p.key) + '">' + esc(p.name) + '</button></td><td class="num">' + p.games + '</td><td class="num">' + pct(p.ok, p.n) + '%</td><td>' + when(p.last) + '</td><td class="ip">' + esc(p.ip || '') + '</td></tr>';
+        return '<tr><td><button class="link" data-who="' + esc(p.key) + '">' + esc(p.name) + '</button></td><td class="num">' + p.games + '</td><td class="num">' + pct(p.ok, p.n) + '%</td><td>' + when(p.last) + '</td><td class="ip">' + ipCell(p.ip) + '</td></tr>';
       }).join('') + '</tbody></table><p class="muted">Becenév nélkül eszközönként számol; ugyanaz a becenév több eszközről egy játékosnak számít.</p></section>';
     var wl = Object.keys(F.wrong).map(function (id) { return [id, F.wrong[id]]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 25);
     var wrong = '<section class="card"><h2>Legtöbbször elrontott kérdések</h2>' + (wl.length ? '<ol class="wl">' + wl.map(function (w) {
@@ -169,7 +256,7 @@
     var recent = '<section class="card"><h2>Legutóbbi játékok</h2><ul class="list">' + rows.slice(0, 60).map(function (r) {
       var what = r.game ? (tx['game:' + r.game] || r.game) : (r.topics || []).join(', ');
       return '<li class="ev"><div class="bar"><b class="grow">' + esc(whoName(r)) + '</b><span class="chip">' + esc(MODES[r.mode] || r.mode) + '</span><b>' + r.ok + '/' + r.n + '</b></div>' +
-        '<div class="muted">' + when(r.created_at) + (r.secs != null ? ' · ' + dur(r.secs) : '') + (r.ip ? ' · ' + esc(ipStr(r.ip)) : '') + (what ? ' · ' + esc(what) : '') + '</div></li>';
+        '<div class="muted">' + when(r.created_at) + (r.secs != null ? ' · ' + dur(r.secs) : '') + (r.ip ? ' · ' + esc(ipStr(r.ip)) + (place(r.ip, true) ? ' (' + esc(place(r.ip, true)) + ')' : '') : '') + (what ? ' · ' + esc(what) : '') + '</div></li>';
     }).join('') + '</ul>' + (rows.length > 60 ? '<p class="muted">Az utolsó 60 látszik a ' + rows.length + ' közül.</p>' : '') + '</section>';
 
     root.innerHTML =
@@ -180,7 +267,7 @@
       summary +
       (rows.length ? '<section class="card"><h2>Játékok naponta</h2>' + daysHTML(F.days) + '</section>' +
         '<section class="card"><h2>Játéktípusok</h2><table class="tbl"><thead><tr><th>Típus</th><th class="num">Játék</th><th class="num">Helyes</th></tr></thead><tbody>' + modeRows + '</tbody></table></section>' +
-        players + wrong + recent
+        placesHTML(rows) + players + wrong + recent
         : '<section class="card"><p class="muted">Ebben az időszakban még nincs játék.</p></section>');
   }
 
@@ -188,10 +275,11 @@
     renderLoading();
     return session().then(function (s) {
       if (!s) return renderLogin();
-      return Promise.all([fetchRows(s), loadTexts()]).then(function (res) {
+      return Promise.all([fetchRows(s), loadTexts(), loadIpInfo(s)]).then(function (res) {
         st.rows = res[0];
         if (st.who !== '*' && !st.rows.some(function (r) { return who(r) === st.who; })) st.who = '*';
         render();
+        if (!st.lookup) lookupMissing(s);
       });
     }).catch(function (e) { renderLogin(e.message); });
   }
