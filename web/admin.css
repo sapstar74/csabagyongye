@@ -21,6 +21,9 @@ body.admin { font-size: 15px; }
 .btn.danger { border-color: var(--bad-border); color: var(--bad-line); }
 .btn.small { min-height: 32px; padding: 0 10px; font-size: 13px; }
 .btn.icon { width: 40px; padding: 0; display: inline-grid; place-items: center; }
+a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; color: var(--ink); }
+.nav-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.nav-btns .btn { min-height: 48px; font-size: 15px; }
 .btn:disabled { opacity: 0.45; cursor: default; }
 
 .card { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); padding: 12px; display: flex; flex-direction: column; gap: 10px; }

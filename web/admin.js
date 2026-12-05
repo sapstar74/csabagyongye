@@ -274,10 +274,11 @@
     }).join('');
     var total = S.catalog.topics.reduce(function (n, t) { return n + qs(t).length; }, 0);
     root.innerHTML = topBar('Admin · ' + total + ' kérdés') +
+      '<nav class="nav-btns" aria-label="Oldalak"><a class="btn" href="./">Kvíz</a><a class="btn" href="aktivitas.html">Aktivitás</a></nav>' +
       '<div class="bar"><h1 class="disp grow">Témakörök</h1><button class="btn" data-act="g-new">+ Új csoport</button></div>' +
       groups +
       '<p class="muted">A mentés egy commitként kerül a <b>' + esc(cfg.owner + '/' + cfg.repo) + '</b> repó <b>' + esc(cfg.branch) + '</b> ágára; a kvíz oldal kb. 5 perc múlva frissül. ' +
-      '<a href="./">Kvíz</a> · <a href="aktivitas.html">Aktivitás</a> · <button class="btn small" data-act="logout">Kilépés</button></p>';
+      '<button class="btn small" data-act="logout">Kilépés</button></p>';
   }
 
   function renderTopic(t) {
