@@ -10,7 +10,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 40",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 36",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A versenyeken maximum 500 cm³-es hengerűrtartalmú motorok versenyeznek",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: angol katona",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Budán",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Don Sanche, avagy a szerelem kastélya",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Az általa tervezett épületekből ma már egy sem áll",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Real Madrid",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "könnyű"
   },
   {
     "id": "sport#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 90",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: dzsámi",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1168 km",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: egy óceánjáró fedélzetén",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Puskás Ferenc",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: nulla",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: harmincöt",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Phjongcshang (Dél-Korea)",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1931",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 100 méteres gyorsúszás",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: narancssárga",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1886",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Hágában",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Budán",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 3 évig",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: kb. nyolcvanezer",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Gyógyít(6)atlan?",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Oroszország",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "könnyű"
   },
   {
     "id": "sport#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A napfény íze",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Tokió",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "könnyű"
   },
   {
     "id": "sport#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Egy gyilkos szektavezértől",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Fekete Párduc",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Melbourne, 1956",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: hátvéd",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 76.",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Az országos kék túra útvonalát",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "könnyű"
   },
   {
     "id": "sport#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: megtagadta a katonai szolgálatot",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Ausztria",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: villámhárító",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 14",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A merénylet leleplezésekor elfogták, de nem árulta el társait",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Az általa tervezett épületekből ma már egy sem áll",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 2010-es labdarúgó-világbajnokság (Dél-Afrikai Köztársaság)",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "könnyű"
   },
   {
     "id": "sport#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 61",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1953. november 25.",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "könnyű"
   },
   {
     "id": "sport#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: A magyar versenyzők két arany és egy ezüst érmet szereztek",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Londonban",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A vizsgálat megállapította, hogy Mata Hari ártatlan, a kémkedésért egy másik kémnő, a „Doktor kisasszony” a felelős",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Három nagy expedíciót vezetett, majd Londonban hunyt el",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1893",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: baseball",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "közepes"
   },
   {
     "id": "sport#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 0,
     "explanation": "Az argentin Juan Martín del Potro 2009-ben, 20 évesen nyerte meg a US Opent: az elődöntőben Nadalt, a döntőben öt szettben az ötszörös címvédő Federert verte. Azóta (2026 végéig) minden férfi egyes Grand Slam-tornát európai játékos nyert. (Roddick 2003-ban a US Opent, Hewitt 2002-ben Wimbledont, Gaudio 2004-ben a Roland Garrost nyerte.)",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 0,
     "explanation": "Svédország az 1958-as hazai világbajnokság döntőjében, a solnai Råsunda Stadionban 5–2-re kikapott Brazíliától; a 17 éves Pelé kétszer volt eredményes. Ez máig a svéd válogatott legjobb VB-szereplése, és az egyetlen döntő, amelyet a rendező elveszített. (Brazília 1950-es hazai veresége, a „Maracanazo” nem döntő, hanem a négyes döntő csoport utolsó meccse volt; Svájc 1954-ben, Chile 1962-ben rendezett.)",
-    "topic": "sport"
+    "topic": "sport",
+    "difficulty": "nehéz"
   },
   {
     "id": "sport#51",

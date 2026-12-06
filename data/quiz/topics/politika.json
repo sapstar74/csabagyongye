@@ -10,7 +10,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Heinrich Himmler",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Az 1. világháború kitörése: Németország hadat üzen Oroszországnak és Franciaországnak (1914)",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: török líra",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: autók gyűjtése",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: kb. 10%",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Kis János",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Delaware",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Hermann Göring",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Párizs",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Dominikai Köztársaság",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Chile",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: francia",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Az ország élővilága igen gazdag, különösen sokféle emlős él a szigeteken",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Venezuela",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1953",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: autók gyűjtése",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1933",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Niké, a győzelem istennője",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A Jugoszláv Hadsereg megtámadta az országot, a harcok kb. 10 napig tartottak",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Bulgária",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Richard Nixon",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Phenjan",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: ENSZ",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Leonyid Brezsnyev",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 2013",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1965",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A cégek csak akkor kezelhetik magánszemélyek adatait, ha az érintettek hozzájárultak",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 2016",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Európai Unió",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Német, majd amerikai fogságot követően Bajorországban, később Portugáliában élt",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1848",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "könnyű"
   },
   {
     "id": "politika#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Az apartheid bevezetése idején Dél-Afrikában kb. fele-fele arányban éltek fehérek és feketék",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "nehéz"
   },
   {
     "id": "politika#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Azt jelenti, hogy a területe nem kapcsolódik az anyaországhoz",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1959",
-    "topic": "politika"
+    "topic": "politika",
+    "difficulty": "közepes"
   },
   {
     "id": "politika#34",
