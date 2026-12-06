@@ -3407,5 +3407,19 @@
       "Rubikon"
     ],
     "difficulty": "nehéz"
+  },
+  {
+    "id": "világtörténelem#239",
+    "question": "Melyik mai ország területén áll a csernobili atomerőmű, amelynek egyik reaktora 1986-ban felrobbant?",
+    "options": [
+      "Fehéroroszország",
+      "Ukrajna",
+      "Oroszország",
+      "Moldova"
+    ],
+    "correct": 1,
+    "explanation": "Csernobil Kijevtől mintegy 100 km-re északra fekszik; a baleset idején a Szovjetunióhoz tartozott.",
+    "topic": "világtörténelem",
+    "difficulty": "könnyű"
   }
 ]

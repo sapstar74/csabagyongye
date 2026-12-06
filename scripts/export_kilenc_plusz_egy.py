@@ -340,9 +340,8 @@ def validate(games: list[dict]) -> list[str]:
     def err(game: dict, msg: str) -> None:
         errors.append(f"{game['id']}: {msg}")
 
-    refs = [it["id"] for g in games if g["type"] == OV for it in g["items"] if "id" in it]
-    for ref in sorted({r for r in refs if refs.count(r) > 1}):
-        errors.append(f"összeolvasva: a(z) {ref} kérdés több játékban is szerepel")
+    # Összeolvasva: ugyanaz a válasz – akár ugyanazzal a kérdéssel – több játékban is szerepelhet
+    # (a játékon belüli ismétlést lent, játékonként ellenőrizzük).
 
     ids = [g["id"] for g in games]
     for gid in sorted({i for i in ids if ids.count(i) > 1}):

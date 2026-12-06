@@ -522,7 +522,7 @@
 @mitológia#40 | Ki a római mitológiában a nap istene (a nap, zene, jóslás és orvoslás istene, görög eredetű)?
 @regények#116
 @zászlórészlet_nehéz#94 | Melyik ország zászlajából származik ez a részlet?
-@idióta_szavak#41 | A válasz **N** betűvel kezdődik. Ki volt az a babilóniai király, aki Kr. e. 605–562 között uralkodott, és aki Jeruzsálemet lerombolva a zsidókat Babilonba hurcolta fogságba?
+@idióta_szavak#41 | Ki volt az a babilóniai király, aki Kr. e. 605–562 között uralkodott, és aki Jeruzsálemet lerombolva a zsidókat Babilonba hurcolta fogságba?
 + Melyik szóval nevezik a filmes szakmában a kirakott személy munkáját irányító képi felelőst? | operatőr | operator; operatör
 
 # ov-belvedere | BELVEDERE
@@ -788,3 +788,387 @@
 @sport#61
 @zászlórészlet_nehéz#108 | Melyik ország zászlajából származik ez a részlet?
 + Melyik felfedező expedíciója nevezte el óriásnak hitt őslakóit patagónoknak 1520-ban? | Magellán | Magellán Ferdinánd; Magalhães; Fernão de Magalhães; Magellan
+
+# ov-banglades | BANGLADES
+@becenevek#35 | Korzikai-francia hadvezér és császár, aki a győri csatát (1809) és a schönbrunni békét is érinti Magyarország szempontjából. Kit neveztek 'a Kis Káplár'-nak és 'Európa Urá'-nak?
+@világtörténelem#190
+@regények#159
+@művészet#8
+@természettudomány#73
+@vallás és egyháztörténet#8
+@állatok#48
+@tudósok#54
+@építészek#20 | Ki tervezte ezt az épületet (Második Goetheanum, Dornach, 1928)?
++ Melyik országtól vált függetlenné a kirakott állam 1971-ben? | Pakisztán | Pakistan; Kelet-Pakisztán
+
+# ov-messenger | MESSENGER
+@magyar történelem#38
+@mitológia#13 | Ki a görög mitológiában a szerelem és vágy istene (Aphrodité fia, szerelemnyilait lő)?
+@művészet#115
+@biológia#41
+@tudósok#44
+@politika#17
+@építészek#64
+@állatok#50
+@világtörténelem#238
++ Melyik bolygó körül keringett a kirakott szonda 2011 és 2015 között? | Merkúr | Merkur; Mercury
+
+# ov-tardigrad | TARDIGRAD
+@biológia#54
+@magyar történelem#91
+@művészet#113
+@festmények#66 | Ki festette ezt a képet? | Degas
+@regények#115
+@híres magyarok#14 | Magyar származású amerikai üzletember. A Intel Corporation egyik alapítója és vezérigazgatója volt. A személyi számítógép forradalom egyik kulcsfigurája. Ki ő?
+@állatok#56
+@idióta_szavak#16
+@zászlórészlet_nehéz#49 | Melyik ország zászlajából származik ez a részlet?
++ Melyik izraeli holdszonda 2019-es becsapódásakor kerültek a kirakott állatkák a Holdra? | Beresheet | Bereshit; Beresit
+
+# ov-kandinsky | KANDINSKY
+@világtörténelem#211
+@magyar történelem#56
+@politika#20
+@regények#132
+@művészet#100
+@természettudomány#5
+@űrszondák#68
+@idióta_szavak#35 | Melyik az a rendkívül egészséges, temérdek pozitív egészségügyi hatással rendelkező, a barna algák fajához tartozó alga fajta, melyet a világ számos országában fogyasztanak. Legnagyobb felhasználói a japánok, akik több mint másfél évezrede használják, és úgy tekintenek rá, mint az egészség és a hosszú élettartam zálogára. Ki ő?
+@csaták#68 | Melyik csatához kapcsolódik ez a kép (John Trumbull festménye: egy fegyverletétel)?
++ Melyik művészcsoportot alapította a kirakott festő Franz Marckal 1911-ben Münchenben? | Der Blaue Reiter | A Kék Lovas; Kék Lovas; Blaue Reiter
+
+# ov-sojourner | SOJOURNER
+@világtörténelem#192
+@mitológia#110
+@regények#11
+@vallás és egyháztörténet#102
+@művészet#125
+@sport#60
+@természettudomány#2
+@tudósok#52
+@állatok#47
++ Melyik marsi völgyben ért talajt a kirakott marsjáró 1997-ben? | Ares Vallis | Ares-völgy
+
+# ov-betonhofi | BETONHOFI
+@becenevek#75 | Magyarország első felelős miniszterelnöke, akit 1849. október 6-án végeztek ki. Kit neveztek 'az Első miniszterelnök'-nek és 'a Mártír'-nak?
+@magyar történelem#95
+@világtörténelem#213
+@művészet#121
+@vallás és egyháztörténet#32
+@sport#31
+@természettudomány#80
+@idióta_szavak#34 | Melyik az a hagyományos, keményítőtartalmú étel Nyugat- és Közép-Afrikából, amelyet keményítőtartalmú hozzávalók, például manióka, jamszgyökér vagy főzőbanán főzésével, pürésítésével és sima, rugalmas tésztalabdává formálással készítenek (F)?
+@festmények#39 | Ki festette ezt a képet? | Ingres
++ Mi a címe a kirakott előadó 2021-es mixtape-albumának, amellyel ismertté vált? | comic sins | Comic Sins
+
+# ov-ambrascet | ÁMBRÁSCET
+@irodalom#82
+@biológia#52
+@művészet#70
+@mitológia#70 | Mi az északi mitológiában a világ végének neve (az istenek és a világ pusztulása)?
+@természettudomány#161
+@festmények#61 | Ki festette ezt a képet? | Seurat
+@építészek#50 | Ki tervezte ezt az épületet (One World Trade Center, New York, 2014)?
+@állatok#46
+@magyar_festmenyek#9 | Ki festette ezt a képet? | Tihanyi
++ Hogyan nevezik a kirakott állat fejéből nyert viaszszerű anyagot, amelyből egykor gyertyát készítettek? | cetvelő | spermacet; spermaceti; bálnaolaj
+
+# ov-motorhead | MOTÖRHEAD
+@festmények#2 | Ki festette ezt a képet? | Munch
+@sport#25
+@vallás és egyháztörténet#26
+@irodalom#17
+@világtörténelem#229
+@mitológia#9 | Ki a görög mitológiában a tűz és kovácsmesterség istene (a sánta isten, aki fegyvereket kovácsolt)?
+@művészet#123
+@becenevek#60 | Törökbarát, gyenge fejedelem, akivel lényegében véget ért az erdélyi fejedelemség önállósága. Kit neveztek 'az Utolsó Erdélyi fejedelem'-nek?
+@űrszondák#63
++ Milyen becenéven ismerték a kirakott zenekar alapító énekes-basszusgitárosát, Ian Kilmistert? | Lemmy | Lemmy Kilmister
+
+# ov-cserihanna | CSERIHANNA
+@biológia#2
+@regények#71
+@sport#58
+@természettudomány#146
+@irodalom#10
+@tudósok#50
+@mitológia#68 | Ki az északi mitológiában a tenger istene (a tengerek és halászat istene, Freya és Freyr apja)?
+@felfedezők#19
+@állatok#51
++ Mi a címe a kirakott előadó 2023 májusában megjelent első albumának? | Kikötő | KIKÖTŐ
+
+# ov-unikornis | UNIKORNIS
+@mitológia#116
+@vallás és egyháztörténet#109
+@természettudomány#133
+@híres magyarok#26 | Magyar orvos, a szervezett mentés és a budapesti önkéntes mentőszolgálat (BÖME) megalapítója 1887-ben. Az anyatej-ellátás és a korcsolyázás népszerűsítője is volt. Ki ő?
+@regények#174
+@festmények#21 | Ki festette ezt a képet? | Rodin
+@sport#18
+@építészek#46 | Ki tervezte ezt az épületet (VIA 57 West, New York, 2016)?
+@felfedezők#44
++ Melyik ország nemzeti állata a kirakott lény? | Skócia | Scotland
+
+# ov-outlander | OUTLANDER
+@mitológia#25 | Ki a görög mitológiában a legendás zenész és költő (aki lement az alvilágba, hogy visszahozza feleségét)?
+@természettudomány#70
+@vallás és egyháztörténet#53
+@művészet#49
+@irodalom#47 | Melyik drámában szerepel egy férfi, aki 'A világ egy színház' monológot mond (Jacques, Rosalind, Orlando, Celia)?
+@világtörténelem#235
+@festmények#54 | Ki festette ezt a képet? | David
+@űrszondák#33
+@idióta_szavak#24 | Melyik jamaikai eredetű vallási mozgalom híve volt Bob Marley?
++ Ki írta a regénysorozatot, amelyből a kirakott tévésorozat készült? | Diana Gabaldon | Gabaldon
+
+# ov-unabomber | UNABOMBER
+@természettudomány#167
+@irodalom#71
+@biológia#69
+@becenevek#2 | Mongol hadvezér, a tatárjárás (1241–42) közvetlen vezére Magyarországon. Kit neveztek 'Nyugat Pusztítójá'-nak?
+@mitológia#115
+@festmények#18 | Ki festette ezt a képet? | Magritte
+@csaták#62 | Melyik csatához kapcsolódik ez a kép (korabeli festmény egy ostromról)?
+@idióta_szavak#22
+@művészet#124
++ Ki ismerte fel a kirakott álnevű merénylő kiáltványában bátyja írásmódját, és jelentette fel az FBI-nál? | David Kaczynski | David; Kaczynski öccse
+
+# ov-ulanbator | ULÁNBÁTOR
+@világtörténelem#239
+@irodalom#2
+@vallás és egyháztörténet#115
+@művészet#108
+@becenevek#78 | Az első nagy magyar lírai költő, a reneszánsz szerelmi költészet úttörője. Kit neveztek 'Magyar Petrar'-cának?
+@regények#62
+@zászlórészlet_nehéz#103 | Melyik ország zászlajából származik ez a részlet?
+@magyar_festmenyek#44 | Ki festette ezt a képet? | Ország
+@természettudomány#149
++ Milyen néven ismerték a kirakott várost 1924 előtt? | Urga | Ih Hüree; Ikh Khüree; Niislel Khüree
+
+# ov-vengaboys | VENGABOYS
+@művészet#92
+@magyar történelem#84
+@sport#57
+@regények#164
+@mitológia#60 | Mi az északi mitológiában a mennyország neve (az istenek otthona, ahol Odin uralkodik)?
+@politika#19
+@állatok#55
+@természettudomány#57
+@zászlórészlet_nehéz#89 | Melyik ország zászlajából származik ez a részlet?
++ Melyik országból származik a kirakott együttes? | Hollandia | Netherlands; Németalföld
+
+# ov-ngerulmud | NGERULMUD
+@regények#179
+@természettudomány#47
+@becenevek#97 | Osztrák császárné, aki különösen szerette Magyarországot és a magyar nyelvet. Kit neveztek 'a Magyarok Királynéjá'-nak?
+@festmények#83 | Ki festette ezt a képet? | Rousseau
+@irodalom#81
+@művészet#12
+@állatok#10
+@építészek#6 | Ki tervezte ezt az épületet (Sydney-i Operaház, Sydney, 1973)?
+@magyar_festmenyek#29 | Ki festette ezt a képet? | Derkovits
++ Melyik város helyett lett 2006-ban a kirakott település az ország fővárosa? | Koror
+
+# ov-offenbach | OFFENBACH
+@művészet#105
+@természettudomány#154
+@irodalom#18
+@becenevek#32 | Osztrák-német SS-tiszt, a magyar zsidók deportálásának szervezője 1944-ben. Kit neveztek 'a Holokauszt Logisztikusá'-nak és 'az Irodai Gyilkos'-nak?
+@regények#41
+@mitológia#62 | Mi az északi mitológiában a szivárványhíd neve (a menny és a föld közötti híd)?
+@csaták#98 | Melyik csatához kapcsolódik ez a kép (Spitfire és He 111 légiharca)?
+@állatok#53
+@festmények#31 | Ki festette ezt a képet? | Hals
++ Melyik operettjének kánkánja tette világhírűvé a kirakott zeneszerzőt? | Orfeusz az alvilágban | Orpheus az alvilágban; Orphée aux enfers
+
+# ov-menumorut | MENUMORUT
+@vallás és egyháztörténet#100
+@sport#54
+@biológia#73
+@természettudomány#160
+@művészet#91
+@tudósok#51
+@mitológia#107
+@zászlórészlet_nehéz#113 | Melyik ország zászlajából származik ez a részlet?
+@állatok#49
++ Melyik krónikaíró művéből ismerjük a kirakott bihari vezér alakját? | Anonymus | P. mester; Gesta Hungarorum
+
+# ov-birodalom | BIRODALOM
+@híres magyarok#2 | Magyar zeneszerző, zongoraművész és népzenekutató. A 20. század egyik legnagyobb zeneszerzője, aki magyar és kelet-európai népzenei elemeket ötvözött modern kompozíciós technikákkal. Ki ő?
+@regények#121
+@sport#53
+@világtörténelem#225
+@természettudomány#85
+@becenevek#98 | Arisztokrata politikus, akit a francia lapok szépnek neveztek. Kit neveztek 'a Szép Akasztott'-nak és 'a Kiegyezés miniszterelnöké'-nek? | Andrássy Gyula; id. Andrássy Gyula
+@festmények#79 | Ki festette ezt a képet? | Liebermann
+@állatok#45
+@zászlórészlet_nehéz#0 | Melyik ország zászlajából származik ez a részlet?
++ Melyik angol történész írta a 18. században a Római kirakott szó hanyatlásáról és bukásáról szóló hatkötetes művet? | Edward Gibbon | Gibbon
+
+# ov-libeskind | LIBESKIND
+@regények#104
+@világtörténelem#231
+@becenevek#96 | Magyar grófnő, akit állítólag 600-nál több fiatal lány meggyilkolásával vádoltak. Kit neveztek 'a Csejtei Vámpír'-nak és 'a Vérgrófnő'-nek?
+@vallás és egyháztörténet#111
+@irodalom#24
+@művészet#4
+@idióta_szavak#1
+@zászlórészlet_nehéz#64 | Melyik ország zászlajából származik ez a részlet?
+@természettudomány#54
++ Melyik New York-i terület újjáépítésének főtervét készítette a kirakott építész 2003-ban? | Ground Zero | World Trade Center; WTC
+
+# ov-metallica | METALLICA
+@magyar történelem#87
+@természettudomány#18
+@sport#27
+@biológia#72
+@világtörténelem#161
+@vallás és egyháztörténet#106
+@zászlórészlet_nehéz#98 | Melyik ország zászlajából származik ez a részlet?
+@idióta_szavak#20
+@híres magyarok#1 | Magyar mérnök és repülőmérnök, a helikopter fejlesztésének úttörője. 1928-ban AH-1 helikopterével elsőként a világon szállt fel függőlegesen pilótával, és huzamosabb ideig lebegett nagyobb magasságban. Ki ő?
++ Melyik basszusgitárosa halt meg 1986-ban a kirakott zenekarnak egy svédországi turnébusz-balesetben? | Cliff Burton | Burton
+
+# ov-rembrandt | REMBRANDT
+@irodalom#69
+@vallás és egyháztörténet#96
+@regények#73
+@becenevek#80 | Visszavonultan élő költő, akit Kölcsey kritikája mélyen megrendített. Kit neveztek 'a Niklai Remeté'-nek?
+@festmények#63 | Ki festette ezt a képet? | Renoir
+@sport#35
+@természettudomány#7
+@felfedezők#4
+@csaták#6 | Melyik csatához kapcsolódik ez a kép (Jacques-Louis David festménye)?
++ Melyik amszterdami múzeumban látható a kirakott festő Éjjeli őrjárata? | Rijksmuseum | Rijks Múzeum; Rijksmúzeum
+
+# ov-mercurius | MERCURIUS
+@magyar történelem#77
+@művészet#114
+@becenevek#102 | A kommunista diktatúra vezetője Magyarországon, aki saját maga is büszkén viselte e jelzőt. Kit neveztek 'Sztálin legjobb tanítványá'-nak és 'a Kopasz'-nak?
+@festmények#27 | Ki festette ezt a képet? | Cézanne
+@regények#67
+@természettudomány#147
+@mitológia#17 | Ki a görög mitológiában a szivárvány istennője (Héra szolgálatában áll, az istenek hírnöke)?
+@magyar_festmenyek#56 | Ki festette ezt a képet? | Uitz
+@építészek#75
++ Melyik görög isten római megfelelője a kirakott isten? | Hermész | Hermes
+
+# ov-rosenberg | ROSENBERG
+@magyar történelem#86
+@természettudomány#152
+@tudósok#35
+@világtörténelem#226
+@mitológia#14 | Ki a görög mitológiában a bosszú istennője (aki mindenkit sújt, akit túlzott büszkeség jellemez)?
+@politika#23
+@zászlórészlet_nehéz#9 | Melyik ország zászlajából származik ez a részlet?
+@biológia#77
+@híres magyarok#10 | Amerikai színésznő és énekesnő, magyar származású. Apja budapesti születésű zenész volt. A South Pacific és más musicalek sztárjaként vált híressé. Ki ő?
++ Milyen bűn miatt végezték ki 1953-ban az Egyesült Államokban a kirakott vezetéknevű házaspárt? | kémkedés | atomkémkedés; hazaárulás
+
+# ov-foreigner | FOREIGNER
+@regények#28
+@világtörténelem#167
+@híres magyarok#39 | Magyar építész és feltaláló. A Rubik-kocka megalkotója, amely a világ egyik legnagyobb példányszámban eladott játéka lett. Ki ő?
+@politika#28
+@irodalom#76
+@magyar_festmenyek#15 | Ki festette ezt a képet? | Gulácsy
+@idióta_szavak#40 | Ki volt az az akkád király, aki Kr. e. 2254–2218 között uralkodott, az Akkád Birodalom csúcspontján, és akit az első isteni királyok egyikeként tartottak számon?
+@felfedezők#12
+@építészek#9 | Ki tervezte ezt az épületet (Lloyd's-székház, London, 1986)?
++ Melyik 1984-es ballada lett a kirakott zenekar egyetlen amerikai listavezető dala? | I Want to Know What Love Is | I want to know what love is
+
+# ov-tankcsapda | TANKCSAPDA
+@irodalom#9
+@becenevek#0 | Hun uralkodó, akit a magyarok népi hagyomány szerint őseikként tartottak számon. Kit neveztek 'Isten Ostorá'-nak?
+@művészet#112
+@mitológia#22 | Ki az alvilág révésze (aki a halottak lelkét viszi át a Stüx folyón, pénzért)?
+@híres magyarok#6 | Magyar gépészmérnök és feltaláló. A Csonka–Bánki motor egyik megalkotója, a magyar gépészet úttörője. Számos szabadalma volt a mezőgazdasági és ipari gépekre. Ki ő?
+@vallás és egyháztörténet#46
+@zászlórészlet_nehéz#124 | Melyik ország zászlajából származik ez a részlet?
+@regények#98
+@természettudomány#61
++ Melyik városban alakult a kirakott zenekar 1989-ben? | Debrecen
+
+# ov-narkisszosz | NARKISSZOSZ
+@becenevek#103 | Az 1956-os forradalom szimbolikus alakja, akit 1958-ban végeztek ki. Kit neveztek 'a Mártír Miniszterelnök'-nek és 'a Reformer'-nek?
+@tudósok#49
+@irodalom#15
+@regények#130
+@vallás és egyháztörténet#105
+@híres magyarok#63 | Magyar származású amerikai informatikus. A Microsoft Word és Excel egyik fő fejlesztője. Az első magánűrhajósok egyike, aki a Nemzetközi Űrállomásra repült. Ki ő?
+@biológia#44
+@természettudomány#163
+@zászlórészlet_nehéz#85 | Melyik ország zászlajából származik ez a részlet?
++ Melyik nimfa sorvadt el a kirakott ifjú iránti viszonzatlan szerelmében, úgyhogy csak a hangja maradt meg? | Ekhó | Echo; Ékhó
+
+# ov-giorgione | GIORGIONE
+@becenevek#92 | Velencei származású püspök, akit a Gellérthegyről dobtak le kőbe. Kit neveztek 'az Apostol'-nak és 'a Vértanú'-nak?
+@mitológia#103
+@természettudomány#137
+@művészet#109
+@politika#7
+@tudósok#12
+@idióta_szavak#2
+@zászlórészlet_nehéz#15 | Melyik ország zászlajából származik ez a részlet?
+@világtörténelem#237
++ Melyik velencei festő fejezte be a hagyomány szerint a kirakott festő Alvó Vénuszát annak halála után? | Tiziano | Tiziano Vecellio; Titian
+
+# ov-helloween | HELLOWEEN
+@természettudomány#155
+@világtörténelem#219
+@híres magyarok#28 | Magyar zeneszerző és zongoraművész, a 19. század egyik legnagyobb zeneszerzője. A szimfonikus költemény megteremtője, a zongoraművészet forradalmára. Ki ő?
+@regények#69
+@biológia#71
+@festmények#19 | Ki festette ezt a képet? | Wood
+@felfedezők#25
+@zászlórészlet_nehéz#116 | Melyik ország zászlajából származik ez a részlet?
+@idióta_szavak#41 | Ki volt az a babilóniai király, aki Kr. e. 605–562 között uralkodott, és aki Jeruzsálemet lerombolva a zsidókat Babilonba hurcolta fogságba?
++ Melyik német városban alakult a kirakott zenekar? | Hamburg
+
+# ov-prokofjev | PROKOFJEV
+@híres magyarok#36 | Magyar mérnök és feltaláló. A telefonközpont és a színházi telefon feltalálója. Edisonnal is dolgozott együtt, és a „távíró” szót is ő alkotta. Ki ő?
+@vallás és egyháztörténet#110
+@biológia#68
+@természettudomány#8
+@becenevek#13 | Firenzei származású hadvezér, Zsigmond király temesi ispánja, a déli végvárvonal kiépítője. Kit neveztek 'a Törökverő Ispán'-nak, más néven 'Pipo da Ozorá'-nak?
+@mitológia#50 | Ki a római mitológiában a szerencse istennője (szerencse és végzet istennője)?
+@felfedezők#29
+@festmények#35 | Ki festette ezt a képet? | Greco
+@csaták#95 | Melyik csatához kapcsolódik ez a kép (francia katonák rohama)?
++ Melyik zenés mesében jelenít meg a kirakott zeneszerző minden szereplőt egy-egy hangszerrel? | Péter és a farkas | Peter és a farkas
+
+# ov-zonneveld | ZONNEVELD
+@becenevek#64 | Magyar-horvát főúr, aki 1566-ban hősi kirohanást vezetett Szigetvárnál. Kit neveztek 'a Szigetvári Hős'-nek és 'az Önfeláldozó'-nak?
+@sport#51
+@magyar történelem#92
+@tudósok#47
+@vallás és egyháztörténet#103
+@irodalom#40 | Melyik drámában szerepel egy nő, aki férfi ruhában szolgál egy hercegnél (Viola, Orsino, Olivia, Sebastian)?
+@magyar_festmenyek#30 | Ki festette ezt a képet? | Egry
+@felfedezők#33
+@politika#9
++ Melyik lemezkiadót alapította 2017-ben a kirakott holland techno-DJ? | Filth on Acid
+
+# ov-eukleidesz | EUKLEIDÉSZ
+@híres magyarok#70
+@természettudomány#157
+@becenevek#79 | A magyar nyelvújítás vezéralakja, aki Széphalmon élt és alkotott. Kit neveztek 'Széphalmi Öreg'-nek?
+@irodalom#77
+@tudósok#48
+@mitológia#106
+@csaták#116 | Melyik csatához kapcsolódik ez a kép (zászlót tűznek ki egy francia erődítményre)?
+@regények#134
+@zászlórészlet_nehéz#74 | Melyik ország zászlajából származik ez a részlet?
++ Melyik egyiptomi városban működött a kirakott matematikus? | Alexandria | Alexandriában
+
+# ov-akropolisz | AKROPOLISZ
+@vallás és egyháztörténet#97
+@világtörténelem#176
+@mitológia#48 | Ki a római mitológiában Róma egyik alapítója (Remus testvére, Róma egyik alapítója)?
+@irodalom#75
+@festmények#26 | Ki festette ezt a képet? | Pollock
+@regények#139
+@becenevek#39 | Svájci diplomata, aki tízezer zsidót mentett meg 1944–45-ben Budapesten. Kit neveztek 'a Budapesti Schindler'-nek és 'a Mentő Konzul'-nak?
+@természettudomány#162
+@csaták#47
++ Melyik szobrász irányította a Parthenón szobrászati díszítését a kirakott helyen? | Pheidiász | Phidias; Feidiász; Pheidias

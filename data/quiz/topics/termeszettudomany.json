@@ -2412,5 +2412,19 @@
     "explanation": "A cannes-i fesztivált 1946 óta rendezik; az Arany Pálma 1955 óta a fődíj.",
     "topic": "természettudomány",
     "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#167",
+    "question": "Melyik dél-amerikai ország fővárosa Montevideo?",
+    "options": [
+      "Uruguay",
+      "Paraguay",
+      "Argentína",
+      "Chile"
+    ],
+    "correct": 0,
+    "explanation": "Montevideo a La Plata torkolatánál fekszik, Buenos Airesszel szemben.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   }
 ]

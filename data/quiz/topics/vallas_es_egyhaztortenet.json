@@ -1753,5 +1753,23 @@
       "Iszlám",
       "muszlim vallás"
     ]
+  },
+  {
+    "id": "vallás és egyháztörténet#115",
+    "question": "Melyik bibliai ősatya volt kész Isten parancsára feláldozni a fiát, Izsákot?",
+    "options": [
+      "Ábrahám",
+      "Mózes",
+      "Jákob",
+      "Noé"
+    ],
+    "correct": 0,
+    "explanation": "Az angyal az utolsó pillanatban állította meg Ábrahám kezét; Izsák helyett egy kost áldozott fel.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "könnyű",
+    "accept": [
+      "Abrahám",
+      "Ábrahám ősatya"
+    ]
   }
 ]

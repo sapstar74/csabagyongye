@@ -1797,5 +1797,24 @@
       "Orión"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "mitológia#116",
+    "question": "Ki a görög mitológiában az ég istene, Gaia férje és Kronosz apja?",
+    "options": [
+      "Ókeanosz",
+      "Hüperión",
+      "Uranosz",
+      "Atlasz"
+    ],
+    "correct": 2,
+    "explanation": "Uranoszt fia, Kronosz taszította le a trónról; róla kapta nevét az Uránusz bolygó.",
+    "topic": "mitológia",
+    "difficulty": "könnyű",
+    "sub": "gorog_istenek",
+    "accept": [
+      "Uránosz",
+      "Ouranos"
+    ]
   }
 ]

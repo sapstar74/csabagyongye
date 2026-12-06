@@ -1192,5 +1192,19 @@
       "Utopia"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "irodalom#82",
+    "question": "Ki Madách Imre Az ember tragédiája című drámai költeményének férfi főszereplője, akit Lucifer végigvezet a történelmen?",
+    "options": [
+      "Kepler",
+      "Tankréd",
+      "Dantont",
+      "Ádám"
+    ],
+    "correct": 3,
+    "explanation": "Ádám a színekben különböző történelmi alakokat ölt magára, Éva pedig mindig mellette van.",
+    "topic": "irodalom",
+    "difficulty": "könnyű"
   }
 ]
