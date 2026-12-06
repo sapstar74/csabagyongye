@@ -10,7 +10,8 @@
     ],
     "correct": 0,
     "explanation": "A Kékes 1014 méter magasságával a Mátra legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 1,
     "explanation": "A Kettős-bérc déli csúcsa 960 méter magasságával a Bükk legmagasabb pontja.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 2,
     "explanation": "A Nagy-Milic 895 méter magasságával a Zempléni-hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 0,
     "explanation": "A Csóványos 938 méter magasságával a Börzsöny hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "A Karancs 727 méter magasságával a Cserhát legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 0,
     "explanation": "A Nagy-Gerecse 634 méter magasságával a Gerecse legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 0,
     "explanation": "A Pilis 756 méter magasságával a Pilis hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 0,
     "explanation": "A Nagy-Csákány 487 méter magasságával a Vértes hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 0,
     "explanation": "A Kőris-hegy 709 méter magasságával a Bakony legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 0,
     "explanation": "Az Írott-kő 882 méter magasságával a Kőszegi-hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 0,
     "explanation": "A Zengő 682 méter magasságával a Mecsek legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 0,
     "explanation": "A Szársomlyó 442 méter magasságával a Villányi-hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 0,
     "explanation": "A Magas-bérc 557 méter magasságával a Soproni-hegység magyarországi részének legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "A Meleg-hegy 352 méter magasságával a Velencei-hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 0,
     "explanation": "A Nagy-Kopasz 559 méter magasságával a Budai-hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 0,
     "explanation": "A Dobogó-kő 700 méter magasságával a Visegrádi-hegység legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 0,
     "explanation": "A Fertős-tető 604 méter magasságával az Aggteleki-karszt legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 0,
     "explanation": "A Nagy-Milic 895 méter magasságával a Tokaj–Zempléni-hegyvidék legmagasabb csúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 1,
     "explanation": "Az Everest 8848 méter magasságával a világ legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 2,
     "explanation": "A Kilimandzsáró 5895 méter magasságával Afrika legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 1,
     "explanation": "A Nílus 6650 km hosszával a világ leghosszabb folyója.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "A Volga 3530 km hosszával Európa leghosszabb folyója.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 1,
     "explanation": "A Denali 6190 méter magasságával Észak-Amerika legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 0,
     "explanation": "Az Aconcagua 6960 méter magasságával Dél-Amerika legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 0,
     "explanation": "A Mount Kosciuszko 2228 méter magasságával Ausztrália legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 1,
     "explanation": "Az Elbrusz 5642 méter magasságával Európa legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 0,
     "explanation": "A Vinson-masszívum 4892 méter magasságával az Antarktisz legmagasabb hegycsúcsa.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 0,
     "explanation": "A Jangce 6300 km hosszával Ázsia leghosszabb folyója.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 0,
     "explanation": "A Mississippi 3770 km hosszával Észak-Amerika leghosszabb folyója.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 0,
     "explanation": "Az Amazonas 6575 km hosszával Dél-Amerika leghosszabb folyója.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 0,
     "explanation": "A Murray-Darling 3370 km hosszával Ausztrália leghosszabb folyója.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 0,
     "explanation": "Üzbegisztán fővárosa Taskent, pénzneme a som.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 1,
     "explanation": "Kirgizisztán fővárosa Biskek, pénzneme a som.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 1,
     "explanation": "Tádzsikisztán fővárosa Dusanbe, pénzneme a somoni.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 2,
     "explanation": "Grúzia fővárosa Tbiliszi, pénzneme a lari.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 1,
     "explanation": "Örményország fővárosa Jereván, pénzneme a dram.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 1,
     "explanation": "Kazahsztán fővárosa Asztana, pénzneme a tenge.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 0,
     "explanation": "Bhután fővárosa Thimphu, pénzneme a ngultrum.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 0,
     "explanation": "Malajzia fővárosa Kuala Lumpur, pénzneme a ringgit.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 0,
     "explanation": "Kambodzsa fővárosa Phnom Penh, pénzneme a riel.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 0,
     "explanation": "Laosz fővárosa Vientiane, pénzneme a kip.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 0,
     "explanation": "Brunei fővárosa Bandar Seri Begawan, pénzneme a dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 2,
     "explanation": "Azerbajdzsán pénzneme a manat, fővárosa Baku.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 0,
     "explanation": "Mianmar pénzneme a kyat.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 1,
     "explanation": "Belize fővárosa Belmopan, pénzneme a belize-i dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 1,
     "explanation": "Costa Rica fővárosa San José, pénzneme a colón.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 1,
     "explanation": "Salvador fővárosa San Salvador, pénzneme az amerikai dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 0,
     "explanation": "Guatemala fővárosa Guatemala City, pénzneme a quetzal.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 2,
     "explanation": "Honduras fővárosa Tegucigalpa, pénzneme a lempira.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 1,
     "explanation": "Nicaragua fővárosa Managua, pénzneme a córdoba.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 0,
     "explanation": "Panama fővárosa Panamaváros, pénzneme a balboa és az amerikai dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 2,
     "explanation": "Ausztrália fővárosa Canberra, nem Sydney vagy Melbourne.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 1,
     "explanation": "Új-Zéland fővárosa Wellington, a legnagyobb város Auckland.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 0,
     "explanation": "Fidzsi-szigetek fővárosa Suva, pénzneme a fidzsi dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 0,
     "explanation": "Kiribati fővárosa Dél-Tarawa, pénzneme az ausztrál dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 0,
     "explanation": "Marshall-szigetek fővárosa Majuro, pénzneme az amerikai dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 0,
     "explanation": "Mikronéziai Szövetségi Államok fővárosa Palikir, pénzneme az amerikai dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 0,
     "explanation": "Nauru fővárosa Yaren (de facto), pénzneme az ausztrál dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#58",
@@ -764,7 +822,8 @@
     ],
     "correct": 0,
     "explanation": "Palau fővárosa Ngerulmud, pénzneme az amerikai dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#59",
@@ -777,7 +836,8 @@
     ],
     "correct": 0,
     "explanation": "Pápua Új-Guinea fővárosa Port Moresby, pénzneme a kina.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 0,
     "explanation": "Salamon-szigetek fővárosa Honiara, pénzneme a salamoni dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 0,
     "explanation": "Samoa fővárosa Apia, pénzneme a tala.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 0,
     "explanation": "Tonga fővárosa Nuku'alofa, pénzneme a pa'anga.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 0,
     "explanation": "Tuvalu fővárosa Funafuti, pénzneme a tuvalui dollár és az ausztrál dollár.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 0,
     "explanation": "Vanuatu fővárosa Port Vila, pénzneme a vatu.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 0,
     "explanation": "A Harmattan egy száraz, poros szél, amely a Szahara sivatagból fúj.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#66",
@@ -868,7 +934,8 @@
     ],
     "correct": 0,
     "explanation": "A Gotthárd-hágó Svájcban található, fontos átjáró az Alpokban.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#67",
@@ -881,7 +948,8 @@
     ],
     "correct": 0,
     "explanation": "Az Ellis Island egy sziget New Yorkban, korábban bevándorlási pont volt.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#68",
@@ -894,7 +962,8 @@
     ],
     "correct": 0,
     "explanation": "A Liberty Island egy sziget New Yorkban, ahol a Szabadság-szobor található.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#69",
@@ -907,7 +976,8 @@
     ],
     "correct": 0,
     "explanation": "Az Okawango egy folyó Afrikában, amely a Kalahári sivatagba torkollik.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#70",
@@ -920,7 +990,8 @@
     ],
     "correct": 0,
     "explanation": "A Niagara Falls az USA és Kanada határán található vízesés.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#71",
@@ -933,7 +1004,8 @@
     ],
     "correct": 0,
     "explanation": "A Wrangel-fok az USA legnyugatibb pontja Alaszka területén.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#72",
@@ -946,7 +1018,8 @@
     ],
     "correct": 0,
     "explanation": "A Takla-Makán egy sivatag Kínában, a Selyemút mentén.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#73",
@@ -959,7 +1032,8 @@
     ],
     "correct": 0,
     "explanation": "A Stromboli a Lipari-szigetek (Eolie-szigetek) legészakibb tagja, Szicília északi partjánál.",
-    "topic": "földrajz"
+    "topic": "földrajz",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#74",
@@ -972,7 +1046,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 92",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#75",
@@ -985,7 +1060,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: ugatós",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#76",
@@ -998,7 +1074,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Sztálin híd",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#77",
@@ -1011,7 +1088,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 5-6 perc",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#78",
@@ -1024,7 +1102,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: kommunikáció, távközlés",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#79",
@@ -1037,7 +1116,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Windows 3.1",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#80",
@@ -1050,7 +1130,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Oxygène",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#81",
@@ -1063,7 +1144,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 28 perc",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#82",
@@ -1076,7 +1158,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Hudson",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#83",
@@ -1089,7 +1172,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: hatot",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#84",
@@ -1102,7 +1186,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: dédunokája volt",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#85",
@@ -1115,7 +1200,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: dán",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#86",
@@ -1128,7 +1214,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Párizs",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#87",
@@ -1141,7 +1228,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: végtelen (∞)",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#88",
@@ -1154,7 +1242,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: jegesedés",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#89",
@@ -1167,7 +1256,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Lénárd Fülöp fizikus",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#90",
@@ -1180,7 +1270,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1848",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#91",
@@ -1193,7 +1284,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: egy mozgásban lévő hangforrásból származó hangot hallunk (pl. közeledő vagy távolodó mentőautó szirénája)",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#92",
@@ -1206,7 +1298,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a Rákóczi út 22. szám alatt",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#93",
@@ -1219,7 +1312,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Minden EU-s ország parlamentjére kötelező kitűzni a zászlót",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#94",
@@ -1232,7 +1326,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1901",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#95",
@@ -1245,7 +1340,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A fából faragott királyfi",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#96",
@@ -1258,7 +1354,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 12 méter",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#97",
@@ -1271,7 +1368,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: veréb",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#98",
@@ -1284,20 +1382,22 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: groschen",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#99",
-    "question": "1672. december 23-án fedezte fel Giovanni Domenico Cassini a Szaturnusz egyik holdját, a Rheát. Hány holdját ismerjük jelenleg a bolygónak?",
+    "question": "1672. december 23-án fedezte fel Giovanni Domenico Cassini a Szaturnusz egyik holdját, a Rheát. Nagyjából hány megerősített holdját ismerjük ma a bolygónak?",
     "options": [
-      "2",
-      "28",
-      "56",
-      "82"
+      "kb. 30",
+      "kb. 80",
+      "kb. 150",
+      "közel 300"
     ],
     "correct": 3,
-    "explanation": "Helyes válasz: 82",
-    "topic": "természettudomány"
+    "explanation": "2025-ben egyszerre 128 új holdat ismertek el, 2026-ra a szám 285 fölé nőtt – a Szaturnusznak van a legtöbb ismert holdja a Naprendszerben.",
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#100",
@@ -1310,7 +1410,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: India",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#101",
@@ -1323,7 +1424,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: robot",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#102",
@@ -1336,7 +1438,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Néhány apróbb hiba kijavítása után működött a gép, vagyis lehetséges lett volna a 19. század elején számítógépet építeni",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#103",
@@ -1349,7 +1452,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A 2. világháború kitörését követően menekült először Angliába, majd Amerikába",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#104",
@@ -1362,7 +1466,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: pingvin",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#105",
@@ -1375,7 +1480,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: óvszer",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#106",
@@ -1388,7 +1494,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: kb. 1200",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#107",
@@ -1401,7 +1508,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1225 km/h",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#108",
@@ -1414,7 +1522,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: 1821",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#109",
@@ -1427,7 +1536,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: macska",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#110",
@@ -1440,7 +1550,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: szerb",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#111",
@@ -1453,7 +1564,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Jupiter",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#112",
@@ -1466,7 +1578,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Jóbarátok (Friends)",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#113",
@@ -1479,7 +1592,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: robot",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#114",
@@ -1492,7 +1606,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Szaturnusz",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#115",
@@ -1505,7 +1620,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: villámhárító",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#116",
@@ -1518,11 +1634,12 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Egri csillagok",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#117",
-    "question": "2008-ban ezen a napon szállt le először a budapesti Liszt Ferenc Repülőtéren egy AN-225-ös, a világ legnagyobb repülőgépe. Mennyi terhet tud szállítani ez a repülő?",
+    "question": "2008-ban ezen a napon szállt le először a budapesti Liszt Ferenc Repülőtéren egy AN-225-ös, a világ legnagyobb repülőgépe. Mennyi terhet tudott szállítani ez a – 2022-ben Ukrajnában megsemmisült – repülőgép?",
     "options": [
       "50 tonna",
       "100 tonna",
@@ -1531,7 +1648,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 250 tonna",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#118",
@@ -1544,7 +1662,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Egyesült Államok",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#119",
@@ -1557,7 +1676,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1984",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#120",
@@ -1570,7 +1690,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Az űrrepülő egyes részeit újra fel lehet használni",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#121",
@@ -1583,7 +1704,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Németország",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#122",
@@ -1596,7 +1718,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Los Angeles",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#123",
@@ -1609,7 +1732,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: A 2. világháború kitörését követően menekült először Angliába, majd Amerikába",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#124",
@@ -1622,7 +1746,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: holográfia",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#125",
@@ -1635,7 +1760,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Manhattan terv",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#126",
@@ -1648,7 +1774,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: A Naprendszerben a „nagy” bolygókon kívült van kb. 100 kisbolygó, ezeket mind ismerjük",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#127",
@@ -1661,7 +1788,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Assisi Szent Ferenc",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#128",
@@ -1673,8 +1801,9 @@
       "22"
     ],
     "correct": 1,
-    "explanation": "Helyes válasz: 8",
-    "topic": "természettudomány"
+    "explanation": "Nyolc ország hajtott végre bevallottan kísérleti atomrobbantást; Izraelről csak feltételezik, hogy atomfegyvere van.",
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#129",
@@ -1687,7 +1816,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: A díjjal járó pénzjutalom után személyi jövedelemadót kell fizetni",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#130",
@@ -1700,7 +1830,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Széchenyi István",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#131",
@@ -1713,7 +1844,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Ukrajna",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "közepes"
   },
   {
     "id": "természettudomány#132",
@@ -1726,7 +1858,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1937",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "nehéz"
   },
   {
     "id": "természettudomány#133",
@@ -1739,7 +1872,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Iuppiter",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#134",
@@ -1752,7 +1886,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: elektromos feszültség vagy más néven potenciálkülönbség",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#135",
@@ -1765,7 +1900,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: lengyel",
-    "topic": "természettudomány"
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   },
   {
     "id": "természettudomány#136",
