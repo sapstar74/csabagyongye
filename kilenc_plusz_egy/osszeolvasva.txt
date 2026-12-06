@@ -54,7 +54,7 @@
 @regények#20 | | Gone with the Wind
 @művészet#49 | Melyik ország állt az 1988-as lockerbie-i légi merénylet mögött, amelyben egy utasszállító robbant fel Skócia felett?
 @űrszondák#18
-@mitológia#80 | Ki a kínai mitológiában az emberiség teremtője, aki agyagból formálta az embereket? | Nüva; Nu Wa; Nü-va
+@zászlórészlet_nehéz#15 | Melyik ország zászlajából származik ez a részlet?
 @csaták#26 | | Hermann
 + Mi volt a kirakott város neve a római korban? | Barcino
 
@@ -139,7 +139,7 @@
 @művészet#2 | Kinek a festménye az Esterházy Madonna, amelyet 1983-ban elloptak a Szépművészeti Múzeumból? | Raffaello Santi; Raffael
 @zászlórészlet_nehéz#4 | Melyik ország zászlajából származik ez a részlet?
 @felfedezők#9
-@mitológia#99 | Ki a japán mitológiában a tenger sárkányistene, aki a mélyben palotában lakik? | Rjudzsin; Ryujin; Ryūjin
+@mitológia#107
 + Melyik 1921-ben alapított amerikai lánc számít a kirakott étel első gyorsétteremláncának? | White Castle
 
 # ov-badminton | BADMINTON
@@ -223,7 +223,7 @@
 @művészet#97 | Melyik vallási mozgalom híve volt Bob Marley, a reggae legismertebb zenésze? | Rasztafári; rastafari; rasztafári vallás
 @regények#138 | Melyik Virginia Woolf-regény főhőse él évszázadokon át, és férfiként indulva nővé változik?
 @csaták#106 | Hány japán repülőgép-hordozó süllyedt el az 1942-es midwayi csatában? | 4; négyet
-@mitológia#96 | Ki a japán mitológiában a halál istennője, Izanagi társa?
+@mitológia#108
 + Mit jelent olaszul, egy p-vel írva, a kirakott szó? | paprika | paprikák; paprikak; peppers; bors
 
 # ov-harmonika | HARMONIKA
@@ -305,7 +305,7 @@
 @vallás és egyháztörténet#8
 @művészet#108
 @zászlórészlet_nehéz#48 | Melyik ország zászlajából származik ez a részlet?
-@mitológia#91 | Ki a japán mitológiában a rizs istennője (a rizs, termékenység és rókák istennője)?
+@mitológia#109
 @csaták#18 | Melyik csatához kapcsolódik ez a kép (rekonstruált római ostromsánc)?
 + Melyik város híres falikárpitja ábrázolja a kirakott tartományból induló 1066-os angliai hódítást? | Bayeux | Bayeux-i kárpit
 
@@ -328,7 +328,7 @@
 @vallás és egyháztörténet#38
 @irodalom#76
 @regények#68
-@mitológia#97 | Ki a japán mitológiában a teremtés istene (aki Izanamival együtt teremtette a japán szigeteket)?
+@építészek#46 | Ki tervezte ezt az épületet (VIA 57 West, New York, 2016)?
 @magyar_festmenyek#56 | Ki festette ezt a képet? | Béla
 @zászlórészlet_nehéz#18 | Melyik ország zászlajából származik ez a részlet?
 + Melyik dél-itáliai város mellett található a kirakott költő hagyomány szerinti sírja? | Nápoly | Napoli; Naples; Neapolis
@@ -505,7 +505,7 @@
 @irodalom#71
 @világtörténelem#223
 @állatok#53
-@mitológia#88 | Ki a japán mitológiában a nap istennője (a nap istennője, a japán császár család ősanyja)?
+@magyar történelem#89
 @becenevek#91 | Költő, akit az erőltetett menet során öltek meg 1944-ben. Kit neveztek 'Mártír Költő'-nek?
 @tudósok#45
 @csaták#9 | Melyik csatához kapcsolódik ez a kép (Pietro da Cortona festménye)?

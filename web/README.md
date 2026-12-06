@@ -130,7 +130,7 @@ Külön kártya a 9+1 alatt, saját „lejátszott” listával és félbehagyot
 - Forrás: `kilenc_plusz_egy/osszeolvasva.txt`, soronként `@kérdésbank-azonosító | átírt kérdés |
   további elfogadott alakok`. A válasz, a kép és a magyarázat a bankból jön. Az export ellenőrzi
   a kezdőbetűket (ékezet szerint, a több jegyű betűket egynek véve), a nehézséget, a témakörök
-  különbözőségét, hogy a kérdés ne legyen zenei és ne ismétlődjön két játék között
+  különbözőségét, hogy a kérdés ne legyen zenei, ne a kínai vagy a japán mitológiából való, és ne ismétlődjön két játék között
 
 Új játék: a `kilenc_plusz_egy/` megfelelő fájljába kell beírni (a formátum leírása a
 `scripts/export_kilenc_plusz_egy.py` elején), majd az exportot újra futtatni. Az export

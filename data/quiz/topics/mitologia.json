@@ -1625,5 +1625,64 @@
       "Itaka"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "mitológia#107",
+    "question": "Hogy hívják az északi mitológiában a mókust, amely a világfa, az Yggdraszil törzsén fel-alá szaladva hordja a sértéseket a csúcson ülő sas és a gyökereket rágó Nídhögg között?",
+    "options": [
+      "Heidrún",
+      "Szleipnir",
+      "Hugin",
+      "Ratatoszk"
+    ],
+    "correct": 3,
+    "explanation": "Ratatoszk (óészaki Ratatoskr) a Prózai Edda szerint a sas és a Nídhögg sárkány közötti viszály szítója.",
+    "topic": "mitológia",
+    "sub": "eszaki",
+    "accept": [
+      "Ratatoskr",
+      "Ratatösk"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#108",
+    "question": "Melyik lányát akarta Agamemnón feláldozni Auliszban, hogy Artemisz kedvező szelet adjon a Trójába induló flottának?",
+    "options": [
+      "Iphigeneia",
+      "Élektra",
+      "Khrüszothemisz",
+      "Kasszandra"
+    ],
+    "correct": 0,
+    "explanation": "Egyes változatok szerint Artemisz az utolsó pillanatban egy szarvast tett a lány helyére, és Taurisz földjére vitte papnőnek.",
+    "topic": "mitológia",
+    "sub": "gorog_mondak",
+    "accept": [
+      "Iphigenia",
+      "Iphigénia",
+      "Ifigénia"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#109",
+    "question": "Melyik északi istennő őrzi az isteneknek örök ifjúságot adó aranyalmákat?",
+    "options": [
+      "Freyja",
+      "Idun",
+      "Frigg",
+      "Szif"
+    ],
+    "correct": 1,
+    "explanation": "Idunt (óészaki Iðunn) Loki csele miatt elrabolta Thiazi óriás; az istenek öregedni kezdtek, míg Loki vissza nem hozta.",
+    "topic": "mitológia",
+    "sub": "eszaki",
+    "accept": [
+      "Iðunn",
+      "Idunn",
+      "Iduna"
+    ],
+    "difficulty": "nehéz"
   }
 ]

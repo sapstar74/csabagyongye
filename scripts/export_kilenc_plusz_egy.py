@@ -151,6 +151,7 @@ LEVELS = ("könnyű", "közepes", "nehéz")
 HARD_ONLY = ("idióta_szavak#",)
 # Ezekből a témakörökből nem kerülhet kérdés az Összeolvasvába (a kvízben megmaradnak).
 OV_EXCLUDED = ("zászlók", "zászlórészlet", "labdarugo_palyafutas", "sport_logók")
+OV_EXCLUDED_SUBS = {("mitológia", "kinai"), ("mitológia", "japan")}   # témakör, altéma
 
 
 def normalize(text: str) -> str:
@@ -257,6 +258,8 @@ def resolve_bank(games: list[dict]) -> list[str]:
                 errors.append(f"{g['id']}: zenei kérdés nem lehet: {ref}")
             if q.topic in OV_EXCLUDED:
                 errors.append(f"{g['id']}: a(z) {meta.name if meta else q.topic} témakörből nem lehet kérdés: {ref}")
+            if (q.topic, q.sub) in OV_EXCLUDED_SUBS:
+                errors.append(f"{g['id']}: a(z) {q.topic}/{q.sub} altémából nem lehet kérdés: {ref}")
             answer = q.correct_text
             accepted = [answer, re.sub(r"\s*\([^)]*\)", "", answer)] + q.aliases.get(answer, []) + it.pop("alts")
             seen: set[str] = set()
