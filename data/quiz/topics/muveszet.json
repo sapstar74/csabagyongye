@@ -1941,5 +1941,22 @@
       "Isfahan",
       "Eszfahán"
     ]
+  },
+  {
+    "id": "művészet#127",
+    "question": "Melyik óriási, radioaktív sugárzástól feltámadt szörny 1954-es japán film címszereplője, amely Tokiót rombolja?",
+    "options": [
+      "King Kong",
+      "Godzilla",
+      "Mothra",
+      "Gamera"
+    ],
+    "correct": 1,
+    "explanation": "Az első Godzilla-filmet Honda Isiró rendezte; a figura azóta több mint harminc filmben szerepelt.",
+    "topic": "művészet",
+    "difficulty": "könnyű",
+    "accept": [
+      "Gozilla"
+    ]
   }
 ]

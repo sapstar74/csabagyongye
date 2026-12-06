@@ -10,7 +10,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: közvetlen érintkezéssel vagy cseppfertőzéssel",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: neurobiológia",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: cselédlány",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 1941. december 11-én",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Szentpétervár",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Wilhelm Conrad Röntgen feleségének kezéről",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Georgia",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a 2. világháború alatt és közvetlenül utána",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: ha egy kérdéskörrel kapcsolatos, korábban széles körben elfogadott állítást megcáfolnak, újabb eredmények birtokában megváltoztatnak",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: a szocialista időszakban támogatták ruhaszalonja működését, de nem hagyhatta el az országot",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: kutya",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: ámbráscet",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a szegényeknek vitt adomány változott rózsává kötényében (kosarában), így megmenekült a felelősségre vonástól",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Az ajtó",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Tim Burton",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 100",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: félelemmel vegyes tisztelet övezte, tilos volt megölni, mert az balszerencsét hozhatott az egész közösségre",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: egy tükrön keresztül",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: a tündérek országában",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a gőzhajók számára már hajózható legkisebb vízmélységre",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: A kézfogás, tüsszentés, közös evőeszköz- vagy wc-használat komoly fertőzési kockázatot jelent",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: kb. másfélszerese",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: világtalan",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1967",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Florida államban",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Baja",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: törvényen kívül helyezte a rabszolgaságot",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: ha üzletszerűen követik el",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: arzén",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Szamárköhögés",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Olaszország",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Szicília szigetén",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Vonyarcvashegy",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A próféciák",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A Karib-tenger kalózai: A világ végén",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Üvöltő szelek (Wuthering Heights)",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Portugália",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: A kisfiú meg az oroszlánok",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 800–1000 km/h",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: pókokkal",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: a cár unokahúgának herceg rangú férje és bűntársai",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: Solaris",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: mongúz",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: 1991",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Szamárköhögés",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#45",
@@ -595,7 +640,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: 2020. december 21-én",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#46",
@@ -608,7 +654,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Wilhelm Conrad Röntgen feleségének kezéről",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#47",
@@ -621,7 +668,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Cigánycsuk",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#48",
@@ -634,7 +682,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Máglyán elégették",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#49",
@@ -647,7 +696,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: aki lemondott",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#50",
@@ -660,7 +710,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Közép-Afrikában, a Kongói Demokratikus Köztársaságban",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#51",
@@ -673,7 +724,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: kb. 800",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#52",
@@ -686,7 +738,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Miss Marple",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#53",
@@ -699,7 +752,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: detektívregény",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#54",
@@ -712,7 +766,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Donald Trump",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#55",
@@ -725,7 +780,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: ügyvéd",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#56",
@@ -738,7 +794,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: puli",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "könnyű"
   },
   {
     "id": "biológia#57",
@@ -751,7 +808,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: egy, a Földhoz nagyon hasonló bolygón",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#58",
@@ -764,7 +822,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: pisztráng",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#59",
@@ -777,7 +836,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: Ukrajna",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#60",
@@ -790,7 +850,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: Vonyarcvashegy",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#61",
@@ -803,7 +864,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Baráti kapcsolatot próbált kiépíteni a Szovjetunióval, békés viszonyra törekedett Gorbacsovval",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#62",
@@ -816,7 +878,8 @@
     ],
     "correct": 3,
     "explanation": "Helyes válasz: Mátra",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#63",
@@ -829,7 +892,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: olyan objektumok is felfedezhetők és megfigyelhetők az űrben, amelyek nem bocsátanak ki fényt (pl. fekete lyukak)",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#64",
@@ -842,7 +906,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: gyermekek felhasználása háborúkban, fegyveres konfliktusokban",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#65",
@@ -855,7 +920,8 @@
     ],
     "correct": 1,
     "explanation": "Helyes válasz: A Fajok eredete című művében bebizonyította, hogy az ember a majomtól származik",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "közepes"
   },
   {
     "id": "biológia#66",
@@ -868,7 +934,8 @@
     ],
     "correct": 0,
     "explanation": "Helyes válasz: A 200-as években",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#67",
@@ -881,7 +948,8 @@
     ],
     "correct": 2,
     "explanation": "Helyes válasz: 248 év",
-    "topic": "biologia"
+    "topic": "biologia",
+    "difficulty": "nehéz"
   },
   {
     "id": "biológia#68",

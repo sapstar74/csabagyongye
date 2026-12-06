@@ -10,7 +10,8 @@
     ],
     "correct": 0,
     "explanation": "Az okapi afrikai állat, amely a zsiráf rokona.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#1",
@@ -23,7 +24,8 @@
     ],
     "correct": 3,
     "explanation": "A tüskés ördög egy ausztrál hüllő.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#2",
@@ -36,7 +38,8 @@
     ],
     "correct": 3,
     "explanation": "A kacsafarkú szender egy rovar lepke-szender.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#3",
@@ -49,7 +52,8 @@
     ],
     "correct": 2,
     "explanation": "Az axolotl egy kétéltű állat.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#4",
@@ -62,7 +66,8 @@
     ],
     "correct": 0,
     "explanation": "A binturong más néven pálmasodró cibetmacska.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#5",
@@ -75,7 +80,8 @@
     ],
     "correct": 2,
     "explanation": "A tarpán egy eurázsiai vadló volt.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#6",
@@ -88,7 +94,8 @@
     ],
     "correct": 0,
     "explanation": "A csillagorrú vakond az USA-ban található.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#7",
@@ -101,7 +108,8 @@
     ],
     "correct": 2,
     "explanation": "A quokka kurtafarkú kenguru.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#8",
@@ -114,7 +122,8 @@
     ],
     "correct": 3,
     "explanation": "A takin egy himalájai antilop.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#9",
@@ -127,7 +136,8 @@
     ],
     "correct": 3,
     "explanation": "Az ocelot Dél-Amerikában található.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#10",
@@ -140,7 +150,8 @@
     ],
     "correct": 0,
     "explanation": "A fossa Madagaszkár legnagyobb ragadozója, a macskafélék rokona.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#11",
@@ -153,7 +164,8 @@
     ],
     "correct": 1,
     "explanation": "A fossa Madagaszkáron él, a sziget legnagyobb ragadozója.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#12",
@@ -166,7 +178,8 @@
     ],
     "correct": 0,
     "explanation": "A saiga egy mongol antilop, a sivatagi területeken él.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#13",
@@ -179,7 +192,8 @@
     ],
     "correct": 0,
     "explanation": "A kakapo egy papagájfaj, Új-Zéland endemikus madara.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#14",
@@ -192,7 +206,8 @@
     ],
     "correct": 1,
     "explanation": "A gila gyík egy mérgező gyíkfaj.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#15",
@@ -205,7 +220,8 @@
     ],
     "correct": 1,
     "explanation": "A tardigrad egy csillagállat, rendkívül ellenálló mikroorganizmus.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#16",
@@ -218,7 +234,8 @@
     ],
     "correct": 0,
     "explanation": "A jerboa egy sivatagi rágcsáló, hosszú ugrólábakkal.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#17",
@@ -231,7 +248,8 @@
     ],
     "correct": 0,
     "explanation": "A hoatzin egy dél-amerikai madár, egyedi megjelenéssel.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#18",
@@ -244,7 +262,8 @@
     ],
     "correct": 0,
     "explanation": "A pangolin egy pikkelyes hangyász, a pikkelyek védik.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#19",
@@ -257,7 +276,8 @@
     ],
     "correct": 0,
     "explanation": "A keelut egy délkelet-ázsiai kutya fajta.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#20",
@@ -270,7 +290,8 @@
     ],
     "correct": 0,
     "explanation": "A takahe egy új-zélandi madár, ritka faj.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#21",
@@ -283,7 +304,8 @@
     ],
     "correct": 0,
     "explanation": "A tuatara egy új-zélandi hüllő, ősi faj.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#22",
@@ -296,7 +318,8 @@
     ],
     "correct": 0,
     "explanation": "A solifuage egy pókfaj, a sivatagi területeken él.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#23",
@@ -309,7 +332,8 @@
     ],
     "correct": 0,
     "explanation": "A colugo egy repülőmókus, siklórepüléssel mozog.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#24",
@@ -322,7 +346,8 @@
     ],
     "correct": 0,
     "explanation": "A weta egy új-zélandi rovar, nagy méretű.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#25",
@@ -335,7 +360,8 @@
     ],
     "correct": 0,
     "explanation": "A markhor egy vadkecske, csavart szarvakkal.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#26",
@@ -348,7 +374,8 @@
     ],
     "correct": 0,
     "explanation": "A zyzzyx egy tengeri csiga, az alfabetikus sorrendben az utolsó.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#27",
@@ -361,7 +388,8 @@
     ],
     "correct": 3,
     "explanation": "A kakapo egy madár, a többi emlős.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#28",
@@ -374,7 +402,8 @@
     ],
     "correct": 3,
     "explanation": "A tardigrad egy csillagállat, a többi hüllő.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#29",
@@ -387,7 +416,8 @@
     ],
     "correct": 3,
     "explanation": "A jerboa egy rágcsáló, a többi madár.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#30",
@@ -400,7 +430,8 @@
     ],
     "correct": 2,
     "explanation": "A tardigrad egy csillagállat, a többi rovar.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#31",
@@ -413,7 +444,8 @@
     ],
     "correct": 3,
     "explanation": "A tardigrad egy csillagállat, a többi kétéltű.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#32",
@@ -426,7 +458,8 @@
     ],
     "correct": 2,
     "explanation": "A takin a Himalájában él, a többi Ausztráliában.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#33",
@@ -439,7 +472,8 @@
     ],
     "correct": 2,
     "explanation": "A takin a Himalájában él, a többi Madagaszkáron.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#34",
@@ -452,7 +486,8 @@
     ],
     "correct": 3,
     "explanation": "A takin a Himalájában él, a többi Új-Zélandon.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#35",
@@ -465,7 +500,8 @@
     ],
     "correct": 2,
     "explanation": "A takin a Himalájában él, a többi Dél-Amerikában.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#36",
@@ -478,7 +514,8 @@
     ],
     "correct": 2,
     "explanation": "A takin a Himalájában él, a többi Afrikában.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#37",
@@ -491,7 +528,8 @@
     ],
     "correct": 2,
     "explanation": "A takin növényevő antilop, a többi ragadozó.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#38",
@@ -504,7 +542,8 @@
     ],
     "correct": 3,
     "explanation": "A fossa ragadozó, a többi növényevő.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#39",
@@ -517,7 +556,8 @@
     ],
     "correct": 2,
     "explanation": "A takin csordában él, a többi magányos.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#40",
@@ -530,7 +570,8 @@
     ],
     "correct": 3,
     "explanation": "A takin nappali aktív, a többi éjszakai.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#41",
@@ -543,7 +584,8 @@
     ],
     "correct": 3,
     "explanation": "A tardigrad nem veszélyeztetett, a többi igen.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#42",
@@ -556,7 +598,8 @@
     ],
     "correct": 0,
     "explanation": "A zorilla más néven csíkos görény, Afrikában élő ragadozó.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#43",
@@ -569,7 +612,8 @@
     ],
     "correct": 0,
     "explanation": "A burunduk egy sibériai csíkos mókus, amely a tűlevelű erdőkben él és a föld alatt is mozog.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#44",
@@ -582,7 +626,8 @@
     ],
     "correct": 0,
     "explanation": "A trogon a trogonalakúak rendjébe tartozó, élénk színű trópusi madár, amely Amerika, Afrika és Ázsia esőerdeiben él. Legismertebb képviselője a quetzal, Guatemala nemzeti madara.",
-    "topic": "állatok"
+    "topic": "állatok",
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#45",
@@ -596,7 +641,7 @@
     "correct": 0,
     "explanation": "A macskafélék közül csak a hím oroszlánnak van sörénye.",
     "topic": "állatok",
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#46",
@@ -614,7 +659,7 @@
       "afrikai elefánt",
       "szavannai elefánt"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#47",
@@ -628,7 +673,7 @@
     "correct": 0,
     "explanation": "Vuk kis róka, Fekete István 1965-ös regényéből rajzfilm is készült.",
     "topic": "állatok",
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#48",
@@ -645,7 +690,7 @@
     "accept": [
       "palackorrú delfin"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#49",
@@ -663,7 +708,7 @@
       "szibériai tigris",
       "amuri tigris"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#50",
@@ -677,7 +722,7 @@
     "correct": 0,
     "explanation": "Az emu Ausztrália legnagyobb őshonos madara.",
     "topic": "állatok",
-    "difficulty": "közepes"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#51",
@@ -695,7 +740,7 @@
       "angol agár",
       "agarak"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#52",
@@ -713,7 +758,7 @@
       "hegyi gorilla",
       "síkvidéki gorilla"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#53",
@@ -731,7 +776,7 @@
       "fehér cápa",
       "nagy fehér cápa"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#54",
@@ -748,7 +793,7 @@
     "accept": [
       "zöld anakonda"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#55",
@@ -766,7 +811,7 @@
       "orángután",
       "orang-utan"
     ],
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#56",
@@ -780,7 +825,7 @@
     "correct": 1,
     "explanation": "A rozmár agyarai akár egy méteresre is megnőhetnek.",
     "topic": "állatok",
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#57",
@@ -794,7 +839,7 @@
     "correct": 0,
     "explanation": "Az eurázsiai hód Magyarországon is visszatelepült.",
     "topic": "állatok",
-    "difficulty": "könnyű"
+    "difficulty": "nehéz"
   },
   {
     "id": "állatok#58",

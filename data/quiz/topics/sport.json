@@ -863,5 +863,19 @@
       "Owens"
     ],
     "difficulty": "nehéz"
+  },
+  {
+    "id": "sport#63",
+    "question": "Melyik amerikai város csapata a Bulls, amellyel Michael Jordan hat NBA-bajnoki címet nyert?",
+    "options": [
+      "Boston",
+      "Chicago",
+      "Los Angeles",
+      "Detroit"
+    ],
+    "correct": 1,
+    "explanation": "A Chicago Bulls 1991–93 és 1996–98 között nyert bajnokságot Jordannel.",
+    "topic": "sport",
+    "difficulty": "könnyű"
   }
 ]

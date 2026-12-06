@@ -72,7 +72,7 @@
 
 # ov-gutenberg | GUTENBERG
 @művészet#94 | Hogy hívják a magyar rajzfilmsorozat bajszos, kalapos kisemberét, akinek sorozata 1964-ben indult? | Gusztav
-@állatok#6 | A csillagorrú vakond Észak-Amerika keleti részén él: Kanadán kívül melyik országban? | Egyesült Államok; Amerika; Amerikai Egyesült Államok
+@természettudomány#157
 @mitológia#52 | Ki az északi mitológiában a mennydörgés istene, a Mjölnir kalapács gazdája?
 @magyar történelem#72 | Melyik történelmi országrészben vívták 1849-ben a piski csatát, amelyben Bem legyőzte Puchner császári csapatait? | Erdély
 @híres magyarok#31 | Melyik magyar származású matematikus nevét viseli a ma is használt számítógép-architektúra? | Neumann; John von Neumann
@@ -84,11 +84,11 @@
 
 # ov-rotterdam | ROTTERDAM
 @sport#7 | Melyik spanyol klubban futballozott Puskás Ferenc 1958 és 1966 között? | Real
-@állatok#45
+@mitológia#51 | Ki az északi mitológiában a menny istene (az istenek atyja, aki egy szemét feláldozta a bölcsességért)?
 @világtörténelem#213 | Melyik amerikai államban gyilkolták meg 1963 novemberében John F. Kennedy elnököt?
 @híres magyarok#44 | Melyik magyar származású amerikai fizikust nevezték „a hidrogénbomba atyjának”? | Teller; Edward Teller
 @regények#142 | | Of Mice and Men
-@mitológia#70 | Mi az északi mitológiában a világ végének neve (az istenek és a világ pusztulása)?
+@festmények#16 | Ki festette ezt a képet?
 @természettudomány#33 | | Dushanbe
 @magyar történelem#27 | Melyik királyunk uralkodott mindössze két évig, aki Zsigmond vejeként Ausztriából került a trónra? | Habsburg Albert; Albert király
 @csaták#5 | | Miltiadesz; Miltiades
@@ -208,7 +208,7 @@
 @mitológia#36 | Ki a római mitológiában a tenger istene, Poszeidón megfelelője? | Neptun
 @regények#58 | Melyik regény szereplői David, Agnes és Uriah Heep?
 @festmények#63 | Ki festette ezt a képet?
-@állatok#1 | Hol él vadon a tüskés ördög nevű erszényes ragadozó? | Tasmánia; Tasmania; Australia
+@magyar_festmenyek#20 | Ki festette ezt a képet?
 @híres magyarok#9 | Melyik magyar gépészmérnök volt a Ford T-modell egyik fő tervezője? | Galamb
 @vallás és egyháztörténet#107
 @természettudomány#62 | | Nukualofa
@@ -240,10 +240,10 @@
 
 # ov-katakomba | KATAKOMBA
 @becenevek#71 | Kit neveztek „a nemzet atyjának”, az 1849-es kormányzó-elnököt? | Kossuth
-@állatok#51
+@regények#178
 @vallás és egyháztörténet#26 | Melyik városban kezdődött 1989 decemberében a romániai forradalom, Tőkés László kilakoltatásának megakadályozásával?
 @biológia#28 | Melyik mérgező anyag miatt tiltották be a Scheele-zöld festéket? | arzen
-@regények#130 | Melyik regény szereplői Jo, Meg, Beth és Amy March? | Little Women; Kisasszonyok
+@festmények#20 | Ki festette ezt a képet?
 @mitológia#75 | Melyik isten hollói Huginn és Muninn, a gondolat és az emlékezet az északi mitológiában? | Ódin; Wotan
 @csaták#41 | Ki állította meg 732-ben Poitiers-nél az omajjád arab sereg előrenyomulását? | Martel Károly; Karl Martell
 @zászlórészlet_nehéz#5 | Melyik ország zászlajából származik ez a részlet?
@@ -324,7 +324,7 @@
 # ov-vergilius | VERGILIUS
 @világtörténelem#180
 @politika#34
-@állatok#47
+@természettudomány#113
 @vallás és egyháztörténet#38
 @irodalom#76
 @regények#68
@@ -348,7 +348,7 @@
 # ov-argentina | ARGENTÍNA
 @magyar történelem#85
 @irodalom#15
-@állatok#52
+@művészet#127
 @természettudomány#25
 @világtörténelem#230
 @regények#177
@@ -370,7 +370,7 @@
 + Melyik francia eredetű szóval nevezik a kirakott épületrészt? | fasád | façade; facade; fasszád
 
 # ov-donatello | DONATELLO
-@állatok#48
+@festmények#3 | Ki festette ezt a képet?
 @sport#51
 @világtörténelem#222
 @mitológia#24 | Ki a görög mitológiában a szépség megtestesítője (kivételes szépségű ifjú, akit Aphrodité és Perszephoné is szeretett)?
@@ -386,7 +386,7 @@
 @irodalom#69
 @világtörténelem#218
 @természettudomány#27
-@állatok#50
+@regények#143
 @becenevek#90 | Szatirikus, humoros életművű író, az Így írtok ti szerzője. Kit neveztek 'Tanár úr'-nak?
 @felfedezők#22
 @építészek#52 | Ki tervezte ezt az épületet (Bálna, Budapest, 2013)?
@@ -479,7 +479,7 @@
 
 # ov-beethoven | BEETHOVEN
 @becenevek#68 | Lengyel tábornok, az erdélyi hadjárat vezetője a szabadságharcban. Kit neveztek 'a Lengyel apó'-nak és 'Erdély hősé'-nek?
-@állatok#46
+@regények#21
 @vallás és egyháztörténet#96
 @mitológia#33 | Ki a görög mitológiában a király, akit örök éhség és szomjúság gyötör (a víz és gyümölcs mindig elérhetetlen marad számára)?
 @világtörténelem#147 |  | 7; hét emírség
@@ -504,7 +504,7 @@
 # ov-nicaragua | NICARAGUA
 @irodalom#71
 @világtörténelem#223
-@állatok#53
+@sport#63
 @magyar történelem#89
 @becenevek#91 | Költő, akit az erőltetett menet során öltek meg 1944-ben. Kit neveztek 'Mártír Költő'-nek?
 @tudósok#45
@@ -553,7 +553,7 @@
 @mitológia#101
 @becenevek#92 | Velencei származású püspök, akit a Gellérthegyről dobtak le kőbe. Kit neveztek 'az Apostol'-nak és 'a Vértanú'-nak?
 @biológia#69
-@állatok#11
+@festmények#17 | Ki festette ezt a képet?
 @tudósok#44
 @természettudomány#125
 @zászlórészlet_nehéz#77 | Melyik ország zászlajából származik ez a részlet?
@@ -600,7 +600,7 @@
 # ov-scorpions | SCORPIONS
 @művészet#115
 @világtörténelem#233
-@állatok#55
+@regények#57
 @vallás és egyháztörténet#112
 @biológia#58
 @természettudomány#146
@@ -634,7 +634,7 @@
 + Melyik rajzoló alkotta meg Stan Lee-vel közösen a kirakott hőst 1962-ben? | Steve Ditko | Ditko
 
 # ov-hofeherke | HÓFEHÉRKE
-@állatok#57
+@becenevek#55 | Magyar király, akinek igazságossága a nép körében legendává vált. Kit neveztek 'Igazságos'-nak és 'Corvin'-nak?
 @természettudomány#151
 @irodalom#18
 @művészet#119
@@ -682,14 +682,14 @@
 + Melyik ókori kínai államban született a kirakott gondolkodó? | Lu | Lu állam
 
 # ov-antarktisz | ANTARKTISZ
-@állatok#54
+@természettudomány#140
 @regények#179
 @világtörténelem#232
 @művészet#120
 @becenevek#112 | Francia forradalmi vezető, a jakobinusok és a Közjóléti Bizottság meghatározó alakja, a jakobinus terror irányítója. Kit neveztek 'a Megvesztegethetetlen'-nek?
 @vallás és egyháztörténet#33
 @felfedezők#35
-@természettudomány#162
+@magyar_festmenyek#33 | Ki festette ezt a képet?
 @csaták#107 | Melyik csatához kapcsolódik ez a kép (szovjet ágyú tüzel egy romvárosban, 1942 novemberében)?
 + Melyik kutatóállomáson mérték 1983-ban a Föld valaha mért legalacsonyabb levegő-hőmérsékletét (−89,2 °C) a kirakott helyen? | Vosztok | Vostok; Vosztok-állomás
 
@@ -708,7 +708,7 @@
 # ov-aerosmith | AEROSMITH
 @vallás és egyháztörténet#108
 @regények#70
-@állatok#56
+@világtörténelem#220
 @tudósok#51
 @mitológia#73 | Mi az északi mitológiában Odin lovának neve (nyolclábú ló, Loki fia)?
 @festmények#28 | Ki festette ezt a képet? | Manet
