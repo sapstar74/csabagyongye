@@ -3264,5 +3264,148 @@
       "Nagasaki"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#231",
+    "question": "Melyik dél-amerikai nép birodalmának fővárosa volt Cuzco?",
+    "options": [
+      "aztékok",
+      "maják",
+      "inkák",
+      "olmékok"
+    ],
+    "correct": 2,
+    "explanation": "Az Inka Birodalmat Francisco Pizarro hódította meg az 1530-as években.",
+    "topic": "világtörténelem",
+    "accept": [
+      "inka",
+      "inkák birodalma"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#232",
+    "question": "Melyik fáraó szinte érintetlen sírját tárta fel Howard Carter 1922-ben?",
+    "options": [
+      "II. Ramszesz",
+      "Kheopsz",
+      "Ehnaton",
+      "Tutanhamon"
+    ],
+    "correct": 3,
+    "explanation": "Tutanhamon aranymaszkja a kairói Egyiptomi Múzeum legismertebb kincse.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Tutankhamon",
+      "Tutenhamon"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#233",
+    "question": "Melyik római hadvezér jelentette a hagyomány szerint egy gyors győzelme után: „Jöttem, láttam, győztem”?",
+    "options": [
+      "Julius Caesar",
+      "Pompeius",
+      "Augustus",
+      "Marcus Antonius"
+    ],
+    "correct": 0,
+    "explanation": "Caesar a zélai csata (Kr. e. 47) után írta ezt a szenátusnak.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Caesar",
+      "Cézár"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "világtörténelem#234",
+    "question": "Melyik athéni fellegvár csúcsán áll a Parthenón?",
+    "options": [
+      "Akropolisz",
+      "Agora",
+      "Pnüx",
+      "Areioszpagosz"
+    ],
+    "correct": 0,
+    "explanation": "Az Akropolisz épületei Periklész idején, az i. e. 5. században épültek.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Akropolis"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#235",
+    "question": "Melyik angol admirális esett el győztesen az 1805-ös trafalgari csatában?",
+    "options": [
+      "Nelson",
+      "Wellington",
+      "Drake",
+      "Cook"
+    ],
+    "correct": 0,
+    "explanation": "Horatio Nelson zászlóshajója, a HMS Victory ma is látható Portsmouthban.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Horatio Nelson",
+      "Lord Nelson"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "világtörténelem#236",
+    "question": "Melyik kasztíliai királynő támogatta Kolumbusz 1492-es expedícióját?",
+    "options": [
+      "Aragóniai Katalin",
+      "Őrült Johanna",
+      "Kasztíliai Izabella",
+      "Navarrai Blanka"
+    ],
+    "correct": 2,
+    "explanation": "I. Izabella és férje, Aragóniai Ferdinánd egyesítették Spanyolországot.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Izabella",
+      "I. Izabella"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "világtörténelem#237",
+    "question": "Melyik kis-ázsiai városban állt Artemisz temploma, az ókori világ hét csodájának egyike?",
+    "options": [
+      "Epheszosz",
+      "Halikarnasszosz",
+      "Milétosz",
+      "Pergamon"
+    ],
+    "correct": 0,
+    "explanation": "Az Artemiszionnal Hérosztratosz i. e. 356-ban gyújtotta fel, hogy nevét megörökítse.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Ephesos",
+      "Efezus",
+      "Ephesus"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "világtörténelem#238",
+    "question": "Melyik kis folyót lépte át Julius Caesar Kr. e. 49-ben seregével, kimondva: „A kocka el van vetve”?",
+    "options": [
+      "Rubicon",
+      "Tiberis",
+      "Arno",
+      "Padus"
+    ],
+    "correct": 0,
+    "explanation": "Caesar Kr. e. 49-ben lépte át a Rubicont seregével, polgárháborút indítva.",
+    "topic": "világtörténelem",
+    "accept": [
+      "Rubikon"
+    ],
+    "difficulty": "nehéz"
   }
 ]

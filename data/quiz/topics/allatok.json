@@ -732,5 +732,86 @@
       "nagy fehér cápa"
     ],
     "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#54",
+    "question": "Melyik dél-amerikai óriáskígyó a világ legnehezebb kígyója?",
+    "options": [
+      "piton",
+      "boa",
+      "mamba",
+      "anakonda"
+    ],
+    "correct": 3,
+    "explanation": "A zöld anakonda akár 200 kg-ot is nyomhat; az Amazonas-medence mocsaraiban él.",
+    "topic": "állatok",
+    "accept": [
+      "zöld anakonda"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#55",
+    "question": "Melyik vörösesbarna szőrű emberszabású majom él Borneó és Szumátra esőerdeiben?",
+    "options": [
+      "gorilla",
+      "csimpánz",
+      "gibbon",
+      "orangután"
+    ],
+    "correct": 3,
+    "explanation": "Az orangután maláj eredetű neve „erdei embert” jelent.",
+    "topic": "állatok",
+    "accept": [
+      "orángután",
+      "orang-utan"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#56",
+    "question": "Melyik nagy, agyaras, úszólábú emlős él a sarkvidéki tengerekben?",
+    "options": [
+      "fóka",
+      "rozmár",
+      "oroszlánfóka",
+      "elefántfóka"
+    ],
+    "correct": 1,
+    "explanation": "A rozmár agyarai akár egy méteresre is megnőhetnek.",
+    "topic": "állatok",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#57",
+    "question": "Melyik rágcsáló épít gátat fatörzsekből a patakokon?",
+    "options": [
+      "hód",
+      "vidra",
+      "pézsmapocok",
+      "nutria"
+    ],
+    "correct": 0,
+    "explanation": "Az eurázsiai hód Magyarországon is visszatelepült.",
+    "topic": "állatok",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "állatok#58",
+    "question": "Melyik hosszú, lefelé ívelő csőrű madár volt az egyiptomi Thot isten szent állata?",
+    "options": [
+      "ibisz",
+      "gólya",
+      "flamingó",
+      "kócsag"
+    ],
+    "correct": 0,
+    "explanation": "Thotot gyakran ibiszfejű emberként ábrázolták.",
+    "topic": "állatok",
+    "accept": [
+      "szent íbisz",
+      "íbisz"
+    ],
+    "difficulty": "nehéz"
   }
 ]

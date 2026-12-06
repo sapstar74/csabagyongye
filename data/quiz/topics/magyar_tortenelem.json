@@ -1346,5 +1346,39 @@
       "Tekirdag"
     ],
     "difficulty": "nehéz"
+  },
+  {
+    "id": "magyar történelem#94",
+    "question": "Melyik budapesti épületet tervezte Steindl Imre a magyar törvényhozás számára?",
+    "options": [
+      "Országház",
+      "Vigadó",
+      "Nemzeti Múzeum",
+      "Mátyás-templom"
+    ],
+    "correct": 0,
+    "explanation": "Az Országház 1904-re készült el; ma is a magyar parlament székháza.",
+    "topic": "magyar történelem",
+    "accept": [
+      "Parlament"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "magyar történelem#95",
+    "question": "Melyik történelmi országrész fejedelme volt Bethlen Gábor?",
+    "options": [
+      "Felvidék",
+      "Partium",
+      "Horvátország",
+      "Erdély"
+    ],
+    "correct": 3,
+    "explanation": "Bethlen Gábor 1613 és 1629 között volt Erdély fejedelme.",
+    "topic": "magyar történelem",
+    "accept": [
+      "Erdélyi Fejedelemség"
+    ],
+    "difficulty": "könnyű"
   }
 ]

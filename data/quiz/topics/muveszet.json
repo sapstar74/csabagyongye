@@ -1664,5 +1664,282 @@
       "rosettai kő"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#110",
+    "question": "Melyik James Cameron-film játszódik a Pandora holdon, a kék bőrű navik között?",
+    "options": [
+      "Titanic",
+      "Terminátor",
+      "A mélység titka",
+      "Avatar"
+    ],
+    "correct": 3,
+    "explanation": "Az Avatar (2009) a valaha legtöbb bevételt hozó film lett.",
+    "topic": "művészet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#111",
+    "question": "Melyik zenés színpadi műfajban énekelnek végig a szereplők, mint Verdi Aidájában?",
+    "options": [
+      "operett",
+      "opera",
+      "balett",
+      "musical"
+    ],
+    "correct": 1,
+    "explanation": "Az opera a 16–17. század fordulóján született Itáliában.",
+    "topic": "művészet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#112",
+    "question": "Melyik Pixar-film szól egy bohóchal apáról, aki az óceánban keresi elveszett fiát?",
+    "options": [
+      "Némó nyomában",
+      "Szenilla nyomában",
+      "Verdák",
+      "Toy Story"
+    ],
+    "correct": 0,
+    "explanation": "A 2003-as Némó nyomában Oscar-díjat nyert a legjobb animációs film kategóriában.",
+    "topic": "művészet",
+    "accept": [
+      "Nemo nyomában",
+      "Finding Nemo"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#113",
+    "question": "Melyik ökölvívófilmet írta és játszotta Sylvester Stallone, és nyerte el vele 1977-ben a legjobb film Oscar-díját?",
+    "options": [
+      "Rocky",
+      "Rambo",
+      "Bika",
+      "Az utolsó menet"
+    ],
+    "correct": 0,
+    "explanation": "A Rocky főhőse, Rocky Balboa, philadelphiai kezdő bokszoló.",
+    "topic": "művészet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#114",
+    "question": "Melyik Steven Spielberg-film földönkívülije szeretne haza telefonálni?",
+    "options": [
+      "Alf",
+      "E.T.",
+      "Yoda",
+      "Stitch"
+    ],
+    "correct": 1,
+    "explanation": "Az E.T., a földönkívüli 1982-ben készült; a címszereplő neve az „extra-terrestrial” rövidítése.",
+    "topic": "művészet",
+    "accept": [
+      "ET",
+      "E. T."
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#115",
+    "question": "Melyik szuperhős polgári neve Clark Kent, aki a Kripton bolygóról érkezett?",
+    "options": [
+      "Batman",
+      "Pókember",
+      "Superman",
+      "Vasember"
+    ],
+    "correct": 2,
+    "explanation": "Supermant Jerry Siegel és Joe Shuster alkotta meg 1938-ban.",
+    "topic": "művészet",
+    "accept": [
+      "Szupermen"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#116",
+    "question": "Melyik zöld ogre a DreamWorks 2001-es animációs filmjének címszereplője?",
+    "options": [
+      "Hulk",
+      "Grincs",
+      "Fiona",
+      "Shrek"
+    ],
+    "correct": 3,
+    "explanation": "A Shrek nyerte el elsőként a legjobb animációs film Oscar-díját.",
+    "topic": "művészet",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#117",
+    "question": "Melyik némafilmsztár alakította a keménykalapos, sétapálcás kis csavargót?",
+    "options": [
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Charlie Chaplin",
+      "Stan Laurel"
+    ],
+    "correct": 2,
+    "explanation": "Chaplin csavargófigurája először 1914-ben tűnt fel.",
+    "topic": "művészet",
+    "accept": [
+      "Chaplin"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#118",
+    "question": "Hogy hívják a Csillagok háborúja kis termetű, zöld bőrű Jedi-mesterét?",
+    "options": [
+      "Obi-Wan Kenobi",
+      "Chewbacca",
+      "Yoda",
+      "Mace Windu"
+    ],
+    "correct": 2,
+    "explanation": "Yoda először A Birodalom visszavág (1980) című részben jelent meg.",
+    "topic": "művészet",
+    "accept": [
+      "Joda"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#119",
+    "question": "Melyik holland grafikus híres lehetetlen épületeiről és végtelen lépcsőiről?",
+    "options": [
+      "Escher",
+      "Mondrian",
+      "Magritte",
+      "Vasarely"
+    ],
+    "correct": 0,
+    "explanation": "Maurits Cornelis Escher grafikái gyakran játszanak a perspektívával és a végtelennel.",
+    "topic": "művészet",
+    "accept": [
+      "M. C. Escher",
+      "Maurits Cornelis Escher"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#120",
+    "question": "Melyik Miloš Forman-film szól Mozart és Salieri versengéséről?",
+    "options": [
+      "Amadeus",
+      "Hair",
+      "Valmont",
+      "Ragtime"
+    ],
+    "correct": 0,
+    "explanation": "Az Amadeus 1985-ben nyolc Oscar-díjat nyert.",
+    "topic": "művészet",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#121",
+    "question": "Hogyan nevezzük az egyiptomi, négyzetes alapú, gúlában végződő magas kőoszlopot?",
+    "options": [
+      "menhir",
+      "sztélé",
+      "pilon",
+      "obeliszk"
+    ],
+    "correct": 3,
+    "explanation": "Több egyiptomi obeliszk ma Rómában, Párizsban és Londonban áll.",
+    "topic": "művészet",
+    "accept": [
+      "obeliszkek"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#122",
+    "question": "Hogyan nevezik a japán virágrendezés művészetét?",
+    "options": [
+      "origami",
+      "bonszai",
+      "ikebana",
+      "kintsugi"
+    ],
+    "correct": 2,
+    "explanation": "Az ikebana a 15. században a buddhista oltárok díszítéséből fejlődött ki.",
+    "topic": "művészet",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#123",
+    "question": "Ki rendezte a Patyomkin páncélos című 1925-ös szovjet némafilmet?",
+    "options": [
+      "Eisenstein",
+      "Pudovkin",
+      "Vertov",
+      "Tarkovszkij"
+    ],
+    "correct": 0,
+    "explanation": "Szergej Eisenstein filmjének odesszai lépcsőjelenete a filmtörténet egyik legtöbbet idézett jelenete.",
+    "topic": "művészet",
+    "accept": [
+      "Szergej Eisenstein",
+      "Sergei Eisenstein"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#124",
+    "question": "Mi Charles Foster Kane utolsó szava az Aranypolgár című film elején?",
+    "options": [
+      "Xanadu",
+      "Susan",
+      "Mother",
+      "Rosebud"
+    ],
+    "correct": 3,
+    "explanation": "Orson Welles 1941-es filmjében a riporter a szó jelentését kutatja: egy gyermekkori szánkó neve volt.",
+    "topic": "művészet",
+    "accept": [
+      "Rózsabimbó"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#125",
+    "question": "Melyik firenzei képtárban látható Botticelli Vénusz születése című festménye?",
+    "options": [
+      "Pitti-palota",
+      "Louvre",
+      "Prado",
+      "Uffizi"
+    ],
+    "correct": 3,
+    "explanation": "Az Uffizi épületét eredetileg a Mediciek hivatalainak (uffici) építették.",
+    "topic": "művészet",
+    "accept": [
+      "Uffizi Képtár",
+      "Galleria degli Uffizi"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#126",
+    "question": "Melyik iráni városban áll az Imám-mecset és a világörökség részét képező Naghs-e Dzsahán tér?",
+    "options": [
+      "Iszfahán",
+      "Teherán",
+      "Siráz",
+      "Tebriz"
+    ],
+    "correct": 0,
+    "explanation": "Iszfahán I. Abbász sah idején, 1598-tól volt a Szafavida Perzsia fővárosa.",
+    "topic": "művészet",
+    "difficulty": "nehéz",
+    "accept": [
+      "Isfahan",
+      "Eszfahán"
+    ]
   }
 ]

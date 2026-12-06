@@ -1123,5 +1123,74 @@
       "Lancelot du Lac"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "irodalom#78",
+    "question": "Melyik mesehős talál egy csodalámpát, amelyből dzsinn száll ki?",
+    "options": [
+      "Szindbád",
+      "Aladdin",
+      "Ali baba",
+      "Haszan"
+    ],
+    "correct": 1,
+    "explanation": "Aladdin története az Ezeregyéjszaka meséi között vált ismertté; a Disney 1992-ben rajzfilmet készített belőle.",
+    "topic": "irodalom",
+    "accept": [
+      "Aladin"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#79",
+    "question": "Melyik Homérosznak tulajdonított eposz szól Trója ostromáról és Akhilleusz haragjáról?",
+    "options": [
+      "Odüsszeia",
+      "Aeneis",
+      "Argonautika",
+      "Iliász"
+    ],
+    "correct": 3,
+    "explanation": "Az Iliász a trójai háború tizedik évének néhány hetét beszéli el.",
+    "topic": "irodalom",
+    "accept": [
+      "Ilias",
+      "Iliasz"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "irodalom#80",
+    "question": "Mi a neve Artúr király legendás kardjának?",
+    "options": [
+      "Excalibur",
+      "Durendal",
+      "Joyeuse",
+      "Gram"
+    ],
+    "correct": 0,
+    "explanation": "A monda egyik változata szerint a kardot a Tó Úrnője adta Artúrnak.",
+    "topic": "irodalom",
+    "accept": [
+      "Escalibur"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "irodalom#81",
+    "question": "Mi a címe Morus Tamás 1516-os művének, amely egy eszményi szigetállamot ír le?",
+    "options": [
+      "Napváros",
+      "Új Atlantisz",
+      "Erewhon",
+      "Utópia"
+    ],
+    "correct": 3,
+    "explanation": "Az utópia szó görögül nem létező helyet jelent; Morus alkotta meg.",
+    "topic": "irodalom",
+    "accept": [
+      "Utopia"
+    ],
+    "difficulty": "közepes"
   }
 ]

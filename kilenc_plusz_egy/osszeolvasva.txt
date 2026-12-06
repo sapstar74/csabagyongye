@@ -584,3 +584,207 @@
 @idióta_szavak#24 | Melyik jamaikai eredetű vallási mozgalom híve volt Bob Marley?
 @zászlórészlet_nehéz#7 | Melyik ország zászlajából származik ez a részlet?
 + Melyik évben nyílt meg a budapesti Fővárosi Állat- és Növénykert elődje? | 1866
+
+# ov-locomotiv | LOCOMOTIV
+@becenevek#38 | Magyar-német kettős identitású zeneszerző, a zongorajáték legnagyobb mestere. Kit neveztek 'a Zongorakirály'-nak és 'a Virtuóz'-nak?
+@magyar történelem#94
+@természettudomány#166
+@mitológia#115
+@művészet#66
+@vallás és egyháztörténet#102
+@csaták#71 | Melyik csatához kapcsolódik ez a kép (tengeri csata 19. századi festményen)?
+@világtörténelem#236
+@zászlórészlet_nehéz#75 | Melyik ország zászlajából származik ez a részlet?
++ Melyik zenekarból vált ki Presser Gábor, mielőtt 1971-ben megalapította a kirakott együttest? | Omega | Omega együttes
+
+# ov-scorpions | SCORPIONS
+@művészet#115
+@világtörténelem#233
+@állatok#55
+@vallás és egyháztörténet#112
+@biológia#58
+@természettudomány#146
+@mitológia#113
+@építészek#41 | Ki tervezte ezt az épületet (Torre Glòries (korábban Torre Agbar), Barcelona, 2005)?
+@híres magyarok#65 | Magyar és az Osztrák-Magyar Monarchia első női pilótája. 1912-ben Bécsújhelyen letette a pilótavizsgát, 21 évesen. A budapesti repülőverseny ihlette el a repülés iránti szenvedélyét. Ki ő?
++ Melyik német városban alakult a kirakott zenekar 1965-ben? | Hannover | Hannover
+
+# ov-inception | INCEPTION
+@irodalom#79
+@vallás és egyháztörténet#109
+@művészet#117
+@biológia#74
+@mitológia#27 | Ki a trójai háború kirobbantója (trójai királyfi, aki választotta Aphroditét a szépségversenyen)?
+@festmények#62 | Ki festette ezt a képet? | Toulouse-Lautrec
+@állatok#58
+@sport#62
+@zászlórészlet_nehéz#65 | Melyik ország zászlajából származik ez a részlet?
++ Melyik Édith Piaf-dal szolgál a kirakott filmben az álomszintek közötti ébresztőjelként? | Non, je ne regrette rien | Je ne regrette rien; Nem bánok semmit
+
+# ov-spiderman | SPIDERMAN
+@művészet#116
+@becenevek#82 | Alföldi témákat feldolgozó forradalmi költő, az 1848-as forradalom szimbóluma. Kit neveztek 'a Nemzet Költőjé'-nek?
+@világtörténelem#231
+@regények#106
+@irodalom#80
+@természettudomány#159
+@csaták#101 | Melyik csatához kapcsolódik ez a kép (brit gyalogság a sivatagban)?
+@zászlórészlet_nehéz#136 | Melyik ország zászlajából származik ez a részlet?
+@építészek#7 | Ki tervezte ezt az épületet (Brazíliavárosi katedrális, Brazíliaváros, 1970)?
++ Melyik rajzoló alkotta meg Stan Lee-vel közösen a kirakott hőst 1962-ben? | Steve Ditko | Ditko
+
+# ov-hofeherke | HÓFEHÉRKE
+@állatok#57
+@természettudomány#151
+@irodalom#18
+@művészet#119
+@politika#0
+@regények#149
+@biológia#77
+@magyar_festmenyek#36 | Ki festette ezt a képet? | Kondor
+@mitológia#112
++ Melyik évben mutatták be a Disney első egész estés rajzfilmjét, amelynek a kirakott alak a címszereplője? | 1937
+
+# ov-woodstock | WOODSTOCK
+@sport#59
+@mitológia#25 | Ki a görög mitológiában a legendás zenész és költő (aki lement az alvilágba, hogy visszahozza feleségét)?
+@művészet#111
+@tudósok#0
+@vallás és egyháztörténet#16
+@világtörténelem#202
+@természettudomány#163
+@idióta_szavak#18
+@építészek#33 | Ki tervezte ezt az épületet (Kultúrpalota, Marosvásárhely, 1913)?
++ Melyik New York állambeli településen, Max Yasgur farmján rendezték valójában a kirakott fesztivált? | Bethel | Bethel, New York
+
+# ov-atahualpa | ATAHUALPA
+@tudósok#49
+@természettudomány#156
+@irodalom#78
+@mitológia#58 | Ki az északi mitológiában a halál istennője (a halottak istennője, Loki lánya, aki az alvilágban uralkodik)?
+@művészet#125
+@világtörténelem#234
+@építészek#49 | Ki tervezte ezt az épületet (Zsidó Múzeum (Libeskind-épület), Berlin, 2001)?
+@becenevek#76 | Indulatos, de bátor honvéd tábornok az 1848–49-es szabadságharcban. Kit neveztek 'a Heves Vérű Tábornok'-nak?
+@zászlórészlet_nehéz#137 | Melyik ország zászlajából származik ez a részlet?
++ Melyik andoki városban ejtette foglyul Francisco Pizarro a kirakott uralkodót 1532-ben? | Cajamarca | Kahamarka; Cajamarcában
+
+# ov-konfuciusz | KONFUCIUSZ
+@híres magyarok#59 | Magyar író, a Sorstalanság című regényéért kapott irodalmi Nobel-díjat. A Holokauszt irodalmi feldolgozásának egyik legnagyobb alakja. Ki ő?
+@mitológia#100
+@sport#57
+@művészet#41
+@természettudomány#160
+@becenevek#44 | Magyar születésű fotográfus, aki külföldön vált világhírűvé, eredeti neve Friedmann Endre. Kit neveztek 'a Leghíresebb Hadifotós'-nak?
+@biológia#76
+@zászlórészlet_nehéz#113 | Melyik ország zászlajából származik ez a részlet?
+@építészek#32 | Ki tervezte ezt az épületet (Hotel Budapest (Körszálló), Budapest, 1967)?
++ Melyik ókori kínai államban született a kirakott gondolkodó? | Lu | Lu állam
+
+# ov-antarktisz | ANTARKTISZ
+@állatok#54
+@regények#179
+@világtörténelem#232
+@művészet#120
+@becenevek#112 | Francia forradalmi vezető, a jakobinusok és a Közjóléti Bizottság meghatározó alakja, a jakobinus terror irányítója. Kit neveztek 'a Megvesztegethetetlen'-nek?
+@vallás és egyháztörténet#33
+@felfedezők#35
+@természettudomány#162
+@csaták#107 | Melyik csatához kapcsolódik ez a kép (szovjet ágyú tüzel egy romvárosban, 1942 novemberében)?
++ Melyik kutatóállomáson mérték 1983-ban a Föld valaha mért legalacsonyabb levegő-hőmérsékletét (−89,2 °C) a kirakott helyen? | Vosztok | Vostok; Vosztok-állomás
+
+# ov-montezuma | MONTEZUMA
+@festmények#8 | Ki festette ezt a képet? | Monet
+@természettudomány#152
+@művészet#112
+@mitológia#21 | Ki Akhilleusz anyja (tengeri istennő, aki fiát a Stüx folyóba mártotta, hogy halhatatlanná tegye)?
+@vallás és egyháztörténet#111
+@becenevek#65 | Magyar költő és hadvezér, a Szigeti veszedelem szerzője. Kit neveztek 'a Hadtudós'-nak és 'Mars és Pallas fiá'-nak?
+@idióta_szavak#37 | Milyen néven vált ismertté Theodore „Ted” Kaczynski, az egyetemeknek és légitársaságoknak levélbombákat küldő amerikai merénylő?
+@híres magyarok#30 | Magyar bíboros és esztergomi érsek. A kommunista rezsim egyik legkiemelkedőbb ellenállója, éveket töltött börtönben és az amerikai nagykövetségen menedékben. Ki ő?
+@zászlórészlet_nehéz#130 | Melyik ország zászlajából származik ez a részlet?
++ Mi volt a neve a kirakott uralkodó tóparti fővárosának, a mai Mexikóváros elődjének? | Tenochtitlan | Tenochtitlán; Tenocstitlan; Tenocstitlán
+
+# ov-aerosmith | AEROSMITH
+@vallás és egyháztörténet#108
+@regények#70
+@állatok#56
+@tudósok#51
+@mitológia#73 | Mi az északi mitológiában Odin lovának neve (nyolclábú ló, Loki fia)?
+@festmények#28 | Ki festette ezt a képet? | Manet
+@művészet#122
+@zászlórészlet_nehéz#73 | Melyik ország zászlajából származik ez a részlet?
+@építészek#74
++ Melyik hiphopcsapattal vette fel újra a kirakott zenekar 1986-ban a Walk This Way című dalát? | Run-DMC | Run DMC; RunDMC
+
+# ov-leningrad | LENINGRÁD
+@mitológia#53 | Ki az északi mitológiában a csalárdság istene (a trükkös isten, aki gyakran bajt okoz az isteneknek)?
+@magyar történelem#95
+@természettudomány#153
+@világtörténelem#228
+@regények#181
+@festmények#57 | Ki festette ezt a képet? | Gauguin
+@tudósok#53
+@vallás és egyháztörténet#113
+@csaták#116 | Melyik csatához kapcsolódik ez a kép (zászlót tűznek ki egy francia erődítményre)?
++ Melyik zeneszerző 7. szimfóniája kapta a kirakott város nevét? | Sosztakovics | Dmitrij Sosztakovics; Shostakovich; Sostakovics
+
+# ov-szamarkand | SZAMARKAND
+@becenevek#28 | Grúz származású szovjet diktátor, Rákosi Mátyás példaképe, a szovjet befolyás forrása. Kit neveztek 'a Népek Atyja' (propaganda) és 'a Vörös Cár' néven?
+@sport#56
+@mitológia#102
+@vallás és egyháztörténet#104
+@biológia#75
+@művészet#54
+@zászlórészlet_nehéz#118 | Melyik ország zászlajából származik ez a részlet?
+@természettudomány#58
+@felfedezők#4
++ Melyik közép-ázsiai hódító tette birodalma fővárosává a kirakott várost a 14. század végén? | Timur Lenk | Timur; Tamerlán; Timúr Lenk; Temür
+
+# ov-jeruzsalem | JERUZSÁLEM
+@mitológia#34 | Ki a római mitológiában a főisten (az ég és mennydörgés ura, Zeus megfelelője)?
+@művészet#114
+@vallás és egyháztörténet#110
+@irodalom#81
+@becenevek#54 | Magyar király, aki sokat utazott Európában és összehívta a konstanzi zsinatot. Kit neveztek 'a Luxemburgi'-nak és 'a Zarándok király'-nak?
+@természettudomány#161
+@zászlórészlet_nehéz#91 | Melyik ország zászlajából származik ez a részlet?
+@világtörténelem#237
+@festmények#71 | Ki festette ezt a képet? | Munch
++ Melyik római császár építtette újjá a kirakott várost Aelia Capitolina néven? | Hadrianus | Hadrianusz; Hadrian
+
+# ov-fibonacci | FIBONACCI
+@regények#180
+@vallás és egyháztörténet#114
+@festmények#5 | Ki festette ezt a képet? | Botticelli
+@becenevek#13 | Firenzei származású hadvezér, Zsigmond király temesi ispánja, a déli végvárvonal kiépítője. Kit neveztek 'a Törökverő Ispán'-nak, más néven 'Pipo da Ozorá'-nak?
+@tudósok#47
+@mitológia#7 | Ki a görög mitológiában a vadászat istennője (a vadász istennő, ikerhúga Apollónnak)?
+@felfedezők#43 |  | Cape Cod
+@csaták#33 | Melyik csatához kapcsolódik ez a kép (fametszet a Thuróczy-krónikából)?
+@művészet#126
++ Melyik 1202-ben írt könyvében ismertette a kirakott matematikus az arab számokat Európával? | Liber Abaci | Liber Abbaci; Abakusz könyve
+
+# ov-reykjavik | REYKJAVÍK
+@sport#53
+@természettudomány#142
+@művészet#118
+@festmények#24 | Ki festette ezt a képet? | Kahlo
+@becenevek#77 | Latin nyelvű reneszánsz költő, Mátyás király udvarának dísze. Kit neveztek 'az Első Magyar Humanistá'-nak?
+@tudósok#50
+@irodalom#32
+@mitológia#114
+@felfedezők#38
++ Melyik amerikai sakkozó hódította el a világbajnoki címet a kirakott városban 1972-ben? | Bobby Fischer | Fischer; Robert Fischer
+
+# ov-patagonia | PATAGÓNIA
+@politika#21
+@művészet#110
+@irodalom#72
+@természettudomány#158
+@híres magyarok#11 | Magyar származású brit fizikus, a holográfia feltalálója. 1971-ben fizikai Nobel-díjat kapott a holografikus eljárás kidolgozásáért. Ki ő?
+@regények#182
+@vallás és egyháztörténet#94
+@sport#61
+@zászlórészlet_nehéz#108 | Melyik ország zászlajából származik ez a részlet?
++ Melyik felfedező expedíciója nevezte el óriásnak hitt őslakóit patagónoknak 1520-ban? | Magellán | Magellán Ferdinánd; Magalhães; Fernão de Magalhães; Magellan

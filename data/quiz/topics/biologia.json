@@ -980,5 +980,74 @@
     "explanation": "A napraforgó Magyarország egyik legfontosabb olajnövénye.",
     "topic": "biológia",
     "difficulty": "könnyű"
+  },
+  {
+    "id": "biológia#74",
+    "question": "Hogyan nevezzük a biokémiai reakciókat gyorsító fehérjéket?",
+    "options": [
+      "enzimek",
+      "hormonok",
+      "vitaminok",
+      "antitestek"
+    ],
+    "correct": 0,
+    "explanation": "Az enzimek biokatalizátorok; maguk nem alakulnak át a reakcióban.",
+    "topic": "biológia",
+    "accept": [
+      "enzim"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "biológia#75",
+    "question": "Mi a szem ideghártyájának latin eredetű neve, ahol a fényérzékelő sejtek ülnek?",
+    "options": [
+      "retina",
+      "szaruhártya",
+      "szivárványhártya",
+      "érhártya"
+    ],
+    "correct": 0,
+    "explanation": "A retinában lévő csapok a színlátásért, a pálcikák a gyenge fényben látásért felelnek.",
+    "topic": "biológia",
+    "accept": [
+      "ideghártya"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "biológia#76",
+    "question": "Hogyan nevezik összefoglaló néven a vérben keringő ellenanyagokat (antitesteket)?",
+    "options": [
+      "interferonok",
+      "hisztaminok",
+      "leukociták",
+      "immunglobulinok"
+    ],
+    "correct": 3,
+    "explanation": "Az immunglobulinoknak öt fő osztálya van: IgG, IgA, IgM, IgD és IgE.",
+    "topic": "biológia",
+    "accept": [
+      "immunglobulin",
+      "immunoglobulin"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "biológia#77",
+    "question": "Melyik sejtalkotóban zajlik a fehérjeszintézis?",
+    "options": [
+      "mitokondrium",
+      "riboszóma",
+      "Golgi-készülék",
+      "lizoszóma"
+    ],
+    "correct": 1,
+    "explanation": "A riboszóma az mRNS alapján fűzi össze az aminosavakat.",
+    "topic": "biológia",
+    "accept": [
+      "riboszómák"
+    ],
+    "difficulty": "nehéz"
   }
 ]

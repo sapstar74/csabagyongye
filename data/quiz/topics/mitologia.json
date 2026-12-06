@@ -1684,5 +1684,118 @@
       "Iduna"
     ],
     "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#110",
+    "question": "Melyik hegy volt a görög mitológiában az istenek lakóhelye?",
+    "options": [
+      "Olümposz",
+      "Parnasszosz",
+      "Ida",
+      "Athosz"
+    ],
+    "correct": 0,
+    "explanation": "Az Olümposz Görögország legmagasabb hegye (2918 m).",
+    "topic": "mitológia",
+    "sub": "gorog_istenek",
+    "accept": [
+      "Olimposz",
+      "Olympos",
+      "Olümposzi"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "mitológia#111",
+    "question": "Hogyan nevezzük a homlokán egyetlen csavart szarvat viselő mesebeli lovat?",
+    "options": [
+      "pegazus",
+      "kentaur",
+      "unikornis",
+      "griff"
+    ],
+    "correct": 2,
+    "explanation": "Az unikornis (egyszarvú) Skócia nemzeti állata.",
+    "topic": "mitológia",
+    "accept": [
+      "egyszarvú"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "mitológia#112",
+    "question": "Melyik nimfa sorvadt el viszonzatlan szerelmében Narcissus iránt, úgyhogy csak a hangja maradt meg?",
+    "options": [
+      "Daphné",
+      "Ekhó",
+      "Kalüpszó",
+      "Ariadné"
+    ],
+    "correct": 1,
+    "explanation": "Ekhó nevéből ered a visszhang görög eredetű megnevezése.",
+    "topic": "mitológia",
+    "sub": "gorog_mondak",
+    "accept": [
+      "Echo",
+      "Ékhó"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#113",
+    "question": "Ki fejtette meg a thébai Szfinx rejtvényét, majd tudtán kívül apját megölve anyját vette feleségül?",
+    "options": [
+      "Kreón",
+      "Oidipusz",
+      "Laiosz",
+      "Teiresziasz"
+    ],
+    "correct": 1,
+    "explanation": "Oidipusz történetét Szophoklész tragédiája tette halhatatlanná.",
+    "topic": "mitológia",
+    "sub": "gorog_mondak",
+    "accept": [
+      "Ödipusz",
+      "Oedipus",
+      "Oidipus"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#114",
+    "question": "Melyik egyiptomi istennő gyűjtötte össze és támasztotta fel férje, Ozirisz feldarabolt testét?",
+    "options": [
+      "Nephthüsz",
+      "Hathor",
+      "Szekhmet",
+      "Ízisz"
+    ],
+    "correct": 3,
+    "explanation": "Ízisz és Ozirisz fia Hórusz, a fáraók védőistene.",
+    "topic": "mitológia",
+    "accept": [
+      "Isis",
+      "Izisz"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "mitológia#115",
+    "question": "Melyik görög mitológiai vadászról kapta nevét az a csillagkép, amelynek övét három fényes csillag alkotja?",
+    "options": [
+      "Perszeusz",
+      "Herkules",
+      "Bootész",
+      "Orion"
+    ],
+    "correct": 3,
+    "explanation": "Az Orion-öv három csillaga az Alnitak, az Alnilam és a Mintaka.",
+    "topic": "mitológia",
+    "sub": "gorog_mondak",
+    "accept": [
+      "Órion",
+      "Orión"
+    ],
+    "difficulty": "közepes"
   }
 ]

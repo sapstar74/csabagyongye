@@ -745,5 +745,123 @@
       "rögby"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "sport#56",
+    "question": "Melyik városban rendezték az első újkori olimpiai játékokat 1896-ban?",
+    "options": [
+      "Párizs",
+      "London",
+      "Olümpia",
+      "Athén"
+    ],
+    "correct": 3,
+    "explanation": "Az első újkori olimpiát Pierre de Coubertin kezdeményezésére Athénban tartották.",
+    "topic": "sport",
+    "accept": [
+      "Athen",
+      "Athens"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#57",
+    "question": "Melyik spanyol teniszező nyerte meg tizennégyszer a Roland Garrost?",
+    "options": [
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "David Ferrer",
+      "Novak Djokovic"
+    ],
+    "correct": 1,
+    "explanation": "Nadalt salakon nyújtott teljesítménye miatt „a salak királyának” nevezték.",
+    "topic": "sport",
+    "accept": [
+      "Nadal"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#58",
+    "question": "Melyik portugál labdarúgót ismerik CR7 becenéven?",
+    "options": [
+      "Luís Figo",
+      "Cristiano Ronaldo",
+      "Eusébio",
+      "Nani"
+    ],
+    "correct": 1,
+    "explanation": "Ronaldo ötszörös aranylabdás; a CR7 a nevéből és mezszámából áll össze.",
+    "topic": "sport",
+    "accept": [
+      "Ronaldo"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#59",
+    "question": "Melyik londoni teniszbajnokságon kötelező a fehér öltözék, és füves pályán játszanak?",
+    "options": [
+      "Wimbledon",
+      "US Open",
+      "Roland Garros",
+      "Australian Open"
+    ],
+    "correct": 0,
+    "explanation": "Wimbledon a legrégebbi teniszverseny, 1877 óta rendezik.",
+    "topic": "sport",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "sport#60",
+    "question": "Melyik párizsi Grand Slam-teniszversenyt játsszák salakos pályán?",
+    "options": [
+      "Wimbledon",
+      "Roland Garros",
+      "US Open",
+      "Australian Open"
+    ],
+    "correct": 1,
+    "explanation": "A tornát egy francia első világháborús pilótáról nevezték el.",
+    "topic": "sport",
+    "accept": [
+      "Roland-Garros",
+      "French Open"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "sport#61",
+    "question": "Melyik amerikai város oválpályáján rendezik minden májusban az Indy 500 autóversenyt?",
+    "options": [
+      "Indianapolis",
+      "Daytona",
+      "Detroit",
+      "Le Mans"
+    ],
+    "correct": 0,
+    "explanation": "Az Indianapolisi 500 mérföldes versenyt 1911 óta rendezik.",
+    "topic": "sport",
+    "accept": [
+      "Indianapolisz"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "sport#62",
+    "question": "Melyik amerikai atléta nyert négy aranyérmet az 1936-os berlini olimpián?",
+    "options": [
+      "Carl Lewis",
+      "Jesse Owens",
+      "Jim Thorpe",
+      "Ralph Metcalfe"
+    ],
+    "correct": 1,
+    "explanation": "Owens 100 és 200 méteren, távolugrásban és a 4×100-as váltóval nyert.",
+    "topic": "sport",
+    "accept": [
+      "Owens"
+    ],
+    "difficulty": "nehéz"
   }
 ]

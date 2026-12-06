@@ -2329,5 +2329,89 @@
       "Lev Nyikolajevics Tolsztoj"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "regények#178",
+    "question": "Melyik kislány esik le egy nyúlüregen Lewis Carroll regényében?",
+    "options": [
+      "Alice",
+      "Dorothy",
+      "Wendy",
+      "Heidi"
+    ],
+    "correct": 0,
+    "explanation": "Az Alice Csodaországban 1865-ben jelent meg; Alice a Fehér Nyulat követi a lyukba.",
+    "topic": "regények",
+    "accept": [
+      "Aliz"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "regények#179",
+    "question": "Ki A Pál utcai fiúk egyetlen közlegénye, aki tüdőgyulladásban hal meg?",
+    "options": [
+      "Nemecsek Ernő",
+      "Boka János",
+      "Áts Feri",
+      "Geréb Dezső"
+    ],
+    "correct": 0,
+    "explanation": "Molnár Ferenc 1906-os regényében Nemecsek a grund védelmében esik betegségbe.",
+    "topic": "regények",
+    "accept": [
+      "Nemecsek"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "regények#180",
+    "question": "Melyik doktor kelt életre egy testrészekből összerakott lényt Mary Shelley regényében?",
+    "options": [
+      "Jekyll",
+      "Frankenstein",
+      "Moreau",
+      "Faustus"
+    ],
+    "correct": 1,
+    "explanation": "A regény 1818-ban jelent meg; a teremtménynek nincs neve, csak a doktornak.",
+    "topic": "regények",
+    "accept": [
+      "Victor Frankenstein",
+      "Frankenstein doktor"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "regények#181",
+    "question": "Melyik varázslatos országba jutnak a gyerekek egy ruhásszekrényen át C. S. Lewis regényében?",
+    "options": [
+      "Óz",
+      "Narnia",
+      "Sohaország",
+      "Középfölde"
+    ],
+    "correct": 1,
+    "explanation": "Az Oroszlán, a boszorkány és a ruhásszekrény 1950-ben jelent meg.",
+    "topic": "regények",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "regények#182",
+    "question": "Melyik csodaországba repíti a forgószél Dorothyt és Totót L. Frank Baum regényében?",
+    "options": [
+      "Narnia",
+      "Csodaország",
+      "Óz",
+      "Sohaország"
+    ],
+    "correct": 2,
+    "explanation": "Óz, a csodák csodája 1900-ban jelent meg; Dorothy Kansasből érkezik.",
+    "topic": "regények",
+    "accept": [
+      "Oz",
+      "Óz birodalma"
+    ],
+    "difficulty": "közepes"
   }
 ]

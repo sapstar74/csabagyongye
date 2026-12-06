@@ -1631,5 +1631,127 @@
     "explanation": "Az Opus Dei (Isten műve) 1982 óta személyi prelatúra a katolikus egyházban.",
     "topic": "vallás és egyháztörténet",
     "difficulty": "nehéz"
+  },
+  {
+    "id": "vallás és egyháztörténet#108",
+    "question": "Mi Isten arab neve, amelyet az iszlám hívei használnak?",
+    "options": [
+      "Jahve",
+      "Allah",
+      "Brahma",
+      "Elohim"
+    ],
+    "correct": 1,
+    "explanation": "Az Allah szó arabul egyszerűen Istent jelent; az arab keresztények is így nevezik Istent.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Alláh"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#109",
+    "question": "Ki építette a Biblia szerint a bárkát az özönvíz előtt?",
+    "options": [
+      "Noé",
+      "Mózes",
+      "Ábrahám",
+      "Jónás"
+    ],
+    "correct": 0,
+    "explanation": "Noé a bárkába családját és minden állatfajból egy-egy párt vitt.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Noe"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#110",
+    "question": "Melyik iszlám hónapban böjtölnek a muszlimok napkeltétől napnyugtáig?",
+    "options": [
+      "ramadán",
+      "sabán",
+      "muharram",
+      "radzsab"
+    ],
+    "correct": 0,
+    "explanation": "A ramadán az iszlám holdnaptár kilencedik hónapja.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "ramadan"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "vallás és egyháztörténet#111",
+    "question": "Mi a görög eredetű neve Mózes második könyvének, amely az Egyiptomból való kivonulást írja le?",
+    "options": [
+      "Genezis",
+      "Leviticus",
+      "Numeri",
+      "Exodus"
+    ],
+    "correct": 3,
+    "explanation": "Az Exodus jelentése kivonulás.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Exodusz",
+      "Kivonulás könyve"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#112",
+    "question": "Hogyan nevezik az imádkozás közben pergetett katolikus gyöngysort?",
+    "options": [
+      "szkapuláré",
+      "rózsafüzér",
+      "olvasó",
+      "medál"
+    ],
+    "correct": 1,
+    "explanation": "A rózsafüzér tízes szemcsoportjaival az Üdvözlégyeket számolják.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "rózsafűzér"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "vallás és egyháztörténet#113",
+    "question": "Hogyan nevezik a magyar egyházi hagyományban Jézus mennybemenetelének ünnepét?",
+    "options": [
+      "virágvasárnap",
+      "nagycsütörtök",
+      "pünkösdhétfő",
+      "áldozócsütörtök"
+    ],
+    "correct": 3,
+    "explanation": "Az ünnep a húsvét utáni negyvenedik napra, mindig csütörtökre esik.",
+    "topic": "vallás és egyháztörténet",
+    "accept": [
+      "Áldozócsütörtök",
+      "mennybemenetel"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "vallás és egyháztörténet#114",
+    "question": "Melyik világvallás szent könyve a Korán?",
+    "options": [
+      "kereszténység",
+      "judaizmus",
+      "buddhizmus",
+      "iszlám"
+    ],
+    "correct": 3,
+    "explanation": "Az iszlám hite szerint a Korán Mohamed prófétának kinyilatkoztatott isteni szó.",
+    "topic": "vallás és egyháztörténet",
+    "difficulty": "könnyű",
+    "accept": [
+      "Iszlám",
+      "muszlim vallás"
+    ]
   }
 ]

@@ -707,5 +707,110 @@
       "Thomas Alva Edison"
     ],
     "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#49",
+    "question": "Milyen gyümölcs lehullása adta a legenda szerint Isaac Newtonnak a gravitáció ötletét?",
+    "options": [
+      "körte",
+      "szilva",
+      "kókuszdió",
+      "alma"
+    ],
+    "correct": 3,
+    "explanation": "Newton maga mesélte el idős korában az almás történetet, de a fej koppanása már későbbi színezet.",
+    "topic": "tudósok",
+    "accept": [
+      "almát"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "tudósok#50",
+    "question": "Melyik olasz tudósról nevezték el az egy mólnyi anyagban lévő részecskék számát?",
+    "options": [
+      "Galvani",
+      "Volta",
+      "Avogadro",
+      "Fermi"
+    ],
+    "correct": 2,
+    "explanation": "Az Avogadro-állandó értéke körülbelül 6,022·10²³.",
+    "topic": "tudósok",
+    "accept": [
+      "Amedeo Avogadro"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#51",
+    "question": "Ki vezette a Manhattan-terv Los Alamos-i laboratóriumát, az „atombomba atyja”?",
+    "options": [
+      "Fermi",
+      "Teller Ede",
+      "Szilárd Leó",
+      "Oppenheimer"
+    ],
+    "correct": 3,
+    "explanation": "J. Robert Oppenheimer életéről 2023-ban Christopher Nolan készített filmet.",
+    "topic": "tudósok",
+    "accept": [
+      "Robert Oppenheimer",
+      "J. Robert Oppenheimer"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "tudósok#52",
+    "question": "Melyik magyar matematikusról kapta nevét a közös publikációk láncán alapuló szám a kutatók között?",
+    "options": [
+      "Lovász László",
+      "Erdős Pál",
+      "Riesz Frigyes",
+      "Fejér Lipót"
+    ],
+    "correct": 1,
+    "explanation": "Erdős Pál mintegy 1500 tudományos cikket írt, több mint 500 társszerzővel.",
+    "topic": "tudósok",
+    "accept": [
+      "Erdős"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "tudósok#53",
+    "question": "Ki fedezte fel 1895-ben az X-sugarakat, és kapta meg érte az első fizikai Nobel-díjat?",
+    "options": [
+      "Becquerel",
+      "Hertz",
+      "Lenard",
+      "Röntgen"
+    ],
+    "correct": 3,
+    "explanation": "Wilhelm Conrad Röntgen az első fizikai Nobel-díjat 1901-ben kapta.",
+    "topic": "tudósok",
+    "accept": [
+      "Wilhelm Röntgen",
+      "Wilhelm Conrad Röntgen"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "tudósok#54",
+    "question": "Melyik ókori görög tudós számította ki elsőként a Föld kerületét, árnyékok hosszát mérve?",
+    "options": [
+      "Ptolemaiosz",
+      "Eratoszthenész",
+      "Hipparkhosz",
+      "Arisztarkhosz"
+    ],
+    "correct": 1,
+    "explanation": "Eratoszthenész Alexandria és Szüéné között mért szögkülönbségből számolt.",
+    "topic": "tudósok",
+    "accept": [
+      "Eratosthenes",
+      "Eratoszthenesz"
+    ],
+    "difficulty": "nehéz"
   }
 ]

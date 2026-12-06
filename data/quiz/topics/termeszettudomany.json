@@ -1992,5 +1992,289 @@
       "Rila hegység"
     ],
     "difficulty": "nehéz"
+  },
+  {
+    "id": "természettudomány#150",
+    "question": "Melyik kontinensen terül el a Szahara?",
+    "options": [
+      "Ázsia",
+      "Afrika",
+      "Ausztrália",
+      "Dél-Amerika"
+    ],
+    "correct": 1,
+    "explanation": "A Szahara a világ legnagyobb forró sivataga, Észak-Afrika nagy részét borítja.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#151",
+    "question": "Melyik gáz rétege véd a sztratoszférában a Nap ultraibolya sugárzásától?",
+    "options": [
+      "nitrogén",
+      "szén-dioxid",
+      "ózon",
+      "hélium"
+    ],
+    "correct": 2,
+    "explanation": "Az ózonréteg a káros UV-B sugárzás nagy részét elnyeli.",
+    "topic": "természettudomány",
+    "accept": [
+      "ózonréteg"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#152",
+    "question": "Mi Kanada fővárosa?",
+    "options": [
+      "Toronto",
+      "Montréal",
+      "Vancouver",
+      "Ottawa"
+    ],
+    "correct": 3,
+    "explanation": "Ottawát Viktória királynő jelölte ki fővárosnak 1857-ben.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#153",
+    "question": "Melyik amerikai város kikötőjében áll a Szabadság-szobor?",
+    "options": [
+      "Boston",
+      "Washington",
+      "Philadelphia",
+      "New York"
+    ],
+    "correct": 3,
+    "explanation": "A szobrot Franciaország ajándékozta az Egyesült Államoknak 1886-ban.",
+    "topic": "természettudomány",
+    "accept": [
+      "New York City",
+      "NYC"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#154",
+    "question": "Mi Japán legmagasabb hegye, egy szabályos kúp alakú vulkán?",
+    "options": [
+      "Aszo",
+      "Kilimandzsáró",
+      "Fudzsi",
+      "Vezúv"
+    ],
+    "correct": 2,
+    "explanation": "A Fudzsi 3776 méter magas; 1707-ben tört ki utoljára.",
+    "topic": "természettudomány",
+    "accept": [
+      "Fuji",
+      "Fudzsijama",
+      "Fuji-hegy"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#155",
+    "question": "Melyik ország híres tulipánmezőiről, szélmalmairól és gátjairól?",
+    "options": [
+      "Belgium",
+      "Dánia",
+      "Svájc",
+      "Hollandia"
+    ],
+    "correct": 3,
+    "explanation": "Hollandia területének mintegy negyede tengerszint alatt fekszik.",
+    "topic": "természettudomány",
+    "accept": [
+      "Németalföld"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#156",
+    "question": "Melyik folyó folyik át Londonon?",
+    "options": [
+      "Temze",
+      "Szajna",
+      "Severn",
+      "Avon"
+    ],
+    "correct": 0,
+    "explanation": "A Temze Anglia leghosszabb folyója; Londonnál már érződik rajta az árapály.",
+    "topic": "természettudomány",
+    "accept": [
+      "Thames"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#157",
+    "question": "Melyik hegység választja el Európát és Ázsiát Oroszország területén?",
+    "options": [
+      "Kaukázus",
+      "Urál",
+      "Altaj",
+      "Kárpátok"
+    ],
+    "correct": 1,
+    "explanation": "Az Urál mintegy 2500 km hosszan húzódik észak–déli irányban.",
+    "topic": "természettudomány",
+    "accept": [
+      "Ural",
+      "Urál-hegység"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "természettudomány#158",
+    "question": "Melyik a Föld leghosszabb szárazföldi hegyvonulata, Dél-Amerika nyugati részén?",
+    "options": [
+      "Sziklás-hegység",
+      "Himalája",
+      "Atlasz",
+      "Andok"
+    ],
+    "correct": 3,
+    "explanation": "Az Andok mintegy 7000 km hosszú; legmagasabb csúcsa az Aconcagua.",
+    "topic": "természettudomány",
+    "accept": [
+      "Andes"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#159",
+    "question": "Melyik nyugat-európai nagy folyó partján fekszik Köln, Bonn és Bázel?",
+    "options": [
+      "Rajna",
+      "Duna",
+      "Majna",
+      "Elba"
+    ],
+    "correct": 0,
+    "explanation": "A Rajna a svájci Alpokban ered, és Hollandiában ömlik az Északi-tengerbe.",
+    "topic": "természettudomány",
+    "accept": [
+      "Rhein"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#160",
+    "question": "Melyik bolygó forgástengelye fekszik szinte a pályasíkjában, így „oldalán gurulva” kering?",
+    "options": [
+      "Neptunusz",
+      "Szaturnusz",
+      "Vénusz",
+      "Uránusz"
+    ],
+    "correct": 3,
+    "explanation": "Az Uránusz tengelyferdesége mintegy 98 fok.",
+    "topic": "természettudomány",
+    "accept": [
+      "Uranus"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#161",
+    "question": "Melyik kontinensen él a Föld népességének több mint a fele?",
+    "options": [
+      "Afrika",
+      "Európa",
+      "Ázsia",
+      "Amerika"
+    ],
+    "correct": 2,
+    "explanation": "Ázsiában él a világ népességének mintegy 60 százaléka.",
+    "topic": "természettudomány",
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#162",
+    "question": "Melyik vízesésrendszer fekszik Argentína és Brazília határán, közel Paraguayhoz?",
+    "options": [
+      "Iguazú",
+      "Angel-vízesés",
+      "Kaieteur",
+      "Viktória-vízesés"
+    ],
+    "correct": 0,
+    "explanation": "Az Iguazú-vízesés közel 3 km széles, mintegy 275 zuhatagból áll.",
+    "topic": "természettudomány",
+    "accept": [
+      "Iguazú-vízesés",
+      "Iguaçu",
+      "Iguazu"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "természettudomány#163",
+    "question": "Melyik afrikai folyó tűnik el a Kalahári peremén egy hatalmas belső deltában?",
+    "options": [
+      "Limpopo",
+      "Zambézi",
+      "Orange",
+      "Okavango"
+    ],
+    "correct": 3,
+    "explanation": "Az Okavango-delta 2014 óta a világörökség része.",
+    "topic": "természettudomány",
+    "accept": [
+      "Okavango-delta"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "természettudomány#164",
+    "question": "Mi Mongólia fővárosa?",
+    "options": [
+      "Asztana",
+      "Ulánbátor",
+      "Biskek",
+      "Hohhot"
+    ],
+    "correct": 1,
+    "explanation": "Ulánbátor a világ leghidegebb fővárosa; neve „vörös hőst” jelent.",
+    "topic": "természettudomány",
+    "accept": [
+      "Ulaanbaatar",
+      "Ulan Bator"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "természettudomány#165",
+    "question": "Melyik skót főváros várában őrzik a skót koronázási ékszereket?",
+    "options": [
+      "Edinburgh",
+      "Glasgow",
+      "Aberdeen",
+      "Stirling"
+    ],
+    "correct": 0,
+    "explanation": "Az edinburghi vár egy kialudt vulkán bazaltszikláján áll.",
+    "topic": "természettudomány",
+    "accept": [
+      "Edinburg"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "természettudomány#166",
+    "question": "Melyik francia riviérai városban osztják ki minden májusban az Arany Pálmát a filmfesztiválon?",
+    "options": [
+      "Nizza",
+      "Velence",
+      "Cannes",
+      "Monaco"
+    ],
+    "correct": 2,
+    "explanation": "A cannes-i fesztivált 1946 óta rendezik; az Arany Pálma 1955 óta a fődíj.",
+    "topic": "természettudomány",
+    "difficulty": "könnyű"
   }
 ]

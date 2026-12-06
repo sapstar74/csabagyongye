@@ -119,9 +119,26 @@ def load_names() -> dict[str, str]:
     return out
 
 
+PERSON_NOUNS = re.compile(r"\b(király|királynő|királyné|császár|cár|hadvezér|admirális|tábornok|teniszező|labdarúgó|futballista|"
+                          r"atléta|sportoló|úszó|versenyző|bokszoló|költő|író|írónő|festő|szobrász|építész|zeneszerző|"
+                          r"énekes|énekesnő|színész|színésznő|rendező|tudós|matematikus|fizikus|kémikus|csillagász|"
+                          r"feltaláló|felfedező|utazó|filozófus|politikus|elnök|elnöke|miniszterelnök|pápa|herceg|"
+                          r"hercegnő|fejedelem|fáraó|uralkodó|űrhajós|asztronauta|orvos|régész|humanista|grafikus|"
+                          r"detektív|nyomozó|kapitány|pilóta|államférfi|diktátor|forradalmár|szerzetes|püspök|érsek)\b",
+                          re.IGNORECASE)
+
+
 def is_person(question: str, topic: str) -> bool:
     if topic in PERSON_TOPICS:
         return True
+    m = re.match(r"\s*Melyik((?:\s+\S+){1,4})", question)      # „Melyik spanyol teniszező …”: a kérdezett szó személy
+    if m:
+        for tok in m.group(1).split():
+            w = tok.strip(",.;:–-—„”\"'()").lower()
+            if any(PERSON_NOUNS.fullmatch(x) for x in (w, w[:-1], w[:-2]) if x):   # tárgyrag: labdarúgót, királyt
+                return True
+            if re.search(r"(ban|ben|ból|ből|ba|be|nak|nek|val|vel|ról|ről|tól|től|hoz|hez|höz|on|en|ön)$", w) or w in ("egy", "az", "a"):
+                break                                                  # „Melyik drámában szerepel egy király” nem személyre kérdez
     return bool(re.search(r"(^|[.?!:]\s+|–\s*|\()(Ki|Kit|Kinek|Kitől|Kiről|Kivel|Kié|Kire|Kik)\b|\bki ő\?", question))
 
 
