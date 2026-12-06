@@ -15,7 +15,7 @@
   },
   {
     "id": "regények#1",
-    "question": "Melyik regényben három testvér (Aljosa, Dmitrij, Ivan) apjuk (Fjodor) meggyilkolásával kapcsolatos bűnügyben vesz részt, és a regény a hit, a kétség és a bűn témáit vizsgálja?",
+    "question": "Melyik Dosztojevszkij-regényben áll a középpontban egy apa (Fjodor) meggyilkolása, amelyben fiai – a hívő Aljosa, a szenvedélyes Dmitrij és a kételkedő Ivan – mind érintettek?",
     "options": [
       "A félkegyelmű",
       "A Karamazov testvérek",
@@ -43,7 +43,7 @@
   },
   {
     "id": "regények#3",
-    "question": "Melyik regényben egy szegény diák (Raskolnyikov) meggyilkolja egy öreg uzsorásnőt, majd bűntudatában szenved, és egy prostituált (Szonya) segít neki megbánásban?",
+    "question": "Melyik regényben öl meg egy szegény pétervári diák (Raskolnyikov) egy öreg uzsorásnőt, majd lelkiismerete gyötri, és egy prostituált (Szonya) segíti a vezekléshez?",
     "options": [
       "A Karamazov testvérek",
       "Feljegyzések az egérlyukból",
@@ -99,7 +99,7 @@
   },
   {
     "id": "regények#7",
-    "question": "Melyik regényben Napóleon háborúi alatt Oroszországban három nemesi család (Bezuhov, Bolkonszkij, Rosztov) sorsa játszódik, és a regény a háború és a béke, valamint az emberi sors témáit vizsgálja?",
+    "question": "Melyik regényben követjük a napóleoni korban három orosz nemesi család (Bezuhov, Bolkonszkij, Rosztov) sorsát Austerlitztől Moszkva felgyújtásáig?",
     "options": [
       "Anna Karenina",
       "Csendes Don",
@@ -127,7 +127,7 @@
   },
   {
     "id": "regények#9",
-    "question": "Melyik regényben egy árva fiú (Pip) titokzatos jótékonyaknak köszönhetően gentlemanné válik, de később rájön, hogy a vagyon forrása bűnös, és a regény a társadalmi mobilitás és a remények témáit vizsgálja?",
+    "question": "Melyik regényben válik egy árva kovácsinas (Pip) egy titokzatos pártfogó pénzéből úriemberré, majd kiderül, hogy a pénz egy szökött fegyenctől származik?",
     "options": [
       "Oliver Twist",
       "Két város regénye",
@@ -239,7 +239,7 @@
   },
   {
     "id": "regények#17",
-    "question": "Melyik regényben a 1920-as években egy titokzatos milliomos (Gatsby) próbálja visszaszerezni régi szerelmét (Daisy), de a regény az amerikai álom és a társadalmi osztályok témáit vizsgálja?",
+    "question": "Melyik regényben próbálja egy titokzatos Long Island-i milliomos fényűző partikkal visszahódítani régi szerelmét (Daisy) az 1920-as években, Nick Carraway elbeszélésében?",
     "options": [
       "Zabhegyező",
       "A nagy Gatsby",
@@ -267,7 +267,7 @@
   },
   {
     "id": "regények#19",
-    "question": "Melyik regényben egy fiú (Huck Finn) és egy szökött rabszolga (Jim) együtt utaznak a Mississippi folyón, és a regény a rabszolgaság és a szabadság témáit vizsgálja?",
+    "question": "Melyik regényben utazik tutajon a Mississippin egy csavargó fiú és egy szökött rabszolga (Jim), menekülve a fiú részeges apja elől?",
     "options": [
       "Huckleberry Finn kalandjai",
       "Az utolsó mohikán",
@@ -435,7 +435,7 @@
   },
   {
     "id": "regények#31",
-    "question": "Melyik regényben a Buendía család története játszódik a képzeletbeli Macondo városában, ahol a család hét nemzedéken keresztül él, és a regény a magány és a családi sors témáit vizsgálja?",
+    "question": "Melyik regényben a Buendía család hét nemzedékének története játszódik a képzeletbeli Macondo városában?",
     "options": [
       "Száz év magány",
       "Szerelem a kolera idején",
@@ -463,7 +463,7 @@
   },
   {
     "id": "regények#33",
-    "question": "Melyik műben Ádám és Éva Lucifer vezetésével az emberiség történetének különböző korszakait járja be, és a mű az emberi sors és a történelem értelmét vizsgálja?",
+    "question": "Melyik drámai költeményben járja be Ádám és Éva Lucifer vezetésével a történelem korszakait az egyiptomi fáraótól a falanszterig?",
     "options": [
       "Az ember tragédiája",
       "Faust",
@@ -631,7 +631,7 @@
   },
   {
     "id": "regények#45",
-    "question": "Melyik regényben egy andalúziai pásztor (Santiago) álmot lát egy kincsről, és útnak indul Egyiptomba, ahol egy alkimista tanítja meg a saját útja követésére?",
+    "question": "Melyik regényben indul útnak egy andalúziai pásztor (Santiago) egy visszatérő álom nyomán, hogy az egyiptomi piramisoknál kincset keressen?",
     "options": [
       "Sziddhárta",
       "A kis herceg",
@@ -673,7 +673,7 @@
   },
   {
     "id": "regények#48",
-    "question": "Melyik regény szereplői: Harry, Hermione és Ron?",
+    "question": "Melyik regény szereplői: Hermione, Ron, Hagrid és Mógus professzor?",
     "options": [
       "Harry Potter és a bölcsek köve",
       "A végtelen történet",
@@ -813,7 +813,7 @@
   },
   {
     "id": "regények#58",
-    "question": "Melyik regény szereplői: David, Agnes és Uriah?",
+    "question": "Melyik Dickens-regény szereplői: Agnes, Uriah Heep és Mr. Micawber?",
     "options": [
       "Oliver Twist",
       "David Copperfield",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "regények#84",
-    "question": "Melyik regény szereplői: Goriot, Eugène és Vautrin?",
+    "question": "Melyik Balzac-regény szereplői: Eugène de Rastignac, Vautrin és egy lányaiért mindenét feláldozó öreg tésztagyáros?",
     "options": [
       "Eugénie Grandet",
       "Goriot apó",
@@ -1219,7 +1219,7 @@
   },
   {
     "id": "regények#87",
-    "question": "Melyik regényben egy kisfiú bolygóról bolygóra utazik, majd a Szahara sivatagban egy lezuhant pilótának meséli el, mit tanult a felnőttekről?",
+    "question": "Melyik műben utazik egy aranyhajú gyermek bolygóról bolygóra, majd a Szaharában egy lezuhant pilótának meséli el, mit tanult a felnőttekről?",
     "options": [
       "A kis herceg",
       "A végtelen történet",
@@ -1401,7 +1401,7 @@
   },
   {
     "id": "regények#100",
-    "question": "Melyik mű szereplői: Doña Inés, Don Gonzalo és Don Luis Mejía?",
+    "question": "Melyik José Zorrilla-dráma szereplői: Inés, a Parancsnok (Gonzalo de Ulloa) és Ciutti szolga?",
     "options": [
       "Don Quijote",
       "Cyrano de Bergerac",
@@ -1415,7 +1415,7 @@
   },
   {
     "id": "regények#101",
-    "question": "Melyik spanyol drámában egy hírhedt csábító szerelme egy novícia (Doña Inés) iránt végül megváltja a lelkét?",
+    "question": "Melyik spanyol drámában váltja meg egy hírhedt sevillai csábító lelkét egy novícia (Inés) szerelme?",
     "options": [
       "Faust",
       "Cyrano de Bergerac",
@@ -1597,7 +1597,7 @@
   },
   {
     "id": "regények#114",
-    "question": "Melyik regény szereplői: Ivan Gyenyiszovics Suhov, Tyurin és Aljoska?",
+    "question": "Melyik kisregény szereplői: Suhov, Tyurin brigádvezető és Aljoska, a baptista?",
     "options": [
       "Ivan Gyenyiszovics egy napja",
       "Doktor Zsivágó",
@@ -1667,7 +1667,7 @@
   },
   {
     "id": "regények#119",
-    "question": "Melyik regényben egy német katona (Ernst Graeber) szabadságon találkozik Elisabeth-tel, és rövid idejük van a szerelemre a második világháború pusztítása közepette?",
+    "question": "Melyik Remarque-regényben tölti szabadságát egy német katona (Ernst Graeber) lebombázott szülővárosában, ahol beleszeret Elisabethbe?",
     "options": [
       "Ideje az életnek, ideje a halálnak",
       "Három bajtárs",
@@ -1737,7 +1737,7 @@
   },
   {
     "id": "regények#124",
-    "question": "Melyik mű szereplői: Roderick Usher, Madeline és a narrátor?",
+    "question": "Melyik Poe-mű szereplői: egy beteges úr (Roderick), ikertestvére (Madeline) és a látogatóba érkező narrátor?",
     "options": [
       "Az Usher-ház vége",
       "Drakula",
@@ -1779,7 +1779,7 @@
   },
   {
     "id": "regények#127",
-    "question": "Melyik regényben Becky Sharp és Amelia Sedley élete párhuzamosan játszódik a napóleoni háborúk idején, és a regény a társadalmi karrierizmus és a hiúság témáit vizsgálja?",
+    "question": "Melyik Thackeray-regényben fut párhuzamosan a törtető Becky Sharp és a jámbor Amelia Sedley élete a napóleoni háborúk idején?",
     "options": [
       "Büszkeség és balítélet",
       "Bovaryné",
@@ -2087,7 +2087,7 @@
   },
   {
     "id": "regények#149",
-    "question": "Melyik kötetben egy robotpszichológus (Susan Calvin) idéz fel robotokkal kapcsolatos eseteket, és itt fogalmazódik meg a robotika három törvénye?",
+    "question": "Melyik Asimov-kötetben idéz fel egy pszichológus (Susan Calvin) gépemberekkel kapcsolatos eseteket, és fogalmazódik meg benne Asimov három híres törvénye?",
     "options": [
       "Dűne",
       "Alapítvány",
@@ -2171,7 +2171,7 @@
   },
   {
     "id": "regények#155",
-    "question": "Melyik regényben egy öreg kubai halász (Santiago) 84 nap sikertelen halászat után óriási marlint fog, és a regény a kitartás és a méltóság témáit vizsgálja?",
+    "question": "Melyik Hemingway-kisregényben fog egy idős kubai férfi (Santiago) 84 sikertelen nap után óriási marlint, amelyet hazafelé felfalnak a cápák?",
     "options": [
       "Az öreg halász és a tenger",
       "Moby Dick",
@@ -2339,7 +2339,7 @@
   },
   {
     "id": "regények#167",
-    "question": "Melyik regényben egy szagérzékeny gyilkos (Jean-Baptiste Grenouille) a tökéletes parfüm megalkotásáért gyilkosságokat követ el, és a regény a szag és a szépség témáit vizsgálja?",
+    "question": "Melyik regényben követ el gyilkosságokat egy rendkívüli szaglású, de saját testszaggal nem rendelkező férfi (Jean-Baptiste Grenouille) a tökéletes illat megalkotásáért?",
     "options": [
       "A katedrális",
       "A rózsa neve",
@@ -2367,7 +2367,7 @@
   },
   {
     "id": "regények#169",
-    "question": "Melyik regényben egy teokratikus diktatúrában a termékeny nőket szolgálólányként használják, és Offred a regény narrátora a Gilead nevű államában?",
+    "question": "Melyik regényben használják egy teokratikus diktatúrában (Gilead) a termékeny nőket gyermekszülésre, és Offred a narrátor?",
     "options": [
       "A szolgálólány meséje",
       "Gépnarancs",
@@ -2395,7 +2395,7 @@
   },
   {
     "id": "regények#171",
-    "question": "Melyik regényben Florentino Ariza 50 évig vár Fermina Dazára, miután az férjhez ment egy orvoshoz (Juvenal Urbino), és a regény a kitartó szerelem témáit vizsgálja?",
+    "question": "Melyik García Márquez-regényben vár Florentino Ariza több mint ötven évig Fermina Dazára, aki egy orvoshoz (Juvenal Urbino) ment feleségül?",
     "options": [
       "Száz év magány",
       "Szerelem a kolera idején",

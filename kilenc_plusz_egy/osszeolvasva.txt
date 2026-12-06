@@ -206,7 +206,7 @@
 @világtörténelem#185
 @becenevek#97 | Osztrák császárné, aki különösen szerette Magyarországot és a magyar nyelvet. Kit neveztek 'a Magyarok Királynéjá'-nak?
 @mitológia#36 | Ki a római mitológiában a tenger istene, Poszeidón megfelelője? | Neptun
-@regények#58 | Melyik regény szereplői David, Agnes és Uriah Heep?
+@regények#58
 @festmények#63 | Ki festette ezt a képet?
 @magyar_festmenyek#20 | Ki festette ezt a képet?
 @híres magyarok#9 | Melyik magyar gépészmérnök volt a Ford T-modell egyik fő tervezője? | Galamb
