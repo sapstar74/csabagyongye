@@ -315,5 +315,19 @@ IDIOTA_SZAVAK_QUESTIONS = [
         "explanation": """Az 'ohana' (ʻohana) hawaii szó a tágabb értelemben vett családra; világszerte a Disney Lilo és Stitch (2002) című rajzfilmje tette ismertté.""",
         "topic": "idiota_szavak",
         "question_type": "text_input"
+    },
+    {
+        "question": """**Gargamel macskája a Hupikék törpikékben (eredeti neve, a halálangyalról elnevezve)** - melyik idióta szóra gondolok?""",
+        "correct_answer": """Azrael""",
+        "explanation": """Az 'Azrael' Gargamel macskája a Hupikék törpikékben (a magyar szinkronban Sziamiau); nevét a halálangyal Azráelről kapta.""",
+        "topic": "idiota_szavak",
+        "question_type": "text_input"
+    },
+    {
+        "question": """**Iaszón hős társai, akik az Argó hajón Kolkhiszba hajóztak az aranygyapjúért** - melyik idióta szóra gondolok?""",
+        "correct_answer": """argonauták""",
+        "explanation": """Az 'argonauták' („az Argó hajósai”) Iaszón társai voltak, köztük Héraklész, Orpheusz, Kasztór és Polüdeukész.""",
+        "topic": "idiota_szavak",
+        "question_type": "text_input"
     }
 ]
