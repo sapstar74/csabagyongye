@@ -1959,5 +1959,384 @@
     "explanation": "1954-ben Võ Nguyên Giáp tábornok Viet Minh csapatai bekerítették és megadásra kényszerítették a francia erődrendszert. Franciaország kivonult Indokínából, Vietnamot kettéosztották.",
     "topic": "csaták",
     "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#119",
+    "question": "Mikor zajlott a badri csata?",
+    "options": [
+      "504",
+      "624",
+      "744",
+      "649"
+    ],
+    "correct": 1,
+    "explanation": "Badri csata: 624. 624-ben Badrnál a kis létszámú medinai muszlim sereg legyőzte a jóval nagyobb mekkai kurajsita hadat. Az iszlám első nagy katonai győzelme, amely megerősítette Mohamed helyzetét Arábiában.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#120",
+    "question": "Kik ellen vívta Mohamed próféta és a medinai muszlimok a badri csatát 624-ben?",
+    "options": [
+      "Az abesszinek ellen",
+      "A mekkai kurajsiták ellen",
+      "A szászánida perzsák ellen",
+      "A bizánciak ellen"
+    ],
+    "correct": 1,
+    "explanation": "624-ben Badrnál a kis létszámú medinai muszlim sereg legyőzte a jóval nagyobb mekkai kurajsita hadat. Az iszlám első nagy katonai győzelme, amely megerősítette Mohamed helyzetét Arábiában.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#121",
+    "question": "Melyik csatához kapcsolódik ez a kép? (bolgár lovasok rohama – miniatúra a Manasszész-krónikából)",
+    "options": [
+      "Badri csata",
+      "Konstantinápoly eleste",
+      "Ain Dzsálút-i csata",
+      "Konstantinápoly arab ostroma"
+    ],
+    "correct": 3,
+    "explanation": "Konstantinápoly arab ostroma (717–718). Az Omajjád Kalifátus hatalmas sereggel és flottával zárta körül a várost, de a falak, a görögtűz, a kemény tél és a bolgár Tervel kán támadása kudarcra ítélte az ostromot. Az arab terjeszkedés Európa felé évszázadokra elakadt.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/47-cropped-manasses-chronicle.jpg?width=900",
+    "credit": "Kép: Manasszész-krónika (Stegop kivágása) · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:47-cropped-manasses-chronicle.jpg",
+    "accept": [
+      "Konstantinápoly ostroma 717",
+      "Második arab ostrom",
+      "Konstantinápoly második arab ostroma"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#122",
+    "question": "Mikor zajlott Konstantinápoly arab ostroma?",
+    "options": [
+      "717–718",
+      "677–678",
+      "705–706",
+      "729–730"
+    ],
+    "correct": 0,
+    "explanation": "Konstantinápoly arab ostroma: 717–718. Az Omajjád Kalifátus hatalmas sereggel és flottával zárta körül a várost, de a falak, a görögtűz, a kemény tél és a bolgár Tervel kán támadása kudarcra ítélte az ostromot. Az arab terjeszkedés Európa felé évszázadokra elakadt.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#123",
+    "question": "Melyik bizánci császár verte vissza Konstantinápoly arab ostromát 717–718-ban?",
+    "options": [
+      "Hérakleiosz",
+      "I. Basileios",
+      "I. Justinianus",
+      "III. (Isauriai) León"
+    ],
+    "correct": 3,
+    "explanation": "Az Omajjád Kalifátus hatalmas sereggel és flottával zárta körül a várost, de a falak, a görögtűz, a kemény tél és a bolgár Tervel kán támadása kudarcra ítélte az ostromot. Az arab terjeszkedés Európa felé évszázadokra elakadt.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#124",
+    "question": "Melyik csatához kapcsolódik ez a kép? (Jules-Eugène Lenepveu falfestménye a párizsi Panthéonban)",
+    "options": [
+      "Hastingsi csata",
+      "Ain Dzsálút-i csata",
+      "Orléans ostroma",
+      "Hattíni csata"
+    ],
+    "correct": 2,
+    "explanation": "Orléans ostroma (1428–1429). Az angolok 1428 októberétől ostromolták a várost. 1429 májusában a 17 éves Jeanne d'Arc vezette francia csapatok felszabadították – a fordulat VII. Károly reimsi koronázásához vezetett.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lenepveu%2C_Jeanne_d%27Arc_au_si%C3%A8ge_d%27Orl%C3%A9ans.jpg?width=900",
+    "credit": "Kép: Jules-Eugène Lenepveu · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lenepveu%2C_Jeanne_d%27Arc_au_si%C3%A8ge_d%27Orl%C3%A9ans.jpg",
+    "accept": [
+      "Orléans",
+      "Orléans felmentése",
+      "Orleans ostroma"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#125",
+    "question": "Mikor zajlott Orléans ostroma?",
+    "options": [
+      "1468–1469",
+      "1403–1404",
+      "1453–1454",
+      "1428–1429"
+    ],
+    "correct": 3,
+    "explanation": "Orléans ostroma: 1428–1429. Az angolok 1428 októberétől ostromolták a várost. 1429 májusában a 17 éves Jeanne d'Arc vezette francia csapatok felszabadították – a fordulat VII. Károly reimsi koronázásához vezetett.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#126",
+    "question": "Ki vezette Orléans felmentését 1429-ben a százéves háborúban?",
+    "options": [
+      "Jacques Cœur",
+      "VII. Károly",
+      "Jeanne d'Arc",
+      "Bertrand du Guesclin"
+    ],
+    "correct": 2,
+    "explanation": "Az angolok 1428 októberétől ostromolták a várost. 1429 májusában a 17 éves Jeanne d'Arc vezette francia csapatok felszabadították – a fordulat VII. Károly reimsi koronázásához vezetett.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#127",
+    "question": "Melyik csatához kapcsolódik ez a kép? (Juan Lepiani perui festő képe egy uralkodó elfogásáról)",
+    "options": [
+      "Gettysburgi csata",
+      "Bécsi csata (Bécs felmentése)",
+      "Austerlitzi csata",
+      "Cajamarcai csata"
+    ],
+    "correct": 3,
+    "explanation": "Cajamarcai csata (1532). 1532 novemberében Pizarro alig 170 spanyolja rajtaütéssel elfogta Atahualpát, és lemészárolta kíséretét. Az uralkodót váltságdíj ellenére kivégezték – az Inka Birodalom gyorsan összeomlott.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png?width=900",
+    "credit": "Kép: Juan Lepiani · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png",
+    "accept": [
+      "Cajamarca",
+      "Atahualpa elfogása"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#128",
+    "question": "Mikor zajlott a cajamarcai csata?",
+    "options": [
+      "1492",
+      "1532",
+      "1557",
+      "1544"
+    ],
+    "correct": 1,
+    "explanation": "Cajamarcai csata: 1532. 1532 novemberében Pizarro alig 170 spanyolja rajtaütéssel elfogta Atahualpát, és lemészárolta kíséretét. Az uralkodót váltságdíj ellenére kivégezték – az Inka Birodalom gyorsan összeomlott.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#129",
+    "question": "Melyik inka uralkodót ejtette foglyul Francisco Pizarro Cajamarcánál?",
+    "options": [
+      "Pachacútecet",
+      "Manco Cápacot",
+      "Atahualpát",
+      "Huáscart"
+    ],
+    "correct": 2,
+    "explanation": "1532 novemberében Pizarro alig 170 spanyolja rajtaütéssel elfogta Atahualpát, és lemészárolta kíséretét. Az uralkodót váltságdíj ellenére kivégezték – az Inka Birodalom gyorsan összeomlott.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#130",
+    "question": "Melyik csatához kapcsolódik ez a kép? (Martín Tovar y Tovar venezuelai festő képe)",
+    "options": [
+      "Gettysburgi csata",
+      "Adwai csata",
+      "Yorktowni ostrom",
+      "Boyacái csata"
+    ],
+    "correct": 3,
+    "explanation": "Boyacái csata (1819). 1819. augusztus 7-én Bolívar serege legyőzte a spanyol királypártiakat; néhány nap múlva bevonult Bogotába. A csata Új-Granada, a mai Kolumbia függetlenségét hozta meg.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg?width=900",
+    "credit": "Kép: Martín Tovar y Tovar · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Boyaca_de_Martin_Tovar_y_Tovar.jpg",
+    "accept": [
+      "Boyacá",
+      "Boyaca",
+      "Boyacá-i csata"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#131",
+    "question": "Mikor zajlott a boyacái csata?",
+    "options": [
+      "1879",
+      "1844",
+      "1807",
+      "1819"
+    ],
+    "correct": 3,
+    "explanation": "Boyacái csata: 1819. 1819. augusztus 7-én Bolívar serege legyőzte a spanyol királypártiakat; néhány nap múlva bevonult Bogotába. A csata Új-Granada, a mai Kolumbia függetlenségét hozta meg.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#132",
+    "question": "Ki vezette a függetlenségi sereget a boyacái csatában?",
+    "options": [
+      "Miguel Hidalgo",
+      "Bernardo O'Higgins",
+      "José de San Martín",
+      "Simón Bolívar"
+    ],
+    "correct": 3,
+    "explanation": "1819. augusztus 7-én Bolívar serege legyőzte a spanyol királypártiakat; néhány nap múlva bevonult Bogotába. A csata Új-Granada, a mai Kolumbia függetlenségét hozta meg.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#133",
+    "question": "Melyik csatához kapcsolódik ez a kép? (korabeli angol újságillusztráció)",
+    "options": [
+      "Adwai csata",
+      "Bécsi csata (Bécs felmentése)",
+      "Boyacái csata",
+      "Yorktowni ostrom"
+    ],
+    "correct": 0,
+    "explanation": "Adwai csata (1896). 1896. március 1-jén II. Menelik etióp császár serege megsemmisítő vereséget mért az olasz gyarmatosító hadra. Etiópia megőrizte függetlenségét – Afrika gyarmatosításának egyik nagy kudarca.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adoua_1.jpg?width=900",
+    "credit": "Kép: The Graphic · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Adoua_1.jpg",
+    "accept": [
+      "Adwa",
+      "Adua",
+      "Aduai csata",
+      "Adowa"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#134",
+    "question": "Mikor zajlott az adwai csata?",
+    "options": [
+      "1856",
+      "1896",
+      "1884",
+      "1956"
+    ],
+    "correct": 1,
+    "explanation": "Adwai csata: 1896. 1896. március 1-jén II. Menelik etióp császár serege megsemmisítő vereséget mért az olasz gyarmatosító hadra. Etiópia megőrizte függetlenségét – Afrika gyarmatosításának egyik nagy kudarca.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#135",
+    "question": "Melyik európai ország serege szenvedett vereséget Adwánál 1896-ban?",
+    "options": [
+      "Olaszország",
+      "Németország",
+      "Franciaország",
+      "Nagy-Britannia"
+    ],
+    "correct": 0,
+    "explanation": "1896. március 1-jén II. Menelik etióp császár serege megsemmisítő vereséget mért az olasz gyarmatosító hadra. Etiópia megőrizte függetlenségét – Afrika gyarmatosításának egyik nagy kudarca.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#136",
+    "question": "Melyik csatához kapcsolódik ez a kép? (brit katonák kilépnek a lövészárokból)",
+    "options": [
+      "Midwayi csata",
+      "Somme-i csata",
+      "Huaihai hadjárat",
+      "Gallipoli hadjárat"
+    ],
+    "correct": 1,
+    "explanation": "Somme-i csata (1916). Az 1916 júliusa és novembere között zajló brit–francia offenzíva első napján a britek mintegy 57 000 embert vesztettek. Szeptemberben itt jelentek meg először harckocsik a csatatéren.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Going_over_the_top_01.jpg?width=900",
+    "credit": "Kép: Ivor Castle · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Going_over_the_top_01.jpg",
+    "accept": [
+      "Somme",
+      "Sommei csata"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#137",
+    "question": "Mikor zajlott a somme-i csata?",
+    "options": [
+      "1922",
+      "1916",
+      "1914",
+      "1920"
+    ],
+    "correct": 1,
+    "explanation": "Somme-i csata: 1916. Az 1916 júliusa és novembere között zajló brit–francia offenzíva első napján a britek mintegy 57 000 embert vesztettek. Szeptemberben itt jelentek meg először harckocsik a csatatéren.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#138",
+    "question": "Melyik új fegyvert vetették be először a somme-i csatában?",
+    "options": [
+      "A harckocsit",
+      "A lángszórót",
+      "A harci gázt",
+      "A géppuskát"
+    ],
+    "correct": 0,
+    "explanation": "Az 1916 júliusa és novembere között zajló brit–francia offenzíva első napján a britek mintegy 57 000 embert vesztettek. Szeptemberben itt jelentek meg először harckocsik a csatatéren.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#139",
+    "question": "Melyik csatához kapcsolódik ez a kép? (katonák és harckocsik egy téli csatatéren)",
+    "options": [
+      "Kurszki csata",
+      "Somme-i csata",
+      "Huaihai hadjárat",
+      "Jütlandi csata"
+    ],
+    "correct": 2,
+    "explanation": "Huaihai hadjárat (1948–1949). 1948 novembere és 1949 januárja között a kommunisták Hszücsou (Xuzhou) környékén felmorzsolták a Kuomintang legjobb seregeit. Megnyílt az út Nanking felé; 1949 októberében kikiáltották a Kínai Népköztársaságot.",
+    "topic": "csaták",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/PLAHuaihai.jpg?width=900",
+    "credit": "Kép: ismeretlen szerző · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:PLAHuaihai.jpg",
+    "accept": [
+      "Huaihai",
+      "Huai-haj hadjárat",
+      "Hszücsou-i csata",
+      "Xuzhou-i csata",
+      "Hsupeng"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#140",
+    "question": "Mikor zajlott a huaihai hadjárat?",
+    "options": [
+      "1950–1951",
+      "1946–1947",
+      "1949–1950",
+      "1948–1949"
+    ],
+    "correct": 3,
+    "explanation": "Huaihai hadjárat: 1948–1949. 1948 novembere és 1949 januárja között a kommunisták Hszücsou (Xuzhou) környékén felmorzsolták a Kuomintang legjobb seregeit. Megnyílt az út Nanking felé; 1949 októberében kikiáltották a Kínai Népköztársaságot.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "csaták#141",
+    "question": "Kik győztek a kínai polgárháború huaihai hadjáratában?",
+    "options": [
+      "A japán megszálló csapatok",
+      "A szovjet Vörös Hadsereg",
+      "A Kuomintang (Csang Kaj-sek) erői",
+      "A kommunista Népi Felszabadító Hadsereg"
+    ],
+    "correct": 3,
+    "explanation": "1948 novembere és 1949 januárja között a kommunisták Hszücsou (Xuzhou) környékén felmorzsolták a Kuomintang legjobb seregeit. Megnyílt az út Nanking felé; 1949 októberében kikiáltották a Kínai Népköztársaságot.",
+    "topic": "csaták",
+    "difficulty": "nehéz"
   }
 ]
