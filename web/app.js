@@ -60,6 +60,7 @@
       '<path d="M26 6v9a4 4 0 0 1-4 4H9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>' +
       '<path d="M14 13l-6 6 6 6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>' +
       '<path class="star" d="M34 1l1.6 4.1L40 6.5l-4.4 1.4L34 12l-1.6-4.1L28 6.5l4.4-1.4z" fill="currentColor"/></svg>',
+    mic: '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" stroke="none"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>',
     pause: '<svg aria-hidden="true" width="24" height="24" viewBox="0 0 28 28" fill="currentColor"><rect x="6" y="5" width="6" height="18" rx="1.5"/><rect x="16" y="5" width="6" height="18" rx="1.5"/></svg>'
   };
 
@@ -146,6 +147,7 @@
   }
 
   function renderHome() {
+    VOICE.cancel();
     holdAdvance();
     stopAudio();
     round = null;
@@ -257,6 +259,7 @@
   }
 
   function renderQuestion() {
+    VOICE.cancel();
     var it = round.items[round.idx], q = it.q, n = round.items.length;
     var done = round.results.length, okN = round.results.filter(Boolean).length;
     var cl = clusterHTML(n, clusterStates(), {
@@ -285,8 +288,8 @@
     var wide = q.o.some(function (o) { return o.length > 26; });
     var answerBox = round.free
       // Beküldés Enterrel, a billentyűzet „Kész/Ugrás” gombjával vagy a kerek gyöngy-gombbal – mind a form submit eseménye.
-      ? '<form class="free" id="freeform" autocomplete="off"><input class="free-in" id="freein" type="text" aria-label="A válaszod" ' +
-        'placeholder="Írd be a választ" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">' +
+      ? '<form class="free" id="freeform" autocomplete="off"><span class="voice"><input class="free-in" id="freein" type="text" aria-label="A válaszod" ' +
+        'placeholder="Írd be a választ" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">' + micHTML() + '</span>' + voiceLangHTML() +
         '<button class="free-go" id="freego" type="submit" aria-label="Beküldés (Enter)">' + ICON.enter + '<span class="disp">Mehet</span></button></form>'
       : '<div class="opts' + (wide ? ' wide' : '') + '" id="opts">' + opts + '</div>';
     app.innerHTML =
@@ -327,6 +330,7 @@
 
   // Beírós válasz (3. blokk).
   function answerFree() {
+    VOICE.flush();                     // ha még diktál: az eddig hallottakat küldi be
     var it = round.items[round.idx], el = document.getElementById('freein');
     if (!it || it.pick !== null || !el) return;
     if (!el.value.trim()) { el.focus(); return; }
@@ -338,6 +342,7 @@
     el.classList.add(ok ? 'ok' : 'bad');
     var go = document.getElementById('freego');
     if (go) go.remove();
+    document.querySelectorAll('#freeform .mic, #freeform .voice-lang, #freeform .voice-msg').forEach(function (x) { x.remove(); });
     feedback(it, ok);
   }
 
@@ -580,6 +585,7 @@
   }
 
   function startNine(fresh, mode) {
+    VOICE.cancel();
     holdAdvance();
     stopAudio();
     round = null;
@@ -646,14 +652,14 @@
         '<label class="np-item"><span class="np-num disp" aria-hidden="true">' + label + '</span>' +
         '<span class="np-q"><span class="sr">' + label + '. kérdés: </span>' + rich(it.q) + '</span>' +
         (it.i ? '<img class="np-img" src="' + esc(mediaUrl(it.i)) + '" alt="A kérdéshez tartozó kép" loading="lazy">' : '') +
-        '<input class="np-in" type="text" data-i="' + i + '" value="' + esc(nine.answers[i]) + '" autocomplete="off" autocapitalize="off" ' +
-        'autocorrect="off" spellcheck="false" enterkeyhint="' + (i === n - 1 ? 'done' : 'next') + '"></label>';
+        '<span class="voice"><input class="np-in" type="text" data-i="' + i + '" value="' + esc(nine.answers[i]) + '" autocomplete="off" autocapitalize="off" ' +
+        'autocorrect="off" spellcheck="false" enterkeyhint="' + (i === n - 1 ? 'done' : 'next') + '">' + micHTML() + '</span></label>';
     }).join('');
     app.innerHTML =
       '<div class="qhead"><div class="qhead-left"><div class="qhead-row">' +
       '<button class="close" id="quit" aria-label="Kilépés a játékból">' + ICON.x + '</button>' +
       '<span class="topic-label">' + (ov ? 'Összeolvasva' : '9+1' + (pairs ? ' · párok' : '')) + '</span></div>' + palsHTML() + '</div>' + cl.html + '</div>' +
-      '<p class="np-rule">' + (ov ? OV_RULE : pairs ? NP_PAIRS_RULE : NP_RULE) + ' A kiértékelésig bármelyik válaszodat javíthatod.</p>' +
+      '<p class="np-rule">' + (ov ? OV_RULE : pairs ? NP_PAIRS_RULE : NP_RULE) + ' A kiértékelésig bármelyik válaszodat javíthatod.</p>' + voiceLangHTML() +
       (ov ? ovStripHTML(ovTypedAll(), null, ovTypedLabel()) : '') +
       '<div class="np-form" id="npform">' + rows + '</div>' +
       '<p class="np-warn" id="npwarn" role="status"></p>' +
@@ -680,6 +686,7 @@
   }
 
   function checkNine() {
+    VOICE.flush();
     var game = nine.game, items = npItems(game);
     var empty = nine.answers.filter(function (a) { return !a.trim(); }).length;
     if (empty && !nine.warned) {       // véletlen koppintás ellen: üres válasznál egyszer visszakérdez
@@ -734,6 +741,60 @@
     window.scrollTo(0, 0);
   }
 
+  /* ---------- diktálás (voice.js) ---------- */
+  var VOICE = window.CGVoice || { on: false, cancel: function () {}, flush: function () {} };
+  var VOICE_LANGS = { 'hu-HU': 'magyar', 'en-US': 'angol' };   // angol: dalcímekhez, idegen nevekhez
+  function voiceLang() { var l = load('voice', 'hu-HU'); return VOICE_LANGS[l] ? l : 'hu-HU'; }
+  function micHTML() {
+    return VOICE.on ? '<button class="mic" type="button" aria-label="Diktálás" aria-pressed="false">' + ICON.mic + '</button>' : '';
+  }
+  function voiceLangHTML() {
+    return VOICE.on ? '<button class="voice-lang" type="button">Diktálás nyelve: <b>' + VOICE_LANGS[voiceLang()] + '</b></button>' : '';
+  }
+  function toggleVoiceLang(btn) {
+    VOICE.cancel();
+    store('voice', voiceLang() === 'hu-HU' ? 'en-US' : 'hu-HU');
+    btn.querySelector('b').textContent = VOICE_LANGS[voiceLang()];
+  }
+  function voiceMsg(wrap, text) {
+    app.querySelectorAll('.voice-msg').forEach(function (m) { m.remove(); });
+    if (text) wrap.insertAdjacentHTML('afterend', '<span class="voice-msg" role="status">' + esc(text) + '</span>');
+  }
+  // A mezőbe írja a hallott szöveget. Ha a felismerő több változata közül valamelyik jó válasz, azt
+  // választja: a hasonló hangzású félrehallás ne a játékos hibája legyen.
+  function dictate(btn) {
+    if (btn.classList.contains('on')) return VOICE.stop();
+    var wrap = btn.parentNode, el = wrap.querySelector('input'), match;
+    if (nine) {
+      var item = npItems(nine.game)[Number(el.getAttribute('data-i'))], ov = isOv(nine.game);
+      match = function (c) { return ov ? ovCorrect(c, item) : npCorrect(c, item); };
+    } else {
+      var q = round.items[round.idx].q;
+      match = function (c) { return freeCorrect(c, q); };
+    }
+    function put(v) { el.value = v; if (nine) npInput(el); }
+    VOICE.cancel();
+    var resume = !audio.paused && !audio.ended;      // a zene ne szóljon bele a mikrofonba
+    audio.pause();
+    btn.classList.add('on');
+    btn.setAttribute('aria-pressed', 'true');
+    btn.setAttribute('aria-label', 'Diktálás leállítása');
+    if (document.activeElement && document.activeElement.tagName === 'INPUT') document.activeElement.blur();
+    voiceMsg(wrap, 'Hallgatlak…');
+    VOICE.start(voiceLang(), {
+      text: put,
+      end: function (alts, err) {
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed', 'false');
+        btn.setAttribute('aria-label', 'Diktálás');
+        voiceMsg(wrap, err);
+        if (alts.length) put(VOICE.candidates(alts).filter(match)[0] || alts[0]);
+        if (resume && audio.getAttribute('src')) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+        if (alts.length && window.matchMedia && matchMedia('(pointer: fine)').matches) el.focus({ preventScroll: true });
+      }
+    });
+  }
+
   /* ---------- hang ---------- */
   function playAudio(url) {
     audio.src = url;
@@ -775,6 +836,8 @@
   app.addEventListener('click', function (ev) {
     var t = ev.target.closest('button');
     if (!t) return;
+    if (t.classList.contains('mic')) { ev.preventDefault(); return dictate(t); }
+    if (t.classList.contains('voice-lang')) return toggleVoiceLang(t);
     if (t.classList.contains('pal')) return setPal(t.getAttribute('data-id'));
     if (t.classList.contains('topic')) {
       // Altémás témakör: ha minden altémája ki van választva, mindet leveszi, különben mindet kiválasztja.
@@ -837,6 +900,7 @@
   });
 
   app.addEventListener('input', function (ev) {
+    if (ev.target.matches('.free-in, .np-in')) VOICE.cancel();   // gépelésnél a diktálás ne írja felül
     if (nine && ev.target.classList.contains('np-in')) return npInput(ev.target);
     if (ev.target.id === 'seek') {
       scrubbing = true;
