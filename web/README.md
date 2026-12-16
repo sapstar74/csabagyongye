@@ -85,6 +85,14 @@ Telefonon a böngésző menüjéből („Hozzáadás a kezdőképernyőhöz”) 
   soha). A válasz Enterrel vagy a mező alatti kerek „Mehet” gombbal küldhető be. Hibás válasznál nincs automatikus továbblépés, és a „Mégis jó volt” gombbal a
   játékos elfogadtathatja a válaszát
 
+- **Diktálás:** minden beírós mezőben (3. blokk, 9+1, Összeolvasva) mikrofongomb van, a hallott szöveg
+  a mezőbe kerül, és beküldés előtt javítható. A nyelv magyar vagy angol (dalcímekhez), a böngészőben
+  megmarad. Diktálás közben a zene szünetel. Ha a felismerő több változatot ad, és valamelyik jó
+  válasz, azt írja be; a kimondott sorszámot és számot át is írja („második Ulászló” → „II. Ulászló”).
+  A böngésző beépített felismerőjét használja (`voice.js`, Web Speech API): a hangot a böngésző
+  szolgáltatója dolgozza fel (Chrome-nál a Google). Ahol a böngésző nem tudja (pl. Firefox), a gomb nem
+  jelenik meg; iPhone-on a kezdőképernyőre kitett változatban lehet, hogy csak a billentyűzet mikrofonja megy
+
 A kérdéssorban „Hirtelen halál” mód ebben a felületben nincs.
 
 ## 9+1
@@ -142,6 +150,7 @@ ellenőriz is: kérdésszám, két nehéz kérdés, összetételek, rejtett elem
 | Fájl | Szerep |
 |---|---|
 | `index.html`, `style.css`, `app.js` | a teljes felület, build lépés nélkül |
+| `voice.js` | diktálás a beírós mezőkbe |
 | `data/questions.json` | az exportált kérdésbank (generált fájl) |
 | `data/kilenc_plusz_egy.json` | az exportált 9+1 játékok (generált fájl) |
 | `fonts/` | Archivo és Inter betűk helyben (SIL OFL 1.1) |
