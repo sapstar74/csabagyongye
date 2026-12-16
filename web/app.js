@@ -488,11 +488,17 @@
   // tagadó („Melyik NEM…”) és kakukktojásos kérdések kimaradnak.
   var FREE_MAX = 40;
   var FREE_SKIP = /állítás|kakukk|(?:melyik|mi|ki)\s+(?:\*\*)?nem\s/i;
+  // „Fidzsi-szigetek” → „Fidzsi” és „Fidzsi Islands” is jó.
+  function islands(a) {
+    var m = /^(.+)-sziget(?:ek)?$/.exec(a.trim());
+    return m ? [a, m[1], m[1] + ' Islands', m[1] + ' Island'] : [a];
+  }
   function freeRaw(q) {
     var c = q.o[q.c], out = [c];
     c.split(/\s+\/\s+/).forEach(function (p) {
       out.push(p, p.replace(/\s*\([^)]*\)/g, ''), p.split(/\s+(?:ft|feat|featuring)\.?\s+/i)[0], p.replace(/^the\s+/i, ''));
     });
+    out.push.apply(out, islands(c).slice(1));
     return out;
   }
   function freeFits(q) {
@@ -625,7 +631,7 @@
   function ovCorrect(given, item) {
     var g = fnorm(given);
     if (!g) return false;
-    return item.a.some(function (a) { return alike(fnorm(a), g); });
+    return item.a.some(function (a) { return islands(a).some(function (x) { return alike(fnorm(x), g); }); });
   }
   // A betűsor: játék közben a beírt válaszok kezdőbetűi, kiértékelés után a szó betűi (helyes/hibás).
   function ovStripHTML(letters, states, label) {

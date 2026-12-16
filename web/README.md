@@ -86,7 +86,8 @@ Telefonon a böngésző menüjéből („Hozzáadás a kezdőképernyőhöz”) 
   játékos elfogadtathatja a válaszát
 
 - **Magyaros átírás:** minden beírós játékban a `dzs` = `j` és az `u` = `oo` („Dzsimi Hendrix” = „Jimi
-  Hendrix”, „Fu Fighters” = „Foo Fighters”), gépelve és diktálva is
+  Hendrix”, „Fu Fighters” = „Foo Fighters”), gépelve és diktálva is.
+  A „-szigetek” végű neveknél (3. blokk, Összeolvasva) a rövid alak is jó („Fidzsi”, „Fiji” = „Fidzsi-szigetek”)
 - **Diktálás:** minden beírós mezőben (3. blokk, 9+1, Összeolvasva) mikrofongomb van, a hallott szöveg
   a mezőbe kerül, és beküldés előtt javítható. A nyelv magyar vagy angol (dalcímekhez), a böngészőben
   megmarad. Diktálás közben a zene szünetel. Ha a felismerő több változatot ad, és valamelyik jó
