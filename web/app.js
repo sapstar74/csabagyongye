@@ -475,9 +475,12 @@
     if (w.length > 1 && (w[0] === 'a' || w[0] === 'az')) w.shift();
     return w.join('');
   }
+  // Magyaros átírás: az angol j = dzs, oo = u („Dzsimi Hendrix” = „Jimi Hendrix”, „Fu Fighters” =
+  // „Foo Fighters”). Mindkét oldalt ugyanarra az alakra hozza; a norm() eredményét várja.
+  function phon(n) { return n.replace(/dzs/g, 'j').replace(/oo/g, 'u'); }
   function npCorrect(given, item) {
     var g = norm(given);
-    return !!g && item.a.some(function (a) { return norm(a) === g; });
+    return !!g && item.a.some(function (a) { a = norm(a); return a === g || phon(a) === phon(g); });
   }
 
   /* ---------- 3. blokk: beírós válaszok a kérdéssorban ---------- */
@@ -485,11 +488,17 @@
   // tagadó („Melyik NEM…”) és kakukktojásos kérdések kimaradnak.
   var FREE_MAX = 40;
   var FREE_SKIP = /állítás|kakukk|(?:melyik|mi|ki)\s+(?:\*\*)?nem\s/i;
+  // „Fidzsi-szigetek” → „Fidzsi” és „Fidzsi Islands” is jó.
+  function islands(a) {
+    var m = /^(.+)-sziget(?:ek)?$/.exec(a.trim());
+    return m ? [a, m[1], m[1] + ' Islands', m[1] + ' Island'] : [a];
+  }
   function freeRaw(q) {
     var c = q.o[q.c], out = [c];
     c.split(/\s+\/\s+/).forEach(function (p) {
       out.push(p, p.replace(/\s*\([^)]*\)/g, ''), p.split(/\s+(?:ft|feat|featuring)\.?\s+/i)[0], p.replace(/^the\s+/i, ''));
     });
+    out.push.apply(out, islands(c).slice(1));
     return out;
   }
   function freeFits(q) {
@@ -516,6 +525,13 @@
   // lehetőségek között „I. Ulászló” is van. A római szám önmagában nem tulajdonnév.
   // A szabad szöveges összevetésben az „és”, az „and” és a „&” egyenértékű
   // (pl. „Trinidad and Tobago” = „Trinidad és Tobago”, „Above and Beyond” = „Above & Beyond”).
+  // Egyezés kis elgépeléssel; előbb az eredeti, aztán a magyarosan átírt alakon.
+  function near(a, g) {
+    if (a === g) return true;
+    if (/\d/.test(a) || a.length < 5) return false;
+    return lev(a, g) <= (a.length >= 10 ? 2 : 1);
+  }
+  function alike(a, g) { return !!a && (near(a, g) || near(phon(a), phon(g))); }
   function fnorm(s) { return norm(String(s).replace(/(^|\s)(?:és|and|&)(?=\s|$)/gi, '$1and')); }
   function isName(w) { var c = w.charAt(0); return c !== c.toLowerCase() && !/^[IVXLCDM]+\.?$/.test(w); }
   function freeNames(q) {
@@ -540,12 +556,7 @@
   function freeCorrect(given, q) {
     var g = fnorm(given);
     if (!g) return false;
-    return freeRaw(q).map(fnorm).concat(freeNames(q)).some(function (a) {
-      if (!a) return false;
-      if (a === g) return true;
-      if (/\d/.test(a) || a.length < 5) return false;
-      return lev(a, g) <= (a.length >= 10 ? 2 : 1);
-    });
+    return freeRaw(q).map(fnorm).concat(freeNames(q)).some(function (a) { return alike(a, g); });
   }
 
   // Két játékmód ugyanazon a felületen: „np” (9+1, párok) és „ov” (Összeolvasva). A lejátszott
@@ -620,13 +631,7 @@
   function ovCorrect(given, item) {
     var g = fnorm(given);
     if (!g) return false;
-    return item.a.some(function (a) {
-      a = fnorm(a);
-      if (!a) return false;
-      if (a === g) return true;
-      if (/\d/.test(a) || a.length < 5) return false;
-      return lev(a, g) <= (a.length >= 10 ? 2 : 1);
-    });
+    return item.a.some(function (a) { return islands(a).some(function (x) { return alike(fnorm(x), g); }); });
   }
   // A betűsor: játék közben a beírt válaszok kezdőbetűi, kiértékelés után a szó betűi (helyes/hibás).
   function ovStripHTML(letters, states, label) {
