@@ -475,9 +475,12 @@
     if (w.length > 1 && (w[0] === 'a' || w[0] === 'az')) w.shift();
     return w.join('');
   }
+  // Magyaros átírás: az angol j = dzs, oo = u („Dzsimi Hendrix” = „Jimi Hendrix”, „Fu Fighters” =
+  // „Foo Fighters”). Mindkét oldalt ugyanarra az alakra hozza; a norm() eredményét várja.
+  function phon(n) { return n.replace(/dzs/g, 'j').replace(/oo/g, 'u'); }
   function npCorrect(given, item) {
     var g = norm(given);
-    return !!g && item.a.some(function (a) { return norm(a) === g; });
+    return !!g && item.a.some(function (a) { a = norm(a); return a === g || phon(a) === phon(g); });
   }
 
   /* ---------- 3. blokk: beírós válaszok a kérdéssorban ---------- */
@@ -516,6 +519,13 @@
   // lehetőségek között „I. Ulászló” is van. A római szám önmagában nem tulajdonnév.
   // A szabad szöveges összevetésben az „és”, az „and” és a „&” egyenértékű
   // (pl. „Trinidad and Tobago” = „Trinidad és Tobago”, „Above and Beyond” = „Above & Beyond”).
+  // Egyezés kis elgépeléssel; előbb az eredeti, aztán a magyarosan átírt alakon.
+  function near(a, g) {
+    if (a === g) return true;
+    if (/\d/.test(a) || a.length < 5) return false;
+    return lev(a, g) <= (a.length >= 10 ? 2 : 1);
+  }
+  function alike(a, g) { return !!a && (near(a, g) || near(phon(a), phon(g))); }
   function fnorm(s) { return norm(String(s).replace(/(^|\s)(?:és|and|&)(?=\s|$)/gi, '$1and')); }
   function isName(w) { var c = w.charAt(0); return c !== c.toLowerCase() && !/^[IVXLCDM]+\.?$/.test(w); }
   function freeNames(q) {
@@ -540,12 +550,7 @@
   function freeCorrect(given, q) {
     var g = fnorm(given);
     if (!g) return false;
-    return freeRaw(q).map(fnorm).concat(freeNames(q)).some(function (a) {
-      if (!a) return false;
-      if (a === g) return true;
-      if (/\d/.test(a) || a.length < 5) return false;
-      return lev(a, g) <= (a.length >= 10 ? 2 : 1);
-    });
+    return freeRaw(q).map(fnorm).concat(freeNames(q)).some(function (a) { return alike(a, g); });
   }
 
   // Két játékmód ugyanazon a felületen: „np” (9+1, párok) és „ov” (Összeolvasva). A lejátszott
@@ -620,13 +625,7 @@
   function ovCorrect(given, item) {
     var g = fnorm(given);
     if (!g) return false;
-    return item.a.some(function (a) {
-      a = fnorm(a);
-      if (!a) return false;
-      if (a === g) return true;
-      if (/\d/.test(a) || a.length < 5) return false;
-      return lev(a, g) <= (a.length >= 10 ? 2 : 1);
-    });
+    return item.a.some(function (a) { return alike(fnorm(a), g); });
   }
   // A betűsor: játék közben a beírt válaszok kezdőbetűi, kiértékelés után a szó betűi (helyes/hibás).
   function ovStripHTML(letters, states, label) {
