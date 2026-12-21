@@ -66,20 +66,24 @@
     }
     return page(0);
   }
-  // A hibás kérdések szövege: a kvíznél a kérdésbankból, a 9+1-nél és az Összeolvasvánál a játékból.
+  // A hibás kérdések adatai { q: kérdés, a: helyes válasz, c: kategória, id }: a kvíznél a kérdésbankból,
+  // a 9+1-nél a játékból. Az Összeolvasva kérdései a bankból valók, ezért annak az azonosítóját kapják.
   function loadTexts() {
     if (st.qtext) return Promise.resolve(st.qtext);
     var m = {};
     return Promise.all([
       fetch('data/questions.json').then(function (r) { return r.json(); }).then(function (d) {
-        d.questions.forEach(function (q) { m[q.id] = q.q; });
+        var names = {};
+        d.topics.forEach(function (t) { names[t.key] = t.name; });
+        d.questions.forEach(function (q) { m[q.id] = { q: q.q, a: q.o[q.c], c: names[q.t] || q.t, id: q.id }; });
       }).catch(function () {}),
       fetch('data/kilenc_plusz_egy.json').then(function (r) { return r.json(); }).then(function (d) {
         d.games.forEach(function (g) {
           var items = g.closer ? g.items.concat([g.closer]) : g.items;
           items.forEach(function (it, i) {
             var lab = g.closer && i === g.items.length ? '+1' : pad2(i + 1);
-            m[g.id + '/' + lab] = (g.word ? g.word + ' · ' : '') + it.q;
+            m[g.id + '/' + lab] = { q: it.q, a: it.a[0], id: it.id || g.id + '/' + lab,
+              c: it.id ? it.src : g.word ? 'Összeolvasva · a +1 kérdés' : '9+1 · ' + g.type };
           });
           m['game:' + g.id] = g.word || g.title || g.id;
         });
@@ -243,6 +247,29 @@
       '<p class="muted">Az IP-alapú hely tájékoztató jellegű: mobilnetnél gyakran a szolgáltató központja (pl. Budapest) látszik.</p></section>';
   }
 
+  // Az elrontott kérdések görgethető táblázatban (egyszerre 20 sor látszik), kategóriánként csoportosítva:
+  // a helyes válasz (amit nem találtak el) és a hibák száma; a sorra koppintva megjelenik a kérdés.
+  function wrongHTML(wrong, tx) {
+    var byId = {}, cats = {};
+    Object.keys(wrong).forEach(function (id) {
+      var t = tx[id] || { q: id, a: 'Törölt vagy átnevezett kérdés', c: 'Egyéb', id: id };
+      (byId[t.id] = byId[t.id] || { t: t, n: 0 }).n += wrong[id];
+    });
+    Object.keys(byId).map(function (id) { return byId[id]; }).sort(function (a, b) { return b.n - a.n; })
+      .forEach(function (w) {
+        var c = cats[w.t.c] || (cats[w.t.c] = { name: w.t.c, n: 0, list: [] });
+        c.n += w.n; c.list.push(w);
+      });
+    var trs = Object.keys(cats).map(function (k) { return cats[k]; }).sort(function (a, b) { return b.n - a.n; }).map(function (c) {
+      return c.list.map(function (w) {
+        return '<tr class="wq"><td title="' + esc(c.name) + '">' + esc(c.name) + '</td><td><button class="link" aria-expanded="false" title="' + esc(w.t.a) + '">' + esc(w.t.a) + '</button></td>' +
+          '<td class="num">' + w.n + '</td></tr><tr class="wt" hidden><td colspan="3"><span class="muted">' + esc(c.name) + '</span><br><b>' + esc(w.t.a) + '</b> · ' + esc(w.t.q) + '</td></tr>';
+      }).join('');
+    }).join('');
+    return trs && '<div class="wbox" tabindex="0" role="region" aria-label="Elrontott kérdések"><table class="tbl wtbl"><thead><tr><th>Kategória</th><th>Válasz</th><th class="num">Hiba</th></tr></thead><tbody>' +
+      trs + '</tbody></table></div><p class="muted">' + Object.keys(byId).length + ' kérdés. A sorra koppintva megjelenik a kérdés.</p>';
+  }
+
   function render() {
     var all = st.rows, rows = st.who === '*' ? all : all.filter(function (r) { return who(r) === st.who; });
     var A = aggregate(all), F = st.who === '*' ? A : aggregate(rows);
@@ -268,10 +295,7 @@
       plist.map(function (p) {
         return '<tr><td><button class="link" data-who="' + esc(p.key) + '">' + esc(p.name) + '</button></td><td class="num">' + p.games + '</td><td class="num">' + pct(p.ok, p.n) + '%</td><td>' + when(p.last) + '</td><td class="ip">' + ipCell(p.ip) + '</td></tr>';
       }).join('') + '</tbody></table><p class="muted">Becenév nélkül eszközönként számol; ugyanaz a becenév több eszközről egy játékosnak számít.</p></section>';
-    var wl = Object.keys(F.wrong).map(function (id) { return [id, F.wrong[id]]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 25);
-    var wrong = '<section class="card"><h2>Legtöbbször elrontott kérdések</h2>' + (wl.length ? '<ol class="wl">' + wl.map(function (w) {
-      return '<li><span class="cnt">' + w[1] + '×</span> ' + esc(cut(tx[w[0]] || w[0], 160)) + ' <span class="muted">' + esc(w[0]) + '</span></li>';
-    }).join('') + '</ol>' : '<p class="muted">Nincs hibás válasz az időszakban.</p>') + '</section>';
+    var wrong = '<section class="card"><h2>Legtöbbször elrontott kérdések</h2>' + (wrongHTML(F.wrong, tx) || '<p class="muted">Nincs hibás válasz az időszakban.</p>') + '</section>';
     var recent = '<section class="card"><h2>Legutóbbi játékok</h2><ul class="list">' + rows.slice(0, 60).map(function (r) {
       var what = r.game ? (tx['game:' + r.game] || r.game) : (r.topics || []).join(', ');
       return '<li class="ev"><div class="bar"><b class="grow">' + esc(whoName(r)) + '</b><span class="chip">' + esc(MODES[r.mode] || r.mode) + '</span><b>' + r.ok + '/' + r.n + '</b></div>' +
@@ -313,6 +337,13 @@
     });
   });
   root.addEventListener('click', function (ev) {
+    var wq = ev.target.closest('tr.wq');
+    if (wq) {
+      var open = wq.nextElementSibling.hidden;
+      wq.nextElementSibling.hidden = !open;
+      wq.querySelector('button').setAttribute('aria-expanded', open);
+      return;
+    }
     var t = ev.target.closest('button');
     if (!t) return;
     if (t.id === 'reload') return refresh();
