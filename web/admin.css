@@ -75,11 +75,15 @@ details > summary { cursor: pointer; font-weight: 600; min-height: 36px; display
 .tbl td { padding: 8px 6px 8px 0; border-top: 1px solid var(--line); vertical-align: top; }
 .tbl .num { text-align: right; font-variant-numeric: tabular-nums; }
 .link { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
-.wl { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
-.wl .cnt { font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
-.wl .muted { font-size: 13px; }
-ul.wl { padding-left: 0; list-style: none; }
-.wl-cat { margin: 14px 0 6px; font-size: 15px; }
+.wbox { max-height: calc(21 * 30px + 2px); overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; }
+.wtbl { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; }
+.wtbl th { position: sticky; top: 0; z-index: 1; background: var(--ground); }
+.wtbl th, .wq td { vertical-align: middle; height: 30px; padding: 0 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wtbl th:nth-child(1) { width: 40%; }
+.wtbl th:nth-child(3) { width: 52px; }
+.wq { cursor: pointer; }
+.wq .link { display: block; width: 100%; min-height: 0; padding: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+.wt td { padding: 6px 8px 10px; white-space: normal; }
 .ev { padding: 8px 0; display: flex; flex-direction: column; gap: 2px; }
 .tbl .ip { font-size: 12px; color: var(--dim); overflow-wrap: anywhere; }
 .tbl .ip .pl { color: var(--ink); font-size: 12px; }
