@@ -36,7 +36,8 @@ nehézsége ("difficulty"), annak egyeznie kell a helyével. Zenei kérdés nem 
 játékon belül minden kérdés más témakörből jöjjön. Az idióta szavak témakör kérdése csak a
 7–9. (nehéz) helyen állhat. A +1 kérdés a „kirakott szóra” hivatkozik.
 
-"N" = nehéz kérdés (játékonként pontosan kettő). A "kapcsolat" a kiértékelés
+"N" = nehéz kérdés (játékonként pontosan kettő). A műcímes játékokban (mucimek.txt)
+"K" = könnyű kérdés (pontosan három), a jelöletlen öt átlagos, köztük a +1; a kapcsolat ott a mű címe. A "kapcsolat" a kiértékelés
 után jelenik meg: összetett szónál maga az összetétel, rejtett listánál a
 válaszban megbúvó listaelem. A „közös kezdőbetűk” játékokban az összefüggés a
 három közös kezdőbetű (ékezet szerint is egyezniük kell).
@@ -61,6 +62,7 @@ OUT = ROOT / "web" / "data" / "kilenc_plusz_egy.json"
 
 COMPOUND, PAIRS, HIDDEN, FOOD = "összetett szó", "párok", "rejtett lista", "híres étel összetevői"
 PREFIX = "közös kezdőbetűk"
+TITLES = "műcímek kulcsszavai"
 OV = "összeolvasva"
 SOURCES = [
     ("osszetett_szo.txt", COMPOUND),
@@ -71,6 +73,7 @@ SOURCES = [
     ("parok.txt", PAIRS),
     ("rejtett_lista.txt", HIDDEN),
     ("kozos_kezdet.txt", PREFIX),
+    ("mucimek.txt", TITLES),
     ("osszeolvasva.txt", OV),
 ]
 # Több jegyű magyar betűk: egy betűnek számítanak (a szóban és a válasz elején is).
@@ -193,6 +196,8 @@ def _item(line: str) -> dict:
         item["k"] = link
     if hard == "N":
         item["h"] = 1
+    elif hard == "K":
+        item["_easy"] = 1
     return item
 
 
@@ -392,6 +397,16 @@ def validate(games: list[dict]) -> list[str]:
             for it in g["items"] + [g["closer"]]:
                 if normalize(it.get("k", "")) not in normalize(it["a"][0]) or not it.get("k"):
                     err(g, f"a rejtett elem nincs benne a válaszban: {it['a'][0]!r}")
+        if g["type"] == TITLES:            # 3 könnyű, 5 átlagos (köztük a +1), 2 nehéz
+            if sum(1 for it in everything if it.get("_easy")) != 3:
+                err(g, "pontosan három könnyű (K) kérdés kell")
+            if g["closer"].get("h") or g["closer"].get("_easy"):
+                err(g, "a +1 kérdés átlagos, nem kap jelölést")
+            for it in everything:
+                if not it.get("k"):
+                    err(g, f"hiányzik a mű címe: {it['a'][0]!r}")
+                if len(normalize(it["a"][0])) > 2 and normalize(it["a"][0]) in normalize(it["q"]):
+                    err(g, f"a kérdés elárulja a választ: {it['q']!r}")
         if g["type"] == PREFIX:
             start = g["link"].lower()
             if len(start) != 3:
@@ -417,6 +432,8 @@ def main() -> None:
         sys.exit("Hibás játékok:\n" + "\n".join(errors))
     for g in games:
         g.pop("_prefixes", None)
+        for it in g["items"] + [g.get("closer") or {}]:
+            it.pop("_easy", None)          # csak az ellenőrzéshez kell
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"games": games}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     counts = ", ".join(f"{kind}: {sum(1 for g in games if g['type'] == kind)}" for _, kind in SOURCES)
