@@ -1,0 +1,35 @@
+# nevado-hetkoznap | emberekről elnevezett dolgok | Minden válasz egy ember nevéből lett köznév.
+Mi lesz két szelet kenyérből, ha sonkát teszünk közéjük? | szendvics | sonkás szendvics | John Montagu, Sandwich negyedik grófja | K
+Melyik anyag okozza a cigaretta függőségét? | nikotin |  | Jean Nicot francia diplomata | K
+Hogyan nevezik egy cég termékeinek szervezett elutasítását? | bojkott |  | Charles Boycott, írországi jószágigazgató
+Melyik üzemanyag a benzin nagy vetélytársa? | dízel | gázolaj;dízelolaj | Rudolf Diesel német mérnök | K
+Mi a neve az egyszínű, csak körvonalat mutató árnyképnek? | sziluett |  | Étienne de Silhouette francia pénzügyminiszter | N
+Mivel végezték ki Marie Antoinette-et? | guillotine | nyaktiló;guillotin;gilotin;guillotine-nal | Joseph-Ignace Guillotin francia orvos
+Melyik fémből készült, mégis fafúvósnak számító hangszer a dzsessz jelképe? | szaxofon |  | Adolphe Sax belga hangszerkészítő
+Hogyan nevezik a saját nemzet elvakult, másokat lenéző magasztalását? | sovinizmus | sovinizmusnak | Nicolas Chauvin, a (talán csak legendás) napóleoni katona | N
+Hogyan hívják angolul a játékmackót? | teddy bear | teddy;teddy maci | Theodore „Teddy” Roosevelt amerikai elnök
++ Melyik, kitapintható pontokból álló írás illik az összefüggésbe? | Braille-írás | Braille;vakírás;Braille írás | Louis Braille francia tanár
+
+# nevado-mertekegyseg | tudósokról elnevezett mértékegységek | Minden válasz egy tudós nevét viselő mértékegység.
+Miben adják meg a villanykörte teljesítményét? | watt | wattban | James Watt | K
+Miből van 230 a magyar konnektorokban? | volt | voltból;V | Alessandro Volta | K
+Mi az áramerősség mértékegysége? | amper | ampere | André-Marie Ampère
+Melyik skálán forr a víz 100 fokon? | Celsius | Celsius-skála;Celsius-fok | Anders Celsius | K
+Mi a mágneses indukció SI-mértékegysége? | tesla |  | Nikola Tesla | N
+Mi az erő SI-mértékegysége? | newton |  | Isaac Newton
+Miben mérik a rezgések másodpercenkénti számát? | hertz | hertzben;Hz | Heinrich Hertz
+Mi a radioaktivitás SI-mértékegysége: egy bomlás másodpercenként? | becquerel | Bq | Henri Becquerel | N
+Mi a nyomás SI-mértékegysége? | pascal | paszkál;Pa | Blaise Pascal
++ Az elektromos ellenállás melyik egysége illik az összefüggésbe? | ohm |  | Georg Simon Ohm
+
+# nevado-etel | emberekről elnevezett ételek és italok | Minden válasz egy emberről (vagy a készítőjéről) elnevezett étel vagy ital.
+Melyik magyar torta tetejét borítja karamell? | dobostorta | dobos;Dobos-torta | Dobos C. József cukrász | K
+Melyik olasz előétel készül hajszálvékonyra szelt nyers marhahúsból? | carpaccio | karpaccsó;bélszín carpaccio | Vittore Carpaccio velencei festő
+Melyik pizzán van csak paradicsom, mozzarella és bazsalikom? | Margherita | margarita;pizza Margherita;Margherita pizza;margaréta | Savoyai Margit olasz királyné | K
+Melyik tejszínes, gyümölcsös habcsóktortán vitatkozik Ausztrália és Új-Zéland? | Pavlova | Pavlova-torta;Pavlova torta | Anna Pavlova orosz balerina
+Melyik narancsos-likőrös francia palacsintát tálalják lángolva? | crêpe Suzette | Suzette;Suzette-palacsinta;Suzette palacsinta | egy Suzette nevű hölgy (kiléte vitatott) | N
+Melyik bécsi csokoládétortában van baracklekvár? | Sacher-torta | Sacher;Sacher torta;zacher | Franz Sacher cukrász | K
+Melyik koktél készül vodkából és paradicsomléből? | Bloody Mary | Véres Mary | a hagyomány szerint I. („Véres”) Mária angol királynő
+Milyen salátában van római saláta, pirított kenyérkocka és parmezán? | Cézár-saláta | Caesar;Caesar-saláta;Cézár;cézár saláta;caesar saláta | Caesar Cardini étterem-tulajdonos
+Melyik teát ízesítik bergamottolajjal? | Earl Grey | Earl Grey tea | Charles Grey brit miniszterelnök, Grey grófja | N
++ Melyik tejfölös-gombás marhahúsétel illik az összefüggésbe? | Stroganoff | bélszín Stroganoff;Sztroganov;Stroganov;Stroganoff-bélszín | a Sztroganov grófi család

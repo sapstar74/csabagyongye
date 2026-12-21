@@ -1,0 +1,35 @@
+# kettos-auto | autótípusok | Minden válasz egy autótípus neve is (a típusnév eredete nem mindig ugyanez a szó: a Volkswagen Golfot például a Golf-áramlatból szokás eredeztetni).
+Melyik sportban kell a labdát ütővel a lyukba juttatni? | golf | minigolf | Volkswagen Golf | K
+Melyik állandó szél fúj a térítők felől az Egyenlítő felé? | passzát | passzátszél;passat | Volkswagen Passat
+Melyik fekete-fehér medve él bambuszon? | panda | óriáspanda | Fiat Panda | K
+Ki volt Augustus császár nővére, Marcus Antonius felesége? | Octavia | Oktávia | Škoda Octavia | N
+Milyen ruhadarab a galléros vagy anélküli rövid ujjú felső? | póló | polo | Volkswagen Polo
+Hogyan hívják az amerikai préri vadlovát? | musztáng | mustang | Ford Mustang | K
+Melyik spanyol szó jelent ünnepet, és egy Hemingway-regény magyar címe is? | fiesta |  | Ford Fiesta
+Hol találkoznak a gyűjtőlencsére párhuzamosan érkező fénysugarak? | fókusz | fókuszpont;gyújtópont;fókuszban | Ford Focus
+Melyik szaharai nomád nép férfiai viselnek kék arcfátylat? | tuareg | tuaregek;touareg | Volkswagen Touareg | N
++ Milyen kis állat illik az összefüggésbe? | bogár | jaguár;jaguar | Volkswagen Bogár
+
+# kettos-allat-eszkoz | állat is, eszköz is | A kérdés mindig a tárgyra vonatkozik, de minden válasz egy állat neve is.
+Mivel emelik a magasba a betonelemeket az építkezésen? | daru | daruval;toronydaru | daru: madár is | K
+Mivel mozgatjuk a képernyőn a nyilat? | egér | egérrel;számítógépes egér | egér: rágcsáló is | K
+Melyik kerék alakú egyszerű géppel húzzák fel kötélen a terhet? | csiga | csigával;állócsiga;mozgócsiga;csigasor | csiga: puhatestű is
+Mivel törték be az ostromlók a várkaput? | kos | faltörő kos;kossal;faltörő kossal | kos: hím juh is | K
+Hogyan nevezik a titokban elrejtett lehallgatókészüléket? | poloska |  | poloska: rovar is
+Hogyan hívják a sajtóban megjelenő légből kapott hírt? | kacsa | hírlapi kacsa;újságkacsa | kacsa: baromfi is
+A lőfegyver melyik részét húzzák fel tüzelés előtt? | kakas | kakast;a kakast | kakas: a tyúk párja is | N
+Melyik négylábú tornaszert ugorják át terpeszben? | bak | bakot;tornabak | bak: hím kecske vagy őz is
+Mi a horgony régies magyar neve? | vasmacska | macska | macska: háziállat is | N
++ Melyik kétéltű illik az összefüggésbe? | béka |  | béka: kézi raklapemelő is
+
+# kettos-penz | pénznemek | Minden válasz egy mai vagy egykori pénznem neve is.
+Hogyan hívják a fa lombos részét? | korona | lombkorona;fakorona | cseh, svéd, norvég és dán korona | K
+Mi az Adidas, a Nike és a Puma közös gyűjtőneve? | márka | márkák;márkanév;sportmárka | német márka | K
+Melyik ókori pengetős hangszerről kapta nevét a versek műneme? | líra | lyra;lant | török és régi olasz líra
+Hogyan nevezik a számítógépes betűkészletet az angolból átvett szóval? | font | fontkészlet | brit font | K
+Melyik germán népről kapta a nevét Franciaország? | frank | frankok;frankokról | svájci frank
+Mennyi volt Góliát bronzpáncéljának súlya: ötezer micsoda? | sékel | siklus | izraeli sékel | N
+Melyik szó áll a Madrid, a Sociedad és a Betis nevű futballklub neve előtt? | Real | reál | brazil real
+Melyik skót szó jelent egy pohárka whiskyt? | dram |  | örmény dram | N
+Melyik spanyol szó jelent súlyt? | peso | pezó | mexikói, argentin, chilei peso
++ Melyik, a húrok hangját leíró szó illik az összefüggésbe? | pengő | pengő húr;pengő hang;pengés | a forint elődje
