@@ -1,0 +1,287 @@
+# cim-drama-shakespeare | Shakespeare-drámák címe | Minden válasz egy Shakespeare-dráma címének kulcsszava.
+Melyik olasz városban áll a Rialto híd? | Velence | velencei | A velencei kalmár | K
+Milyen természeti jelenség idején lobban fel Szent Elmo tüze a hajóárbocokon? | vihar | zivatar;viharban | A vihar
+Melyik ünnep esik január 6-ára? | vízkereszt | háromkirályok;epifánia | Vízkereszt, vagy amit akartok | K
+Milyen műfajú Kisfaludy Sándor Csobánc és Tátika című műve? | rege | regék;monda | Téli rege | N
+Kit öltek meg Kr. e. 44-ben, március idusán? | Julius Caesar | Caesar;Iulius Caesar;Cézár | Julius Caesar | K
+Mit élünk át a legélénkebben az alvás REM-szakaszában? | álom | álmok;álmot;álmokat;álmodás | Szentivánéji álom
+Melyik királyi kastély nevét vette fel 1917-ben a brit uralkodóház? | Windsor | windsori | A windsori víg nők
+Melyik apró tárgy hiánya miatt vész el a mondóka szerint előbb a patkó, a végén az ország? | szeg | szög;patkószeg;patkószög | Szeget szeggel | N
+Ki volt Egyiptom utolsó ptolemaida királynője? | Kleopátra | VII. Kleopátra;Cleopatra | Antonius és Kleopátra
++ Melyik skót király illik az összefüggésbe? | Macbeth |  | Macbeth
+
+# cim-drama-klasszikus | klasszikus drámák címe | Minden válasz egy világhírű dráma címének kulcsszava, Aiszkhülosztól Csehovig.
+Melyik gyümölcsfa virágzását ünneplik a japánok a hanami idején? | cseresznye | cseresznyefa | Csehov: Cseresznyéskert | K
+Kinek a máját tépte egy sas a Kaukázus sziklájához láncolva? | Prométheusz |  | Aiszkhülosz: Leláncolt Prométheusz
+Milyen játék Barbie? | baba | játékbaba | Ibsen: Babaház (Nóra) | K
+Melyik főbűn latin neve az avaritia? | fösvénység | kapzsiság;fösvény;fukarság;zsugoriság | Molière: A fösvény | N
+Ki fejtette meg a thébai szfinx talányát? | Oidipusz | Ödipusz;Oedipus;Oidipusz király | Szophoklész: Oidipusz király
+Ki borotválta és nyírta hivatásszerűen a férfiakat régen? | borbély | fodrász | Beaumarchais: A sevillai borbély | K
+Melyik fehér virág lett Coco Chanel divatházának jelképe? | kamélia |  | ifj. Dumas: A kaméliás hölgy
+Melyik latin eredetű szó jelöli a hivatalos ellenőrt, szó szerint azt, aki „újra megnéz”? | revizor |  | Gogol: A revizor | N
+Kije volt Emily és Anne Brontënek Charlotte? | nővér | nővére;testvér;testvére;a nővére | Csehov: Három nővér
++ Melyik tengerparti madár illik az összefüggésbe? | sirály |  | Csehov: Sirály
+
+# cim-drama-modern | 20. századi drámák címe | Minden válasz egy 20. századi világhírű dráma címének kulcsszava.
+Melyik állat falja fel Piroska nagymamáját? | farkas |  | Albee: Nem félünk a farkastól | K
+Melyik állatot ábrázolja Dürer híres, 1515-ös fametszete? | orrszarvú | rinocérosz | Ionesco: Rinocéroszok
+Milyen jármű jár 4-es és 6-os számmal a pesti Nagykörúton? | villamos |  | Tennessee Williams: A vágy villamosa | K
+Melyik földtörténeti időszak végén haltak ki a dinoszauruszok? | kréta | krétakor;kréta időszak | Brecht: Kaukázusi krétakör
+Milyen anyagból készülnek Dale Chihuly amerikai művész híres szobrai? | üveg | fújt üveg;üvegből | Tennessee Williams: Üvegfigurák | N
+Ki repül seprűn a mesékben? | boszorkány | boszorkányok;a boszorkány;banya | Arthur Miller: A salemi boszorkányok | K
+Milyen tudós volt Szilárd Leó és Teller Ede? | fizikus | atomfizikus;fizikusok;magfizikus | Dürrenmatt: A fizikusok
+Melyik állat fejével ábrázolták Básztet egyiptomi istennőt? | macska |  | Tennessee Williams: Macska a forró bádogtetőn
+Melyik ciprusi király szeretett bele a saját maga faragta szoborba? | Pügmalión | Pygmalion;Pigmalion | Shaw: Pygmalion | N
++ Melyik csillagász illik az összefüggésbe? | Galilei | Galileo Galilei;Galileo | Brecht: Galilei élete
+
+# cim-vers-magyar | magyar versek címe | Minden válasz egy híres magyar vers címének kulcsszava.
+Milyen állat a kotlós? | tyúk |  | Petőfi: Anyám tyúkja | K
+Milyen hangszereiről híres a bécsi Bösendorfer cég? | zongora | zongorák;zongoráiról | Ady: A fekete zongora
+Melyik ország fővárosa Cardiff? | Wales |  | Arany: A walesi bárdok | K
+Melyik nép nemzetközi napja április 8.? | cigány | roma;romák;cigányok | Vörösmarty: A vén cigány
+Melyik görög eredetű szó jelöli a bibliai kánonból kimaradt iratokat? | apokrif | apokrifek;apokrif irat;apokrif iratok;apokrifa | Pilinszky: Apokrif | N
+Melyik folyó partján fekszik Szolnok és Szeged is? | Tisza |  | Petőfi: A Tisza | K
+Hogyan nevezik azt a dalt, amellyel a csecsemőt elringatják? | altató | altatódal;bölcsődal | József Attila: Altató
+Melyik napszak másik neve a pirkadat? | hajnal | virradat;hajnalpír | Kosztolányi: Hajnali részegség
+Melyik szerb szó jelent képeslapot? | razglednica | razglednicák | Radnóti: Razglednicák | N
++ Melyik őszi hónap illik az összefüggésbe? | szeptember |  | Petőfi: Szeptember végén
+
+# cim-vers-nemzetkozi | világirodalmi versek címe | Minden válasz egy világhírű vers címének kulcsszava.
+Melyik madarakat tartják a londoni Towerben, mert távozásukkal a legenda szerint elbukna a királyság? | holló | hollók;hollókat | Poe: A holló | K
+Melyik madárnak a legnagyobb a szárnyfesztávolsága? | albatrosz | vándoralbatrosz | Baudelaire: Az albatrosz
+Milyen rangban van Jack Sparrow? | kapitány |  | Whitman: Ó, kapitány, kapitányom! | K
+Melyik mongol uralkodó alapította a kínai Jüan-dinasztiát? | Kubiláj kán | Kubilaj;Kublaj;Kublaj kán;Kubla kán;Kubiláj | Coleridge: Kubla kán | N
+Melyik állatról nevezték el az 1966-ban, Oaklandben alapított fekete polgárjogi szervezetet? | párduc | fekete párduc;leopárd | Rilke: A párduc
+Melyik nagymacska India nemzeti állata? | tigris | bengáli tigris | Blake: A tigris | K
+Milyen közlekedési eszköz volt a Cutty Sark és a Mayflower? | hajó | vitorlás;vitorláshajó;vitorlás hajó | Rimbaud: A részeg hajó
+Melyik többszólamú zenei forma nevének jelentése „futás”? | fúga |  | Celan: Halálfúga | N
+Melyik évszak kezdődik nálunk a szeptemberi napéjegyenlőséggel? | ősz |  | Verlaine: Őszi chanson
++ Melyik rajnai szirt illik az összefüggésbe? | Loreley | Lorelei | Heine: Loreley
+
+# cim-oscar-90 | 90-es évekbeli Oscar-díjas filmek címe | Minden válasz egy 1990 és 1999 között készült, Oscar-díjas film címének kulcsszava.
+Milyen állatokat számol az, aki nem tud elaludni? | bárány | bárányok;bárányokat;birka;birkák;juh | A bárányok hallgatnak (1991) | K
+Melyik amerikai városban őrzik a Szabadság-harangot? | Philadelphia | Filadelfia | Philadelphia (1993)
+Melyik hajó ütközött jéghegynek az első útján? | Titanic |  | Titanic (1997) | K
+Melyik nemzet jellegzetes étele a fish and chips? | angol | brit;angolok;britek | Az angol beteg (1996)
+Melyik város a legnépesebb Észak-Dakota államban? | Fargo |  | Fargo (1996) | N
+Melyik állatot nevezik az állatok királyának? | oroszlán |  | Az oroszlánkirály (1994) | K
+Ki volt a görögöknél a költészet istene, a múzsák vezetője? | Apollón | Apolló;Apollo | Apolló 13 (1995)
+Melyik drámaíró született és halt meg Stratford-upon-Avonban? | Shakespeare | William Shakespeare | Szerelmes Shakespeare (1998)
+Milyen matematikai táblázatnak számolják ki a determinánsát? | mátrix | négyzetes mátrix | Mátrix (1999) | N
++ Melyik falkában élő ragadozó illik az összefüggésbe? | farkas | farkasok | Farkasokkal táncoló (1990)
+
+# cim-oscar-2000 | 2000-es évekbeli Oscar-díjas filmek címe | Minden válasz egy 2000 és 2009 között készült, Oscar-díjas film címének kulcsszava.
+Kik küzdöttek a nép szórakoztatására a Colosseumban? | gladiátorok | gladiátor | Gladiátor (2000) | K
+Miből épít házat a legokosabb kismalac? | tégla | téglából;téglák | A tégla (2006)
+Melyik amerikai város kosárlabdacsapata a Bulls? | Chicago |  | Chicago (2002) | K
+Hogyan nevezik a hinduizmusban az istenek földi megtestesülését? | avatár | avatar;avatára;avatara | Avatar (2009) | N
+Mit épített Daidalosz a Minótaurosz fogva tartására? | labirintus | labirintust;útvesztő | A faun labirintusa (2006)
+Mit húz egymás ujjára a pár az esküvőn? | gyűrű | gyűrűt;karikagyűrű;karikagyűrűt;jegygyűrű | A Gyűrűk Ura: A király visszatér (2003) | K
+Mi volt Cziffra György foglalkozása? | zongorista | zongoraművész;zongoraművész és zeneszerző | A zongorista (2002)
+Melyik római istennő szent lúdjai mentették meg a Capitoliumot? | Juno | Iuno;Júnó | Juno (2007) | N
+Mennyi ezerszer ezer? | millió | egymillió;1000000 | Millió dolláros bébi (2004)
++ Melyik tűzokádó mesebeli lény illik az összefüggésbe? | sárkány |  | Tigris és sárkány (2000)
+
+# cim-oscar-2010 | 2010-es és 2020-as évekbeli Oscar-díjas filmek címe | Minden válasz egy 2010-ben vagy később készült, Oscar-díjas film címének kulcsszava.
+Melyik madárrá változtatja a varázsló Odette-et Csajkovszkij balettjében? | hattyú | hattyúvá | Fekete hattyú (2010) | K
+Ki volt az Egyesült Államok elnöke a polgárháború idején? | Lincoln | Abraham Lincoln | Lincoln (2012)
+Ki Batman zöld hajú, fehérre festett arcú ellenfele? | Joker |  | Joker (2019) | K
+Milyen erő tartja a bolygókat a Nap körüli pályájukon? | gravitáció | tömegvonzás;gravitációs erő;gravitációs | Gravitáció (2013)
+Milyen életmódú növény az aranka és a vajvirág? | élősködő | élősködők;parazita;paraziták;élősködés | Élősködők (2019) | N
+Melyik fővárosban van a Gellért-hegy? | Budapest |  | A Grand Budapest Hotel (2014) | K
+Kit neveznek az „atombomba atyjának”? | Oppenheimer | J. Robert Oppenheimer;Robert Oppenheimer | Oppenheimer (2023)
+Melyik emlőscsoportba tartozik a Föld legnagyobb állata? | bálna | bálnák;kék bálna;cetek;cet | A bálna (2022)
+Mi volt a neve Iaszón hajójának? | Argó | Argo | Az Argo-akció (2012) | N
++ Melyik homokból épült felszínforma illik az összefüggésbe? | dűne | homokdűne;dűnék | Dűne (2021)
+
+# cim-festmeny-csontvary | Csontváry-festmények címe | Minden válasz Csontváry Kosztka Tivadar egy-egy képének címéből való.
+Melyik fa látható Libanon zászlaján? | cédrus | cédrusfa;libanoni cédrus | Magányos cédrus | K
+Melyik városban nevelkedett Jézus? | Názáret |  | Mária kútja Názáretben
+Melyik fővárosban áll a Parthenón? | Athén |  | Sétakocsikázás újholdnál Athénban | K
+Melyik hercegovinai város jelképe az 1993-ban lerombolt, majd újjáépített Öreg híd? | Mosztar | Mostar;Mosztár | Római híd Mosztarban
+Melyik libanoni romváros híres óriási Jupiter-templomáról? | Baalbek |  | Baalbek | N
+Mi volt Péter apostol foglalkozása? | halász | halászat;halászember | Öreg halász | K
+Melyik hegység legmagasabb csúcsa a Gerlachfalvi-csúcs? | Tátra | Magas-Tátra | A Nagy-Tarpatak a Tátrában
+Melyik szicíliai városból látni az Etnára az ókori színház nézőteréről? | Taormina |  | A taorminai görög színház romjai | N
+Melyik városban áll a Sziklamecset? | Jeruzsálem |  | A Panaszfal bejáratánál Jeruzsálemben
++ Melyik szabadidős tevékenység illik az összefüggésbe? | lovaglás | sétalovaglás;tengerparti sétalovaglás;kocsikázás;sétakocsikázás | Sétalovaglás a tengerparton
+
+# cim-festmeny-magyar19 | 19. századi magyar festmények címe | Minden válasz egy híres 19. századi magyar festmény címének kulcsszava.
+Hogyan nevezik a május elsejei szabadtéri népünnepélyt? | majális |  | Szinyei Merse Pál: Majális | K
+Melyik király vesztette életét a mohácsi csata után? | II. Lajos | Lajos;2. Lajos | Székely Bertalan: II. Lajos holttestének megtalálása
+Mi volt Szent István király pogány neve? | Vajk |  | Benczúr Gyula: Vajk megkeresztelése | K
+Mivel emelkedtek először a magasba emberek a Montgolfier fivérek találmányában? | léghajó | hőlégballon;ballon;léggömb;léghajóval;hőlégballonnal | Szinyei Merse Pál: Léghajó
+Hogyan nevezték azt a helyiséget, ahol a halálraítélt az utolsó napját töltötte? | siralomház |  | Munkácsy Mihály: Siralomház | N
+Melyik várat védte meg Dobó István 1552-ben? | Eger | egri;egri vár | Székely Bertalan: Egri nők | K
+Melyik madár vitt olajfalevelet Noénak a bárkára? | galamb | fehér galamb | Barabás Miklós: Galambposta
+Melyik római helytartó mosta kezeit Jézus perében? | Pilátus | Poncius Pilátus | Munkácsy Mihály: Krisztus Pilátus előtt
+Mit készítettek régen szálaira bontott vászonból a sebek kötözésére? | tépés | tépést | Munkácsy Mihály: Tépéscsinálók | N
++ Melyik műhelybeli tanonc illik az összefüggésbe? | inas | ásító inas;suszterinas | Munkácsy Mihály: Ásító inas
+
+# cim-festmeny-magyarmodern | modern magyar festmények és grafikák címe | Minden válasz Ferenczy, Hollósy, Rippl-Rónai, Fényes vagy Gulácsy egy híres képének kulcsszava.
+Miben tartják otthon a kanárit? | kalitka | kalitkában;madárkalitka | Rippl-Rónai József: Kalitkás nő | K
+Melyik hónap régi magyar neve mindszent hava? | október |  | Ferenczy Károly: Október
+Melyik haszonnövény másik neve a tengeri? | kukorica | málé;törökbúza | Hollósy Simon: Tengerihántás (a tengeri kukorica)
+Melyik apró magvú töltelék kerül a dió mellett a karácsonyi bejglibe? | mák |  | Fényes Adolf: Mákoskalács | K
+Melyik kábítószerről nevezték el Kína és Nagy-Britannia 19. századi háborúit? | ópium | ópiumról | Gulácsy Lajos: Az ópiumszívó álma | N
+Hogyan nevezik a víz által simára koptatott, legömbölyített kődarabot? | kavics |  | Ferenczy Károly: Kavicsot hajigáló fiúk
+Milyen ital a kékfrankos és a merlot? | vörösbor | bor;vörös bor | Rippl-Rónai József: Apám és Piacsek bácsi vörösbor mellett | K
+Kibe volt szerelmes Dante Poklában Francesca da Rimini? | Paolo | Paolo Malatesta | Gulácsy Lajos: Paolo és Francesca | N
+Melyik bibliai tanítás kezdődik a nyolc boldogsággal? | hegyi beszéd | a hegyi beszéd | Ferenczy Károly: Hegyi beszéd
++ Melyik kora tavaszi virág illik az összefüggésbe? | ibolya |  | Rippl-Rónai József: Öregasszony ibolyával
+
+# cim-festmeny-reneszansz | reneszánsz festmények címe | Minden válasz egy világhírű reneszánsz mű címének kulcsszava.
+Melyik istennő volt a rómaiaknál Ámor anyja? | Vénusz | Venus | Botticelli: Vénusz születése | K
+Melyik város polgára volt Szókratész? | Athén |  | Raffaello: Az athéni iskola
+Hogyan nevezik a nap utolsó főétkezését? | vacsora |  | Leonardo da Vinci: Az utolsó vacsora | K
+Melyik menyétféle bundája fehéredik ki télen úgy, hogy a farka vége fekete marad? | hermelin |  | Leonardo da Vinci: Hölgy hermelinnel | N
+Melyik évszakkal kezdődik Vivaldi Négy évszak című műve? | tavasz |  | Botticelli: A tavasz (Primavera)
+Ki volt a Biblia szerint az első ember? | Ádám |  | Michelangelo: Ádám teremtése | K
+Melyik bibliai városban zavarta össze Isten az emberek nyelvét? | Bábel | Babilon | Id. Pieter Bruegel: Bábel tornya
+Ki repült viaszszárnyaival túl közel a Naphoz? | Ikarosz | Ikarusz;Icarus | Id. Pieter Bruegel: Táj Ikarosz bukásával
+Melyik galileai településen változtatta Jézus borrá a vizet? | Kána |  | Veronese: A kánai menyegző | N
++ Melyik hosszú fülű állat illik az összefüggésbe? | nyúl | mezei nyúl | Dürer: Nyúl
+
+# cim-festmeny-barokk | barokktól a romantikáig: festmények címe | Minden válasz egy híres 17–19. századi festmény címének kulcsszava.
+Milyen ékszeralapanyag terem a kagylóban? | gyöngy | igazgyöngy | Vermeer: Leány gyöngy fülbevalóval | K
+Kit győzött le Dávid parittyával? | Góliát |  | Caravaggio: Dávid Góliát fejével
+Mit jelképez a fáklyás nőalak New York kikötőjében? | szabadság | a szabadságot;szabadságot | Delacroix: A Szabadság vezeti a népet | K
+Melyik hegységben emelkedik a Mont Blanc? | Alpok | az Alpokban | Jacques-Louis David: Napóleon átkel az Alpokon
+Melyik jakobinus politikust szúrta le Charlotte Corday? | Marat | Jean-Paul Marat | Jacques-Louis David: Marat halála | N
+Miből készül a sajt és a túró? | tej | tejből | Vermeer: Tejet öntő nő | K
+Kinek a haja helyén tekergőztek kígyók a görög mitológiában? | Medúza | Medusza;Medusa;gorgó | Géricault: A Medúza tutaja
+Melyik játszótéri játék mozog ingaként előre-hátra? | hinta |  | Fragonard: A hinta
+Melyik bolygó viseli a rómaiak földművelésistenének nevét? | Szaturnusz | Saturnus | Goya: Szaturnusz felfalja fiát | N
++ Melyik időjárási jelenség illik az összefüggésbe? | köd | ködtenger | Caspar David Friedrich: Vándor a ködtenger felett
+
+# cim-festmeny-impresszionista | impresszionista és posztimpresszionista festmények címe | Minden válasz egy híres impresszionista vagy posztimpresszionista festmény címének kulcsszava.
+Melyik növény magja a szotyola? | napraforgó | napraforgóé | Van Gogh: Napraforgók | K
+Mivel játszanak ultit és snapszert? | kártya | kártyával;magyar kártya;magyar kártyával | Cézanne: Kártyázók
+Milyen égitest a Szíriusz és a Vega? | csillag | csillagok  | Van Gogh: Csillagos éj | K
+Melyik táncműfaj remeke A diótörő? | balett |  | Degas: Balettóra
+Melyik ürömből készült italt becézték „zöld tündérnek”? | abszint | absinthe;abszintot | Degas: Abszint | N
+Hogyan hívja a köznyelv a burgonyát? | krumpli | pityóka;kolompér | Van Gogh: Krumplievők | K
+Mi a nap első étkezése? | reggeli |  | Manet: Reggeli a szabadban
+Melyik fekete madarat riasztja a szalmabábu a földeken? | varjú | varjak;varjút;varjakat | Van Gogh: Búzamező varjakkal
+Melyik normandiai városban égették meg Jeanne d'Arcot? | Rouen |  | Monet: A roueni katedrális | N
++ Melyik vízinövény illik az összefüggésbe? | vízililiom | vízililiomok;tavirózsa;tündérrózsa | Monet: Vízililiomok
+
+# cim-festmeny-avantgard | szecessziós és avantgárd festmények címe | Minden válasz egy híres, 1890 és 1937 között festett kép címének kulcsszava.
+Mivel ébreszti fel a királyfi Csipkerózsikát? | csók | csókkal | Klimt: A csók | K
+Mi a magyar címe Wes Craven 1996-os horrorjának, amelyben Szellemarc gyilkol? | Sikoly |  | Munch: A sikoly
+Milyen síkidom a sakktábla egy-egy mezője? | négyzet |  | Malevics: Fekete négyzet | K
+Melyik francia városban székeltek a pápák a 14. században? | Avignon |  | Picasso: Avignoni kisasszonyok
+Ki fejezte le a Biblia szerint Holofernészt? | Judit |  | Klimt: Judit | N
+Melyik állat nősténye a kanca? | ló | lóé | Franz Marc: A kék ló | K
+Mi a szamba, a tangó és a keringő? | tánc | táncok;társastánc | Matisse: A tánc
+Melyik hangszer virtuóza volt Paganini? | hegedű | hegedűé | Chagall: A hegedűs
+Melyik baszk várost bombázta le a Condor légió 1937 áprilisában? | Guernica | Gernika | Picasso: Guernica | N
++ Melyik pengetős hangszer illik az összefüggésbe? | gitár | mandolin | Picasso: Az öreg gitáros
+
+# cim-festmeny-20szazad | szürrealista, amerikai és pop-art festmények címe | Minden válasz egy híres 20. századi kép címének kulcsszava.
+Melyik állatnak van a leghosszabb nyaka? | zsiráf |  | Dalí: Égő zsiráf | K
+Melyik építészeti stílus jegye a csúcsív és a rózsaablak? | gótika | gótikus;gót | Grant Wood: Amerikai gótika
+Milyen fogás a halászlé és a gulyás? | leves | levesek | Warhol: Campbell's leveskonzervek | K
+Mi vész el az amnéziában? | emlékezet | memória;emlékek;emlékezőképesség;az emlékezet | Dalí: Az emlékezet állandósága
+Melyik indiai erődváros volt híres gyémántjairól Haidarábád közelében? | Golkonda | Golconda | Magritte: Golconda | N
+Melyik állatról kapta köznyelvi nevét a gyalogátkelőhely? | zebra | zebráról | Vasarely: Zebra | K
+Ki énekelte el 1962-ben Kennedy elnöknek a Happy Birthdayt? | Marilyn Monroe | Marilyn;Monroe | Warhol: Marilyn-diptichon
+Mi volt a keresztneve Diego Rivera összenőtt szemöldökű festőnő feleségének? | Frida | Frida Kahlo | Frida Kahlo: A két Frida
+Melyik manhattani főútvonal neve jelent szó szerint széles utat? | Broadway |  | Mondrian: Broadway Boogie Woogie | N
++ Melyik éjszakai madár illik az összefüggésbe? | bagoly | baglyok | Edward Hopper: Éjjeli baglyok
+
+# cim-musical-klasszikus | klasszikus Broadway-musicalek címe | Minden válasz egy 1983 előtt a Broadwayn bemutatott musical címének kulcsszava.
+Melyik háziállat dorombol? | macska | cica | Macskák | K
+Melyik várban állt Artúr király kerekasztala? | Camelot |  | Camelot
+Mit vág a fodrász? | haj | hajat | Hair (angolul: haj) | K
+Hogyan becézték Perón argentin elnök második feleségét? | Evita | Eva;Éva;Eva Perón | Evita
+Melyik amerikai állam neve jelent a csoktó nyelven „vörös embereket”? | Oklahoma |  | Oklahoma! | N
+Melyik hangszer készítőjeként lett világhírű Stradivari? | hegedű | hegedűé;hegedűkészítő | Hegedűs a háztetőn | K
+Melyik amerikai város beceneve a „Szeles Város”? | Chicago |  | Chicago
+Kit árult el Júdás harminc ezüstért? | Jézus | Jézus Krisztus;Krisztus;Jézust | Jézus Krisztus szupersztár
+Melyik spanyol tájegységről kapta nevét a manchego sajt? | La Mancha | Mancha;Kasztília-La Mancha | La Mancha lovagja | N
++ Melyik éjszakai szórakozóhely illik az összefüggésbe? | kabaré | mulató | Kabaré
+
+# cim-musical-modern | modern Broadway-musicalek címe | Minden válasz egy 1987-ben vagy később a Broadwayn bemutatott musical címének kulcsszava.
+Melyik állat látható a Peugeot emblémáján? | oroszlán |  | Az oroszlánkirály | K
+Milyen intézmény a milánói Scala? | operaház | opera;dalszínház | Az operaház fantomja
+Mi volt Ho Si Minh-város neve 1976 előtt? | Saigon | Szaigon | Miss Saigon
+Kié a csodalámpa az Ezeregyéjszaka meséiben? | Aladdin | Aladdiné;Aladin | Aladdin | K
+Melyik vallási közösség központja Salt Lake City? | mormon | mormonok;mormonoké;mormon egyház;Utolsó Napok Szentjei | Mormonok könyve | N
+Kinek az arcképe látható a tízdolláros bankjegyen? | Hamilton | Alexander Hamilton | Hamilton
+Melyik varázslatos dada repül esernyővel? | Mary Poppins | Poppins | Mary Poppins | K
+Mit fizet havonta a bérlő a lakásért? | lakbér | lakbért;bérleti díj;bérleti díjat;albérleti díj;bér | Rent (angolul: lakbér)
+Melyik híres Los Angeles-i út neve jelent „naplementét”? | Sunset Boulevard | Sunset;Sunset Blvd;Alkony sugárút | Sunset Boulevard | N
++ Melyik Victor Hugo-regény illik az összefüggésbe? | A nyomorultak | Les Misérables | A nyomorultak
+
+# cim-billboard-90 | 90-es évekbeli Billboard Top 10-es dalok címe | Minden válasz egy, a Billboard Hot 100 első tíz helyére jutott dal címének kulcsszava, többnyire magyarul.
+Mivé fagy a víz? | jég | jéggé;ice | Vanilla Ice: Ice Ice Baby (1990) | K
+Melyik divatlap amerikai kiadásának főszerkesztője lett Anna Wintour 1988-ban? | Vogue |  | Madonna: Vogue (1990)
+Miből ég négy az adventi koszorún? | gyertya | gyertyából;candle | Elton John: Candle in the Wind 1997 | K
+Milyen természeti látványosság a Niagara és a Viktória? | vízesés | vízesések;waterfall;waterfalls | TLC: Waterfalls (1995)
+Melyik virág Anglia nemzeti jelképe? | rózsa | rose;Tudor-rózsa | Seal: Kiss from a Rose (1995)
+Melyik sevillai városrész bazilikájában őrzik a „Reménység Szűzanyája” szobrot? | Macarena | La Macarena | Los del Río: Macarena (1996) | N
+Melyik szervünk pumpálja a vért? | szív | heart | Céline Dion: My Heart Will Go On (1998) | K
+Mi lakik Aladdin lámpájában? | dzsinn | dzsinni;genie;szellem;lámpaszellem | Christina Aguilera: Genie in a Bottle (1999)
+Mit jelent a spanyol „vida” szó? | élet | life | Ricky Martin: Livin' la Vida Loca (1999; vida: élet) | N
++ Melyik túlvilági hely illik az összefüggésbe? | mennyország | menny;paradicsom;heaven;paradise | Eric Clapton: Tears in Heaven (1992), illetve Coolio: Gangsta's Paradise (1995)
+
+# cim-billboard-2000 | 2000-es évekbeli Billboard Top 10-es dalok címe | Minden válasz egy, a Billboard Hot 100 első tíz helyére jutott dal címének kulcsszava, többnyire magyarul.
+Mit nyitunk ki, ha elered az eső? | esernyő | esernyőt;ernyő;ernyőt;umbrella | Rihanna: Umbrella (2007) | K
+Melyik kártyajátékban a royal flush a legerősebb lap? | póker | poker | Lady Gaga: Poker Face (2008)
+Melyik a Naprendszer legnagyobb bolygója? | Jupiter | a Jupiter | Train: Drops of Jupiter (2001) | K
+Melyik foglalkozást nevezték el Fellini Az édes élet című filmjének fotósáról? | paparazzo | paparazzi;paparazzók;lesifotós | Lady Gaga: Paparazzi (2009)
+Mi a szentképeken látható dicsfény latin eredetű neve? | glória | halo;aureola | Beyoncé: Halo (2009) | N
+Miből készült Tutanhamon híres halotti maszkja? | arany | aranyból;gold | Kanye West: Gold Digger (2005) | K
+Milyen ital lesz a tejből, ha gyümölccsel turbózzák fel a robotgépben? | turmix | tejturmix;gyümölcsturmix;milkshake;shake | Kelis: Milkshake (2003)
+Melyik ízület köti össze a combcsontot a medencével? | csípő | csípőízület;hip;hips | Shakira: Hips Don't Lie (2006)
+Melyik rovar fényét adja a luciferin nevű anyag? | szentjánosbogár | világítóbogár;szentjánosbogáré;firefly;fireflies | Owl City: Fireflies (2009) | N
++ Melyik New York-i felhőkarcoló illik az összefüggésbe? | Empire State Building | Empire State | Jay-Z és Alicia Keys: Empire State of Mind (2009)
+
+# cim-billboard-2010 | 2010-es és 2020-as évekbeli Billboard Top 10-es dalok címe | Minden válasz egy, a Billboard Hot 100 első tíz helyére jutott dal címének kulcsszava, többnyire magyarul.
+Mi Kuba fővárosa? | Havanna | Havana | Camila Cabello: Havana (2017) | K
+Melyik várost temette be a Vezúv hamuja Kr. u. 79-ben? | Pompeji | Pompeii;Herculaneum | Bastille: Pompeii (2013)
+Melyik a legkeményebb természetes ásvány? | gyémánt | diamond;diamonds | Rihanna: Diamonds (2012) | K
+Mi zárja augusztus 20. estéjét a Duna fölött? | tűzijáték | firework;fireworks | Katy Perry: Firework (2010)
+Melyik szöuli kerület neve jelent „a folyótól délre” fekvőt? | Gangnam | Kangnam | PSY: Gangnam Style (2012) | N
+Milyen kávé a rövid, erős olasz fekete? | eszpresszó | presszó;presszókávé;espresso | Sabrina Carpenter: Espresso (2024) | K
+Milyen díszes, sokágú lámpa függ a bálterem mennyezetéről? | csillár | kristálycsillár;chandelier | Sia: Chandelier (2014)
+Milyen lény Drakula gróf? | vámpír | vampire | Olivia Rodrigo: vampire (2023)
+Melyik fém rendszáma 22? | titán | titanium | David Guetta és Sia: Titanium (2011) | N
++ Melyik robbanóanyag illik az összefüggésbe? | dinamit | dynamite | BTS: Dynamite (2020)
+
+# cim-sorozat-vigjatek | vígjátéksorozatok címe | Minden válasz egy világhírű vígjátéksorozat címének kulcsszava, a magyar vagy az eredeti cím szerint.
+Melyik amerikai városban áll a Szabadság-szobor? | New York |  | Szex és New York | K
+Miből főzik a sóletet? | bab | babból | Mr. Bean (angolul: bab)
+Melyik szervünket védi a koponya? | agy | agyvelő;agyunkat;agyat | Agymenők | K
+Milyen mérges kígyó a „keresztes” és a „rákosi”? | vipera |  | Fekete Vipera
+Melyik kerületet köti Manhattanhez az 1883-ban átadott, Roebling tervezte függőhíd? | Brooklyn |  | Brooklyn 99 – Nem százas körzet | N
+Kije Watson doktor Sherlock Holmesnak? | barát | jóbarát;barátja;jó barátja;legjobb barátja | Jóbarátok | K
+Kit köszöntünk május első vasárnapján? | anya | anyák;anyákat;édesanya;édesanyák;édesanyánk;anyu;anyuka | Így jártam anyátokkal
+Hol lép fel a légtornász és az oroszlánszelídítő? | cirkusz | cirkuszban | Monty Python Repülő Cirkusza
+Milyen címmel illetik a brit parlament felsőházának tagjait? | lord | lordok | Csengetett, Mylord? | N
++ Melyik szőrös földönkívüli illik az összefüggésbe? | Alf |  | Alf
+
+# cim-sorozat-drama | dráma- és krimisorozatok címe | Minden válasz egy világhírű dráma- vagy krimisorozat címének kulcsszava.
+Mit visel a fején az uralkodó? | korona | koronát | A korona | K
+Melyik texasi városban gyilkolták meg Kennedy elnököt? | Dallas |  | Dallas
+Hol történt 1986-ban minden idők legsúlyosabb atomerőmű-balesete? | Csernobil | Csernobilban | Csernobil | K
+Milyen ingatag építményt raknak francia vagy magyar lapokból? | kártyavár | kártyavárat | Kártyavár
+Melyik virág India nemzeti virága? | lótusz | lótuszvirág;indiai lótusz | A Fehér Lótusz | N
+Milyen bűnszervezet a Cosa Nostra? | maffia | maffiózók | Maffiózók | K
+Ki lakott a Baker Street 221B alatt? | Sherlock Holmes | Sherlock;Holmes | Sherlock
+Melyik angol város csapata az Aston Villa? | Birmingham |  | Birmingham bandája (Peaky Blinders)
+Melyik sakkmegnyitás kezdődik így: 1. d4 d5 2. c4? | vezércsel | vezércselé | A vezércsel | N
++ Melyik floridai város illik az összefüggésbe? | Miami |  | Miami Vice
+
+# cim-sorozat-fantasy | sci-fi, fantasy és történelmi sorozatok címe | Minden válasz egy világhírű sorozat címének kulcsszava, a magyar vagy az eredeti cím szerint.
+Milyen díszes széken ül a király? | trón | trónon;trónus;trónszék | Trónok harca | K
+Mit faggat a szépségéről Hófehérke mostohája? | tükör | varázstükör;tükröt;tükrét | Fekete tükör (Black Mirror)
+Milyen nép fia volt Vörös Erik és Leif Eriksson? | viking | vikingek;normann;norvég;izlandi | Vikingek | K
+Milyen állatból készül a rántott kalamári? | tintahal | kalmár;tintahalból;squid | Squid Game – Nyerd meg az életed
+Melyik betűt viselte vezetéknév helyett Malcolm, a fekete polgárjogi vezető? | X | iksz | X-akták | N
+Milyen hétfejű szörny rabolja el a királylányt a népmesékben? | sárkány |  | Sárkányok háza | K
+Milyen építmény a sintó szentélyek bejáratánál álló torii? | kapu | kapuk;szentélykapu | Csillagkapu
+Melyik napot jelenti a német Mittwoch? | szerda | szerdát;Wednesday | Wednesday
+Mi a neve annak a jogi személynek, amelyet az alapító tartós cél szolgálatára rendelt vagyonnal hoz létre? | alapítvány |  | Alapítvány (Foundation) | N
++ Milyen orvosi megszólítás illik az összefüggésbe? | doki | doktor;doktor úr;dr | Ki vagy, doki? (Doctor Who)
