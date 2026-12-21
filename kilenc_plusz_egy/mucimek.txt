@@ -285,3 +285,123 @@ Milyen építmény a sintó szentélyek bejáratánál álló torii? | kapu | ka
 Melyik napot jelenti a német Mittwoch? | szerda | szerdát;Wednesday | Wednesday
 Mi a neve annak a jogi személynek, amelyet az alapító tartós cél szolgálatára rendelt vagyonnal hoz létre? | alapítvány |  | Alapítvány (Foundation) | N
 + Milyen orvosi megszólítás illik az összefüggésbe? | doki | doktor;doktor úr;dr | Ki vagy, doki? (Doctor Who)
+
+# cim-regeny-jokai-mikszath | Jókai- és Mikszáth-regények címe | Minden válasz egy Jókai- vagy Mikszáth-regény címének kulcsszava.
+Melyik apostolnál vannak a mennyország kulcsai? | Péter | Szent Péter | Mikszáth: Szent Péter esernyője | K
+Mi győzi le a papírtól vereséget szenvedő játékban az ollót? | kő | a kő | Jókai: A kőszívű ember fiai
+Mivé változott minden, amihez Midász király hozzáért? | arany | arannyá | Jókai: Az arany ember | K
+Melyik szepességi város Szent Jakab-templomában áll Pál mester hatalmas szárnyas oltára? | Lőcse |  | Jókai: A lőcsei fehér asszony
+Melyik indiai méltóságnévből lett a dúsgazdag ember tréfás neve? | nábob | nabob;nawab | Jókai: Egy magyar nábob | N
+Melyik virágot gondozza a kis herceg a bolygóján? | rózsa | rózsát | Jókai: Sárga rózsa | K
+Milyen drágakő a Koh-i-Noor? | gyémánt | briliáns | Jókai: Fekete gyémántok
+Mi a román Bistrița város magyar neve? | Beszterce |  | Mikszáth: Beszterce ostroma | N
+Melyik szentséget szolgáltatja ki egymásnak a menyasszony és a vőlegény? | házasság | a házasság szentsége;házasságkötés | Mikszáth: Különös házasság
++ Melyik ruhadarab illik az összefüggésbe? | köntös | kaftán | Mikszáth: A beszélő köntös
+
+# cim-regeny-magyar1 | 20. század eleji magyar regények címe | Minden válasz egy 1945 előtti híres magyar regény címének kulcsszava.
+Melyik római császár idején égett le Róma Kr. u. 64-ben? | Néró | Nero | Kosztolányi: Néró, a véres költő | K
+Melyik mezei énekesmadár emelkedik trillázva egyenesen a magasba? | pacsirta | mezei pacsirta | Kosztolányi: Pacsirta
+Melyik égitest okozza elsősorban az árapályt? | Hold | a Hold | Szerb Antal: Utas és holdvilág | K
+Mi volt Uther brit királynak, Artúr apjának a mellékneve? | Pendragon |  | Szerb Antal: A Pendragon-legenda | N
+Mit tart a kezében Hamlet a temetőben? | koponya | koponyát;Yorick koponyája;Yorick koponyáját | Karinthy: Utazás a koponyám körül
+Mit fúj el a tortán az ünnepelt? | gyertya | gyertyát;gyertyák;gyertyákat | Márai: A gyertyák csonkig égnek | K
+Kik nekünk a nagynénik és az unokatestvérek? | rokonok | rokon;rokonaink;rokonság | Móricz: Rokonok
+Mi a neve a népviselet hímzett, rövid báránybőr kabátjának? | ködmön | kisködmön | Móra: Kincskereső kisködmön | N
+Ki volt az első gyilkosság áldozata a Biblia szerint? | Ábel |  | Tamási Áron: Ábel a rengetegben
++ Melyik lovas jármű illik az összefüggésbe? | postakocsi | kocsi | Krúdy: A vörös postakocsi
+
+# cim-regeny-magyar2 | 1945 utáni magyar regények címe | Minden válasz egy 1945 után megjelent híres magyar regény címének kulcsszava.
+Milyen intézmény Roxfort? | iskola | varázslóiskola;boszorkány- és varázslóképző;bentlakásos iskola | Ottlik Géza: Iskola a határon | K
+Melyik növény Skócia nemzeti jelképe? | bogáncs | szamárbogáncs;szamártövis | Fekete István: Bogáncs
+Min van kilincs és zsanér? | ajtó | ajtón;az ajtón | Szabó Magda: Az ajtó | K
+Ki volt a bibliai Nábál okos felesége, aki később Dávid királyhoz ment hozzá? | Abigél | Abigail;Abigajil | Szabó Magda: Abigél | N
+Melyik zongoradarabot ajánlotta Beethoven egy rejtélyes hölgynek? | Für Elise | Elise;Für Elize;Elizának;Für Eliza | Szabó Magda: Für Elise
+Melyik sakkfigura sáncol a bástyával? | király | a király | Dragomán György: A fehér király | K
+Melyik tánc zenéjét újította meg Astor Piazzolla? | tangó | tangóét | Krasznahorkai László: Sátántangó
+Melyik latin szó jelent bal oldalit és baljóslatút is? | sinistra | sinister;szinisztra;szinisztrális | Bodor Ádám: Sinistra körzet | N
+Milyen vörösbarna réteg képződik a nedves vason? | rozsda | vasrozsda | Fejes Endre: Rozsdatemető
++ Melyik vizes élőhely illik az összefüggésbe? | berek | nádas;láp;mocsár | Fekete István: Téli berek
+
+# cim-regeny-brit | klasszikus brit regények címe | Minden válasz egy híres brit regény címének kulcsszava, Jane Austentől Conan Doyle-ig.
+Mi hajtja a vitorlást? | szél | a szél;szelek | Emily Brontë: Üvöltő szelek | K
+Mi maradt Pandóra szelencéjében, miután minden baj kirepült belőle? | remény | a remény;reménység | Dickens: Szép remények
+Mit jelöl az X a kalózok térképén? | kincs | kincset;a kincset;elásott kincs | Stevenson: A kincses sziget | K
+Melyik bűnükért cipelnek súlyos köveket a vezeklők Dante Purgatóriumának első párkányán? | büszkeség | gőg;kevélység;gőgjükért;büszkeségükért | Jane Austen: Büszkeség és balítélet | N
+Melyik fizikai mennyiség alapegysége a másodperc? | idő | az idő;időé | H. G. Wells: Az időgép
+Melyik ünnepen énekeljük a Csendes éjt? | karácsony | karácsonykor;szenteste | Dickens: Karácsonyi ének | K
+Milyen vízi jármű a ladik? | csónak |  | Jerome K. Jerome: Három ember egy csónakban
+Melyik emberi gyarlóságra utal a „vanitas” csendéletek latin neve? | hiúság | hiábavalóság | Thackeray: Hiúság vására | N
+Melyik háziállat őse a farkas? | kutya | kutyáé | Conan Doyle: A sátán kutyája
++ Melyik festészeti műfaj illik az összefüggésbe? | arckép | portré;képmás;arcképfestészet | Oscar Wilde: Dorian Gray arcképe
+
+# cim-regeny-francia | francia regények címe | Minden válasz egy híres francia regény címének kulcsszava.
+Hány kívánságot teljesít a mesékben az aranyhal? | három | 3;hármat | Dumas: A három testőr | K
+Melyik számot mondják a franciák szó szerint „négyszer húsznak”? | nyolcvan | 80 | Verne: Nyolcvan nap alatt a Föld körül
+Melyik városban van a Louvre? | Párizs | Párizsban | Victor Hugo: A párizsi Notre-Dame | K
+Melyik betegséget nevezték „fekete halálnak”? | pestis | pestist;bubópestis | Camus: A pestis
+Melyik hónap volt a francia forradalmi naptárban a csírázás hónapja? | germinal | zserminal | Zola: Germinal | N
+Milyen főnemesi rangja volt Széchenyi Istvánnak? | gróf | grófi | Dumas: Monte Cristo grófja
+Melyik bolygó körül kering a Nemzetközi Űrállomás? | Föld | a Föld | Verne: Utazás a Föld középpontja felé | K
+Melyik latin szó jelenti azt, hogy „senki”? | nemo | némó | Verne: Nemo kapitány (Húszezer mérföld a tenger alatt) | N
+Melyik állat hátán vonult be Jézus Jeruzsálembe? | szamár | szamárcsikó;szamáron | Balzac: A szamárbőr
++ Melyik szín illik az összefüggésbe? | vörös | fekete;piros;vörös és fekete | Stendhal: Vörös és fekete
+
+# cim-regeny-orosz | orosz és szovjet regények címe | Minden válasz egy híres orosz vagy szovjet regény címének kulcsszava.
+Melyik Nobel-díjat adják át Oslóban? | béke | Nobel-békedíj;békedíj;békedíjat;béke-Nobel | Tolsztoj: Háború és béke | K
+Melyik folyó torkollik Rosztovnál az Azovi-tengerbe? | Don |  | Solohov: Csendes Don
+Ki a pokol ura? | ördög | az ördög;Sátán;Lucifer | Dosztojevszkij: Ördögök | K
+Melyik szervet ültette át elsőként emberből emberbe Christiaan Barnard 1967-ben? | szív | szívet | Bulgakov: Kutyaszív | N
+Melyik eseményre emlékeznek a keresztények húsvétvasárnap? | feltámadás | Jézus feltámadása;Krisztus feltámadása;feltámadásra | Tolsztoj: Feltámadás
+Mi Watson és House? | doktor | orvos;doki;orvosok;doktorok | Paszternak: Zsivago doktor | K
+Melyik koktél készül tequilából, sózott peremű pohárban? | margarita |  | Bulgakov: A Mester és Margarita
+Mit jelent a görög „pszükhé” szó? | lélek | lelkek | Gogol: Holt lelkek
+Melyik ötvözetet gyártották a Bessemer-eljárással? | acél | acélt | Osztrovszkij: Az acélt megedzik | N
++ Melyik katonai rang illik az összefüggésbe? | kapitány |  | Puskin: A kapitány lánya
+
+# cim-regeny-amerikai | amerikai regények címe | Minden válasz egy híres amerikai regény címének kulcsszava.
+Hányas a legjobb osztályzat a magyar iskolákban? | ötös | 5;öt;5-ös | Vonnegut: Az ötös számú vágóhíd | K
+Mi a Big Ben, ha pontosan fogalmazunk? | harang | óraharang | Hemingway: Akiért a harang szól
+Melyik madár csempészi a tojását más madarak fészkébe? | kakukk |  | Ken Kesey: Száll a kakukk fészkére | K
+Kinek a hőmérsékleti skáláján fagy meg a víz 32 fokon? | Fahrenheit | Daniel Gabriel Fahrenheit | Ray Bradbury: Fahrenheit 451 | N
+Hol lakott Ádám és Éva a bűnbeesésig? | Éden | Édenkert;Édenben;az Édenkertben;Paradicsom;Paradicsomban | Steinbeck: Édentől keletre
+Milyen állat Jerry, akit Tom hiába kerget? | egér |  | Steinbeck: Egerek és emberek | K
+Melyik gyermekbetegség másik neve a vörheny? | skarlát |  | Hawthorne: A skarlát betű
+Melyik indián népről nevezték el a britek az irokéz frizurát? | mohikán | mohikánok;mohikánokról;mohican | Cooper: Az utolsó mohikán | N
+Melyik gabonából főzik az angol porridge-ot? | zab | zabból;zabpehely | Salinger: Zabhegyező
++ Melyik énekesmadár illik az összefüggésbe? | feketerigó | rigó | Harper Lee: Ne bántsátok a feketerigót!
+
+# cim-regeny-vilag | 20. századi világirodalmi regények címe | Minden válasz egy világhírű 20. századi regény címének kulcsszava, Joyce-tól García Márquezig.
+Hány cent egy euró? | száz | 100 | García Márquez: Száz év magány | K
+Melyik betegséget okozza a Vibrio nevű baktérium? | kolera | kolerát | García Márquez: Szerelem a kolera idején
+Melyik tüskés szárú virág a Valentin-nap jelképe? | rózsa | vörös rózsa | Umberto Eco: A rózsa neve | K
+Hogyan hívták latinul Odüsszeuszt? | Ulysses | Ulixes;Ulisszesz;Ulüsszész | James Joyce: Ulysses | N
+Melyik rovar lárvája a csontkukac? | légy | légyé;legyek | William Golding: A legyek ura
+Milyen épület Neuschwanstein és a Loire menti Chambord? | kastély | kastélyok;vár | Kafka: A kastély | K
+Melyik hangszeren játszott a Beatlesben Ringo Starr? | dob | dobon;dobok;dobfelszerelés | Günter Grass: A bádogdob
+Kik keresték a bölcsek kövét? | alkimisták | alkimista | Paulo Coelho: Az alkimista | N
+Minek a világfővárosaként emlegetik a dél-franciaországi Grasse városát? | parfüm | parfümök;parfümöké;parfümnek;parfümgyártás;parfümkészítés;illatszer | Patrick Süskind: A parfüm
++ Melyik földfelszíni forma illik az összefüggésbe? | hegy |  | Thomas Mann: A varázshegy
+
+# cim-regeny-krimi | világhírű krimik és thrillerek címe | Minden válasz egy világhírű krimi, thriller vagy bűnügyi regény címének kulcsszava.
+Melyik folyó partján fekszik Kairó? | Nílus |  | Agatha Christie: Halál a Níluson | K
+Melyik szigetország fővárosa Valletta? | Málta |  | Dashiell Hammett: A máltai sólyom
+Ki festette a Mona Lisát? | Leonardo da Vinci | Leonardo;Da Vinci | Dan Brown: A Da Vinci-kód | K
+Melyik kutyafélét nevezik nádi farkasnak is? | sakál | aranysakál | Frederick Forsyth: A Sakál napja | N
+Kije Sirius Black Harry Potternek? | keresztapa | keresztapja;a keresztapja | Mario Puzo: A keresztapa
+Melyik tengeri ragadozó hátuszonyától rettegnek a strandolók? | cápa | fehér cápa | Peter Benchley: A cápa | K
+Mit készítenek tűvel és tintával az ember bőrébe? | tetoválás | tetoválást;tetkó | Stieg Larsson: A tetovált lány
+Mi a címe Dante Isteni színjátéka első részének olaszul? | Inferno |  | Dan Brown: Inferno | N
+Milyen templom a chartres-i és a reimsi Notre-Dame? | katedrális | székesegyház;dóm | Ken Follett: A katedrális
++ Melyik híres vonat illik az összefüggésbe? | Orient expressz | Orient Express;Orient | Agatha Christie: Gyilkosság az Orient expresszen
+
+# cim-regeny-fantasy | sci-fi és fantasyregények címe | Minden válasz egy világhírű sci-fi vagy fantasyregény, illetve meseregény címének kulcsszava.
+Miből készül a Mozart-golyó bevonata? | csokoládé | csokoládéból;csoki;csokiból | Roald Dahl: Charlie és a csokigyár | K
+Milyen csillagrendszer a Tejút? | galaxis | spirálgalaxis;galaktika | Douglas Adams: Galaxis útikalauz stopposoknak
+Melyik a „vörös bolygó”? | Mars | a Mars | Andy Weir: A marsi | K
+Melyik latin szó jelenti azt, hogy „a Naphoz tartozó”? | solaris | szoláris;soláris | Stanisław Lem: Solaris | N
+Hogyan nevezik a napnyugta utáni félhomályt? | alkonyat | alkony;szürkület;esti szürkület | Stephenie Meyer: Alkonyat
+Mivel utazhatunk Budapesten a Duna alatt? | metró | metróval | Dmitrij Gluhovszkij: Metró 2033 | K
+Mit jelöl a matematikában a fekvő nyolcas? | végtelen | a végtelent;végtelent | Michael Ende: A végtelen történet
+Mi a magyar neve a „lapis philosophorum” nevű legendás anyagnak? | bölcsek köve | a bölcsek köve;filozófusok köve | J. K. Rowling: Harry Potter és a bölcsek köve | N
+Melyik eszköz mutatja meg a tengerésznek az északi irányt? | iránytű | tájoló;kompasz | Philip Pullman: Az arany iránytű
++ Melyik szőrös lábú mesebeli lény illik az összefüggésbe? | hobbit | hobbitok | J. R. R. Tolkien: A hobbit
