@@ -36,8 +36,8 @@ nehézsége ("difficulty"), annak egyeznie kell a helyével. Zenei kérdés nem 
 játékon belül minden kérdés más témakörből jöjjön. Az idióta szavak témakör kérdése csak a
 7–9. (nehéz) helyen állhat. A +1 kérdés a „kirakott szóra” hivatkozik.
 
-"N" = nehéz kérdés (játékonként pontosan kettő). A műcímes játékokban (mucimek.txt)
-"K" = könnyű kérdés (pontosan három), a jelöletlen öt átlagos, köztük a +1; a kapcsolat ott a mű címe. A "kapcsolat" a kiértékelés
+"N" = nehéz kérdés (játékonként pontosan kettő). A mucimek.txt, a kettos_jelentes.txt, a nevado.txt és a markanevek.txt játékaiban
+"K" = könnyű kérdés (pontosan három), a jelöletlen öt átlagos, köztük a +1; a kapcsolatot minden sorban meg kell adni. A "kapcsolat" a kiértékelés
 után jelenik meg: összetett szónál maga az összetétel, rejtett listánál a
 válaszban megbúvó listaelem. A „közös kezdőbetűk” játékokban az összefüggés a
 három közös kezdőbetű (ékezet szerint is egyezniük kell).
@@ -63,6 +63,8 @@ OUT = ROOT / "web" / "data" / "kilenc_plusz_egy.json"
 COMPOUND, PAIRS, HIDDEN, FOOD = "összetett szó", "párok", "rejtett lista", "híres étel összetevői"
 PREFIX = "közös kezdőbetűk"
 TITLES = "műcímek kulcsszavai"
+DOUBLE, EPONYM, BRAND = "kettős jelentés", "emberről elnevezve", "márkanevek"
+LEVELED = (TITLES, DOUBLE, EPONYM, BRAND)   # 3 könnyű (K), 5 átlagos, 2 nehéz (N) kérdés
 OV = "összeolvasva"
 SOURCES = [
     ("osszetett_szo.txt", COMPOUND),
@@ -74,6 +76,9 @@ SOURCES = [
     ("rejtett_lista.txt", HIDDEN),
     ("kozos_kezdet.txt", PREFIX),
     ("mucimek.txt", TITLES),
+    ("kettos_jelentes.txt", DOUBLE),
+    ("nevado.txt", EPONYM),
+    ("markanevek.txt", BRAND),
     ("osszeolvasva.txt", OV),
 ]
 # Több jegyű magyar betűk: egy betűnek számítanak (a szóban és a válasz elején is).
@@ -397,14 +402,14 @@ def validate(games: list[dict]) -> list[str]:
             for it in g["items"] + [g["closer"]]:
                 if normalize(it.get("k", "")) not in normalize(it["a"][0]) or not it.get("k"):
                     err(g, f"a rejtett elem nincs benne a válaszban: {it['a'][0]!r}")
-        if g["type"] == TITLES:            # 3 könnyű, 5 átlagos (köztük a +1), 2 nehéz
+        if g["type"] in LEVELED:            # 3 könnyű, 5 átlagos (köztük a +1), 2 nehéz
             if sum(1 for it in everything if it.get("_easy")) != 3:
                 err(g, "pontosan három könnyű (K) kérdés kell")
             if g["closer"].get("h") or g["closer"].get("_easy"):
                 err(g, "a +1 kérdés átlagos, nem kap jelölést")
             for it in everything:
                 if not it.get("k"):
-                    err(g, f"hiányzik a mű címe: {it['a'][0]!r}")
+                    err(g, f"hiányzik a kapcsolat: {it['a'][0]!r}")
                 if len(normalize(it["a"][0])) > 2 and normalize(it["a"][0]) in normalize(it["q"]):
                     err(g, f"a kérdés elárulja a választ: {it['q']!r}")
         if g["type"] == PREFIX:
