@@ -40,6 +40,8 @@ Cím: `https://sapstar74.github.io/csabagyongye/web/admin.html`
   Pages build kb. 5 perc múlva közzéteszi. A mentetlen változások piszkozatként a
   böngészőben maradnak (a feltöltött fájlok kivételével). Ha mentés előtt valaki más is
   módosította ugyanazt a témakörfájlt, a mentés leáll és szól.
+- **Csillagképek:** a térképeket a `scripts/rajzol_csillagkepek.py` rajzolja (`data/csillagkepek/`), valódi
+  csillagadatokból (d3-celestial, BSD).
 - **A kvízben:** az altémás témakör sorában egy nyíl kibontja az altémákat, ezek külön is
   választhatók; ami egyik altémába sem tartozik, az „Egyéb”.
 
@@ -107,8 +109,8 @@ Külön játék a témaválasztó tetején, saját kártyával (a témák kijel�
   összefüggésbe illik. Az összefüggést a játék csak a kiértékelés után írja ki
 - **Párok**: tíz kérdés, az 1–6., 2–7., 3–8., 4–9. és 5–10. válasz együtt egy ismert nevet,
   címet vagy kifejezést ad ki
-- Tizenhárom kategória (összetett szó, művek, földrajz, személyiségek, ételek, párok, rejtett lista,
-  közös kezdőbetűk, műcímek kulcsszavai, kettős jelentés, emberről elnevezve, márkanevek, zárt listák);
+- Tizennégy kategória (összetett szó, művek, földrajz, személyiségek, ételek, párok, rejtett lista,
+  közös kezdőbetűk, műcímek kulcsszavai, kettős jelentés, emberről elnevezve, márkanevek, zárt listák, városok);
   a játék véletlenszerűen jön, kategóriát nem lehet választani, és játék közben nem is látszik
 - A válaszoknál a kis- és nagybetű, az ékezet, az írásjel és a névelő nem számít; elgépelést
   nem fogad el, csak a forrásban felsorolt alakokat

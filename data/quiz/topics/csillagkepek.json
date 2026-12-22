@@ -1,0 +1,1646 @@
+[
+ {
+  "id": "csillagképek#0",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kis Medve",
+   "Oroszlán",
+   "Hiúz",
+   "Nagy Medve"
+  ],
+  "correct": 3,
+  "explanation": "A hét legfényesebb csillaga a Göncölszekér, a medve hátsó fele és farka.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ursa Maior",
+   "Ursa Major",
+   "Göncölszekér"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/uma.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#1",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Nagy Medve",
+   "Kis Medve",
+   "Sárkány",
+   "Delfin"
+  ],
+  "correct": 1,
+  "explanation": "A rúd végén ragyog a Sarkcsillag, amely alig egy fokra van az égi pólustól.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ursa Minor",
+   "Kis Göncöl"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/umi.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#2",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Cefeusz",
+   "Androméda",
+   "Kassziopeia",
+   "Gyík"
+  ],
+  "correct": 2,
+  "explanation": "Öt fényes csillaga W vagy M betűt rajzol ki. A névadó hiú etióp királyné, Androméda anyja.",
+  "topic": "csillagképek",
+  "accept": [
+   "Cassiopeia"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/cas.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#3",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Sas",
+   "Hattyú",
+   "Pegazus",
+   "Lant"
+  ],
+  "correct": 1,
+  "explanation": "A repülő hattyú farkában a Deneb, a csőrében az Albireo látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Cygnus"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/cyg.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#4",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Lant",
+   "Delfin",
+   "Nyíl",
+   "Északi Korona"
+  ],
+  "correct": 0,
+  "explanation": "Orfeusz lantja. Legfényesebb csillaga, a Vega az északi égbolt második legfényesebbje az Arcturus után.",
+  "topic": "csillagképek",
+  "accept": [
+   "Lyra"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/lyr.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#5",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Sas",
+   "Hattyú",
+   "Pegazus",
+   "Kígyótartó"
+  ],
+  "correct": 0,
+  "explanation": "Zeusz sasa. Fő csillaga, az Altair csak 17 fényévre van tőlünk.",
+  "topic": "csillagképek",
+  "accept": [
+   "Aquila"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/aql.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#6",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Herkules",
+   "Perszeusz",
+   "Orion",
+   "Ikrek"
+  ],
+  "correct": 2,
+  "explanation": "A vadász övét három egy sorban álló csillag adja. Az égi egyenlítőn fekszik, ezért mindkét féltekéről látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Órion"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/ori.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#7",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Nagy Medve",
+   "Bika",
+   "Kis Oroszlán",
+   "Oroszlán"
+  ],
+  "correct": 3,
+  "explanation": "A fej és a sörény kérdőjel alakú íve alatt a Regulus, az oroszlán szíve ragyog.",
+  "topic": "csillagképek",
+  "accept": [
+   "Leo"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/leo.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#8",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kos",
+   "Bika",
+   "Szekeres",
+   "Bak"
+  ],
+  "correct": 1,
+  "explanation": "A V alakú fejben a vöröses Aldebaran látszik, a hátán a Fiastyúk halmaza ül.",
+  "topic": "csillagképek",
+  "accept": [
+   "Taurus"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/tau.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#9",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Szekeres",
+   "Ikrek",
+   "Orion",
+   "Rák"
+  ],
+  "correct": 1,
+  "explanation": "A két fej a Castor és a Pollux, a lábuk az Orion felé nyúlik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Gemini"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/gem.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#10",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Pegazus",
+   "Hattyú",
+   "Kentaur",
+   "Androméda"
+  ],
+  "correct": 0,
+  "explanation": "A nagy négyszög a szárnyas ló teste. A négyszög egyik sarokcsillaga hivatalosan már az Andromédához tartozik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Pegasus",
+   "Pegasos"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/peg.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#11",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kassziopeia",
+   "Androméda",
+   "Perszeusz",
+   "Pegazus"
+  ],
+  "correct": 1,
+  "explanation": "A leláncolt királylány képében van az Androméda-galaxis, a szabad szemmel látható legtávolabbi égitestek egyike.",
+  "topic": "csillagképek",
+  "accept": [
+   "Andromeda"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/and.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#12",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Herkules",
+   "Perszeusz",
+   "Szekeres",
+   "Androméda"
+  ],
+  "correct": 1,
+  "explanation": "A hős a Medúza levágott fejét tartja, benne a változó fényű Algollal.",
+  "topic": "csillagképek",
+  "accept": [
+   "Perseus"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/per.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#13",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Ökörhajcsár",
+   "Ikrek",
+   "Cefeusz",
+   "Szekeres"
+  ],
+  "correct": 3,
+  "explanation": "Legfényesebb csillaga a Capella, a kecske.",
+  "topic": "csillagképek",
+  "accept": [
+   "Auriga",
+   "Kocsis"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/aur.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#14",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Szekeres",
+   "Herkules",
+   "Szűz",
+   "Ökörhajcsár"
+  ],
+  "correct": 3,
+  "explanation": "Papírsárkányra emlékeztet, alján az északi ég legfényesebb csillagával, az Arcturusszal.",
+  "topic": "csillagképek",
+  "accept": [
+   "Bootes",
+   "Boötes"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/boo.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#15",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Déli Korona",
+   "Delfin",
+   "Északi Korona",
+   "Bereniké Haja"
+  ],
+  "correct": 2,
+  "explanation": "Ariadné koronája, félkörbe rendezett csillagokkal.",
+  "topic": "csillagképek",
+  "accept": [
+   "Corona Borealis"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/crb.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#16",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kígyótartó",
+   "Orion",
+   "Ökörhajcsár",
+   "Herkules"
+  ],
+  "correct": 3,
+  "explanation": "Törzse, a „zárókő” négyszöge mellett van az M13 gömbhalmaz.",
+  "topic": "csillagképek",
+  "accept": [
+   "Héraklész",
+   "Hercules"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/her.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#17",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kígyó",
+   "Sárkány",
+   "Hiúz",
+   "Zsiráf"
+  ],
+  "correct": 1,
+  "explanation": "A Kis Medvét kerülgeti. A Thuban nevű csillaga volt a sarkcsillag az egyiptomi piramisok korában.",
+  "topic": "csillagképek",
+  "accept": [
+   "Draco"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/dra.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#18",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Szekeres",
+   "Kassziopeia",
+   "Cefeusz",
+   "Zsiráf"
+  ],
+  "correct": 2,
+  "explanation": "Házikóra hasonlít. A δ Cephei adta a távolságmérésre használt cefeida változócsillagok nevét.",
+  "topic": "csillagképek",
+  "accept": [
+   "Kefeusz",
+   "Cepheus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/cep.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#19",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Nyíl",
+   "Delfin",
+   "Csikó",
+   "Lant"
+  ],
+  "correct": 1,
+  "explanation": "Apró, de jellegzetes rombusz farokkal, a Sas közelében.",
+  "topic": "csillagképek",
+  "accept": [
+   "Delphinus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/del.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#20",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Háromszög",
+   "Déli Háromszög",
+   "Nyíl",
+   "Kos"
+  ],
+  "correct": 0,
+  "explanation": "Benne van az M33, a Lokális Csoport harmadik legnagyobb galaxisa.",
+  "topic": "csillagképek",
+  "accept": [
+   "Triangulum",
+   "Északi Háromszög"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/tri.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#21",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Déli Háromszög",
+   "Légy",
+   "Oltár",
+   "Dél Keresztje"
+  ],
+  "correct": 3,
+  "explanation": "A legkisebb csillagkép. Hosszabb szára nagyjából a déli égi pólus felé mutat.",
+  "topic": "csillagképek",
+  "accept": [
+   "Déli Kereszt",
+   "Crux"
+  ],
+  "difficulty": "könnyű",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/cru.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#22",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kígyó",
+   "Farkas",
+   "Skorpió",
+   "Déli Vízikígyó"
+  ],
+  "correct": 2,
+  "explanation": "A szívében a vörös Antares ragyog, a horgas farok vége a fullánk.",
+  "topic": "csillagképek",
+  "accept": [
+   "Scorpius"
+  ],
+  "difficulty": "könnyű",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/sco.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#23",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kentaur",
+   "Nyilas",
+   "Farkas",
+   "Pegazus"
+  ],
+  "correct": 0,
+  "explanation": "Elülső lábánál az α Centauri, a legközelebbi csillagrendszer látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Centaurus"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/cen.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#24",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Vitorla",
+   "Hajógerinc",
+   "Hajófar",
+   "Eridánusz"
+  ],
+  "correct": 1,
+  "explanation": "Az Argó hajó gerince. Legfényesebb csillaga a Canopus, az égbolt második legfényesebbje.",
+  "topic": "csillagképek",
+  "accept": [
+   "Carina"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/car.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#25",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Hajógerinc",
+   "Vitorla",
+   "Hajófar",
+   "Tukán"
+  ],
+  "correct": 1,
+  "explanation": "Az Argó hajó vitorlája. Lacaille darabolta fel az ókori hajó-csillagképet.",
+  "topic": "csillagképek",
+  "accept": [
+   "Vela"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/vel.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#26",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kis Kutya",
+   "Nyúl",
+   "Farkas",
+   "Nagy Kutya"
+  ],
+  "correct": 3,
+  "explanation": "Orion vadászkutyája, benne az égbolt legfényesebb csillagával, a Szíriusszal.",
+  "topic": "csillagképek",
+  "accept": [
+   "Canis Maior",
+   "Canis Major"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/cma.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#27",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kentaur",
+   "Nyilas",
+   "Skorpió",
+   "Vízöntő"
+  ],
+  "correct": 1,
+  "explanation": "Közepén a „teáskanna” alakzat van, mellette látszik a Tejútrendszer középpontjának iránya.",
+  "topic": "csillagképek",
+  "accept": [
+   "Sagittarius"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/sgr.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#28",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Mérleg",
+   "Bak",
+   "Vízöntő",
+   "Déli Hal"
+  ],
+  "correct": 1,
+  "explanation": "Halfarkú kecske. Régen itt járt a Nap a téli napfordulókor, innen a Baktérítő neve.",
+  "topic": "csillagképek",
+  "accept": [
+   "Capricornus"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/cap.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#29",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Halak",
+   "Vízöntő",
+   "Eridánusz",
+   "Nyilas"
+  ],
+  "correct": 1,
+  "explanation": "A korsóból a Déli Hal szájába folyik a víz.",
+  "topic": "csillagképek",
+  "accept": [
+   "Aquarius"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/aqr.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#30",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Mérleg",
+   "Szűz",
+   "Bak",
+   "Holló"
+  ],
+  "correct": 0,
+  "explanation": "Az állatöv egyetlen tárgya. Két fényes csillaga egykor a Skorpió ollóihoz tartozott.",
+  "topic": "csillagképek",
+  "accept": [
+   "Libra"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/lib.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#31",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Serleg",
+   "Holló",
+   "Mérleg",
+   "Galamb"
+  ],
+  "correct": 1,
+  "explanation": "Apollón madara, amelyet a mítosz szerint hazugságáért tett az égre.",
+  "topic": "csillagképek",
+  "accept": [
+   "Corvus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/crv.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#32",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Páva",
+   "Főnix",
+   "Indián",
+   "Daru"
+  ],
+  "correct": 3,
+  "explanation": "A 16. század végi holland hajósok megfigyelései nyomán született madár-csillagkép.",
+  "topic": "csillagképek",
+  "accept": [
+   "Grus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/gru.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#33",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Páva",
+   "Tukán",
+   "Daru",
+   "Paradicsommadár"
+  ],
+  "correct": 0,
+  "explanation": "A legfényesebb csillagának a neve is Peacock, vagyis páva.",
+  "topic": "csillagképek",
+  "accept": [
+   "Pavo"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/pav.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#34",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Háromszög",
+   "Szögmérő",
+   "Körző",
+   "Déli Háromszög"
+  ],
+  "correct": 3,
+  "explanation": "Szabályosabb és fényesebb, mint az északi párja. Az α Centauri közelében van.",
+  "topic": "csillagképek",
+  "accept": [
+   "Triangulum Australe"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/tra.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#35",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Északi Korona",
+   "Távcső",
+   "Oltár",
+   "Déli Korona"
+  ],
+  "correct": 3,
+  "explanation": "A Nyilas lábánál ívelő halvány koszorú. Már Ptolemaiosz jegyzékében szerepelt.",
+  "topic": "csillagképek",
+  "accept": [
+   "Corona Australis",
+   "Corona Austrina"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/cra.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#36",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Kis Kutya",
+   "Galamb",
+   "Egyszarvú",
+   "Nyúl"
+  ],
+  "correct": 3,
+  "explanation": "Orion lábánál lapul, a Nagy Kutya pedig űzi.",
+  "topic": "csillagképek",
+  "accept": [
+   "Lepus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/lep.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#37",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Déli Vízikígyó",
+   "Kígyó",
+   "Vízöntő",
+   "Eridánusz"
+  ],
+  "correct": 3,
+  "explanation": "Égi folyó, amely az Orion lábától az Achernarig, „a folyó végéig” kanyarog.",
+  "topic": "csillagképek",
+  "accept": [
+   "Eridanus",
+   "Eridanosz"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/eri.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#38",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Főnix",
+   "Daru",
+   "Tukán",
+   "Páva"
+  ],
+  "correct": 0,
+  "explanation": "A hamvaiból újjászülető madár, legfényesebb csillaga az Ankaa.",
+  "topic": "csillagképek",
+  "accept": [
+   "Phoenix"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/phe.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#39",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Páva",
+   "Oltár",
+   "Déli Vízikígyó",
+   "Tukán"
+  ],
+  "correct": 3,
+  "explanation": "Itt van a Kis Magellán-felhő nagy része és a 47 Tucanae gömbhalmaz.",
+  "topic": "csillagképek",
+  "accept": [
+   "Tucana"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/tuc.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#40",
+  "question": "Melyik csillagkép látható a térképen?",
+  "options": [
+   "Halak",
+   "Déli Hal",
+   "Delfin",
+   "Repülőhal"
+  ],
+  "correct": 1,
+  "explanation": "Egyetlen feltűnő csillaga a Fomalhaut, „a hal szája”.",
+  "topic": "csillagképek",
+  "accept": [
+   "Piscis Austrinus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/psa.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#41",
+  "question": "Vonalak nélkül: melyik csillagkép csillagai vannak a kép közepén?",
+  "options": [
+   "Ikrek",
+   "Bika",
+   "Nagy Kutya",
+   "Orion"
+  ],
+  "correct": 3,
+  "explanation": "Vonalak nélkül az öv három csillaga árulja el. Bal fent a vöröses Betelgeuze, jobb lent a kékesfehér Rigel látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Órion"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/ori-csillagok.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#42",
+  "question": "Vonalak nélkül: melyik csillagkép csillagai vannak a kép közepén?",
+  "options": [
+   "Nagy Medve",
+   "Kis Medve",
+   "Sárkány",
+   "Pegazus"
+  ],
+  "correct": 0,
+  "explanation": "A bal felső részen a Göncölszekér hét csillaga látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ursa Maior",
+   "Ursa Major",
+   "Göncölszekér"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/uma-csillagok.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#43",
+  "question": "Vonalak nélkül: melyik csillagkép csillagai vannak a kép közepén?",
+  "options": [
+   "Cefeusz",
+   "Kassziopeia",
+   "Lant",
+   "Északi Korona"
+  ],
+  "correct": 1,
+  "explanation": "A W alak vonalak nélkül is kirajzolódik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Cassiopeia"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki",
+  "image_file": "data/csillagkepek/cas-csillagok.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#44",
+  "question": "Vonalak nélkül: melyik csillagkép csillagai vannak a kép közepén?",
+  "options": [
+   "Déli Háromszög",
+   "Dél Keresztje",
+   "Holló",
+   "Mérleg"
+  ],
+  "correct": 1,
+  "explanation": "A kereszt négy fényes csillaga mellett van egy halványabb ötödik is, ez szerepel Ausztrália zászlaján.",
+  "topic": "csillagképek",
+  "accept": [
+   "Déli Kereszt",
+   "Crux"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/cru-csillagok.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#45",
+  "question": "Vonalak nélkül: melyik csillagkép csillagai vannak a kép közepén?",
+  "options": [
+   "Nyilas",
+   "Kentaur",
+   "Hajógerinc",
+   "Skorpió"
+  ],
+  "correct": 3,
+  "explanation": "A vöröses Antares és a lent balra kanyarodó farok a két kulcs.",
+  "topic": "csillagképek",
+  "accept": [
+   "Scorpius"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli",
+  "image_file": "data/csillagkepek/sco-csillagok.png",
+  "credit": "Csillagadatok: d3-celestial (Olaf Frohn, BSD)",
+  "credit_url": "https://github.com/ofrohn/d3-celestial"
+ },
+ {
+  "id": "csillagképek#46",
+  "question": "Melyik csillagképhez tartozik a Sarkcsillag?",
+  "options": [
+   "Nagy Medve",
+   "Sárkány",
+   "Kis Medve",
+   "Cefeusz"
+  ],
+  "correct": 2,
+  "explanation": "A Polaris a Kis Medve farkának vége, a Kis Göncöl rúdjának utolsó csillaga.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ursa Minor",
+   "Kis Göncöl"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#47",
+  "question": "Melyik csillagképben van a Fiastyúk (Plejádok) csillaghalmaz?",
+  "options": [
+   "Bika",
+   "Kos",
+   "Orion",
+   "Perszeusz"
+  ],
+  "correct": 0,
+  "explanation": "A nyílthalmazból szabad szemmel általában hat-hét csillag látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Taurus"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#48",
+  "question": "Hogy hívják a Castor ikertestvérét, az Ikrek legfényesebb csillagát?",
+  "options": [
+   "Procyon",
+   "Pollux",
+   "Regulus",
+   "Capella"
+  ],
+  "correct": 1,
+  "explanation": "A Pollux kicsit fényesebb, pedig a Castor kapta az alfa jelölést.",
+  "topic": "csillagképek",
+  "accept": [
+   "Polüdeukész"
+  ],
+  "difficulty": "könnyű",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#49",
+  "question": "A Vega és az Altair mellett melyik csillag a Nyári háromszög harmadik csúcsa?",
+  "options": [
+   "Deneb",
+   "Arcturus",
+   "Capella",
+   "Regulus"
+  ],
+  "correct": 0,
+  "explanation": "A három csillag három csillagképhez tartozik: a Lanthoz, a Sashoz és a Hattyúhoz.",
+  "topic": "csillagképek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#50",
+  "question": "Melyik csillagkép fő csillagai alkotják az Északi Keresztet?",
+  "options": [
+   "Hattyú",
+   "Kassziopeia",
+   "Lant",
+   "Pegazus"
+  ],
+  "correct": 0,
+  "explanation": "A kereszt teteje a Deneb, a talpa az Albireo.",
+  "topic": "csillagképek",
+  "accept": [
+   "Cygnus"
+  ],
+  "difficulty": "közepes",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#51",
+  "question": "Melyik csillag lesz nagyjából 12 000 év múlva a sarkcsillag szerepében?",
+  "options": [
+   "Deneb",
+   "Capella",
+   "Arcturus",
+   "Vega"
+  ],
+  "correct": 3,
+  "explanation": "A Föld tengelye kb. 26 000 évenként ír le egy kört az égen, ezért időről időre más csillag jelzi az északot.",
+  "topic": "csillagképek",
+  "accept": [
+   "Véga"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#52",
+  "question": "Melyik csillagképben van a Rák-köd, az 1054-ben feltűnt szupernóva maradványa?",
+  "options": [
+   "Rák",
+   "Ikrek",
+   "Bika",
+   "Orion"
+  ],
+  "correct": 2,
+  "explanation": "A név megtévesztő: nem a Rákban, hanem a Bika egyik szarvánál van. A robbanást kínai csillagászok jegyezték fel.",
+  "topic": "csillagképek",
+  "accept": [
+   "Taurus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#53",
+  "question": "Melyik csillagképben látszik jelenleg a Jupitert elsőként meglátogató Pioneer–10?",
+  "options": [
+   "Hattyú",
+   "Oroszlán",
+   "Bika",
+   "Kassziopeia"
+  ],
+  "correct": 2,
+  "explanation": "A szonda nagyjából az Aldebaran irányába tart, de kétmillió évnél is tovább tartana az út.",
+  "topic": "csillagképek",
+  "accept": [
+   "Taurus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#54",
+  "question": "Melyik csillagkép gömbhalmaza felé küldték 1974-ben az arecibói rádióüzenetet?",
+  "options": [
+   "Lant",
+   "Herkules",
+   "Androméda",
+   "Nagy Medve"
+  ],
+  "correct": 1,
+  "explanation": "A cél az M13 volt, kb. 25 000 fényévre. Az üzenet még alig indult el.",
+  "topic": "csillagképek",
+  "accept": [
+   "Hercules",
+   "Héraklész"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#55",
+  "question": "Melyik csillagképben készült 1995-ben az első Hubble Deep Field felvétel?",
+  "options": [
+   "Orion",
+   "Hattyú",
+   "Androméda",
+   "Nagy Medve"
+  ],
+  "correct": 3,
+  "explanation": "A csillagokban szegény, aprócska égterületen mintegy háromezer galaxis tűnt elő.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ursa Maior",
+   "Ursa Major"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#56",
+  "question": "Melyik ország királynéja volt Bereniké, akinek a hajáról csillagképet neveztek el?",
+  "options": [
+   "Perzsia",
+   "Makedónia",
+   "Egyiptom",
+   "Etiópia"
+  ],
+  "correct": 2,
+  "explanation": "III. Ptolemaiosz felesége hajfürtjét ajánlotta fel férje szerencsés hazatéréséért.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ptolemaida Egyiptom"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#57",
+  "question": "Melyik csillagképben kereste elsődleges küldetésén a Kepler űrtávcső a bolygókat, nagyrészt a Lant szomszédságában?",
+  "options": [
+   "Hattyú",
+   "Oroszlán",
+   "Pegazus",
+   "Kassziopeia"
+  ],
+  "correct": 0,
+  "explanation": "A távcső négy éven át ugyanazt a több mint 150 ezer csillagot figyelte.",
+  "topic": "csillagképek",
+  "accept": [
+   "Cygnus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "eszaki"
+ },
+ {
+  "id": "csillagképek#58",
+  "question": "Melyik a legkisebb területű csillagkép?",
+  "options": [
+   "Csikó",
+   "Nyíl",
+   "Kis Medve",
+   "Dél Keresztje"
+  ],
+  "correct": 3,
+  "explanation": "Mindössze 68 négyzetfok, mégis az egyik legismertebb.",
+  "topic": "csillagképek",
+  "accept": [
+   "Crux",
+   "Déli Kereszt"
+  ],
+  "difficulty": "könnyű",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#59",
+  "question": "Melyik csillagképben ragyog a Szíriusz, az éjszakai ég legfényesebb csillaga?",
+  "options": [
+   "Kis Kutya",
+   "Orion",
+   "Nagy Kutya",
+   "Hajógerinc"
+  ],
+  "correct": 2,
+  "explanation": "A „kánikula” szó is a Szíriuszra, a „kis kutyára” megy vissza.",
+  "topic": "csillagképek",
+  "accept": [
+   "Canis Maior",
+   "Canis Major"
+  ],
+  "difficulty": "könnyű",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#60",
+  "question": "Melyik ország zászlaján alkotja a Dél Keresztjét négy fehér szegélyű piros csillag?",
+  "options": [
+   "Ausztrália",
+   "Pápua Új-Guinea",
+   "Új-Zéland",
+   "Szamoa"
+  ],
+  "correct": 2,
+  "explanation": "Ausztrália zászlaján a csillagok fehérek, és öten vannak.",
+  "topic": "csillagképek",
+  "accept": [],
+  "difficulty": "könnyű",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#61",
+  "question": "Melyik a legnagyobb területű csillagkép?",
+  "options": [
+   "Szűz",
+   "Nagy Medve",
+   "Cet",
+   "Északi Vízikígyó"
+  ],
+  "correct": 3,
+  "explanation": "Több mint 1300 négyzetfok, az ég negyedkörén is túlnyúlik. Középpontja az egyenlítőtől délre esik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Hydra",
+   "Hidra",
+   "Vízikígyó"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#62",
+  "question": "Melyik csillagkép irányában van a Tejútrendszer középpontja?",
+  "options": [
+   "Skorpió",
+   "Nyilas",
+   "Kentaur",
+   "Dél Keresztje"
+  ],
+  "correct": 1,
+  "explanation": "A galaxisunk közepén lévő fekete lyuk neve is innen ered: Sagittarius A*.",
+  "topic": "csillagképek",
+  "accept": [
+   "Sagittarius"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#63",
+  "question": "Melyik csillagképhez tartozik a Naphoz legközelebbi csillag, a Proxima?",
+  "options": [
+   "Dél Keresztje",
+   "Nagy Kutya",
+   "Kentaur",
+   "Skorpió"
+  ],
+  "correct": 2,
+  "explanation": "A Proxima Centauri 4,2 fényévre van, szabad szemmel nem látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Centaurus"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#64",
+  "question": "Melyik ókori hajóról elnevezett csillagképet darabolták fel Hajógerincre, Hajófarra és Vitorlára?",
+  "options": [
+   "Pequod",
+   "Bárka",
+   "Argó",
+   "Trirema"
+  ],
+  "correct": 2,
+  "explanation": "Az argonauták hajója olyan nagy volt az égen, hogy a 18. században Lacaille részekre osztotta.",
+  "topic": "csillagképek",
+  "accept": [
+   "Argo Navis",
+   "Argo",
+   "Argó hajó"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#65",
+  "question": "Melyik vörös óriáscsillag neve jelenti azt, hogy „a Mars vetélytársa”?",
+  "options": [
+   "Betelgeuze",
+   "Aldebaran",
+   "Arcturus",
+   "Antares"
+  ],
+  "correct": 3,
+  "explanation": "A Skorpió szíve színében és fényében is a Marsra hasonlít, a görög Arész neve rejlik benne.",
+  "topic": "csillagképek",
+  "accept": [
+   "Antarész"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#66",
+  "question": "Melyik csillag az éjszakai ég második legfényesebbje?",
+  "options": [
+   "Vega",
+   "Rigel",
+   "Canopus",
+   "Achernar"
+  ],
+  "correct": 2,
+  "explanation": "A Hajógerinc csillaga. Sok űrszonda ehhez igazította a tájolását.",
+  "topic": "csillagképek",
+  "accept": [
+   "Kanópusz"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#67",
+  "question": "Melyik csillagképben jár a Nap december első felében, bár nem tartozik a 12 állatövi jegy közé?",
+  "options": [
+   "Pajzs",
+   "Kígyó",
+   "Orion",
+   "Kígyótartó"
+  ],
+  "correct": 3,
+  "explanation": "A Nap kb. november végétől december közepéig jár benne.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ophiuchus"
+  ],
+  "difficulty": "közepes",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#68",
+  "question": "Melyik csillagképben látszik a Földtől legtávolabbi űrszonda, a Voyager–1?",
+  "options": [
+   "Nyilas",
+   "Páva",
+   "Bika",
+   "Kígyótartó"
+  ],
+  "correct": 3,
+  "explanation": "A Kígyótartó az égi egyenlítőn fekszik, a szonda az északi feléhez közel látszik.",
+  "topic": "csillagképek",
+  "accept": [
+   "Ophiuchus"
+  ],
+  "difficulty": "nehéz",
+  "sub": "egesz_eg"
+ },
+ {
+  "id": "csillagképek#69",
+  "question": "Melyik madárról elnevezett csillagképben látszik jelenleg a Voyager–2?",
+  "options": [
+   "Páva",
+   "Tukán",
+   "Daru",
+   "Főnix"
+  ],
+  "correct": 0,
+  "explanation": "Az Uránuszt és a Neptunuszt egyedüliként meglátogató szonda dél felé hagyta el a Naprendszer síkját.",
+  "topic": "csillagképek",
+  "accept": [
+   "Pavo"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#70",
+  "question": "Melyik csillagképben látszik a Plútót elsőként meglátogató New Horizons?",
+  "options": [
+   "Vízöntő",
+   "Bak",
+   "Nyilas",
+   "Skorpió"
+  ],
+  "correct": 2,
+  "explanation": "A sűrű csillagmező megnehezítette, hogy a Plútó utáni célpontot találjanak neki.",
+  "topic": "csillagképek",
+  "accept": [
+   "Sagittarius"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#71",
+  "question": "Pieter Keyser mellett melyik holland hajós mérte fel a déli égboltot az 1595-ös kelet-indiai expedíción?",
+  "options": [
+   "Abel Tasman",
+   "Willem Barents",
+   "Jacob Roggeveen",
+   "Frederick de Houtman"
+  ],
+  "correct": 3,
+  "explanation": "Megfigyeléseikből tizenkét új csillagkép született, köztük a Tukán, a Páva és a Daru.",
+  "topic": "csillagképek",
+  "accept": [
+   "de Houtman",
+   "Houtman",
+   "Frederik de Houtman"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#72",
+  "question": "Melyik francia csillagász vezetett be 14 új déli csillagképet fokvárosi megfigyelései alapján?",
+  "options": [
+   "Messier",
+   "Lacaille",
+   "Laplace",
+   "Cassini"
+  ],
+  "correct": 1,
+  "explanation": "1751–52-ben mérte végig a déli eget. Többnyire eszközökről nevezte el a csillagképeit: Távcső, Mikroszkóp, Légszivattyú.",
+  "topic": "csillagképek",
+  "accept": [
+   "Nicolas-Louis de Lacaille",
+   "La Caille",
+   "de Lacaille"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#73",
+  "question": "Melyik dél-afrikai hegyről nevezték el a Mensa csillagképet?",
+  "options": [
+   "Kilimandzsáró",
+   "Oroszlánfej",
+   "Drakensberg",
+   "Tábla-hegy"
+  ],
+  "correct": 3,
+  "explanation": "Az egyetlen csillagkép, amely földi tereptárgyról kapta a nevét. Lacaille a hegy közelében észlelt.",
+  "topic": "csillagképek",
+  "accept": [
+   "Táblahegy",
+   "Table Mountain"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#74",
+  "question": "Melyik csillagképben van a déli égi pólus?",
+  "options": [
+   "Dél Keresztje",
+   "Kaméleon",
+   "Oktáns",
+   "Tábla-hegy"
+  ],
+  "correct": 2,
+  "explanation": "Halvány csillagkép: délen nincs a mi Sarkcsillagunkhoz hasonló fényes útmutató.",
+  "topic": "csillagképek",
+  "accept": [
+   "Octans"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#75",
+  "question": "Melyik királyra emlékezve nevezte el Hevelius a Pajzs csillagképet?",
+  "options": [
+   "Sobieski János",
+   "XIV. Lajos",
+   "I. Lipót",
+   "Báthory István"
+  ],
+  "correct": 0,
+  "explanation": "A lengyel király 1683-ban felmentette Bécset a török ostrom alól. Eredeti neve Scutum Sobiescianum, Sobieski pajzsa volt.",
+  "topic": "csillagképek",
+  "accept": [
+   "III. János",
+   "III. Sobieski János",
+   "Jan Sobieski",
+   "Sobieski"
+  ],
+  "difficulty": "nehéz",
+  "sub": "deli"
+ },
+ {
+  "id": "csillagképek#76",
+  "question": "Hány hivatalos csillagképre osztják az égboltot?",
+  "options": [
+   "88",
+   "48",
+   "66",
+   "108"
+  ],
+  "correct": 0,
+  "explanation": "A Nemzetközi Csillagászati Unió 1922-ben fogadta el a listát, a pontos határokat később rögzítették.",
+  "topic": "csillagképek",
+  "accept": [
+   "nyolcvannyolc"
+  ],
+  "difficulty": "közepes",
+  "sub": "egesz_eg"
+ },
+ {
+  "id": "csillagképek#77",
+  "question": "Melyik ókori tudós írta le az Almagestben a 48 klasszikus csillagképet?",
+  "options": [
+   "Arisztarkhosz",
+   "Eratoszthenész",
+   "Ptolemaiosz",
+   "Hipparkhosz"
+  ],
+  "correct": 2,
+  "explanation": "Alexandriában dolgozott a 2. században. A 48-ból 47 ma is él, csak az Argót darabolták fel.",
+  "topic": "csillagképek",
+  "accept": [
+   "Klaudiosz Ptolemaiosz",
+   "Ptolemaeus"
+  ],
+  "difficulty": "közepes",
+  "sub": "egesz_eg"
+ },
+ {
+  "id": "csillagképek#78",
+  "question": "Melyik csillagkép kel fel, amikor az Orion lenyugszik, mert a monda szerint az ölte meg a vadászt?",
+  "options": [
+   "Oroszlán",
+   "Skorpió",
+   "Bika",
+   "Kígyó"
+  ],
+  "correct": 1,
+  "explanation": "Az istenek az ég két átellenes pontjára tették őket, hogy soha ne találkozzanak.",
+  "topic": "csillagképek",
+  "accept": [
+   "Scorpius"
+  ],
+  "difficulty": "közepes",
+  "sub": "egesz_eg"
+ },
+ {
+  "id": "csillagképek#79",
+  "question": "Melyik csillagkép áll két különálló részből?",
+  "options": [
+   "Halak",
+   "Ikrek",
+   "Vadászebek",
+   "Kígyó"
+  ],
+  "correct": 3,
+  "explanation": "A Kígyótartó választja el a kígyó fejét és farkát.",
+  "topic": "csillagképek",
+  "accept": [
+   "Serpens"
+  ],
+  "difficulty": "nehéz",
+  "sub": "egesz_eg"
+ },
+ {
+  "id": "csillagképek#80",
+  "question": "Ki jelölte elsőként görög betűkkel a csillagképek csillagait, 1603-as Uranometria című atlaszában?",
+  "options": [
+   "Tycho Brahe",
+   "Johannes Hevelius",
+   "Johann Bayer",
+   "John Flamsteed"
+  ],
+  "correct": 2,
+  "explanation": "Innen az α Centauri vagy a β Orionis típusú név. Ez volt az első atlasz, amely a teljes égboltot ábrázolta.",
+  "topic": "csillagképek",
+  "accept": [
+   "Bayer"
+  ],
+  "difficulty": "nehéz",
+  "sub": "egesz_eg"
+ },
+ {
+  "id": "csillagképek#81",
+  "question": "Az állatöv melyik csillagképe az egyetlen, amely nem élőlényt ábrázol?",
+  "options": [
+   "Mérleg",
+   "Vízöntő",
+   "Nyilas",
+   "Rák"
+  ],
+  "correct": 0,
+  "explanation": "Az állatöv görög eredetű neve, a zodiákus az állatokra utal. A Mérleg csillagai egykor a Skorpió ollói voltak.",
+  "topic": "csillagképek",
+  "accept": [
+   "Libra"
+  ],
+  "difficulty": "közepes",
+  "sub": "egesz_eg"
+ }
+]

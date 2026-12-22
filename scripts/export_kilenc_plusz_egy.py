@@ -65,7 +65,8 @@ PREFIX = "közös kezdőbetűk"
 TITLES = "műcímek kulcsszavai"
 DOUBLE, EPONYM, BRAND = "kettős jelentés", "emberről elnevezve", "márkanevek"
 LISTS = "zárt listák"                      # nehezebb: 4 nehéz (N), 6 átlagos kérdés, könnyű nincs
-LEVELED = (TITLES, DOUBLE, EPONYM, BRAND)   # 3 könnyű (K), 5 átlagos, 2 nehéz (N) kérdés
+CITY = "városok"
+LEVELED = (TITLES, DOUBLE, EPONYM, BRAND, CITY)   # 3 könnyű (K), 5 átlagos, 2 nehéz (N) kérdés
 OV = "összeolvasva"
 SOURCES = [
     ("osszetett_szo.txt", COMPOUND),
@@ -81,6 +82,7 @@ SOURCES = [
     ("nevado.txt", EPONYM),
     ("markanevek.txt", BRAND),
     ("zart_listak.txt", LISTS),
+    ("varosok.txt", CITY),
     ("osszeolvasva.txt", OV),
 ]
 # Több jegyű magyar betűk: egy betűnek számítanak (a szóban és a válasz elején is).
