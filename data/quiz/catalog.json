@@ -336,6 +336,30 @@
       "subs": []
     },
     {
+      "key": "foci_vb_legek",
+      "name": "Foci-vb legek",
+      "group": "Sport",
+      "file": "foci_vb_legek.json",
+      "subs": [
+        {
+          "key": "orokranglista",
+          "name": "Örökranglista"
+        },
+        {
+          "key": "1930_1970",
+          "name": "1930–1970"
+        },
+        {
+          "key": "1974_1998",
+          "name": "1974–1998"
+        },
+        {
+          "key": "2002_2026",
+          "name": "2002–2026"
+        }
+      ]
+    },
+    {
       "key": "híres magyarok",
       "name": "Híres magyarok",
       "group": "Nyelv és emberek",
