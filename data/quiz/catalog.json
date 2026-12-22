@@ -302,6 +302,26 @@
       "subs": []
     },
     {
+      "key": "csillagképek",
+      "name": "Csillagképek",
+      "group": "Kalandorok",
+      "file": "csillagkepek.json",
+      "subs": [
+        {
+          "key": "eszaki",
+          "name": "Északi égbolt"
+        },
+        {
+          "key": "deli",
+          "name": "Déli égbolt"
+        },
+        {
+          "key": "egesz_eg",
+          "name": "Az egész égbolt"
+        }
+      ]
+    },
+    {
       "key": "sport",
       "name": "Sport",
       "group": "Sport",

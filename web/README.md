@@ -40,6 +40,8 @@ Cím: `https://sapstar74.github.io/csabagyongye/web/admin.html`
   Pages build kb. 5 perc múlva közzéteszi. A mentetlen változások piszkozatként a
   böngészőben maradnak (a feltöltött fájlok kivételével). Ha mentés előtt valaki más is
   módosította ugyanazt a témakörfájlt, a mentés leáll és szól.
+- **Csillagképek:** a térképeket a `scripts/rajzol_csillagkepek.py` rajzolja (`data/csillagkepek/`), valódi
+  csillagadatokból (d3-celestial, BSD).
 - **A kvízben:** az altémás témakör sorában egy nyíl kibontja az altémákat, ezek külön is
   választhatók; ami egyik altémába sem tartozik, az „Egyéb”.
 
