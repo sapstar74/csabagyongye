@@ -1,0 +1,59 @@
+# lista-csapasok | a tíz egyiptomi csapás | Vér, békák, szúnyogok, legyek (bögölyök), dögvész, fekélyek, jégeső, sáskák, sötétség, az elsőszülöttek halála.
+Minek a keringését írta le 1628-ban William Harvey? | vér | a vér;vérkeringés;véré | 1. csapás: vérré vált a Nílus vize
+Melyik állat combján figyelte meg Galvani az elektromosság hatását? | béka | békáén;a béka;békacomb | 2. csapás: békák
+Melyik állatban mutatta ki Ronald Ross a malária kórokozóját? | szúnyog | szúnyogban;maláriaszúnyog;Anopheles | 3. csapás: szúnyogok | N
+Milyen állattá alakul Jeff Goldblum tudósa David Cronenberg 1986-os filmjében? | légy | léggyé;a légy | 4. csapás: legyek
+Melyik régies szó jelöli az állatok vagy emberek tömeges pusztulását okozó járványt? | dögvész | döghalál;dögvésznek;marhavész | 5. csapás: dögvész | N
+Melyik, sokáig a stressznek tulajdonított betegségről mutatta ki Barry Marshall és Robin Warren, hogy baktérium okozza? | fekély | gyomorfekély;fekélybetegség | 6. csapás: fekélyek | N
+Mit próbálnak megelőzni azzal, hogy ezüst-jodidot juttatnak a felhőkbe? | jégeső | jégesőt;jég;jégverés;jégkár | 7. csapás: jégeső
+Minek a mélyén jár Marlow kapitány Joseph Conrad kisregényének címe szerint? | sötétség | a sötétség;a sötétség mélyén | 9. csapás: sötétség
+Milyen előjogát adta el Ézsau egy tál lencséért? | elsőszülöttség | elsőszülöttségi jog;elsőszülött;az elsőszülöttségi jogát;elsőszülöttségi jogát;elsőszülöttségét | 10. csapás: az elsőszülöttek halála | N
++ Melyik növényevő rovar illik az összefüggésbe? | sáska | sáskák | 8. csapás: sáskák
+
+# lista-nato | a NATO-betűzőábécé szavai | Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.
+Melyik görög betűvel jelölik a fizikában egy mennyiség megváltozását? | delta | deltával | Delta (D)
+Melyik társastáncot nevezték el a hagyomány szerint Harry Fox vaudeville-színészről? | foxtrott | foxtrot | Foxtrot (F) | N
+Melyik ország zászlajának közepén áll Asóka kereke? | India |  | India (I)
+Melyik mai fővárost alapította Pizarro a „Királyok városa” néven? | Lima |  | Lima (L) | N
+Melyik hónapban zajlott a mai naptár szerint a bolsevikok „októberi” forradalma? | november | novemberben | November (N)
+Mi volt a keresztneve Wilde írónak és Niemeyer építésznek? | Oscar | Oszkár | Oscar (O)
+Melyik kanadai tartományban utasították el 1995-ben alig több mint egy százalékpontos többséggel a függetlenséget? | Québec | Quebec;Quebecben | Quebec (Q) | N
+Melyik italt párolják Islay szigetén tőzegfüstön szárított malátából? | whisky | whiskey;skót whisky;viszki | Whiskey (W)
+Melyik afrikai nép mért súlyos vereséget a britekre 1879-ben Isandlwanánál? | zulu | zuluk | Zulu (Z) | N
++ Melyik shakespeare-i szerelmes illik az összefüggésbe? | Rómeó | Romeo;Júlia;Julia | Romeo (R), illetve Juliett (J)
+
+# lista-tarot | a tarot nagy arkánuma | A 22 lap: a Bolond, a Mágus, a Főpapnő, a Császárnő, a Császár, a Főpap, a Szeretők, a Diadalszekér, az Igazságosság, a Remete, a Szerencsekerék, az Erő, az Akasztott ember, a Halál, a Mértékletesség, az Ördög, a Torony, a Csillag, a Hold, a Nap, az Ítélet és a Világ.
+Ki mondja a legkeményebb igazságokat Lear királynak a viharban? | bolond | a bolond;udvari bolond | a Bolond (0)
+Melyik szóval jelölték az ókori perzsa papokat? | mágus | mágusok | a Mágus (I) | N
+Mit jelképez a kardot és mérleget tartó, bekötött szemű nőalak? | igazság | igazságosság;igazságszolgáltatás;az igazságot;igazságot;Iustitia;Justitia | az Igazságosság
+Hogyan élt Szent Antal évtizedeken át az egyiptomi sivatagban? | remete | remeteként;remetéként;remeteségben | a Remete (IX)
+Ki sakkozik a keresztes lovaggal Bergman A hetedik pecsét című filmjében? | halál | a halál | a Halál (XIII)
+Kinek a trillájáról kapta nevét Tartini leghíresebb hegedűszonátája? | ördög | az ördög;ördögtrilla | az Ördög (XV) | N
+Miből maradt fenn a középkorból több mint egy tucat a toszkán San Gimignanóban? | torony | tornyok;toronyból;lakótorony | a Torony (XVI) | N
+Milyen zöld jelkép látható Marokkó vörös zászlaján? | csillag | ötágú csillag;pentagramma | a Csillag (XVII) | N
+Hol van a Nyugalom tengere? | Hold | a Holdon;Holdon | a Hold (XVIII)
++ Melyik uralkodó illik az összefüggésbe? | császár | császárnő;a császár | a Császár (IV)
+
+# lista-monopoly | a Monopoly bábui | A játék klasszikus és újabb fémbábui között van cilinder, gyűszű, vasaló, cipő, csatahajó, ágyú, versenyautó, kutya, talicska, macska és pingvin is.
+Melyik fejfedőjében hordta az iratait Abraham Lincoln? | cilinder | cilinderben;cilinderében;cilinderkalap;kalap | cilinder
+Mit ad Wendy Pán Péternek, amikor kiderül, hogy a fiú nem tudja, mi a puszi? | gyűszű | gyűszűt;egy gyűszűt | gyűszű | N
+Melyik háztartási eszköz talpára ragasztott szögeket Man Ray az Ajándék című művén? | vasaló | vasalóra;vasalóéra | vasaló | N
+Mit főz meg és eszik meg éhségében Chaplin az Aranylázban? | cipő | cipőt;bakancs;cipőjét;a cipőjét;bakancsát | cipő
+Milyen típusú hadihajó volt a Bismarck és a Jamato? | csatahajó |  | csatahajó
+Mivel lőtték ki az űrhajósokat Verne Utazás a Holdba című regényében? | ágyú | ágyúval;ágyúból;egy ágyúval | ágyú
+Melyik eszköz feltalálását tulajdonítják a kínaiak Csu-ko Liang hadvezérnek, aki egy kerékkel oldotta meg serege ellátását? | talicska | talicskáét | talicska | N
+Milyen jármű a McLaren MP4/4, amellyel Senna 1988-ban dolgozott? | versenyautó | autó;Forma-1-es autó;F1-es autó;Forma–1-es versenyautó;Forma 1-es autó | versenyautó | N
+Milyen állat volt Argosz, aki húsz év után is felismerte Odüsszeuszt? | kutya | kutyája;eb | kutya (skót terrier)
++ Melyik röpképtelen madár illik az összefüggésbe? | pingvin |  | pingvin (2017 óta)
+
+# lista-passio | Krisztus szenvedésének eszközei | Az arma Christi néven ismert, középkori képeken együtt ábrázolt tárgyak és jelképek.
+Melyik ereklyét mentették ki 2019-ben a párizsi Notre-Dame lángjai közül? | töviskorona | töviskoronát;a töviskoronát;Krisztus töviskoronája | a gúnyból Jézus fejére tett korona | N
+Milyen fegyver volt a makedón phalanx hatméteres szarisszája? | lándzsa | dárda | Longinus lándzsája
+Miből vertek évszázadokon át rengeteget a bécsi Stock im Eisen nevű fatörzsbe? | szög | szeg;szöget;szögből;szegből;vasszög | a keresztre feszítés szögei | N
+Melyik tengeri állat vázával mosakodtak már az ókorban is? | szivacs | mosdószivacs;szivacséval;tengeri szivacs | az ecetes szivacs
+Mit látott álmában Jákob a föld és az ég között? | létra | lajtorja;lépcső;létrát;lajtorját;Jákob lajtorjája | a keresztlevétel létrája
+Melyik állat díszíti a francia labdarúgó-válogatott címerét? | kakas | a kakas;gall kakas | Péter tagadásának kakasa
+Melyik szabályos testet nevezik hexaédernek? | kocka | kockát | a katonák kockái, akik a köntösére sorsot vetettek | N
+Mi Indiana Jones jellegzetes fegyvere? | ostor | korbács;ostora;az ostora | a megostorozás eszköze
+Melyik fém vezeti a legjobban az elektromos áramot? | ezüst | az ezüst | Júdás harminc ezüstpénze | N
++ Melyik, két gerendából ácsolt jelkép illik az összefüggésbe? | kereszt | a kereszt;feszület | a kereszt

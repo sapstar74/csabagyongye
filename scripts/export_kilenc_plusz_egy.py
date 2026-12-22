@@ -36,7 +36,7 @@ nehézsége ("difficulty"), annak egyeznie kell a helyével. Zenei kérdés nem 
 játékon belül minden kérdés más témakörből jöjjön. Az idióta szavak témakör kérdése csak a
 7–9. (nehéz) helyen állhat. A +1 kérdés a „kirakott szóra” hivatkozik.
 
-"N" = nehéz kérdés (játékonként pontosan kettő). A mucimek.txt, a kettos_jelentes.txt, a nevado.txt és a markanevek.txt játékaiban
+"N" = nehéz kérdés (játékonként pontosan kettő, a zart_listak.txt-ben négy, könnyű nélkül). A mucimek.txt, a kettos_jelentes.txt, a nevado.txt és a markanevek.txt játékaiban
 "K" = könnyű kérdés (pontosan három), a jelöletlen öt átlagos, köztük a +1; a kapcsolatot minden sorban meg kell adni. A "kapcsolat" a kiértékelés
 után jelenik meg: összetett szónál maga az összetétel, rejtett listánál a
 válaszban megbúvó listaelem. A „közös kezdőbetűk” játékokban az összefüggés a
@@ -64,6 +64,7 @@ COMPOUND, PAIRS, HIDDEN, FOOD = "összetett szó", "párok", "rejtett lista", "h
 PREFIX = "közös kezdőbetűk"
 TITLES = "műcímek kulcsszavai"
 DOUBLE, EPONYM, BRAND = "kettős jelentés", "emberről elnevezve", "márkanevek"
+LISTS = "zárt listák"                      # nehezebb: 4 nehéz (N), 6 átlagos kérdés, könnyű nincs
 LEVELED = (TITLES, DOUBLE, EPONYM, BRAND)   # 3 könnyű (K), 5 átlagos, 2 nehéz (N) kérdés
 OV = "összeolvasva"
 SOURCES = [
@@ -79,6 +80,7 @@ SOURCES = [
     ("kettos_jelentes.txt", DOUBLE),
     ("nevado.txt", EPONYM),
     ("markanevek.txt", BRAND),
+    ("zart_listak.txt", LISTS),
     ("osszeolvasva.txt", OV),
 ]
 # Több jegyű magyar betűk: egy betűnek számítanak (a szóban és a válasz elején is).
@@ -365,8 +367,9 @@ def validate(games: list[dict]) -> list[str]:
             want = 10 if pairs else 9
             if len(g["items"]) != want:
                 err(g, f"{len(g['items'])} kérdés van {want} helyett")
-            if sum(1 for it in g["items"] if it.get("h")) != 2:
-                err(g, "pontosan két nehéz (N) kérdés kell")
+            hard = 4 if g["type"] == LISTS else 2
+            if sum(1 for it in g["items"] if it.get("h")) != hard:
+                err(g, f"pontosan {hard} nehéz (N) kérdés kell")
         everything = g["items"] + ([] if pairs else [g.get("closer") or {"q": "", "a": [""]}])
         for it in everything:
             if "a" not in it:
@@ -402,9 +405,9 @@ def validate(games: list[dict]) -> list[str]:
             for it in g["items"] + [g["closer"]]:
                 if normalize(it.get("k", "")) not in normalize(it["a"][0]) or not it.get("k"):
                     err(g, f"a rejtett elem nincs benne a válaszban: {it['a'][0]!r}")
-        if g["type"] in LEVELED:            # 3 könnyű, 5 átlagos (köztük a +1), 2 nehéz
-            if sum(1 for it in everything if it.get("_easy")) != 3:
-                err(g, "pontosan három könnyű (K) kérdés kell")
+        if g["type"] in LEVELED + (LISTS,):            # 3 könnyű, 5 átlagos (köztük a +1), 2 nehéz
+            if sum(1 for it in everything if it.get("_easy")) != (0 if g["type"] == LISTS else 3):
+                err(g, "pontosan három könnyű (K) kérdés kell (zárt listánál egy sem)")
             if g["closer"].get("h") or g["closer"].get("_easy"):
                 err(g, "a +1 kérdés átlagos, nem kap jelölést")
             for it in everything:
