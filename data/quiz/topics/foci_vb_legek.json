@@ -1,0 +1,1818 @@
+[
+ {
+  "id": "foci_vb_legek#0",
+  "question": "Melyik válogatott nyerte a legtöbb labdarúgó-világbajnokságot?",
+  "options": [
+   "Németország",
+   "Brazília",
+   "Olaszország",
+   "Argentína"
+  ],
+  "correct": 1,
+  "explanation": "Öt címük van: 1958, 1962, 1970, 1994, 2002. A németek és az olaszok négynél tartanak.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Brazil"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#1",
+  "question": "Melyik az egyetlen válogatott, amely mind a 23 világbajnokságon ott volt 1930 és 2026 között?",
+  "options": [
+   "Németország",
+   "Argentína",
+   "Olaszország",
+   "Brazília"
+  ],
+  "correct": 3,
+  "explanation": "A németek 1930-ban és 1950-ben, az argentinok többször is hiányoztak.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Brazil"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#2",
+  "question": "Ki a világbajnokságok örökös gólkirálya a 2026-os torna után?",
+  "options": [
+   "Lionel Messi",
+   "Kylian Mbappé",
+   "Miroslav Klose",
+   "Ronaldo"
+  ],
+  "correct": 1,
+  "explanation": "22 gólja van 22 meccsen, eggyel több, mint Messinek. Messit a 2026-os bronzmeccsen előzte meg.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Mbappe"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#3",
+  "question": "Hány gólt szerzett Kylian Mbappé az első három világbajnokságán összesen?",
+  "options": [
+   "22",
+   "16",
+   "19",
+   "25"
+  ],
+  "correct": 0,
+  "explanation": "2018-ban négyet, 2022-ben nyolcat, 2026-ban tízet lőtt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "huszonkettő"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#4",
+  "question": "Ki játszotta a legtöbb vb-mérkőzést?",
+  "options": [
+   "Cristiano Ronaldo",
+   "Lothar Matthäus",
+   "Miroslav Klose",
+   "Lionel Messi"
+  ],
+  "correct": 3,
+  "explanation": "2006 és 2026 között 34 meccsen lépett pályára, hat tornán.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Messi"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#5",
+  "question": "Ki szerezte a legtöbb gólt egyetlen világbajnokságon?",
+  "options": [
+   "Just Fontaine",
+   "Kocsis Sándor",
+   "Gerd Müller",
+   "Kylian Mbappé"
+  ],
+  "correct": 0,
+  "explanation": "A francia csatár 1958-ban 13 gólt lőtt hat meccsen. A csúcsot azóta sem döntötték meg.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Fontaine"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#6",
+  "question": "Ki lőtt egyedüliként öt gólt egyetlen vb-meccsen?",
+  "options": [
+   "Eusébio",
+   "Gerd Müller",
+   "Just Fontaine",
+   "Oleg Szalenko"
+  ],
+  "correct": 3,
+  "explanation": "1994-ben Oroszország 6–1-re verte Kamerunt. A győzelem ellenére az oroszok kiestek.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Szalenko",
+   "Oleg Salenko",
+   "Salenko"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#7",
+  "question": "Ki volt az első játékos, aki hat különböző világbajnokságon is gólt szerzett?",
+  "options": [
+   "Lionel Messi",
+   "Pelé",
+   "Cristiano Ronaldo",
+   "Miroslav Klose"
+  ],
+  "correct": 2,
+  "explanation": "2006 és 2026 között minden tornán betalált. Messi is hat vb-n játszott, de 2010-ben nem lőtt gólt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Ronaldo"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#8",
+  "question": "Ki a legidősebb játékos, aki valaha pályára lépett világbajnokságon?",
+  "options": [
+   "Roger Milla",
+   "Dino Zoff",
+   "Faryd Mondragón",
+   "Eszám el-Hadari"
+  ],
+  "correct": 3,
+  "explanation": "Az egyiptomi kapus 45 éves és 161 napos volt 2018-ban, és még egy tizenegyest is kivédett.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Essam El-Hadary",
+   "El-Hadary",
+   "El Hadary",
+   "el-Hadari",
+   "Hadari"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#9",
+  "question": "Ki a világbajnokságok legidősebb gólszerzője?",
+  "options": [
+   "Cristiano Ronaldo",
+   "Lionel Messi",
+   "Pepe",
+   "Roger Milla"
+  ],
+  "correct": 3,
+  "explanation": "A kameruni csatár 42 éves és 39 napos volt, amikor 1994-ben betalált Oroszországnak.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Milla"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#10",
+  "question": "Ki a legfiatalabb játékos, aki világbajnokságon szerepelt?",
+  "options": [
+   "Norman Whiteside",
+   "Pelé",
+   "Samuel Eto'o",
+   "Gilberto Mora"
+  ],
+  "correct": 0,
+  "explanation": "Az északír középpályás 17 éves és 41 napos volt 1982-ben.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Whiteside"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#11",
+  "question": "Ki a világbajnokságok legfiatalabb gólszerzője?",
+  "options": [
+   "Kylian Mbappé",
+   "Lionel Messi",
+   "Pelé",
+   "Michael Owen"
+  ],
+  "correct": 2,
+  "explanation": "17 éves és 239 napos volt, amikor 1958-ban Walesnek lőtt gólt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Pele"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#12",
+  "question": "Ki nyert játékosként egyedüliként három világbajnokságot?",
+  "options": [
+   "Cafu",
+   "Garrincha",
+   "Pelé",
+   "Ronaldo"
+  ],
+  "correct": 2,
+  "explanation": "1958-ban, 1962-ben és 1970-ben volt a győztes keret tagja.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Pele"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#13",
+  "question": "Ki lépett pályára egyedüliként három vb-döntőben?",
+  "options": [
+   "Pelé",
+   "Ronaldo",
+   "Lothar Matthäus",
+   "Cafu"
+  ],
+  "correct": 3,
+  "explanation": "1994-ben, 1998-ban és 2002-ben is játszott a döntőben, az utolsón ő emelte fel a kupát.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#14",
+  "question": "Melyik szövetségi kapitány nyert egyedüliként két világbajnokságot?",
+  "options": [
+   "Didier Deschamps",
+   "Mário Zagallo",
+   "Helmut Schön",
+   "Vittorio Pozzo"
+  ],
+  "correct": 3,
+  "explanation": "Az olaszokat 1934-ben és 1938-ban vezette győzelemre.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Pozzo"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#15",
+  "question": "Melyik szövetségi kapitány érte el a legtöbb vb-győzelmet?",
+  "options": [
+   "Helmut Schön",
+   "Luiz Felipe Scolari",
+   "Didier Deschamps",
+   "Joachim Löw"
+  ],
+  "correct": 2,
+  "explanation": "Húsz győzelemig jutott a franciákkal. A korábbi csúcsot Helmut Schön tartotta 16-tal.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Deschamps"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#16",
+  "question": "Ki volt az első, aki játékosként és szövetségi kapitányként is világbajnok lett?",
+  "options": [
+   "Mário Zagallo",
+   "Franz Beckenbauer",
+   "Didier Deschamps",
+   "Vittorio Pozzo"
+  ],
+  "correct": 0,
+  "explanation": "1958-ban és 1962-ben játékosként, 1970-ben kapitányként nyert. Később Beckenbauer és Deschamps is megismételte.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Zagallo",
+   "Mario Zagallo"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#17",
+  "question": "Ki vezetett elsőként öt különböző válogatottat világbajnokságon?",
+  "options": [
+   "Guus Hiddink",
+   "Bora Milutinović",
+   "Henri Michel",
+   "Dick Advocaat"
+  ],
+  "correct": 1,
+  "explanation": "Mexikó, Costa Rica, az USA, Nigéria és Kína padján ült 1986 és 2002 között.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Milutinovic",
+   "Milutinović"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#18",
+  "question": "Melyik válogatott játszotta a legtöbb vb-döntőt?",
+  "options": [
+   "Brazília",
+   "Argentína",
+   "Olaszország",
+   "Németország"
+  ],
+  "correct": 3,
+  "explanation": "Nyolcszor jutottak a döntőbe, négyszer nyertek. Argentína hét döntőnél tart.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "NSZK",
+   "Német"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#19",
+  "question": "Melyik válogatott játszott három vb-döntőt úgy, hogy egyet sem nyert meg?",
+  "options": [
+   "Magyarország",
+   "Csehszlovákia",
+   "Hollandia",
+   "Svédország"
+  ],
+  "correct": 2,
+  "explanation": "1974-ben, 1978-ban és 2010-ben is kikaptak. A magyarok és a csehszlovákok kettőt vesztettek el.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Holland"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#20",
+  "question": "Melyik válogatott szenvedte el a legtöbb vereséget a világbajnokságok történetében?",
+  "options": [
+   "Mexikó",
+   "Dél-Korea",
+   "Svájc",
+   "Szerbia"
+  ],
+  "correct": 0,
+  "explanation": "2026 után 29 vereségnél jártak, cserébe a legtöbbet szereplő csapatok közé tartoznak.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Mexico"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#21",
+  "question": "Melyik válogatott nyerte a legtöbb tizenegyespárbajt a világbajnokságokon?",
+  "options": [
+   "Németország",
+   "Argentína",
+   "Brazília",
+   "Horvátország"
+  ],
+  "correct": 1,
+  "explanation": "Hetet vívtak és hatot megnyertek, köztük a 2022-es döntőt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Argentin"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#22",
+  "question": "Melyik ország válogatottja szerezte egyedüliként egy vb-meccsen legalább tíz gólt?",
+  "options": [
+   "Magyarország",
+   "Németország",
+   "Jugoszlávia",
+   "Brazília"
+  ],
+  "correct": 0,
+  "explanation": "1982-ben Elchében 10–1-re verték Salvadort.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Magyar"
+  ],
+  "difficulty": "könnyű",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#23",
+  "question": "Melyik ország válogatottja lőtte a legtöbb gólt egyetlen világbajnokságon?",
+  "options": [
+   "Franciaország",
+   "Magyarország",
+   "Németország",
+   "Brazília"
+  ],
+  "correct": 1,
+  "explanation": "Az Aranycsapat 1954-ben 27 gólt szerzett öt meccsen.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Magyar"
+  ],
+  "difficulty": "közepes",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#24",
+  "question": "Ki szerzett mesterhármast két különböző világbajnokságon is?",
+  "options": [
+   "Gabriel Batistuta",
+   "Gerd Müller",
+   "Kocsis Sándor",
+   "Kylian Mbappé"
+  ],
+  "correct": 0,
+  "explanation": "1994-ben Görögország, 1998-ban Jamaica ellen lőtt hármat. Kocsis és Müller is kettőig jutott, de egyetlen tornán.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Batistuta"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#25",
+  "question": "Ki játszott két vb-döntőt két különböző ország színeiben?",
+  "options": [
+   "Puskás Ferenc",
+   "José Altafini",
+   "Raimundo Orsi",
+   "Luis Monti"
+  ],
+  "correct": 3,
+  "explanation": "1930-ban Argentínával kikapott, 1934-ben Olaszországgal győzött.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Luisito Monti",
+   "Monti"
+  ],
+  "difficulty": "nehéz",
+  "sub": "orokranglista"
+ },
+ {
+  "id": "foci_vb_legek#26",
+  "question": "Vb 1930: Melyik városban rendezték az első világbajnokság összes mérkőzését?",
+  "options": [
+   "Montevideo",
+   "Buenos Aires",
+   "Rio de Janeiro",
+   "Santiago"
+  ],
+  "correct": 0,
+  "explanation": "Az egyetlen vb, amelyet egyetlen városban játszottak le.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#27",
+  "question": "Vb 1930: Ki volt az első világbajnokság gólkirálya?",
+  "options": [
+   "Guillermo Stábile",
+   "José Nasazzi",
+   "Héctor Castro",
+   "Bert Patenaude"
+  ],
+  "correct": 0,
+  "explanation": "Az argentin csatár nyolc gólt lőtt négy meccsen, és többször nem is játszott a válogatottban.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Stábile",
+   "Stabile"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#28",
+  "question": "Vb 1930: Melyik testrésze hiányzott Héctor Castrónak, a döntő egyik gólszerzőjének?",
+  "options": [
+   "az egyik szeme",
+   "az egyik füle",
+   "három lábujja",
+   "az egyik alkarja"
+  ],
+  "correct": 3,
+  "explanation": "Gyerekként elektromos fűrésszel vesztette el. A beceneve El Manco, a félkezű volt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "alkarja",
+   "keze",
+   "az egyik keze",
+   "karja"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#29",
+  "question": "Vb 1934: Melyik címvédő nem indult el egyedüliként a következő világbajnokságon?",
+  "options": [
+   "Olaszország",
+   "Uruguay",
+   "Brazília",
+   "NSZK"
+  ],
+  "correct": 1,
+  "explanation": "Megsértődtek, mert 1930-ban alig néhány európai csapat vállalta az utat hozzájuk.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#30",
+  "question": "Vb 1934: Melyik volt az első afrikai válogatott a világbajnokságok történetében?",
+  "options": [
+   "Marokkó",
+   "Egyiptom",
+   "Tunézia",
+   "Kamerun"
+  ],
+  "correct": 1,
+  "explanation": "Egyetlen meccset játszottak: Magyarország 4–2-re verte őket.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#31",
+  "question": "Vb 1934: Melyik házigazdának kellett egyedüliként selejtezőt játszania a saját világbajnokságáért?",
+  "options": [
+   "Franciaország",
+   "Svájc",
+   "Olaszország",
+   "Uruguay"
+  ],
+  "correct": 2,
+  "explanation": "Görögországot verték 4–0-ra, a visszavágót már le sem játszották.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#32",
+  "question": "Vb 1938: Ki lőtt négy gólt Brazíliának, és kapott ki mégis?",
+  "options": [
+   "Leônidas",
+   "Zsengellér Gyula",
+   "Ernst Wilimowski",
+   "Silvio Piola"
+  ],
+  "correct": 2,
+  "explanation": "A lengyel csatár csapata 6–5-re vesztett hosszabbításban. Ez volt az egyetlen vb-meccse.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Ernest Wilimowski",
+   "Wilimowski"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#33",
+  "question": "Vb 1938: Kit győzött le Olaszország a döntőben 4–2-re?",
+  "options": [
+   "Brazília",
+   "Csehszlovákia",
+   "Magyarország",
+   "Svédország"
+  ],
+  "correct": 2,
+  "explanation": "Ez volt az első a két elveszített magyar vb-döntőből. A második 1954-ben jött.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Magyar"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#34",
+  "question": "Vb 1938: Ki volt a torna gólkirálya, akit Fekete Gyémántként emlegettek?",
+  "options": [
+   "Silvio Piola",
+   "Garrincha",
+   "Leônidas",
+   "Ademir"
+  ],
+  "correct": 2,
+  "explanation": "A brazil csatár hét gólt lőtt. A nevét viselő csokoládé, a Diamante Negro ma is kapható.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Leonidas"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#35",
+  "question": "Vb 1950: Melyik stadionban volt jelen a legtöbb hivatalos néző egy vb-meccsen?",
+  "options": [
+   "Azteca",
+   "Wembley",
+   "Maracanã",
+   "Centenario"
+  ],
+  "correct": 2,
+  "explanation": "173 850 fizető nézőt jegyeztek fel az Uruguay–Brazília meccsen, becslések szerint közel kétszázezren voltak.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Maracana"
+  ],
+  "difficulty": "könnyű",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#36",
+  "question": "Vb 1950: Melyik csapat verte meg Angliát 1–0-ra az egyik legnagyobb vb-meglepetésként?",
+  "options": [
+   "Chile",
+   "Svájc",
+   "Bolívia",
+   "Egyesült Államok"
+  ],
+  "correct": 3,
+  "explanation": "A gólt a haiti születésű Joe Gaetjens szerezte.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "USA",
+   "Amerikai Egyesült Államok"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#37",
+  "question": "Vb 1950: Ki lőtte a torna legtöbb gólját a hazai közönség előtt?",
+  "options": [
+   "Ademir",
+   "Zizinho",
+   "Leônidas",
+   "Alcides Ghiggia"
+  ],
+  "correct": 0,
+  "explanation": "A brazil csatár kilencszer talált be, a sorsdöntő uruguayi meccsen viszont nem.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#38",
+  "question": "Vb 1954: Ki volt a világbajnokság gólkirálya 11 góllal?",
+  "options": [
+   "Puskás Ferenc",
+   "Kocsis Sándor",
+   "Hidegkuti Nándor",
+   "Czibor Zoltán"
+  ],
+  "correct": 1,
+  "explanation": "Öt meccsen 11 gól, kettőnél is jobb átlag. Két mesterhármast lőtt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Kocsis"
+  ],
+  "difficulty": "könnyű",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#39",
+  "question": "Vb 1954: Milyen eredménnyel zárult a vb-k történetének leggólgazdagabb meccse, az Ausztria–Svájc?",
+  "options": [
+   "6–5",
+   "7–5",
+   "8–4",
+   "6–6"
+  ],
+  "correct": 1,
+  "explanation": "A 12 gólos negyeddöntőben a svájciak 3–0-ra is vezettek.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "7-5",
+   "7:5"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#40",
+  "question": "Vb 1954: Mennyi volt a gólátlag a valaha volt leggólgazdagabb világbajnokságon?",
+  "options": [
+   "5,38",
+   "3,60",
+   "4,12",
+   "6,75"
+  ],
+  "correct": 0,
+  "explanation": "26 meccsen 140 gól esett. A 2026-os torna átlaga 2,96 volt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "5.38"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#41",
+  "question": "Vb 1958: Melyik ország rendezte a vb-t, amelyen egyedüliként jutott döntőbe, de otthon kikapott?",
+  "options": [
+   "Chile",
+   "Svájc",
+   "Svédország",
+   "Brazília"
+  ],
+  "correct": 2,
+  "explanation": "Brazília 5–2-re nyert Solnában. 1950-ben hivatalosan nem volt döntő.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#42",
+  "question": "Vb 1958: Mi volt a különlegessége a brit csapatok szereplésének?",
+  "options": [
+   "mind a négy brit válogatott ott volt",
+   "egyik brit válogatott sem jutott ki",
+   "két brit csapat játszotta az elődöntőt",
+   "közös brit válogatottat indítottak"
+  ],
+  "correct": 0,
+  "explanation": "Anglia, Skócia, Wales és Észak-Írország együtt azóta sem szerepelt vb-n.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#43",
+  "question": "Vb 1958: Ki lőtt négy gólt a bronzmeccsen az NSZK-nak?",
+  "options": [
+   "Raymond Kopa",
+   "Just Fontaine",
+   "Pelé",
+   "Roger Piantoni"
+  ],
+  "correct": 1,
+  "explanation": "Franciaország 6–3-ra nyert, Fontaine pedig 13 gólnál állt meg.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Fontaine"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#44",
+  "question": "Vb 1962: Hány gól volt elég a gólkirályi címhez, amelyen hatan osztoztak?",
+  "options": [
+   "5",
+   "6",
+   "3",
+   "4"
+  ],
+  "correct": 3,
+  "explanation": "Köztük volt Albert Flórián, Garrincha és Vavá is.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "négy"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#45",
+  "question": "Vb 1962: Ki szerzett elsőként gólt közvetlenül szögletből világbajnokságon?",
+  "options": [
+   "Garrincha",
+   "Marcos Coll",
+   "Leonel Sánchez",
+   "Josef Masopust"
+  ],
+  "correct": 1,
+  "explanation": "A kolumbiai a Szovjetunió ellen, Lev Jasin kapujába csavarta be.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Coll"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#46",
+  "question": "Vb 1962: Melyik két csapat vívta a „santiagói csatát”, amelyen rendőröknek kellett közbelépniük: Chile és ki?",
+  "options": [
+   "Argentína",
+   "Olaszország",
+   "Uruguay",
+   "NSZK"
+  ],
+  "correct": 1,
+  "explanation": "A meccset Ken Aston vezette, aki később kitalálta a sárga és a piros lapot.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#47",
+  "question": "Vb 1966: Ki lőtt elsőként mesterhármast vb-döntőben?",
+  "options": [
+   "Bobby Charlton",
+   "Pelé",
+   "Geoff Hurst",
+   "Eusébio"
+  ],
+  "correct": 2,
+  "explanation": "56 évig egyedül volt ezzel, 2022-ben Mbappé követte.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Hurst"
+  ],
+  "difficulty": "könnyű",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#48",
+  "question": "Vb 1966: Ki lett kilenc góllal a torna gólkirálya?",
+  "options": [
+   "Bobby Charlton",
+   "Franz Beckenbauer",
+   "Eusébio",
+   "Geoff Hurst"
+  ],
+  "correct": 2,
+  "explanation": "Négyet Észak-Korea ellen lőtt, amikor a portugálok 0–3-ról fordítottak 5–3-ra.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Eusebio"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#49",
+  "question": "Vb 1966: Milyen élőlény találta meg az ellopott vb-kupát?",
+  "options": [
+   "kutya",
+   "disznó",
+   "galamb",
+   "róka"
+  ],
+  "correct": 0,
+  "explanation": "Pickles egy londoni bokor alatt szimatolta ki az újságpapírba csomagolt trófeát.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "egy kutya",
+   "Pickles",
+   "Pickles kutya"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#50",
+  "question": "Vb 1970: Ki lőtt tíz gólt a tornán?",
+  "options": [
+   "Pelé",
+   "Jairzinho",
+   "Teófilo Cubillas",
+   "Gerd Müller"
+  ],
+  "correct": 3,
+  "explanation": "Utána egészen 2026-ig, Mbappéig senki sem ért el tíz gólt egy tornán.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Gerd Muller",
+   "Müller"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#51",
+  "question": "Vb 1970: Mi szerepelt először világbajnokságon a játékvezetők eszköztárában?",
+  "options": [
+   "síp",
+   "videóbíró",
+   "eltűnő spray",
+   "sárga és piros lap"
+  ],
+  "correct": 3,
+  "explanation": "Piros lapot ezen a tornán végül nem kellett mutatni.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "sárga lap",
+   "lapok",
+   "piros lap",
+   "sárga és piros lapok"
+  ],
+  "difficulty": "közepes",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#52",
+  "question": "Vb 1970: Hány gól esett az „évszázad meccse”, az Olaszország–NSZK elődöntő hosszabbításában?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "correct": 3,
+  "explanation": "A rendes játékidő után 1–1 volt, a vége 4–3 az olaszoknak.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "öt"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1930_1970"
+ },
+ {
+  "id": "foci_vb_legek#53",
+  "question": "Vb 1974: Ki szerezte a vb-döntők leggyorsabb gólját a 2. percben?",
+  "options": [
+   "Johan Cruyff",
+   "Gerd Müller",
+   "Paul Breitner",
+   "Johan Neeskens"
+  ],
+  "correct": 3,
+  "explanation": "Tizenegyesből talált be, a németek addig hozzá sem értek a labdához.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Neeskens"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#54",
+  "question": "Vb 1974: Melyik ország csatára, Grzegorz Lato lett a torna gólkirálya?",
+  "options": [
+   "Csehszlovákia",
+   "Jugoszlávia",
+   "NDK",
+   "Lengyelország"
+  ],
+  "correct": 3,
+  "explanation": "Hét gólt lőtt, csapata pedig bronzérmes lett.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#55",
+  "question": "Vb 1974: Ki kapta a világbajnokságok első piros lapját?",
+  "options": [
+   "Johan Neeskens",
+   "Luís Pereira",
+   "Carlos Caszely",
+   "Berti Vogts"
+  ],
+  "correct": 2,
+  "explanation": "A chilei csatárt a házigazda NSZK elleni meccsen állították ki.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Caszely"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#56",
+  "question": "Vb 1978: Ki lett hazai pályán gólkirály és világbajnok is?",
+  "options": [
+   "Daniel Passarella",
+   "Mario Kempes",
+   "Leopoldo Luque",
+   "Diego Maradona"
+  ],
+  "correct": 1,
+  "explanation": "Hat gólt lőtt, ebből kettőt a döntőben. Maradona 17 évesen kimaradt a keretből.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Kempes"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#57",
+  "question": "Vb 1978: Ki szerezte a világbajnokságok történetének ezredik gólját?",
+  "options": [
+   "Mario Kempes",
+   "Johnny Rep",
+   "Teófilo Cubillas",
+   "Rob Rensenbrink"
+  ],
+  "correct": 3,
+  "explanation": "A holland támadó Skócia ellen, tizenegyesből volt eredményes.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Rensenbrink"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#58",
+  "question": "Vb 1978: Melyik afrikai csapat nyert elsőként vb-mérkőzést?",
+  "options": [
+   "Tunézia",
+   "Marokkó",
+   "Kamerun",
+   "Algéria"
+  ],
+  "correct": 0,
+  "explanation": "Mexikót verték 3–1-re.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#59",
+  "question": "Vb 1982: Melyik magyar játékos lőtte a vb-k leggyorsabban, hét perc alatt összehozott mesterhármasát?",
+  "options": [
+   "Nyilasi Tibor",
+   "Törőcsik András",
+   "Kiss László",
+   "Fazekas László"
+  ],
+  "correct": 2,
+  "explanation": "Csereként állt be Salvador ellen. Máig ő az egyetlen, aki cserejátékosként lőtt hármat.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Kiss"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#60",
+  "question": "Vb 1982: Ki lett 40 évesen a legidősebb világbajnok?",
+  "options": [
+   "Gianluigi Buffon",
+   "Paolo Rossi",
+   "Dino Zoff",
+   "Sepp Maier"
+  ],
+  "correct": 2,
+  "explanation": "Kapusként és csapatkapitányként emelte fel a kupát.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Zoff"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#61",
+  "question": "Vb 1982: Melyik meccsen döntött először tizenegyespárbaj a vb-ken? NSZK és ki?",
+  "options": [
+   "Olaszország",
+   "Anglia",
+   "Franciaország",
+   "Lengyelország"
+  ],
+  "correct": 2,
+  "explanation": "A sevillai elődöntő 3–3 lett, a németek jutottak tovább.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#62",
+  "question": "Vb 1986: Ki volt a torna gólkirálya hat góllal?",
+  "options": [
+   "Diego Maradona",
+   "Emilio Butragueño",
+   "Careca",
+   "Gary Lineker"
+  ],
+  "correct": 3,
+  "explanation": "Hármat egyetlen félidőben lőtt Lengyelország ellen.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Lineker"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#63",
+  "question": "Vb 1986: Ki kapta a vb-k leggyorsabb piros lapját, az első percben?",
+  "options": [
+   "Pedro Monzón",
+   "Enzo Francescoli",
+   "José Batista",
+   "Ray Wilkins"
+  ],
+  "correct": 2,
+  "explanation": "Az uruguayi védő Skócia ellen 56 másodperc után mehetett le.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Jose Batista",
+   "Batista"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#64",
+  "question": "Vb 1986: Melyik spanyol csatár lőtt négy gólt Dánia kapujába a nyolcaddöntőben?",
+  "options": [
+   "Hugo Sánchez",
+   "Emilio Butragueño",
+   "Míchel",
+   "Julio Salinas"
+  ],
+  "correct": 1,
+  "explanation": "A „Keselyű” csapata 5–1-re győzött.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Butragueno",
+   "Butragueño"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#65",
+  "question": "Vb 1990: Melyik kapus állított fel 517 perces rekordot kapott gól nélkül?",
+  "options": [
+   "Sergio Goycochea",
+   "Bodo Illgner",
+   "Walter Zenga",
+   "Peter Shilton"
+  ],
+  "correct": 2,
+  "explanation": "Az argentin Caniggia törte meg a sorozatot az elődöntőben. Rekordját 2026-ban döntötték meg.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Zenga"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#66",
+  "question": "Vb 1990: Mennyi volt a gólátlag a valaha volt leggólszegényebb világbajnokságon?",
+  "options": [
+   "1,74",
+   "2,21",
+   "2,69",
+   "2,98"
+  ],
+  "correct": 1,
+  "explanation": "Részben ez vezetett a hazaadási szabály bevezetéséhez.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "2.21"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#67",
+  "question": "Vb 1990: Melyik ország játékosa, Pedro Monzón kapta a vb-döntők első piros lapját?",
+  "options": [
+   "Uruguay",
+   "NSZK",
+   "Kolumbia",
+   "Argentína"
+  ],
+  "correct": 3,
+  "explanation": "Később Gustavo Dezottit is kiállították, a kilenc argentin 1–0-ra kapott ki.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#68",
+  "question": "Vb 1994: Melyik ország rendezte a legmagasabb meccsenkénti nézőátlagú világbajnokságot?",
+  "options": [
+   "Brazília",
+   "Egyesült Államok",
+   "Németország",
+   "Mexikó"
+  ],
+  "correct": 1,
+  "explanation": "68 991 néző jutott egy meccsre. Ezt a 2026-os torna sem érte el (65 490).",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "USA",
+   "Amerikai Egyesült Államok"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#69",
+  "question": "Vb 1994: Ki lőtte fölé a döntőt eldöntő tizenegyest?",
+  "options": [
+   "Franco Baresi",
+   "Daniele Massaro",
+   "Roberto Baggio",
+   "Bebeto"
+  ],
+  "correct": 2,
+  "explanation": "Ez volt az első döntő, amelyet tizenegyesek döntöttek el, és az első gól nélküli is.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Baggio"
+  ],
+  "difficulty": "könnyű",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#70",
+  "question": "Vb 1994: Melyik bolgár csatár osztozott a gólkirályi címen?",
+  "options": [
+   "Krasszimir Balakov",
+   "Emil Kosztadinov",
+   "Jordan Lecskov",
+   "Hriszto Sztoicskov"
+  ],
+  "correct": 3,
+  "explanation": "Hat góllal végzett, akárcsak az orosz Szalenko, Bulgária pedig negyedik lett.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Sztoicskov",
+   "Hristo Stoichkov",
+   "Stoichkov"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#71",
+  "question": "Vb 1998: Melyik újonc válogatott csatára, Davor Šuker lett a torna gólkirálya?",
+  "options": [
+   "Jugoszlávia",
+   "Szlovénia",
+   "Horvátország",
+   "Jamaica"
+  ],
+  "correct": 2,
+  "explanation": "Hat gólt lőtt, csapata első vb-jén bronzérmes lett.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Horvát"
+  ],
+  "difficulty": "közepes",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#72",
+  "question": "Vb 1998: Ki lőtte a világbajnokságok első aranygólját?",
+  "options": [
+   "Laurent Blanc",
+   "Zinédine Zidane",
+   "David Trezeguet",
+   "Lilian Thuram"
+  ],
+  "correct": 0,
+  "explanation": "Paraguayt ejtette ki vele Franciaország a 114. percben.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Blanc"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#73",
+  "question": "Vb 1998: Ki szerzett elsőként két különböző ország válogatottjában is vb-gólt?",
+  "options": [
+   "Davor Šuker",
+   "Zvonimir Boban",
+   "Robert Prosinečki",
+   "Dejan Savićević"
+  ],
+  "correct": 2,
+  "explanation": "1990-ben Jugoszláviának, 1998-ban Horvátországnak lőtt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Prosinecki",
+   "Prosinečki"
+  ],
+  "difficulty": "nehéz",
+  "sub": "1974_1998"
+ },
+ {
+  "id": "foci_vb_legek#74",
+  "question": "Vb 2002: Ki lőtte a világbajnokságok leggyorsabb gólját, 11 másodperc után?",
+  "options": [
+   "Hasan Şaş",
+   "Ronaldo",
+   "Hakan Şükür",
+   "İlhan Mansız"
+  ],
+  "correct": 2,
+  "explanation": "A török csatár a bronzmeccsen Dél-Korea ellen talált be.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Hakan Sükür",
+   "Sükür",
+   "Hakan Sukur",
+   "Sukur"
+  ],
+  "difficulty": "könnyű",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#75",
+  "question": "Vb 2002: Ki az egyetlen kapus, akit a vb legjobb játékosának választottak?",
+  "options": [
+   "Gianluigi Buffon",
+   "Iker Casillas",
+   "Rüştü Reçber",
+   "Oliver Kahn"
+  ],
+  "correct": 3,
+  "explanation": "A döntőig egyetlen gólt kapott, ott viszont Ronaldo kétszer is legyőzte.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Kahn"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#76",
+  "question": "Vb 2002: Melyik játékos lőtte mind az öt gólját fejjel?",
+  "options": [
+   "Michael Ballack",
+   "Christian Vieri",
+   "Miroslav Klose",
+   "Rivaldo"
+  ],
+  "correct": 2,
+  "explanation": "A német csatár hármat rögtön Szaúd-Arábia ellen szerzett.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Klose"
+  ],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#77",
+  "question": "Vb 2006: Hány piros lapot osztottak ki a legtöbb kiállítást hozó világbajnokságon?",
+  "options": [
+   "17",
+   "22",
+   "28",
+   "35"
+  ],
+  "correct": 2,
+  "explanation": "Négyet egyetlen meccsen, a Portugália–Hollandia nyolcaddöntőn.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "huszonnyolc"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#78",
+  "question": "Vb 2006: Melyik csapat esett ki úgy, hogy egyetlen gólt sem kapott a tornán?",
+  "options": [
+   "Paraguay",
+   "Svájc",
+   "Hollandia",
+   "Ukrajna"
+  ],
+  "correct": 1,
+  "explanation": "Ukrajna ellen tizenegyesekkel buktak el, és ott egyetlen lövésüket sem értékesítették.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#79",
+  "question": "Vb 2006: Hány sárga lapot kapott Josip Šimunić egyetlen meccsen, mire kiállították?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "correct": 2,
+  "explanation": "Graham Poll játékvezető a másodiknál elfelejtette a piros lapot.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "három"
+  ],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#80",
+  "question": "Vb 2010: Melyik csapat maradt egyedüliként veretlen a tornán, mégis kiesett a csoportból?",
+  "options": [
+   "Spanyolország",
+   "Paraguay",
+   "Elefántcsontpart",
+   "Új-Zéland"
+  ],
+  "correct": 3,
+  "explanation": "Mindhárom meccsük döntetlen lett. A világbajnok Spanyolország Svájctól kikapott.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#81",
+  "question": "Vb 2010: Hány gólt lőtt összesen a világbajnok Spanyolország hét meccsen?",
+  "options": [
+   "11",
+   "8",
+   "14",
+   "17"
+  ],
+  "correct": 1,
+  "explanation": "Az egyenes kieséses szakaszban mind a négy meccsüket 1–0-ra nyerték.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "nyolc"
+  ],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#82",
+  "question": "Vb 2010: Melyik afrikai ország rendezte a kontinens első világbajnokságát?",
+  "options": [
+   "Dél-afrikai Köztársaság",
+   "Marokkó",
+   "Egyiptom",
+   "Nigéria"
+  ],
+  "correct": 0,
+  "explanation": "Az első házigazda is ők lettek, akik már a csoportkörben kiestek.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Dél-Afrika"
+  ],
+  "difficulty": "könnyű",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#83",
+  "question": "Vb 2014: Milyen eredménnyel ért véget Brazília legsúlyosabb hazai veresége, az elődöntő Németország ellen?",
+  "options": [
+   "6–1",
+   "5–0",
+   "7–0",
+   "7–1"
+  ],
+  "correct": 3,
+  "explanation": "A németek 29 perc alatt öt gólt lőttek.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "7-1",
+   "1–7",
+   "1-7",
+   "7:1",
+   "1:7"
+  ],
+  "difficulty": "könnyű",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#84",
+  "question": "Vb 2014: Ki lett a torna gólkirálya hat góllal?",
+  "options": [
+   "James Rodríguez",
+   "Thomas Müller",
+   "Neymar",
+   "Lionel Messi"
+  ],
+  "correct": 0,
+  "explanation": "A kolumbiai Uruguay elleni kapáslövése a torna gólja lett.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "James Rodriguez"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#85",
+  "question": "Vb 2014: Ki döntötte meg a brazil Ronaldo 15 gólos örökös csúcsát?",
+  "options": [
+   "Thomas Müller",
+   "Lionel Messi",
+   "Robin van Persie",
+   "Miroslav Klose"
+  ],
+  "correct": 3,
+  "explanation": "A 16. gólját épp Brazília ellen lőtte. Rekordja 2026-ig élt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Klose"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#86",
+  "question": "Vb 2018: Melyik technikai újítást használták először világbajnokságon?",
+  "options": [
+   "videóbíró",
+   "gólvonal-technológia",
+   "sárga lap",
+   "eltűnő spray"
+  ],
+  "correct": 0,
+  "explanation": "A gólvonal-technológia és a spray már 2014-ben bemutatkozott.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "VAR",
+   "videobíró",
+   "videóbírózás"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#87",
+  "question": "Vb 2018: Melyik angol csatár lett a torna gólkirálya hat góllal?",
+  "options": [
+   "Raheem Sterling",
+   "Jamie Vardy",
+   "Marcus Rashford",
+   "Harry Kane"
+  ],
+  "correct": 3,
+  "explanation": "Hat góljából hármat tizenegyesből lőtt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Kane"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#88",
+  "question": "Vb 2018: Melyik volt akkor a valaha kijutott legkisebb lélekszámú ország?",
+  "options": [
+   "Izland",
+   "Trinidad és Tobago",
+   "Panama",
+   "Costa Rica"
+  ],
+  "correct": 0,
+  "explanation": "Kevesebb mint 400 ezren lakják. Rekordját 2026-ban Curaçao vette el.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#89",
+  "question": "Vb 2022: Melyik válogatott jutott be elsőként Afrikából az elődöntőbe?",
+  "options": [
+   "Szenegál",
+   "Ghána",
+   "Marokkó",
+   "Kamerun"
+  ],
+  "correct": 2,
+  "explanation": "Spanyolországot és Portugáliát is kiejtették, végül negyedikek lettek.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "könnyű",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#90",
+  "question": "Vb 2022: Ki lőtt mesterhármast a döntőben, és kapott ki mégis?",
+  "options": [
+   "Lionel Messi",
+   "Kylian Mbappé",
+   "Ángel Di María",
+   "Olivier Giroud"
+  ],
+  "correct": 1,
+  "explanation": "3–3 után Argentína tizenegyesekkel nyert.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Mbappé",
+   "Mbappe"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#91",
+  "question": "Vb 2022: Argentína melyik ellenfele ellen osztottak ki rekordszámú, 18 sárga lapot?",
+  "options": [
+   "Horvátország",
+   "Franciaország",
+   "Hollandia",
+   "Ausztrália"
+  ],
+  "correct": 2,
+  "explanation": "A negyeddöntőt a spanyol Mateu Lahoz vezette.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#92",
+  "question": "Vb 2022: Melyik ország kapott ki elsőként házigazdaként a nyitómeccsén?",
+  "options": [
+   "Dél-afrikai Köztársaság",
+   "Oroszország",
+   "Dél-Korea",
+   "Katar"
+  ],
+  "correct": 3,
+  "explanation": "Ecuador 2–0-ra nyert. A katariak mindhárom meccsüket elvesztették.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#93",
+  "question": "Vb 2026: Melyik ország nyerte az első 48 csapatos világbajnokságot?",
+  "options": [
+   "Argentína",
+   "Franciaország",
+   "Spanyolország",
+   "Anglia"
+  ],
+  "correct": 2,
+  "explanation": "A döntőben 1–0-ra verték Argentínát hosszabbítás után, Ferran Torres góljával.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "könnyű",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#94",
+  "question": "Vb 2026: Melyik kapus állította fel a 650 perces rekordot kapott gól nélkül?",
+  "options": [
+   "Emiliano Martínez",
+   "Mike Maignan",
+   "Unai Simón",
+   "Manuel Neuer"
+  ],
+  "correct": 2,
+  "explanation": "A sorozat még 2022-ben kezdődött, és a belga De Ketelaere vetett véget neki a negyeddöntőben.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Unai Simon",
+   "Simón"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#95",
+  "question": "Vb 2026: Melyik karibi sziget válogatottja lett a vb-k valaha volt legkisebb lélekszámú résztvevője?",
+  "options": [
+   "Jamaica",
+   "Curaçao",
+   "Barbados",
+   "Aruba"
+  ],
+  "correct": 1,
+  "explanation": "Mintegy 150 ezren lakják. Az első meccsükön 7–1-re kaptak ki Németországtól.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Curacao"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#96",
+  "question": "Vb 2026: Ki lett 78 évesen a vb-k legidősebb szövetségi kapitánya?",
+  "options": [
+   "Otto Rehhagel",
+   "Hugo Broos",
+   "Dick Advocaat",
+   "Miroslav Koubek"
+  ],
+  "correct": 2,
+  "explanation": "A rekord négy nap alatt háromszor cserélt gazdát, a végén Curaçao holland edzőjénél maradt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Advocaat"
+  ],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#97",
+  "question": "Vb 2026: Hány gól esett a torna 104 mérkőzésén, ami új csúcs?",
+  "options": [
+   "308",
+   "172",
+   "254",
+   "361"
+  ],
+  "correct": 0,
+  "explanation": "Az előző csúcsot a 2022-es torna tartotta 172 góllal, de ott csak 64 meccs volt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "háromszáznyolc"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#98",
+  "question": "Vb 2026: Melyik csapat ejtette ki tizenegyesekkel Németországot, amely addig minden vb-tizenegyespárbaját megnyerte?",
+  "options": [
+   "Ecuador",
+   "Japán",
+   "Paraguay",
+   "Marokkó"
+  ],
+  "correct": 2,
+  "explanation": "Orlando Gill kapus két tizenegyest is hárított. A németek addig mind a négy párbajukat megnyerték.",
+  "topic": "foci_vb_legek",
+  "accept": [],
+  "difficulty": "nehéz",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#99",
+  "question": "Vb 2026: Ki a vb-k legidősebb mesterhármas-szerzője?",
+  "options": [
+   "Lionel Messi",
+   "Cristiano Ronaldo",
+   "Edin Džeko",
+   "Luka Modrić"
+  ],
+  "correct": 0,
+  "explanation": "38 éves és 357 napos volt, amikor Algériának hármat lőtt.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Messi"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ },
+ {
+  "id": "foci_vb_legek#100",
+  "question": "Vb 2026: Melyik ország lett az első, amely három világbajnokságot is rendezett?",
+  "options": [
+   "Egyesült Államok",
+   "Brazília",
+   "Mexikó",
+   "Olaszország"
+  ],
+  "correct": 2,
+  "explanation": "1970 és 1986 után harmadszor volt házigazda, ezúttal az USA-val és Kanadával közösen.",
+  "topic": "foci_vb_legek",
+  "accept": [
+   "Mexico"
+  ],
+  "difficulty": "közepes",
+  "sub": "2002_2026"
+ }
+]
