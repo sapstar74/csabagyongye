@@ -35,7 +35,11 @@
       method: 'POST', headers: { 'apikey': CFG.key, 'Content-Type': 'application/json' }, body: JSON.stringify(body)
     }).then(function (r) {
       return r.json().then(function (j) {
-        if (!r.ok) throw new Error(j.error_description || j.msg || j.message || ('HTTP ' + r.status));
+        if (!r.ok) {
+          var err = new Error(j.error_description || j.msg || j.message || ('HTTP ' + r.status));
+          err.status = r.status;
+          throw err;
+        }
         var s = { token: j.access_token, refresh: j.refresh_token, exp: Date.now() + (j.expires_in - 60) * 1000, email: (j.user || {}).email };
         store('session', s);
         return s;
@@ -46,7 +50,12 @@
     var s = load('session', null);
     if (!s) return Promise.resolve(null);
     if (s.exp > Date.now()) return Promise.resolve(s);
-    return auth({ refresh_token: s.refresh }, 'refresh_token').catch(function () { store('session', null); return null; });
+    // Csak akkor léptet ki, ha a szerver tényleg elutasította a megújítást; hálózati vagy szerverhibánál
+    // (nincs net, 429, 5xx) a belépés megmarad, és újra lehet próbálni.
+    return auth({ refresh_token: s.refresh }, 'refresh_token').catch(function (e) {
+      if (e.status === 400 || e.status === 401 || e.status === 403) { store('session', null); return null; }
+      throw e;
+    });
   }
   function fetchRows(s) {
     var since = st.period === 'all' ? null : new Date(Date.now() - Number(st.period) * 86400000).toISOString();
@@ -195,6 +204,14 @@
       (msg ? '<p class="err">' + esc(msg) + '</p>' : '') +
       '<div class="bar"><button class="btn primary" type="submit">Belépés</button></div></form>';
   }
+  // Van mentett belépés, de most nem érhető el a szerver: nem kér jelszót, csak újrapróbálást.
+  function renderRetry(msg) {
+    root.innerHTML = '<div class="bar"><h1 class="disp grow">Aktivitás</h1><a href="admin.html">Admin</a></div>' +
+      '<div class="card"><p>Most nem sikerült betölteni az adatokat. A belépésed megmaradt.</p>' +
+      '<p class="err">' + esc(/fetch|network|load failed/i.test(msg) ? 'Nincs kapcsolat a szerverrel.' : msg) + '</p>' +
+      '<div class="bar"><button class="btn primary" type="button" id="reload">Újra</button>' +
+      '<button class="btn" type="button" id="logout">Kilépés</button></div></div>';
+  }
   function renderLoading() { root.innerHTML = '<p class="loading">Betöltés…</p>'; }
 
   function aggregate(rows) {
@@ -324,7 +341,7 @@
         render();
         if (!st.lookup) lookupMissing(s);
       });
-    }).catch(function (e) { renderLogin(e.message); });
+    }).catch(function (e) { if (load('session', null)) renderRetry(e.message); else renderLogin(e.message); });
   }
 
   root.addEventListener('submit', function (ev) {
