@@ -48,6 +48,8 @@ def main() -> None:
         topics.append(topic)
         for q in qs:
             item = {"id": q.uid, "t": q.topic, "q": q.text, "o": q.options, "c": q.correct, "e": q.explanation}
+            if q.aliases.get(q.correct_text):
+                item["acc"] = q.aliases[q.correct_text]    # beírós módban elfogadott más alakok
             if meta.subs:
                 item["s"] = sub_of[q.uid]
             if q.difficulty:
