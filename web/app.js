@@ -151,6 +151,7 @@
     holdAdvance();
     stopAudio();
     round = null;
+    logNine();
     nine = null;
     var bulbs = '';
     for (var b = 0; b < 14; b++) bulbs += '<i class="bulb" style="animation-delay:' + (b * 0.09).toFixed(2) + 's"></i>';
@@ -416,7 +417,10 @@
       secs: (Date.now() - round.t0) / 1000
     });
   }
+  // Az eredményoldal elhagyásakor megy el, hogy a „Mégis jó!” elfogadások is benne legyenek.
   function logNine() {
+    if (!nine || !nine.result || nine.logged) return;
+    nine.logged = true;
     var items = npItems(nine.game);
     STATS.send({
       mode: nine.mode,
@@ -424,7 +428,7 @@
       n: items.length,
       ok: nine.result.filter(Boolean).length,
       wrong: items.map(function (it, i) { return nine.result[i] ? null : nine.game.id + '/' + npLabel(nine.game, i); }).filter(Boolean),
-      secs: (Date.now() - nine.t0) / 1000
+      secs: nine.secs
     });
   }
   function nickHTML() {
@@ -652,10 +656,11 @@
     holdAdvance();
     stopAudio();
     round = null;
+    logNine();
     var draft = fresh ? null : npDraft(mode);
     var game = draft ? draft.game : npPick(mode);
     var answers = npItems(game).map(function (_, i) { return draft && typeof draft.answers[i] === 'string' ? draft.answers[i] : ''; });
-    nine = { mode: mode, game: game, answers: answers, result: null, warned: false, t0: Date.now() };
+    nine = { mode: mode, game: game, answers: answers, result: null, accepted: [], warned: false, logged: false, t0: Date.now() };
     renderNine();
   }
 
@@ -757,8 +762,19 @@
     if (played.indexOf(game.id) < 0) played.push(game.id);
     store(nine.mode + '.played', played);
     store(nine.mode + '.draft', null);
-    logNine();
+    nine.secs = (Date.now() - nine.t0) / 1000;
     renderNineResult();
+  }
+  // Ha a gép tévesen hibásnak ítélte a választ, a játékos az eredménylistában elfogadtathatja.
+  function acceptNine(i) {
+    if (!nine || !nine.result || nine.result[i] || !nine.answers[i].trim()) return;
+    nine.result[i] = true;
+    nine.accepted[i] = true;
+    var y = window.pageYOffset;
+    renderNineResult();
+    window.scrollTo(0, y);
+    var li = app.querySelectorAll('.review li')[i];
+    if (li) { li.tabIndex = -1; li.focus({ preventScroll: true }); }
   }
 
   function renderNineResult() {
@@ -782,10 +798,12 @@
       var a0 = it.a[0], lp = ov ? it.lp || 0 : 0, ln = ov ? (it.l || ovLetter(a0)).length : 0;
       var right = ov ? esc(a0.slice(0, lp)) + '<strong>' + esc(a0.slice(lp, lp + ln)) + '</strong>' + esc(a0.slice(lp + ln)) : esc(a0);
       return '<li><p class="rq">' + npLabel(game, i) + '. ' + rich(it.q) + '</p>' +
-        '<p class="' + (ok ? 'ra' : 'rb') + '">A te válaszod: ' + (given ? esc(given) : '–') + '</p>' +
-        (ok && !ov ? '' : '<p class="ra">Helyes: ' + right + '</p>') +
+        '<p class="' + (ok ? 'ra' : 'rb') + '"><b>' + (ok ? '✓ ' + (nine.accepted[i] ? 'Elfogadva' : 'Talált') : given ? '✗ Nem talált' : '– Üres') + '</b>' + (given ? ': ' + esc(given) : '') + '</p>' +
+        // Jó válasznál nem „Helyes: …” áll itt, mert az hibajelzésnek látszana.
+        (ok ? (ov ? '<p class="rk">A megoldás: ' + right + '</p>' : '') : '<p class="ra">A helyes válasz: ' + right + '</p>') +
         (it.k ? '<p class="rk">' + esc(it.k) + '</p>' : '') +
-        (ov && it.src ? '<p class="rk">' + esc(it.src) + (i < 9 ? ' · ' + OV_LEVELS[Math.floor(i / 3)].toLowerCase() : '') + (it.e ? ' – ' + rich(it.e) : '') + '</p>' : '') + '</li>';
+        (ov && it.src ? '<p class="rk">' + esc(it.src) + (i < 9 ? ' · ' + OV_LEVELS[Math.floor(i / 3)].toLowerCase() : '') + (it.e ? ' – ' + rich(it.e) : '') + '</p>' : '') +
+        (!ok && given ? '<button class="hold np-accept" data-i="' + i + '" aria-label="Mégis jó: ' + esc(given) + '">' + ICON.check + '<span>Mégis jó!</span></button>' : '') + '</li>';
     }).join('');
     app.innerHTML =
       '<div class="rhead"><span class="topic-label">' + (ov ? 'Összeolvasva' : '9+1 · ' + esc(game.type)) + '</span>' + palsHTML() + '</div>' +
@@ -940,6 +958,7 @@
     if (t.id === 'np-check') return checkNine();
     if (t.id === 'np-again') return startNine(true, nine.mode);
     if (t.id === 'accept') return acceptFree();
+    if (t.classList.contains('np-accept')) return acceptNine(Number(t.getAttribute('data-i')));
     if (t.id === 'next') return nextQuestion();
     if (t.id === 'hold') return holdAdvance();
     if (t.id === 'play') { if (audio.paused) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); } else audio.pause(); return; }
@@ -983,6 +1002,8 @@
     if (audio.paused) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
   });
 
+  document.addEventListener('visibilitychange', function () { if (document.hidden) logNine(); });
+  window.addEventListener('pagehide', logNine);
   document.addEventListener('keydown', function (ev) {
     if (nine && ev.key === 'Enter' && ev.target.classList && ev.target.classList.contains('np-in')) {
       ev.preventDefault();             // Enter: a következő mezőre, az utolsóról a Kiértékelés gombra

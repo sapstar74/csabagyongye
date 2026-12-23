@@ -252,6 +252,8 @@ button { cursor: pointer; }
 .review .rq { font-weight: 600; }
 .review .ra { color: var(--pearl); }
 .review .rb { color: var(--bad-line); }
+.review .np-accept { margin-top: 8px; }
+.review li:focus { outline: none; }
 .actions { display: flex; flex-direction: column; gap: 12px; margin-top: auto; }
 
 /* ---------- 9+1 ---------- */
