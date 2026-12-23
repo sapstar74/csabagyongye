@@ -501,6 +501,8 @@
     out.push.apply(out, islands(c).slice(1));
     return out;
   }
+  // A bankban („accept”) felsorolt további jó alakok is számítanak.
+  function freeForms(q) { return freeRaw(q).concat(q.acc || []); }
   function freeFits(q) {
     if (q._ff === undefined) {
       var shortest = Math.min.apply(null, freeRaw(q).map(function (a) { return a.trim().length; }));
@@ -508,30 +510,83 @@
     }
     return q._ff;
   }
+  // Szerkesztési távolság; két szomszédos betű felcserélése egy hibának számít.
   function lev(a, b) {
-    var prev = [], cur, i, j;
+    var before = [], prev = [], cur, i, j;
     for (j = 0; j <= b.length; j++) prev[j] = j;
     for (i = 1; i <= a.length; i++) {
       cur = [i];
-      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      for (j = 1; j <= b.length; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], before[j - 2] + 1);
+      }
+      before = prev;
       prev = cur;
     }
     return prev[b.length];
   }
-  // Ugyanaz az elnéző összevetés, mint a 9+1-ben, plusz kis elgépelés (számoknál soha).
+  // Ugyanaz az elnéző összevetés, mint a 9+1-ben, plusz elgépelés (számoknál soha).
   // A helyes válasz tulajdonnév-részei (pl. „Friedrich Hecker” → „Hecker”, „Juan Martín del Potro”
   // → „del Potro”). Csak az a rész számít, amely nagybetűs szót tartalmaz, és egyik rossz
   // válaszlehetőségben sem szerepel – így az „Ulászló” nem jó a „II. Ulászló” helyett, ha a
   // lehetőségek között „I. Ulászló” is van. A római szám önmagában nem tulajdonnév.
   // A szabad szöveges összevetésben az „és”, az „and” és a „&” egyenértékű
   // (pl. „Trinidad and Tobago” = „Trinidad és Tobago”, „Above and Beyond” = „Above & Beyond”).
-  // Egyezés kis elgépeléssel; előbb az eredeti, aztán a magyarosan átírt alakon.
-  function near(a, g) {
-    if (a === g) return true;
-    if (/\d/.test(a) || a.length < 5) return false;
-    return lev(a, g) <= (a.length >= 10 ? 2 : 1);
+  // Ennyi elgépelés fér bele: 4 betűtől egy, 7-től kettő, 10-től három (szavanként is ennyi).
+  function slack(n) { return n < 4 ? 0 : n < 7 ? 1 : n < 10 ? 2 : 3; }
+  function wordsOf(s) { return String(s).split(/[^0-9A-Za-z\u00c0-\u024f]+/).map(fnorm).filter(Boolean); }
+  function romans(s) {
+    return String(s).split(/[\s,()]+/).filter(function (w) { return /^(?=[IVX])X{0,3}(?:IX|IV|V?I{0,3})\.?$/i.test(w); })
+      .map(function (w) { return w.replace('.', '').toUpperCase(); }).join(' ');
   }
-  function alike(a, g) { return !!a && (near(a, g) || near(phon(a), phon(g))); }
+  function dist(a, g) { return Math.min(lev(a, g), lev(phon(a), phon(g))); }
+  // Hány elgépelésre van a beírt válasz (given) a jó alaktól (form)? -1: nem fogadható el.
+  // Azonos szószámnál minden szónak külön is stimmelnie kell („Chicago Bears” ≠ „Chicago Bulls”),
+  // a római számnak pedig pontosan („II. Béla” ≠ „III. Béla”).
+  function typos(form, given) {
+    var a = fnorm(form), g = fnorm(given);
+    if (!a || !g) return -1;
+    if (a === g || phon(a) === phon(g)) return 0;
+    if (/\d/.test(a + g) || Math.abs(a.length - g.length) > 4 || romans(form) !== romans(given)) return -1;
+    var d = dist(a, g);
+    if (d > slack(a.length)) return -1;
+    var wa = wordsOf(form), wg = wordsOf(given);
+    if (wa.length > 1 && wa.length === wg.length &&
+      !wa.every(function (w, i) { return dist(w, wg[i]) <= Math.max(1, slack(w.length)); })) return -1;
+    return d;
+  }
+  // A bank összes válaszlehetősége: ami egy másik ismert válasz, az nem elgépelés
+  // („Irak” ≠ „Irán”, „Olaszország” ≠ „Oroszország”).
+  var known = null;
+  function knownAnswers() {
+    if (!known && data) {
+      var seen = {};
+      data.questions.forEach(function (q) { q.o.forEach(function (o) { var n = fnorm(o); if (n.length > 2 && n.length <= 40) seen[n] = 1; }); });
+      known = Object.keys(seen);
+    }
+    return known || [];
+  }
+  // Ugyanannak a névnek két írásmódja a bankban – ezek egymásnak elgépelései maradhatnak.
+  var SAME = ['freya freyja', 'sleipnir szleipnir', 'jupiter iuppiter', 'nebukadneccar nabukadneccar', 'giacchinorossini gioacchinorossini'];
+  function sameThing(a, b) {
+    return a.indexOf(b) === 0 || b.indexOf(a) === 0 || SAME.some(function (p) { return p === a + ' ' + b || p === b + ' ' + a; });
+  }
+  // forms: az elfogadott alakok; wrong: a kérdés rossz válaszlehetőségei.
+  function accepts(given, forms, wrong) {
+    var g = fnorm(given), best = -1, hit = '';
+    if (!g) return false;
+    for (var i = 0; i < forms.length; i++) {
+      var d = typos(forms[i], given);
+      if (d === 0) return true;
+      if (d > 0 && (best < 0 || d < best)) { best = d; hit = fnorm(forms[i]); }
+    }
+    if (best < 0) return false;
+    var good = forms.map(fnorm);
+    if (wrong.some(function (w) { w = fnorm(w); return good.indexOf(w) < 0 && dist(w, g) <= best; })) return false;
+    return !knownAnswers().some(function (k) {
+      return Math.abs(k.length - g.length) < best && good.indexOf(k) < 0 && !sameThing(k, hit) && lev(k, g) < best;
+    });
+  }
   function fnorm(s) { return norm(String(s).replace(/(^|\s)(?:és|and|&)(?=\s|$)/gi, '$1and')); }
   function isName(w) { var c = w.charAt(0); return c !== c.toLowerCase() && !/^[IVXLCDM]+\.?$/.test(w); }
   function freeNames(q) {
@@ -553,11 +608,8 @@
     });
     return (q._fn = out);
   }
-  function freeCorrect(given, q) {
-    var g = fnorm(given);
-    if (!g) return false;
-    return freeRaw(q).map(fnorm).concat(freeNames(q)).some(function (a) { return alike(a, g); });
-  }
+  function wrongOf(q) { return q ? q.o.filter(function (_, i) { return i !== q.c; }) : []; }
+  function freeCorrect(given, q) { return accepts(given, freeForms(q).concat(freeNames(q)), wrongOf(q)); }
 
   // Két játékmód ugyanazon a felületen: „np” (9+1, párok) és „ov” (Összeolvasva). A lejátszott
   // játékok és a félbehagyott játék módonként külön tárolódik (cg.np.*, cg.ov.*).
@@ -610,7 +662,7 @@
   /* ---------- Összeolvasva ---------- */
   // Kilenc kérdés a kérdésbankból (1–3. könnyű, 4–6. közepes, 7–9. nehéz); a válaszok kezdőbetűi
   // felülről lefelé egy kilencbetűs szót adnak, a +1 a kirakott szóról kérdez. Az összevetés
-  // elnézőbb a 9+1-nél: kis elgépelést is elfogad, mint a 3. blokk (a válaszok a bankból jönnek).
+  // elnézőbb a 9+1-nél: elgépelést is elfogad, mint a 3. blokk (a válaszok a bankból jönnek).
   var OV = 'összeolvasva';
   var OV_RULE = 'Kilenc kérdés: a válaszok kezdőbetűi felülről lefelé összeolvasva egy kilencbetűs szót adnak. ' +
     'Személyneveknél a vezetéknév kezdőbetűje számít (Neil Armstrong: A). ' +
@@ -628,10 +680,10 @@
   function ovTyped(s, it) { return it && it.l && ovCorrect(s, it) ? it.l : ovLetter(s); }
   function ovTypedAll() { var items = npItems(nine.game); return nine.answers.slice(0, 9).map(function (a, i) { return ovTyped(a, items[i]); }); }
   function ovWordLetters(game) { return game.letters || game.word.split(''); }
+  function bankQ(id) { return id && data ? data.questions.filter(function (q) { return q.id === id; })[0] : null; }
   function ovCorrect(given, item) {
-    var g = fnorm(given);
-    if (!g) return false;
-    return item.a.some(function (a) { return islands(a).some(function (x) { return alike(fnorm(x), g); }); });
+    if (item._w === undefined) item._w = wrongOf(bankQ(item.id));
+    return accepts(given, [].concat.apply([], item.a.map(islands)), item._w);
   }
   // A betűsor: játék közben a beírt válaszok kezdőbetűi, kiértékelés után a szó betűi (helyes/hibás).
   function ovStripHTML(letters, states, label) {

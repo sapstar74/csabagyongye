@@ -345,6 +345,15 @@
       "Santeria"
     ],
     "correct": 0,
+    "accept": [
+      "rasztafarianizmus",
+      "rasztafári vallás",
+      "rasztafári mozgalom",
+      "rasztafariánus",
+      "raszta",
+      "Rastafari",
+      "rastafarian"
+    ],
     "explanation": "A Jamaikai vallás R betűvel a Rasztafári vallás. Ez egy monoteista vallási mozgalom, amely Etiópia volt császárát, Hailé Szelassziét tekinti Isten megtestesülésének.",
     "topic": "idiota_szavak",
     "difficulty": "nehéz"

@@ -83,8 +83,9 @@ Telefonon a böngésző menüjéből („Hozzáadás a kezdőképernyőhöz”) 
   emellett elfogadja a „/” jellel elválasztott alakokat, a zárójel és a „ft.” utáni rész
   nélküli alakot, a helyes válasz tulajdonnév-részét önmagában is (pl. „Hecker” a „Friedrich
   Hecker”, „del Potro” a „Juan Martín del Potro” helyett, ha egyik rossz lehetőségben sem
-  szerepel), és 5 betűtől egy, 10 betűtől két elgépelést (számot tartalmazó válasznál
-  soha). A válasz Enterrel vagy a mező alatti kerek „Mehet” gombbal küldhető be. Hibás válasznál nincs automatikus továbblépés, és a „Mégis jó volt” gombbal a
+  szerepel), a kérdés `accept` listájának alakjait, és elgépelést: 4 betűtől egyet, 7-től kettőt,
+  10-től hármat (két felcserélt betű egy hibának számít; számnál és római számnál soha). Nem elgépelés,
+  ami a bankban egy másik válasz („Irak” – „Irán”, „Olaszország” – „Oroszország”). A válasz Enterrel vagy a mező alatti kerek „Mehet” gombbal küldhető be. Hibás válasznál nincs automatikus továbblépés, és a „Mégis jó volt” gombbal a
   játékos elfogadtathatja a válaszát
 
 - **Magyaros átírás:** minden beírós játékban a `dzs` = `j` és az `u` = `oo` („Dzsimi Hendrix” = „Jimi
@@ -138,8 +139,8 @@ Külön kártya a 9+1 alatt, saját „lejátszott” listával és félbehagyot
   JSON-ba kerül; a betűsor helyes válasznál ezt mutatja, az eredménynél ez a betű kiemelt, és idegen
   sorrendű névnél a puszta vezetéknév is elfogadott válasz
 - Ha a bankbeli kérdésnek van nehézsége (`difficulty`), annak egyeznie kell a helyével
-- Az összevetés a 3. blokké: kis- és nagybetű, ékezet, névelő nem számít, 5 betűtől egy, 10 betűtől
-  két elgépelés belefér (számot tartalmazó válasznál nem)
+- Az összevetés a 3. blokké: kis- és nagybetű, ékezet, névelő nem számít, 4 betűtől egy, 7-től kettő,
+  10-től három elgépelés belefér (számnál és római számnál nem)
 - Forrás: `kilenc_plusz_egy/osszeolvasva.txt`, soronként `@kérdésbank-azonosító | átírt kérdés |
   további elfogadott alakok`. A válasz, a kép és a magyarázat a bankból jön. Az export ellenőrzi
   a kezdőbetűket (ékezet szerint, a több jegyű betűket egynek véve), a nehézséget, a témakörök

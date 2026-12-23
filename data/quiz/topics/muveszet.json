@@ -1464,6 +1464,15 @@
       "mormon"
     ],
     "correct": 1,
+    "accept": [
+      "Rasztafári",
+      "rasztafári vallás",
+      "rasztafári mozgalom",
+      "rasztafariánus",
+      "raszta",
+      "Rastafari",
+      "rastafarian"
+    ],
     "explanation": "Helyes válasz: rasztafarianizmus",
     "topic": "művészet",
     "sub": "konnyuzene",
