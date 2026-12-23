@@ -9,7 +9,8 @@
   var root = document.getElementById('adm');
   var MODES = { kviz: 'Kvíz', kviz_beiros: 'Kvíz · 3. blokk', np: '9+1', ov: 'Összeolvasva' };
   var PERIODS = [['7', '7 nap'], ['30', '30 nap'], ['90', '90 nap'], ['all', 'Mind']];
-  var st = { period: load('period', '30'), who: '*', rows: null, qtext: null, ipinfo: {}, lookup: null };
+  var WSORTS = [['n', 'Hibák száma'], ['cat', 'Kategória']];
+  var st = { period: load('period', '30'), wsort: load('wsort', 'n') === 'cat' ? 'cat' : 'n', who: '*', rows: null, qtext: null, ipinfo: {}, lookup: null };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -264,7 +265,8 @@
       '<p class="muted">Az IP-alapú hely tájékoztató jellegű: mobilnetnél gyakran a szolgáltató központja (pl. Budapest) látszik.</p></section>';
   }
 
-  // Az elrontott kérdések görgethető táblázatban (egyszerre 20 sor látszik), kategóriánként csoportosítva:
+  // Az elrontott kérdések görgethető táblázatban (egyszerre 20 sor látszik), a hibák száma szerint
+  // vagy kategóriánként (elöl a legtöbb hibájú kategória, azon belül a hibák száma szerint):
   // a helyes válasz (amit nem találtak el) és a hibák száma; a sorra koppintva megjelenik a kérdés.
   function wrongHTML(wrong, tx) {
     var byId = {}, cats = {};
@@ -272,18 +274,23 @@
       var t = tx[id] || { q: id, a: 'Törölt vagy átnevezett kérdés', c: 'Egyéb', id: id };
       (byId[t.id] = byId[t.id] || { t: t, n: 0 }).n += wrong[id];
     });
-    Object.keys(byId).map(function (id) { return byId[id]; }).sort(function (a, b) { return b.n - a.n; })
-      .forEach(function (w) {
-        var c = cats[w.t.c] || (cats[w.t.c] = { name: w.t.c, n: 0, list: [] });
-        c.n += w.n; c.list.push(w);
-      });
-    var trs = Object.keys(cats).map(function (k) { return cats[k]; }).sort(function (a, b) { return b.n - a.n; }).map(function (c) {
-      return c.list.map(function (w) {
-        return '<tr class="wq"><td title="' + esc(c.name) + '">' + esc(c.name) + '</td><td><button class="link" aria-expanded="false" title="' + esc(w.t.a) + '">' + esc(w.t.a) + '</button></td>' +
-          '<td class="num">' + w.n + '</td></tr><tr class="wt" hidden><td colspan="3"><span class="muted">' + esc(c.name) + '</span><br><b>' + esc(w.t.a) + '</b> · ' + esc(w.t.q) + '</td></tr>';
-      }).join('');
+    var list = Object.keys(byId).map(function (id) { return byId[id]; });
+    list.forEach(function (w) { cats[w.t.c] = (cats[w.t.c] || 0) + w.n; });
+    list.sort(function (a, b) {
+      var ca = a.t.c, cb = b.t.c;
+      return (st.wsort === 'cat' ? cats[cb] - cats[ca] || ca.localeCompare(cb, 'hu') : 0) ||
+        b.n - a.n || ca.localeCompare(cb, 'hu') || String(a.t.a).localeCompare(String(b.t.a), 'hu');
+    });
+    var trs = list.map(function (w) {
+      var c = esc(w.t.c), a = esc(w.t.a);
+      return '<tr class="wq"><td title="' + c + '">' + c + '</td><td><button class="link" aria-expanded="false" title="' + a + '">' + a + '</button></td>' +
+        '<td class="num">' + w.n + '</td></tr><tr class="wt" hidden><td colspan="3"><span class="muted">' + c + '</span><br><b>' + a + '</b> · ' + esc(w.t.q) + '</td></tr>';
     }).join('');
-    return trs && '<div class="wbox" tabindex="0" role="region" aria-label="Elrontott kérdések"><table class="tbl wtbl"><thead><tr><th>Kategória</th><th>Válasz</th><th class="num">Hiba</th></tr></thead><tbody>' +
+    var sorter = '<div class="bar" role="group" aria-label="Rendezés"><span class="muted">Rendezés:</span>' + WSORTS.map(function (o) {
+      var on = st.wsort === o[0];
+      return '<button class="btn small' + (on ? ' primary' : '') + '" data-wsort="' + o[0] + '" aria-pressed="' + on + '">' + o[1] + '</button>';
+    }).join('') + '</div>';
+    return trs && sorter + '<div class="wbox" tabindex="0" role="region" aria-label="Elrontott kérdések"><table class="tbl wtbl"><thead><tr><th>Kategória</th><th>Válasz</th><th class="num">Hiba</th></tr></thead><tbody>' +
       trs + '</tbody></table></div><p class="muted">' + Object.keys(byId).length + ' kérdés. A sorra koppintva megjelenik a kérdés.</p>';
   }
 
@@ -366,6 +373,15 @@
     if (t.id === 'reload') return refresh();
     if (t.id === 'logout') { store('session', null); return renderLogin(); }
     if (t.hasAttribute('data-period')) { st.period = t.getAttribute('data-period'); store('period', st.period); return refresh(); }
+    if (t.hasAttribute('data-wsort')) {
+      st.wsort = t.getAttribute('data-wsort');
+      store('wsort', st.wsort);
+      var y = window.pageYOffset;
+      render();
+      window.scrollTo(0, y);
+      root.querySelector('[data-wsort="' + st.wsort + '"]').focus({ preventScroll: true });
+      return;
+    }
     if (t.hasAttribute('data-who')) { st.who = t.getAttribute('data-who'); render(); window.scrollTo(0, 0); }
   });
   root.addEventListener('change', function (ev) {
