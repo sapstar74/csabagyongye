@@ -118,6 +118,8 @@ Külön játék a témaválasztó tetején, saját kártyával (a témák kijel�
 - A már játszott játékok nem jönnek újra, amíg van új; a félbehagyott játék megmarad
   (mindkettő a böngészőben tárolódik)
 - Üres válasznál az első koppintásra csak figyelmeztet, a második értékel ki
+- Az eredménylistában a hibásnak ítélt válasz a „Mégis jó!” gombbal elfogadtatható (az Összeolvasvában is); a pontszám
+  követi, és az aktivitásnapló bejegyzése az eredményoldal elhagyásakor, már ezzel megy el
 
 ### Összeolvasva
 
