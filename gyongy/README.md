@@ -25,7 +25,7 @@ Streamlit Cloudon az app beállításaiban a **Main file path** legyen `gyongy_a
   vagy állítás-kiválasztós a kérdés (kb. a kérdések 7%-a), ott automatikusan választani kell. A „Nem tudom” gombbal
   bármikor kérhetők a lehetőségek.
 - Távoli képek is használhatók (`image_url` + kötelező `credit`, `credit_url`) – így készült a
-  *20. századi építészet és operaházak* témakör Wikimedia Commons-képekkel; a képek a böngészőbe töltődnek, a repóba nem kerülnek
+  *Építészet* témakör Wikimedia Commons-képekkel; a képek a böngészőbe töltődnek, a repóba nem kerülnek
 - *Kalandorok* csoport (`topics/kalandorok.py`): **Felfedezők és híres hajók** (Kolumbusztól Heyerdahlig, a Mayflowertől a Titanicig) és
   **Űrszondák** (Luna–2-től a Parker Solar Probe-ig) – kézzel válogatott, azonos kategóriájú zavaró opciókkal
 - A zászlós témák országnevei magyarul jelennek meg (`countries.py`); beírásnál az angol alak is elfogadott
