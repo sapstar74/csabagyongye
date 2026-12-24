@@ -1405,5 +1405,501 @@
     "topic": "építészek",
     "accept": [],
     "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#79",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Palermo",
+      "Nápoly",
+      "Genova",
+      "Róma"
+    ],
+    "correct": 1,
+    "explanation": "Teatro di San Carlo, 1737 – Európa legrégebbi, ma is működő operaházai közé tartozik.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teatro_de_San_Carlos%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_184-186_HDR.jpg?width=900",
+    "credit": "Fotó: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Teatro_de_San_Carlos%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_184-186_HDR.jpg",
+    "accept": [
+      "Napoli",
+      "Naples"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#80",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Lipcse",
+      "Hamburg",
+      "Varsó",
+      "Berlin"
+    ],
+    "correct": 3,
+    "explanation": "Staatsoper Unter den Linden, 1742 – II. (Nagy) Frigyes építtette, erre utal a homlokzat latin felirata.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin_-_Staatsoper_Unter_den_Linden.jpg?width=900",
+    "credit": "Fotó: Marek Śliwecki · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Berlin_-_Staatsoper_Unter_den_Linden.jpg",
+    "accept": [],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#81",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Drezda",
+      "Salzburg",
+      "München",
+      "Bécs"
+    ],
+    "correct": 2,
+    "explanation": "Cuvilliés Színház, 1753 – rokokó udvari színház a müncheni Residenzben, François de Cuvilliés terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz.jpg?width=900",
+    "credit": "Fotó: AuHaidhausen · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Cuvilli%C3%A9s-Theater_in_M%C3%BCnchner_Residenz.jpg",
+    "accept": [
+      "Munich"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#82",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Milánó",
+      "Torino",
+      "Róma",
+      "Bologna"
+    ],
+    "correct": 0,
+    "explanation": "Teatro alla Scala, 1778 – Giuseppe Piermarini terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_Teatro_Alla_Scala_high_quality_01.jpg?width=900",
+    "credit": "Fotó: John Picken · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Exterior_Teatro_Alla_Scala_high_quality_01.jpg",
+    "accept": [
+      "Milano",
+      "Milan"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "építészek#83",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Pozsony",
+      "Prága",
+      "Brünn",
+      "Krakkó"
+    ],
+    "correct": 1,
+    "explanation": "Rendi Színház (Stavovské divadlo), 1783 – itt mutatták be 1787-ben Mozart Don Giovanniját.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stavovsk%C3%A9_divadlo_vstup_2.jpg?width=900",
+    "credit": "Fotó: VitVit · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Stavovsk%C3%A9_divadlo_vstup_2.jpg",
+    "accept": [
+      "Praha",
+      "Prague"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#84",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Verona",
+      "Firenze",
+      "Velence",
+      "Genova"
+    ],
+    "correct": 2,
+    "explanation": "La Fenice, 1792 – az 1996-os tűzvész után újjáépítették, 2003-ban nyílt meg újra.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gran_Teatro_La_Fenice%2C_Venice_%2830906998336%29.jpg?width=900",
+    "credit": "Fotó: Dimitris Kamaras · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gran_Teatro_La_Fenice%2C_Venice_%2830906998336%29.jpg",
+    "accept": [
+      "Venezia",
+      "Venice"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#85",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Kijev",
+      "Minszk",
+      "Szentpétervár",
+      "Moszkva"
+    ],
+    "correct": 3,
+    "explanation": "Bolsoj (Nagy) Színház, 1825 – az oszlopcsarnok fölött Apollón négyesfogata áll.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolshoi_Theatre_-_Moscow_-_2024-8.jpg?width=900",
+    "credit": "Fotó: Юрий Д.К. · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bolshoi_Theatre_-_Moscow_-_2024-8.jpg",
+    "accept": [
+      "Moscow",
+      "Moskva"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "építészek#86",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Madrid",
+      "Barcelona",
+      "Valencia",
+      "Sevilla"
+    ],
+    "correct": 0,
+    "explanation": "Teatro Real, 1850 – a királyi palotával szemben áll.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Teatro_Real_de_Madrid_2025.jpg?width=900",
+    "credit": "Fotó: Fernando · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Teatro_Real_de_Madrid_2025.jpg",
+    "accept": [],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#87",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Edinburgh",
+      "Dublin",
+      "London",
+      "Manchester"
+    ],
+    "correct": 2,
+    "explanation": "Royal Opera House, Covent Garden – a mai épület 1858-ban nyílt meg.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal_Opera_House_at_night.jpg?width=900",
+    "credit": "Fotó: Peter Suranyi · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Royal_Opera_House_at_night.jpg",
+    "accept": [],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#88",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Riga",
+      "Moszkva",
+      "Kijev",
+      "Szentpétervár"
+    ],
+    "correct": 3,
+    "explanation": "Mariinszkij Színház, 1860 – nevét Marija Alekszandrovna cárnéról kapta.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%9C%D0%B0%D1%80%D0%B8%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80%2C_%D1%84%D0%B0%D1%81%D0%B0%D0%B4_%28edited_version%29.jpg?width=900",
+    "credit": "Fotó: Nikolai Bulykin · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%9C%D0%B0%D1%80%D0%B8%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80%2C_%D1%84%D0%B0%D1%81%D0%B0%D0%B4_%28edited_version%29.jpg",
+    "accept": [
+      "Saint Petersburg",
+      "St. Petersburg",
+      "Pétervár",
+      "Leningrád"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#89",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Graz",
+      "Prága",
+      "Bécs",
+      "Zürich"
+    ],
+    "correct": 2,
+    "explanation": "Bécsi Állami Operaház (Staatsoper), 1869 – Mozart Don Giovannijával nyitották meg.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien_-_Staatsoper_%281%29.JPG?width=900",
+    "credit": "Fotó: C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Wien_-_Staatsoper_%281%29.JPG",
+    "accept": [
+      "Wien",
+      "Vienna"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "építészek#90",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Lyon",
+      "Bordeaux",
+      "Párizs",
+      "Brüsszel"
+    ],
+    "correct": 2,
+    "explanation": "Palais Garnier, 1875 – Charles Garnier terve; itt játszódik Az operaház fantomja.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris_Opera_full_frontal_architecture%2C_May_2009.jpg?width=900",
+    "credit": "Fotó: Peter Rivera · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Paris_Opera_full_frontal_architecture%2C_May_2009.jpg",
+    "accept": [
+      "Paris"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "építészek#91",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Bayreuth",
+      "Weimar",
+      "Salzburg",
+      "Nürnberg"
+    ],
+    "correct": 0,
+    "explanation": "Festspielhaus, 1876 – Richard Wagner saját művei előadására építtette.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bayreuth_Festspielhaus_2006-07-16.jpg?width=900",
+    "credit": "Fotó: Rico Neitzel · CC BY-SA 2.5 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bayreuth_Festspielhaus_2006-07-16.jpg",
+    "accept": [],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#92",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Berlin",
+      "Drezda",
+      "Lipcse",
+      "München"
+    ],
+    "correct": 1,
+    "explanation": "Semperoper – a mai épület 1878-ban nyílt meg Gottfried Semper tervei alapján; 1945-ben lebombázták, 1985-ben nyitották meg újra.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dresden_-_Semperoper_-_2013.jpg?width=900",
+    "credit": "Fotó: Avda · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dresden_-_Semperoper_-_2013.jpg",
+    "accept": [
+      "Dresden"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#93",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Bécs",
+      "Budapest",
+      "Kolozsvár",
+      "Zágráb"
+    ],
+    "correct": 1,
+    "explanation": "Magyar Állami Operaház, 1884 – Ybl Miklós terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Opera_blue.jpg?width=900",
+    "credit": "Fotó: Snóbli Iván · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Opera_blue.jpg",
+    "accept": [],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "építészek#94",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Odessza",
+      "Lviv",
+      "Bukarest",
+      "Kijev"
+    ],
+    "correct": 0,
+    "explanation": "Odesszai Opera- és Balettszínház, 1887 – a bécsi Fellner és Helmer iroda terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Operniy-5.jpg?width=900",
+    "credit": "Fotó: Alex Levitsky & Dmitry Shamatazhi · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Operniy-5.jpg",
+    "accept": [
+      "Odessa",
+      "Odesa"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#95",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Manaus",
+      "Lima",
+      "Bogotá",
+      "Rio de Janeiro"
+    ],
+    "correct": 0,
+    "explanation": "Teatro Amazonas, 1896 – a kaucsukláz idején épült az amazóniai esőerdő közepén.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Noite_no_Teatro_Amazonas_%28cropped%29.jpg?width=900",
+    "credit": "Fotó: Susan Valentim · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Noite_no_Teatro_Amazonas_%28cropped%29.jpg",
+    "accept": [],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#96",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Montevideo",
+      "Santiago de Chile",
+      "São Paulo",
+      "Buenos Aires"
+    ],
+    "correct": 3,
+    "explanation": "Teatro Colón, 1908 – akusztikáját a világ legjobbjai közt tartják számon.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg?width=900",
+    "credit": "Fotó: EEJCC · CC0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg",
+    "accept": [],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#97",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Philadelphia",
+      "Washington",
+      "Chicago",
+      "San Francisco"
+    ],
+    "correct": 3,
+    "explanation": "War Memorial Opera House, 1932 – itt tartották 1945-ben az ENSZ alapító konferenciájának plenáris üléseit.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_Opera_House.jpg?width=900",
+    "credit": "Fotó: Roberto Arias · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:San_Francisco_Opera_House.jpg",
+    "accept": [],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#98",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Toronto",
+      "New York",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "correct": 1,
+    "explanation": "Metropolitan Operaház, Lincoln Center – a mai épület 1966-ban nyílt meg, Wallace Harrison terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/MET_Opera_%2848047450723%29.jpg?width=900",
+    "credit": "Fotó: Ajay Suresh · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:MET_Opera_%2848047450723%29.jpg",
+    "accept": [
+      "NYC"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#99",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Auckland",
+      "Sydney",
+      "Brisbane",
+      "Melbourne"
+    ],
+    "correct": 1,
+    "explanation": "Sydney-i Operaház, 1973 – Jørn Utzon terve, 2007 óta a világörökség része.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_opera_house_side_view.jpg?width=900",
+    "credit": "Fotó: Matthew Field · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg",
+    "accept": [
+      "Sidney"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "építészek#100",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Párizs",
+      "Genf",
+      "Marseille",
+      "Lyon"
+    ],
+    "correct": 0,
+    "explanation": "Opéra Bastille, 1989 – Carlos Ott terve, a francia forradalom 200. évfordulójára avatták fel.",
+    "topic": "építészek",
+    "image_url": "https://en.wikipedia.org/wiki/Special:FilePath/Bastille_Opera_House_-_Paris%2C_2022.jpg?width=900",
+    "credit": "Fotó: Arthur Weidmann · CC BY-SA 4.0 · Wikipédia",
+    "credit_url": "https://en.wikipedia.org/wiki/File:Bastille_Opera_House_-_Paris%2C_2022.jpg",
+    "accept": [
+      "Paris"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "építészek#101",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Helsinki",
+      "Stockholm",
+      "Koppenhága",
+      "Göteborg"
+    ],
+    "correct": 2,
+    "explanation": "Koppenhágai Operaház, 2005 – Henning Larsen terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Copenhagen_Opera_House_2014_04.jpg?width=900",
+    "credit": "Fotó: Julian Herzog · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Copenhagen_Opera_House_2014_04.jpg",
+    "accept": [
+      "København",
+      "Copenhagen"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#102",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Oslo",
+      "Reykjavík",
+      "Stockholm",
+      "Bergen"
+    ],
+    "correct": 0,
+    "explanation": "Oslói Operaház, 2008 – a Snøhetta iroda terve; a tetejére fel lehet sétálni.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oslo_Opera_House_-_2025.jpg?width=900",
+    "credit": "Fotó: Pierre Blaché · CC0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_House_-_2025.jpg",
+    "accept": [],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "építészek#103",
+    "question": "Melyik városban áll ez az operaház?",
+    "options": [
+      "Sanghaj",
+      "Hongkong",
+      "Peking",
+      "Kanton (Kuangcsou)"
+    ],
+    "correct": 3,
+    "explanation": "Kantoni (Kuangcsoui) Operaház, 2010 – Zaha Hadid terve.",
+    "topic": "építészek",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guangzhou_Opera_House%28Near%29.JPG?width=900",
+    "credit": "Fotó: Mr a · CC BY 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Opera_House%28Near%29.JPG",
+    "accept": [
+      "Kanton",
+      "Kuangcsou",
+      "Guangzhou",
+      "Canton"
+    ],
+    "difficulty": "nehéz"
   }
 ]
