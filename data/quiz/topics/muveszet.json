@@ -1967,5 +1967,603 @@
     "accept": [
       "Gozilla"
     ]
+  },
+  {
+    "id": "művészet#128",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Perszeusz",
+      "Discobolos",
+      "Dávid",
+      "Apollón"
+    ],
+    "correct": 2,
+    "explanation": "Dávid, Firenze, 1504 – Michelangelo márványszobra, a Galleria dell’Accademiában látható.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%27David%27_by_Michelangelo_Fir_JBU004.jpg?width=900",
+    "credit": "Fotó: Jörg Bittner Unna · CC BY 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%27David%27_by_Michelangelo_Fir_JBU004.jpg",
+    "accept": [
+      "David",
+      "Michelangelo Dávidja"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#129",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Pinokkió",
+      "Pisilő kisfiú",
+      "Ámor",
+      "A dühös kisfiú"
+    ],
+    "correct": 1,
+    "explanation": "Pisilő kisfiú (Manneken Pis), Brüsszel, 1619 – id. Jérôme Duquesnoy műve; az utcán ma másolat áll.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruxelles_Manneken_Pis_cropped.jpg?width=900",
+    "credit": "Fotó: Myrabella · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis_cropped.jpg",
+    "accept": [
+      "Pisilő kisfiú",
+      "Manneken Pis",
+      "Pisilő fiú",
+      "Pisilő gyerek",
+      "Pisilő kisfiú szobra"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#130",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Luzerni oroszlán",
+      "Lánchíd oroszlánja",
+      "Belforti oroszlán",
+      "Velencei oroszlán"
+    ],
+    "correct": 0,
+    "explanation": "A haldokló (luzerni) oroszlán, Luzern, 1821 – Thorvaldsen terve; az 1792-ben Párizsban elesett svájci gárdistáknak állít emléket.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion_Monument.jpg?width=900",
+    "credit": "Fotó: Gürkan Sengün · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lion_Monument.jpg",
+    "accept": [
+      "Haldokló oroszlán",
+      "A haldokló oroszlán",
+      "Oroszlán-emlékmű",
+      "Oroszlános emlékmű",
+      "Oroszlán emlékmű"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#131",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Kolumbusz Kristóf",
+      "Rubens",
+      "Rembrandt",
+      "Frans Hals"
+    ],
+    "correct": 2,
+    "explanation": "Rembrandt-szobor, Amszterdam, 1852 – Louis Royer műve a Rembrandtpleinen.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Rembrandt_on_Rembrandtplein_%28540017076%29.jpg?width=900",
+    "credit": "Fotó: Matt Mechtley · CC BY-SA 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Rembrandt_on_Rembrandtplein_%28540017076%29.jpg",
+    "accept": [
+      "Rembrandt-szobor",
+      "Rembrandt szobra",
+      "Rembrandt van Rijn"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#132",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Loreley",
+      "A kis hableány",
+      "Havis Amanda",
+      "Varsói szirén"
+    ],
+    "correct": 3,
+    "explanation": "Varsói szirén (Syrenka), 1855 – Konstanty Hegel szobra az óvárosi piactéren; a kardos-pajzsos sellő Varsó címerében is szerepel.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Town_Market_Square%2C_Mermaid_Monument%2C_2026%2C_Warsaw%2C_Poland.jpg?width=900",
+    "credit": "Fotó: Igor123121 · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square%2C_Mermaid_Monument%2C_2026%2C_Warsaw%2C_Poland.jpg",
+    "accept": [
+      "Varsói sellő",
+      "Syrenka",
+      "Varsói hableány",
+      "Varsói szirén szobra"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#133",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Jan Žižka",
+      "Szent Vencel",
+      "Szent István",
+      "Szent György"
+    ],
+    "correct": 1,
+    "explanation": "Szent Vencel lovas szobra, Prága, 1913 – Josef Václav Myslbek műve a Vencel téren.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/CZ-prag-wenzelspl.jpg?width=900",
+    "credit": "Fotó: Balou46 · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:CZ-prag-wenzelspl.jpg",
+    "accept": [
+      "Szent Vencel-szobor",
+      "Szent Vencel szobra",
+      "Vencel",
+      "Szent Vencel lovas szobra"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#134",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Varsói szirén",
+      "A kis hableány",
+      "Havis Amanda",
+      "Milói Vénusz"
+    ],
+    "correct": 2,
+    "explanation": "Havis Amanda, Helsinki, 1908 – Ville Vallgren szökőkútja a piactérnél; a tengerből kilépő nőalak a várost jelképezi.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Havis_Amanda%22%2C_la_statue_de_la_fontaine_de_Vallgren_%28Helsinki%29_%282744386193%29.jpg?width=900",
+    "credit": "Fotó: Jean-Pierre Dalbéra · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:%22Havis_Amanda%22%2C_la_statue_de_la_fontaine_de_Vallgren_%28Helsinki%29_%282744386193%29.jpg",
+    "accept": [
+      "Manta"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#135",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "A gondolkodó",
+      "Mózes",
+      "A csók",
+      "Belvederei torzó"
+    ],
+    "correct": 0,
+    "explanation": "A gondolkodó, Párizs, 1904 – Auguste Rodin műve, eredetileg A pokol kapujához készült.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_Penseur_in_the_Jardin_du_Mus%C3%A9e_Rodin%2C_Paris_August_2013_003.jpg?width=900",
+    "credit": "Fotó: Shadowgate · CC BY 2.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Le_Penseur_in_the_Jardin_du_Mus%C3%A9e_Rodin%2C_Paris_August_2013_003.jpg",
+    "accept": [
+      "Gondolkodó",
+      "Le Penseur",
+      "Gondolkodó férfi"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#136",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Ljubljanai sárkány",
+      "Waweli sárkány",
+      "Walesi sárkány",
+      "Klagenfurti sárkány"
+    ],
+    "correct": 0,
+    "explanation": "Ljubljanai sárkány, 1901 – a Sárkányos híd négy nagy sárkányának egyike; a sárkány a szlovén főváros jelképe.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_on_the_Dragon_Bridge%2C_Ljubljana%2C_20240502_1822_7813.jpg?width=900",
+    "credit": "Fotó: Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dragon_on_the_Dragon_Bridge%2C_Ljubljana%2C_20240502_1822_7813.jpg",
+    "accept": [
+      "Ljubljanai sárkányok",
+      "Sárkányos híd",
+      "Sárkány híd"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#137",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Hermész",
+      "Niké",
+      "Erósz",
+      "Ikarosz"
+    ],
+    "correct": 2,
+    "explanation": "Erósz (Shaftesbury-emlékkút), London, Piccadilly Circus, 1893 – Alfred Gilbert műve; a szárnyas alak valójában Anterószt, Erósz testvérét ábrázolja.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fuente_Eros%2C_Piccadilly_Circus%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_159.JPG?width=900",
+    "credit": "Fotó: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Fuente_Eros%2C_Piccadilly_Circus%2C_Londres%2C_Inglaterra%2C_2014-08-11%2C_DD_159.JPG",
+    "accept": [
+      "Eros",
+      "Anterósz",
+      "Shaftesbury-emlékkút",
+      "Shaftesbury emlékkút",
+      "Cupido",
+      "Ámor"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#138",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Havis Amanda",
+      "A kis hableány",
+      "Loreley",
+      "Varsói szirén"
+    ],
+    "correct": 1,
+    "explanation": "A kis hableány, Koppenhága, 1913 – Edvard Eriksen műve, Andersen meséje nyomán.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://en.wikipedia.org/wiki/Special:FilePath/Copenhagen_-_the_little_mermaid_statue_-_2013.jpg?width=900",
+    "credit": "Fotó: Avda-berlin · CC BY-SA 3.0 · Wikipédia",
+    "credit_url": "https://en.wikipedia.org/wiki/File:Copenhagen_-_the_little_mermaid_statue_-_2013.jpg",
+    "accept": [
+      "Kis hableány",
+      "Hableány",
+      "Kis hableány szobra",
+      "Koppenhágai kis hableány"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#139",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Johann Strauss",
+      "Mozart",
+      "Paganini",
+      "Joseph Haydn"
+    ],
+    "correct": 0,
+    "explanation": "Johann Strauss-emlékmű, Bécs, Stadtpark, 1921 – Edmund Hellmer műve a keringőkirályról.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wien-Stadtpark-04-Johann-Strauss-Denkmal-2005-gje.jpg?width=900",
+    "credit": "Fotó: Gerd Eichmann · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Wien-Stadtpark-04-Johann-Strauss-Denkmal-2005-gje.jpg",
+    "accept": [
+      "Strauss",
+      "ifj. Johann Strauss",
+      "Johann Strauss-emlékmű",
+      "Strauss-emlékmű"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#140",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Merlin",
+      "Nini Gergely",
+      "Szent Balázs",
+      "Szent Metód"
+    ],
+    "correct": 1,
+    "explanation": "Nini Gergely (Grgur Ninski), Split, 1929 – Ivan Meštrović műve; a horvát püspök szobrának nagylábujját szerencséért dörzsölik meg.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gregory_statue.jpg?width=900",
+    "credit": "Fotó: Kommandant-Brot · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gregory_statue.jpg",
+    "accept": [
+      "Grgur Ninski",
+      "Nini Gergely püspök",
+      "Nini Gergely szobra",
+      "Gergely püspök",
+      "Nin Gergely"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#141",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Héraklész",
+      "Poszeidón",
+      "Triton",
+      "Zeusz"
+    ],
+    "correct": 1,
+    "explanation": "Poszeidón-kút, Göteborg, 1931 – Carl Milles műve a Götaplatsenen; a tengeristen halat és kagylót tart.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Poseidon_statue_in_G%C3%B6taplatsen%2C_Gothenburg_2.jpg?width=900",
+    "credit": "Fotó: Crannofonix · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Poseidon_statue_in_G%C3%B6taplatsen%2C_Gothenburg_2.jpg",
+    "accept": [
+      "Poseidon",
+      "Neptunusz",
+      "Poszeidón-kút",
+      "Poszeidón kútja",
+      "Poszeidón-szökőkút"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#142",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "A hallgatás asztala",
+      "A béke asztala",
+      "Az utolsó vacsora asztala",
+      "A kerekasztal"
+    ],
+    "correct": 0,
+    "explanation": "A hallgatás asztala, Târgu Jiu (Zsilvásárhely), 1938 – Constantin Brâncuși műve, a Végtelen oszloppal egy együttes része.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Masa_tacerii_T%C3%A2rgu_Jiu.jpg?width=900",
+    "credit": "Fotó: Danboia · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Masa_tacerii_T%C3%A2rgu_Jiu.jpg",
+    "accept": [
+      "Hallgatás asztala",
+      "A csend asztala",
+      "Csend asztala",
+      "Masa tăcerii"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#143",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "A berlini medve",
+      "A medve és a méhkas",
+      "A medve és az eperfa",
+      "A berni medve"
+    ],
+    "correct": 2,
+    "explanation": "A medve és az eperfa, Madrid, Puerta del Sol, 1967 – Antonio Navarro Santafé műve; Madrid címerképe.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oso_Madro%C3%B1o_y_Sol.jpg?width=900",
+    "credit": "Fotó: Rafesmar · CC BY-SA 3.0 es · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Oso_Madro%C3%B1o_y_Sol.jpg",
+    "accept": [
+      "Medve és eperfa",
+      "Medve az eperfával",
+      "Madridi medve",
+      "Medve és az eperfa"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#144",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Trevi-kút",
+      "Neptun-kút",
+      "Tritonok kútja",
+      "Négy folyó kútja"
+    ],
+    "correct": 2,
+    "explanation": "Tritonok kútja, Valletta, 1959 – Vincent Apap műve a máltai főváros kapuja előtt.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Triton_Fountain_in_2018_02.jpg?width=900",
+    "credit": "Fotó: Continentaleurope · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Triton_Fountain_in_2018_02.jpg",
+    "accept": [
+      "Triton-kút",
+      "Triton kút",
+      "Triton-szökőkút",
+      "Tritonok szökőkútja",
+      "Triton kútja"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#145",
+    "question": "Melyik spártai király bronzszobra áll 1955 óta Thermopülainál, talapzatán a „Molón labe” felirattal?",
+    "options": [
+      "Agészilaosz",
+      "Lüszandrosz",
+      "Menelaosz",
+      "Leónidasz"
+    ],
+    "correct": 3,
+    "explanation": "Leónidasz szobra, Thermopülai, 1955 – a talapzaton a „Molón labe” („Jöjj és vedd el!”) felirat áll.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "accept": [
+      "Leonidas",
+      "Leonidász",
+      "I. Leónidasz"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#146",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Noé állatai",
+      "Brémai muzsikusok",
+      "A farkas és a hét kecskegida",
+      "Állatok farmja"
+    ],
+    "correct": 1,
+    "explanation": "Brémai muzsikusok, Bréma, 1953 – Gerhard Marcks szobra a Grimm-mese szamaráról, kutyájáról, macskájáról és kakasáról.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bremen.band.500pix.jpg?width=900",
+    "credit": "Fotó: Arpingstone · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Bremen.band.500pix.jpg",
+    "accept": [
+      "A brémai muzsikusok",
+      "Brémai városi muzsikusok",
+      "Brémai zenészek"
+    ],
+    "difficulty": "könnyű"
+  },
+  {
+    "id": "művészet#147",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "A dühös kisfiú",
+      "A gyermek Héraklész",
+      "A síró Ámor",
+      "Pisilő kisfiú"
+    ],
+    "correct": 0,
+    "explanation": "A dühös kisfiú (Sinnataggen), Oslo – Gustav Vigeland műve a Vigeland-parkban, 1940 körül állították fel.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinnataggen_by_Kjetil_Ree.jpg?width=900",
+    "credit": "Fotó: Kjetil Ree · közkincs · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Sinnataggen_by_Kjetil_Ree.jpg",
+    "accept": [
+      "Dühös kisfiú",
+      "Sinnataggen",
+      "Dühös fiú",
+      "A dühös fiú",
+      "Dühös gyerek",
+      "Mérges kisfiú"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#148",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "José Saramago",
+      "James Joyce",
+      "Franz Kafka",
+      "Fernando Pessoa"
+    ],
+    "correct": 3,
+    "explanation": "Fernando Pessoa szobra, Lisszabon, 1988 – Lagoa Henriques műve az A Brasileira kávéház előtt; a portugál költő mellé oda lehet ülni.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lisboa-Rua_Garrett-Estatua_de_Fernado_Pessoa-20140917.jpg?width=900",
+    "credit": "Fotó: Daniel Villafruela · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Lisboa-Rua_Garrett-Estatua_de_Fernado_Pessoa-20140917.jpg",
+    "accept": [
+      "Pessoa",
+      "Fernando Pessoa szobra"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#149",
+    "question": "Kit ábrázol ez a szobor?",
+    "options": [
+      "Eliza Doolittle",
+      "Florence Nightingale",
+      "Moll Flanders",
+      "Molly Malone"
+    ],
+    "correct": 3,
+    "explanation": "Molly Malone, Dublin, 1988 – Jeanne Rynhart műve; a dal halárus lánya kagylót árul a taligájáról.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dublin_-_Molly_Malone.jpg?width=900",
+    "credit": "Fotó: Marek Śliwecki · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dublin_-_Molly_Malone.jpg",
+    "accept": [
+      "Malone",
+      "Molly Malone szobra"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#150",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "A bálna csontváza",
+      "Viking hajó",
+      "Bárka",
+      "Naputazó"
+    ],
+    "correct": 3,
+    "explanation": "Naputazó (Sólfar), Reykjavík, 1990 – Jón Gunnar Árnason acélszobra: álomhajó, tisztelgés a Nap előtt.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://en.wikipedia.org/wiki/Special:FilePath/Sun_Voyager.jpeg?width=900",
+    "credit": "Fotó: Wikipédia-szerkesztő · CC0 · Wikipédia",
+    "credit_url": "https://en.wikipedia.org/wiki/File:Sun_Voyager.jpeg",
+    "accept": [
+      "Naputazó",
+      "Sólfar",
+      "Nap utazó",
+      "A Nap utazója",
+      "Napjáró",
+      "Naputas"
+    ],
+    "difficulty": "nehéz"
+  },
+  {
+    "id": "művészet#151",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "A leskelődő",
+      "A kis kéményseprő",
+      "Švejk",
+      "A bányász"
+    ],
+    "correct": 0,
+    "explanation": "A leskelődő (Čumil), Pozsony, 1997 – Viktor Hulík szobra a csatornafedél alól kikönyöklő munkásról.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Estatua_Hombre_Trabajando%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_45.jpg?width=900",
+    "credit": "Fotó: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Estatua_Hombre_Trabajando%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_45.jpg",
+    "accept": [
+      "A leskelődő",
+      "Leskelődő",
+      "Čumil",
+      "Csumil",
+      "Kukucskáló",
+      "A kukucskáló",
+      "Leselkedő",
+      "Bámészkodó",
+      "Csatornamunkás"
+    ],
+    "difficulty": "közepes"
+  },
+  {
+    "id": "művészet#152",
+    "question": "Melyik alkotás látható a képen?",
+    "options": [
+      "Üres székek",
+      "A menekülők cipői",
+      "Botlatókövek",
+      "Cipők a Duna-parton"
+    ],
+    "correct": 3,
+    "explanation": "Cipők a Duna-parton, Budapest, 2005 – Can Togay és Pauer Gyula emlékműve a nyilasok által a Dunába lőtt áldozatokért.",
+    "topic": "művészet",
+    "sub": "kepzomuveszet",
+    "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoes_Danube_Promenade_IMGP1297.jpg?width=900",
+    "credit": "Fotó: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Shoes_Danube_Promenade_IMGP1297.jpg",
+    "accept": [
+      "Cipők a Duna parton",
+      "Cipők",
+      "Cipők a Dunaparton"
+    ],
+    "difficulty": "könnyű"
   }
 ]
