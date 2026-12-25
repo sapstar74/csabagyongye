@@ -2377,26 +2377,6 @@
   },
   {
     "id": "művészet#145",
-    "question": "Melyik spártai király bronzszobra áll 1955 óta Thermopülainál, talapzatán a „Molón labe” felirattal?",
-    "options": [
-      "Agészilaosz",
-      "Lüszandrosz",
-      "Menelaosz",
-      "Leónidasz"
-    ],
-    "correct": 3,
-    "explanation": "Leónidasz szobra, Thermopülai, 1955 – a talapzaton a „Molón labe” („Jöjj és vedd el!”) felirat áll.",
-    "topic": "művészet",
-    "sub": "kepzomuveszet",
-    "accept": [
-      "Leonidas",
-      "Leonidász",
-      "I. Leónidasz"
-    ],
-    "difficulty": "közepes"
-  },
-  {
-    "id": "művészet#146",
     "question": "Melyik alkotás látható a képen?",
     "options": [
       "Noé állatai",
@@ -2419,7 +2399,7 @@
     "difficulty": "könnyű"
   },
   {
-    "id": "művészet#147",
+    "id": "művészet#146",
     "question": "Melyik alkotás látható a képen?",
     "options": [
       "A dühös kisfiú",
@@ -2445,7 +2425,7 @@
     "difficulty": "nehéz"
   },
   {
-    "id": "művészet#148",
+    "id": "művészet#147",
     "question": "Kit ábrázol ez a szobor?",
     "options": [
       "José Saramago",
@@ -2467,7 +2447,7 @@
     "difficulty": "közepes"
   },
   {
-    "id": "művészet#149",
+    "id": "művészet#148",
     "question": "Kit ábrázol ez a szobor?",
     "options": [
       "Eliza Doolittle",
@@ -2489,7 +2469,7 @@
     "difficulty": "közepes"
   },
   {
-    "id": "művészet#150",
+    "id": "művészet#149",
     "question": "Melyik alkotás látható a képen?",
     "options": [
       "A bálna csontváza",
@@ -2515,7 +2495,7 @@
     "difficulty": "nehéz"
   },
   {
-    "id": "művészet#151",
+    "id": "művészet#150",
     "question": "Melyik alkotás látható a képen?",
     "options": [
       "A leskelődő",
@@ -2544,7 +2524,7 @@
     "difficulty": "közepes"
   },
   {
-    "id": "művészet#152",
+    "id": "művészet#151",
     "question": "Melyik alkotás látható a képen?",
     "options": [
       "Üres székek",
