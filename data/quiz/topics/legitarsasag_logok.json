@@ -1,0 +1,2363 @@
+[
+  {
+    "id": "legitarsasag_logok#0",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/000.png",
+    "options": [
+      "Aegean Airlines",
+      "TAROM",
+      "British Airways",
+      "Olympic Air"
+    ],
+    "correct": 0,
+    "explanation": "Aegean Airlines – Görögország legnagyobb légitársasága; a jele kék, madárszárnyra emlékeztető forma.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Aegean"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#1",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/001.png",
+    "options": [
+      "Aer Lingus",
+      "Bulgaria Air",
+      "Ryanair",
+      "Condor"
+    ],
+    "correct": 0,
+    "explanation": "Aer Lingus – Ír légitársaság; a lóhere (shamrock) Írország jelképe.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#2",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/002.png",
+    "options": [
+      "Olympic Air",
+      "Air France",
+      "TAROM",
+      "Air Dolomiti"
+    ],
+    "correct": 1,
+    "explanation": "Air France – Francia nemzeti légitársaság; a ferde piros vonás a cég neve mellett áll.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#3",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/003.png",
+    "options": [
+      "Luxair",
+      "TAROM",
+      "Condor",
+      "Air Serbia"
+    ],
+    "correct": 3,
+    "explanation": "Air Serbia – Szerb nemzeti légitársaság, a JAT utódja; a kétfejű sas Szerbia címerében is ott van.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#4",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/004.png",
+    "options": [
+      "Belavia",
+      "Norwegian",
+      "Condor",
+      "Air Dolomiti"
+    ],
+    "correct": 3,
+    "explanation": "Air Dolomiti – Olasz légitársaság, a Lufthansa-csoport tagja.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#5",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/005.png",
+    "options": [
+      "Brussels Airlines",
+      "Air Europa",
+      "Volotea",
+      "TAROM"
+    ],
+    "correct": 1,
+    "explanation": "Air Europa – Spanyol légitársaság; a jele az A és az E összevonása (æ).",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#6",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/006.png",
+    "options": [
+      "Air Dolomiti",
+      "Aegean Airlines",
+      "Atlantic Airways",
+      "British Airways"
+    ],
+    "correct": 2,
+    "explanation": "Atlantic Airways – A Feröer nemzeti légitársasága.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#7",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/007.png",
+    "options": [
+      "ITA Airways",
+      "Austrian Airlines",
+      "Aer Lingus",
+      "Air France"
+    ],
+    "correct": 1,
+    "explanation": "Austrian Airlines – Osztrák nemzeti légitársaság, a Lufthansa-csoport tagja; a jele piros, nyílszerű forma.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Austrian",
+      "AUA"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#8",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/008.png",
+    "options": [
+      "airBaltic",
+      "TUI",
+      "Belavia",
+      "Bulgaria Air"
+    ],
+    "correct": 2,
+    "explanation": "Belavia – Belarusz nemzeti légitársaság; a búzavirág az ország egyik jelképe.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#9",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/009.png",
+    "options": [
+      "Lufthansa",
+      "British Airways",
+      "Turkish Airlines",
+      "Jet2"
+    ],
+    "correct": 1,
+    "explanation": "British Airways – Brit nemzeti légitársaság; a szalag a brit zászló színeit viseli, és Speedmarque a neve.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#10",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/010.png",
+    "options": [
+      "Cyprus Airways",
+      "TAROM",
+      "Bulgaria Air",
+      "Brussels Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Brussels Airlines – Belga légitársaság, a Lufthansa-csoport tagja; 2021 óta kilenc különböző méretű piros pont a jele.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Brussels"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#11",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/011.png",
+    "options": [
+      "Eurowings",
+      "Bulgaria Air",
+      "LOT",
+      "Iberia"
+    ],
+    "correct": 1,
+    "explanation": "Bulgaria Air – Bolgár nemzeti légitársaság; a madár szárnya a bolgár zászló fehér-zöld-piros színeit viseli.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#12",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/012.png",
+    "options": [
+      "Condor",
+      "LOT",
+      "Air Europa",
+      "Lufthansa"
+    ],
+    "correct": 0,
+    "explanation": "Condor – Német üdülőjárati légitársaság; a jele a névadó kondor.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#13",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/013.png",
+    "options": [
+      "Brussels Airlines",
+      "Cyprus Airways",
+      "Air Dolomiti",
+      "Finnair"
+    ],
+    "correct": 1,
+    "explanation": "Cyprus Airways – Ciprusi légitársaság; az olajág a ciprusi zászlón is szerepel.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#14",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/014.png",
+    "options": [
+      "easyJet",
+      "Ryanair",
+      "Volotea",
+      "Atlantic Airways"
+    ],
+    "correct": 0,
+    "explanation": "easyJet – Brit fapados légitársaság; a jele a narancssárga e betű.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#15",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/015.png",
+    "options": [
+      "Condor",
+      "Air France",
+      "Transavia",
+      "Eurowings"
+    ],
+    "correct": 3,
+    "explanation": "Eurowings – Német fapados légitársaság, a Lufthansa-csoport tagja.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#16",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/016.png",
+    "options": [
+      "ITA Airways",
+      "Brussels Airlines",
+      "Finnair",
+      "Icelandair"
+    ],
+    "correct": 2,
+    "explanation": "Finnair – Finn nemzeti légitársaság; a jele stilizált F betű.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#17",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/017.png",
+    "options": [
+      "Georgian Airways",
+      "Air France",
+      "Turkish Airlines",
+      "Brussels Airlines"
+    ],
+    "correct": 0,
+    "explanation": "Georgian Airways – Georgiai (grúz) légitársaság; a forgó napkerék, a bordzsgali ősi grúz jelkép.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#18",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/018.png",
+    "options": [
+      "Iberia",
+      "Atlantic Airways",
+      "Brussels Airlines",
+      "Turkish Airlines"
+    ],
+    "correct": 0,
+    "explanation": "Iberia – Spanyol nemzeti légitársaság; a piros-sárga a spanyol zászló színe.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#19",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/019.png",
+    "options": [
+      "Eurowings",
+      "Icelandair",
+      "Ryanair",
+      "Jet2"
+    ],
+    "correct": 1,
+    "explanation": "Icelandair – Izlandi nemzeti légitársaság; a jele sötétkék gépfarkat formáz.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#20",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/020.png",
+    "options": [
+      "KM Malta Airlines",
+      "Bulgaria Air",
+      "Olympic Air",
+      "Air Serbia"
+    ],
+    "correct": 0,
+    "explanation": "KM Malta Airlines – Málta nemzeti légitársasága, 2024-ben váltotta az Air Maltát; a jele a máltai kereszt.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "KM Malta",
+      "Air Malta"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#21",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/021.png",
+    "options": [
+      "Air Serbia",
+      "Transavia",
+      "Loganair",
+      "SWISS"
+    ],
+    "correct": 2,
+    "explanation": "Loganair – Skót regionális légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#22",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/022.png",
+    "options": [
+      "Turkish Airlines",
+      "TAROM",
+      "Lufthansa",
+      "LOT"
+    ],
+    "correct": 3,
+    "explanation": "LOT – Lengyel nemzeti légitársaság; a körbe zárt daru az 1920–30-as évek fordulója óta a jele.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "LOT Polish Airlines",
+      "LOT lengyel légitársaság"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#23",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/023.png",
+    "options": [
+      "Condor",
+      "Lufthansa",
+      "Transavia",
+      "LOT"
+    ],
+    "correct": 1,
+    "explanation": "Lufthansa – Német nemzeti légitársaság; a darut Otto Firle rajzolta 1918-ban.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#24",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/024.png",
+    "options": [
+      "Aer Lingus",
+      "Icelandair",
+      "Luxair",
+      "British Airways"
+    ],
+    "correct": 2,
+    "explanation": "Luxair – Luxemburg nemzeti légitársasága.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#25",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/025.png",
+    "options": [
+      "Norwegian",
+      "Wizz Air",
+      "Loganair",
+      "SWISS"
+    ],
+    "correct": 0,
+    "explanation": "Norwegian – Norvég fapados légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Norwegian Air Shuttle",
+      "Norwegian Air"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#26",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/026.png",
+    "options": [
+      "Volotea",
+      "Aegean Airlines",
+      "Olympic Air",
+      "Cyprus Airways"
+    ],
+    "correct": 2,
+    "explanation": "Olympic Air – Görög légitársaság; a színes karikák az olimpiai karikákra utalnak.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Olympic",
+      "Olympic Airways",
+      "Olympic Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#27",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/027.png",
+    "options": [
+      "Aer Lingus",
+      "Lufthansa",
+      "Air Dolomiti",
+      "Ryanair"
+    ],
+    "correct": 3,
+    "explanation": "Ryanair – Ír fapados légitársaság; a hárfa Írország nemzeti jelképe.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#28",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/028.png",
+    "options": [
+      "Cyprus Airways",
+      "Wizz Air",
+      "SWISS",
+      "Icelandair"
+    ],
+    "correct": 2,
+    "explanation": "SWISS – Svájci nemzeti légitársaság, a Lufthansa-csoport tagja; a jele a svájci kereszt.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Swiss International Air Lines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#29",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/029.png",
+    "options": [
+      "Lufthansa",
+      "LOT",
+      "TAROM",
+      "Air France"
+    ],
+    "correct": 2,
+    "explanation": "TAROM – Román nemzeti légitársaság; a jele körbe foglalt fecske.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#30",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/030.png",
+    "options": [
+      "TUI",
+      "Transavia",
+      "British Airways",
+      "Luxair"
+    ],
+    "correct": 1,
+    "explanation": "Transavia – Holland fapados légitársaság, az Air France–KLM csoport tagja; a jele zöld t betű.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#31",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/031.png",
+    "options": [
+      "TUI",
+      "ITA Airways",
+      "Turkish Airlines",
+      "Atlantic Airways"
+    ],
+    "correct": 0,
+    "explanation": "TUI – A TUI utazási csoport légitársasága; a három betűből rajzolt mosoly a jele.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "TUI Airways",
+      "TUI fly"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#32",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/032.png",
+    "options": [
+      "Aegean Airlines",
+      "Eurowings",
+      "airBaltic",
+      "Turkish Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Turkish Airlines – Török nemzeti légitársaság; a jele repülő vadlúd.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Turkish",
+      "THY"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#33",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/033.png",
+    "options": [
+      "Volotea",
+      "Bulgaria Air",
+      "TUI",
+      "Ryanair"
+    ],
+    "correct": 0,
+    "explanation": "Volotea – Spanyol fapados légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "europa",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#34",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/034.png",
+    "options": [
+      "Air New Zealand",
+      "Qantas",
+      "Pakistan International Airlines",
+      "Air Astana"
+    ],
+    "correct": 3,
+    "explanation": "Air Astana – Kazah nemzeti légitársaság; a jele kazah díszítőmotívum.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#35",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/035.png",
+    "options": [
+      "China Eastern Airlines",
+      "China Airlines",
+      "Air China",
+      "Singapore Airlines"
+    ],
+    "correct": 2,
+    "explanation": "Air China – Kína nemzeti légitársasága; a jele piros főnix.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#36",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/036.png",
+    "options": [
+      "Somon Air",
+      "Garuda Indonesia",
+      "AirAsia",
+      "Air India"
+    ],
+    "correct": 3,
+    "explanation": "Air India – Indiai légitársaság; a 2023-ban bemutatott arany jel neve The Vista.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#37",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/037.png",
+    "options": [
+      "Air Macau",
+      "Philippine Airlines",
+      "STARLUX Airlines",
+      "AirAsia"
+    ],
+    "correct": 0,
+    "explanation": "Air Macau – Makaó légitársasága; a jele fehér galamb, a szárnya lótuszt is formáz.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#38",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/038.png",
+    "options": [
+      "Air Astana",
+      "China Southern Airlines",
+      "STARLUX Airlines",
+      "Air New Zealand"
+    ],
+    "correct": 3,
+    "explanation": "Air New Zealand – Új-zélandi légitársaság; a spirál a maori koru, a kibomló páfránylevél.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#39",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/039.png",
+    "options": [
+      "Malaysia Airlines",
+      "Hainan Airlines",
+      "Air Niugini",
+      "Cathay Pacific"
+    ],
+    "correct": 2,
+    "explanation": "Air Niugini – Pápua Új-Guinea nemzeti légitársasága; a paradicsommadár az ország jelképe.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#40",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/040.png",
+    "options": [
+      "Garuda Indonesia",
+      "Qantas",
+      "China Airlines",
+      "Air Tahiti Nui"
+    ],
+    "correct": 3,
+    "explanation": "Air Tahiti Nui – Francia Polinézia légitársasága; a jele a tahiti gardénia, a tiare virága.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#41",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/041.png",
+    "options": [
+      "Azerbaijan Airlines",
+      "Jin Air",
+      "Thai Airways",
+      "Bangkok Airways"
+    ],
+    "correct": 0,
+    "explanation": "Azerbaijan Airlines – Azerbajdzsán nemzeti légitársasága, rövidítve AZAL.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "AZAL"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#42",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/042.png",
+    "options": [
+      "Jetstar",
+      "Qantas",
+      "Bamboo Airways",
+      "Singapore Airlines"
+    ],
+    "correct": 2,
+    "explanation": "Bamboo Airways – Vietnámi légitársaság; a jele a névadó bambusz.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#43",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/043.png",
+    "options": [
+      "Malaysia Airlines",
+      "STARLUX Airlines",
+      "Biman Bangladesh Airlines",
+      "Bangkok Airways"
+    ],
+    "correct": 3,
+    "explanation": "Bangkok Airways – Thaiföldi légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#44",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/044.png",
+    "options": [
+      "Biman Bangladesh Airlines",
+      "SpiceJet",
+      "China Eastern Airlines",
+      "Air New Zealand"
+    ],
+    "correct": 0,
+    "explanation": "Biman Bangladesh Airlines – Banglades nemzeti légitársasága; a jele piros körben repülő fehér madár.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Biman",
+      "Biman Bangladesh"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#45",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/045.png",
+    "options": [
+      "Cebu Pacific",
+      "Air Astana",
+      "Singapore Airlines",
+      "Cathay Pacific"
+    ],
+    "correct": 3,
+    "explanation": "Cathay Pacific – Hongkong legnagyobb légitársasága; a jele ecsetvonásra emlékeztető szárny.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Cathay"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#46",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/046.png",
+    "options": [
+      "Pakistan International Airlines",
+      "Cathay Pacific",
+      "ANA",
+      "Cebu Pacific"
+    ],
+    "correct": 3,
+    "explanation": "Cebu Pacific – Fülöp-szigeteki fapados légitársaság; a jele sas.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#47",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/047.png",
+    "options": [
+      "Thai Airways",
+      "China Airlines",
+      "Air China",
+      "EVA Air"
+    ],
+    "correct": 1,
+    "explanation": "China Airlines – Neve ellenére tajvani légitársaság; a jele a szilvavirág, Tajvan nemzeti virága.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#48",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/048.png",
+    "options": [
+      "China Eastern Airlines",
+      "Qantas",
+      "China Southern Airlines",
+      "XiamenAir"
+    ],
+    "correct": 0,
+    "explanation": "China Eastern Airlines – Sanghaji központú kínai légitársaság; a jele piros-kék fecske.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "China Eastern"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#49",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/049.png",
+    "options": [
+      "EVA Air",
+      "STARLUX Airlines",
+      "China Southern Airlines",
+      "China Eastern Airlines"
+    ],
+    "correct": 2,
+    "explanation": "China Southern Airlines – Kantoni központú kínai légitársaság; a jele kék farokfelületen piros kapokvirág.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "China Southern"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#50",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/050.png",
+    "options": [
+      "China Southern Airlines",
+      "EVA Air",
+      "VietJet Air",
+      "China Airlines"
+    ],
+    "correct": 1,
+    "explanation": "EVA Air – Tajvani légitársaság, az Evergreen csoport tagja; a jele zöld farokfelületen földgömb.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#51",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/051.png",
+    "options": [
+      "AirAsia",
+      "Thai Airways",
+      "Fiji Airways",
+      "Hainan Airlines"
+    ],
+    "correct": 2,
+    "explanation": "Fiji Airways – Fidzsi nemzeti légitársasága; a jele hagyományos fidzsi kéregszövet-minta (masi).",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Fidzsi Airways"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#52",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/052.png",
+    "options": [
+      "Singapore Airlines",
+      "Lion Air",
+      "AirAsia",
+      "Garuda Indonesia"
+    ],
+    "correct": 3,
+    "explanation": "Garuda Indonesia – Indonézia nemzeti légitársasága; névadója a hindu mitológia madárlénye, Garuda.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Garuda"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#53",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/053.png",
+    "options": [
+      "Scoot",
+      "Lion Air",
+      "Air China",
+      "Hainan Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Hainan Airlines – Hajnan szigetéről induló kínai légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Hainan"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#54",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/054.png",
+    "options": [
+      "Juneyao Air",
+      "IndiGo",
+      "Thai Airways",
+      "Cathay Pacific"
+    ],
+    "correct": 1,
+    "explanation": "IndiGo – India legnagyobb légitársasága; a jele pontokból kirakott repülőgép.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#55",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/055.png",
+    "options": [
+      "Philippine Airlines",
+      "Jetstar",
+      "Jin Air",
+      "Singapore Airlines"
+    ],
+    "correct": 1,
+    "explanation": "Jetstar – Ausztrál fapados légitársaság, a Qantas leányvállalata; a jele narancssárga csillag.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Jetstar Airways"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#56",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/056.png",
+    "options": [
+      "Air Niugini",
+      "Philippine Airlines",
+      "Jin Air",
+      "SriLankan Airlines"
+    ],
+    "correct": 2,
+    "explanation": "Jin Air – Dél-koreai fapados légitársaság, a Korean Air leányvállalata; a jele pillangó.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#57",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/057.png",
+    "options": [
+      "Hainan Airlines",
+      "Juneyao Air",
+      "ANA",
+      "Thai Airways"
+    ],
+    "correct": 1,
+    "explanation": "Juneyao Air – Sanghaji székhelyű kínai légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Juneyao",
+      "Juneyao Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#58",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/058.png",
+    "options": [
+      "ANA",
+      "Korean Air",
+      "Scoot",
+      "SriLankan Airlines"
+    ],
+    "correct": 1,
+    "explanation": "Korean Air – Dél-Korea legnagyobb légitársasága; a jele a dél-koreai zászlóról ismert tegukra épül. 2025 óta egyszínű.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#59",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/059.png",
+    "options": [
+      "Lion Air",
+      "Pakistan International Airlines",
+      "China Eastern Airlines",
+      "Vietnam Airlines"
+    ],
+    "correct": 0,
+    "explanation": "Lion Air – Indonéz fapados légitársaság; a jele szárnyas oroszlán.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#60",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/060.png",
+    "options": [
+      "Cebu Pacific",
+      "Malaysia Airlines",
+      "Fiji Airways",
+      "Korean Air"
+    ],
+    "correct": 1,
+    "explanation": "Malaysia Airlines – Malajzia nemzeti légitársasága; a jele a hagyományos maláj papírsárkány, a wau.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Malaysian Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#61",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/061.png",
+    "options": [
+      "SpiceJet",
+      "Vietnam Airlines",
+      "Pakistan International Airlines",
+      "Air China"
+    ],
+    "correct": 2,
+    "explanation": "Pakistan International Airlines – Pakisztán nemzeti légitársasága; a jele a cég rövidítése, a PIA urdu írással.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "PIA",
+      "Pakistan Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#62",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/062.png",
+    "options": [
+      "Azerbaijan Airlines",
+      "China Southern Airlines",
+      "Pakistan International Airlines",
+      "Philippine Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Philippine Airlines – A Fülöp-szigetek nemzeti légitársasága; a sugárzó nap a Fülöp-szigeteki zászlón is szerepel.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#63",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/063.png",
+    "options": [
+      "Garuda Indonesia",
+      "STARLUX Airlines",
+      "Air New Zealand",
+      "Qantas"
+    ],
+    "correct": 3,
+    "explanation": "Qantas – Ausztrália legnagyobb légitársasága; a jele kenguru.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#64",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/064.png",
+    "options": [
+      "Vietnam Airlines",
+      "Sichuan Airlines",
+      "Qantas",
+      "Pakistan International Airlines"
+    ],
+    "correct": 1,
+    "explanation": "Sichuan Airlines – Csengtui központú kínai légitársaság; a jele hullámok fölött szálló madár.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Sichuan",
+      "Szecsuan Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#65",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/065.png",
+    "options": [
+      "Malaysia Airlines",
+      "Garuda Indonesia",
+      "Philippine Airlines",
+      "Singapore Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Singapore Airlines – Szingapúr nemzeti légitársasága; a stilizált madár a maláj tőr, a kris díszítését idézi.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#66",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/066.png",
+    "options": [
+      "Lion Air",
+      "EVA Air",
+      "Korean Air",
+      "Solomon Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Solomon Airlines – A Salamon-szigetek nemzeti légitársasága; a jele az ország zászlaját idézi.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Solomon"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#67",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/067.png",
+    "options": [
+      "Lion Air",
+      "Air India",
+      "Sichuan Airlines",
+      "Somon Air"
+    ],
+    "correct": 3,
+    "explanation": "Somon Air – Tádzsik légitársaság; a korona és a hét csillag a tádzsik zászlóról származik.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#68",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/068.png",
+    "options": [
+      "Sichuan Airlines",
+      "Pakistan International Airlines",
+      "China Southern Airlines",
+      "SpiceJet"
+    ],
+    "correct": 3,
+    "explanation": "SpiceJet – Indiai fapados légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#69",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/069.png",
+    "options": [
+      "Air Astana",
+      "SriLankan Airlines",
+      "Somon Air",
+      "AirAsia"
+    ],
+    "correct": 1,
+    "explanation": "SriLankan Airlines – Srí Lanka nemzeti légitársasága; a jele stilizált páva.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Sri Lankan Airlines",
+      "SriLankan"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#70",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/070.png",
+    "options": [
+      "Philippine Airlines",
+      "Somon Air",
+      "Malaysia Airlines",
+      "STARLUX Airlines"
+    ],
+    "correct": 3,
+    "explanation": "STARLUX Airlines – Tajvani légitársaság, 2020-ban indult.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Starlux"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#71",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/071.png",
+    "options": [
+      "AirAsia",
+      "ANA",
+      "Thai Airways",
+      "Garuda Indonesia"
+    ],
+    "correct": 2,
+    "explanation": "Thai Airways – Thaiföld nemzeti légitársasága; a jele arany, lila és rózsaszín thai motívum.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Thai Airways International",
+      "Thai"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#72",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/072.png",
+    "options": [
+      "VietJet Air",
+      "Vietnam Airlines",
+      "Biman Bangladesh Airlines",
+      "AirAsia"
+    ],
+    "correct": 1,
+    "explanation": "Vietnam Airlines – Vietnám nemzeti légitársasága; a jele arany lótusz.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#73",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/073.png",
+    "options": [
+      "ANA",
+      "Air New Zealand",
+      "XiamenAir",
+      "Biman Bangladesh Airlines"
+    ],
+    "correct": 2,
+    "explanation": "XiamenAir – Hsziamen központú kínai légitársaság; a jele repülő kócsag.",
+    "topic": "legitarsasag_logok",
+    "sub": "azsia",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Xiamen Airlines",
+      "Xiamen Air"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#74",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/074.png",
+    "options": [
+      "Kenya Airways",
+      "Air Algérie",
+      "Gulf Air",
+      "Oman Air"
+    ],
+    "correct": 1,
+    "explanation": "Air Algérie – Algéria nemzeti légitársasága; a jele stilizált fecske.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Air Algeria"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#75",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/075.png",
+    "options": [
+      "Air Arabia",
+      "Tunisair",
+      "Kuwait Airways",
+      "El Al"
+    ],
+    "correct": 0,
+    "explanation": "Air Arabia – Az Egyesült Arab Emírségek fapados légitársasága, Sárdzsa központtal; a jele sirály.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#76",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/076.png",
+    "options": [
+      "Qatar Airways",
+      "RwandAir",
+      "Emirates",
+      "Air Mauritius"
+    ],
+    "correct": 3,
+    "explanation": "Air Mauritius – Mauritius nemzeti légitársasága; a jele a szigeten honos, hosszú farktollú trópusimadár.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#77",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/077.png",
+    "options": [
+      "Kuwait Airways",
+      "RwandAir",
+      "EgyptAir",
+      "Air Algérie"
+    ],
+    "correct": 2,
+    "explanation": "EgyptAir – Egyiptom nemzeti légitársasága; a jele Hórusz, a sólyomfejű égisten.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#78",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/078.png",
+    "options": [
+      "Air Algérie",
+      "El Al",
+      "Saudia",
+      "Tunisair"
+    ],
+    "correct": 1,
+    "explanation": "El Al – Izrael nemzeti légitársasága; a jele az izraeli zászló.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#79",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/079.png",
+    "options": [
+      "Saudia",
+      "Etihad Airways",
+      "Royal Air Maroc",
+      "Emirates"
+    ],
+    "correct": 3,
+    "explanation": "Emirates – Dubaji légitársaság; a jele a cég neve arab kalligráfiával.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Fly Emirates"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#80",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/080.png",
+    "options": [
+      "Ethiopian Airlines",
+      "Middle East Airlines",
+      "Air Algérie",
+      "Saudia"
+    ],
+    "correct": 0,
+    "explanation": "Ethiopian Airlines – Etiópia nemzeti légitársasága, Afrika legnagyobbja; a zöld-sárga-piros az etióp zászló színe.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Ethiopian"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#81",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/081.png",
+    "options": [
+      "Ethiopian Airlines",
+      "flynas",
+      "RwandAir",
+      "Kenya Airways"
+    ],
+    "correct": 1,
+    "explanation": "flynas – Szaúdi fapados légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#82",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/082.png",
+    "options": [
+      "Emirates",
+      "TAAG",
+      "Air Arabia",
+      "Gulf Air"
+    ],
+    "correct": 3,
+    "explanation": "Gulf Air – Bahrein nemzeti légitársasága; a jele aranysólyom.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#83",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/083.png",
+    "options": [
+      "Tunisair",
+      "Kenya Airways",
+      "Royal Air Maroc",
+      "RwandAir"
+    ],
+    "correct": 1,
+    "explanation": "Kenya Airways – Kenya nemzeti légitársasága; a jele stilizált K betű.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#84",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/084.png",
+    "options": [
+      "Kuwait Airways",
+      "Syrian Airlines",
+      "Gulf Air",
+      "Ethiopian Airlines"
+    ],
+    "correct": 0,
+    "explanation": "Kuwait Airways – Kuvait nemzeti légitársasága; a jele repülő madár.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#85",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/085.png",
+    "options": [
+      "Riyadh Air",
+      "El Al",
+      "Middle East Airlines",
+      "Jazeera Airways"
+    ],
+    "correct": 2,
+    "explanation": "Middle East Airlines – Libanon nemzeti légitársasága; a cédrus a libanoni zászlón is szerepel.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "MEA"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#86",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/086.png",
+    "options": [
+      "Oman Air",
+      "Syrian Airlines",
+      "Jazeera Airways",
+      "flynas"
+    ],
+    "correct": 0,
+    "explanation": "Oman Air – Omán nemzeti légitársasága.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#87",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/087.png",
+    "options": [
+      "Qatar Airways",
+      "Etihad Airways",
+      "Air Mauritius",
+      "Emirates"
+    ],
+    "correct": 0,
+    "explanation": "Qatar Airways – Katar nemzeti légitársasága; a jele az arab oryx, Katar nemzeti állata.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Qatar"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#88",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/088.png",
+    "options": [
+      "Air Arabia",
+      "Emirates",
+      "Oman Air",
+      "Riyadh Air"
+    ],
+    "correct": 3,
+    "explanation": "Riyadh Air – 2023-ban alapított szaúdi légitársaság, a neve Rijádra utal.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#89",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/089.png",
+    "options": [
+      "Air Arabia",
+      "Gulf Air",
+      "Emirates",
+      "Royal Air Maroc"
+    ],
+    "correct": 3,
+    "explanation": "Royal Air Maroc – Marokkó nemzeti légitársasága; az ötágú csillag a marokkói zászlóról való, a korona a királyságra utal.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#90",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/090.png",
+    "options": [
+      "Middle East Airlines",
+      "Gulf Air",
+      "Royal Jordanian",
+      "Air Mauritius"
+    ],
+    "correct": 2,
+    "explanation": "Royal Jordanian – Jordánia nemzeti légitársasága; a korona a királyságra utal.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Royal Jordanian Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#91",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/091.png",
+    "options": [
+      "SalamAir",
+      "Air Mauritius",
+      "Middle East Airlines",
+      "RwandAir"
+    ],
+    "correct": 3,
+    "explanation": "RwandAir – Ruanda nemzeti légitársasága; a sugárzó nap a ruandai zászlón is szerepel.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#92",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/092.png",
+    "options": [
+      "Kuwait Airways",
+      "SalamAir",
+      "Oman Air",
+      "Kenya Airways"
+    ],
+    "correct": 1,
+    "explanation": "SalamAir – Ománi fapados légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#93",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/093.png",
+    "options": [
+      "Saudia",
+      "Syrian Airlines",
+      "Etihad Airways",
+      "El Al"
+    ],
+    "correct": 0,
+    "explanation": "Saudia – Szaúd-Arábia nemzeti légitársasága; a pálma és a keresztbe tett kardok az ország címeréből valók.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Saudi Arabian Airlines",
+      "Szaúdia"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#94",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/094.png",
+    "options": [
+      "Royal Jordanian",
+      "Air Algérie",
+      "EgyptAir",
+      "Syrian Airlines"
+    ],
+    "correct": 3,
+    "explanation": "Syrian Airlines – Szíria nemzeti légitársasága, ismert nevén Syrianair.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Syrianair",
+      "Syrian Air"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#95",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/095.png",
+    "options": [
+      "El Al",
+      "TAAG",
+      "SalamAir",
+      "Emirates"
+    ],
+    "correct": 1,
+    "explanation": "TAAG – Angola nemzeti légitársasága; a jele az óriás fekete lóantilop, Angola nemzeti állata.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "TAAG Angola Airlines",
+      "TAAG Angola"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#96",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/096.png",
+    "options": [
+      "Tunisair",
+      "Royal Air Maroc",
+      "Air Algérie",
+      "TAAG"
+    ],
+    "correct": 0,
+    "explanation": "Tunisair – Tunézia nemzeti légitársasága; a jele ugró gazella.",
+    "topic": "legitarsasag_logok",
+    "sub": "kozel_kelet_afrika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Tunis Air"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#97",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/097.png",
+    "options": [
+      "Delta Air Lines",
+      "Aerolíneas Argentinas",
+      "Viva",
+      "Volaris"
+    ],
+    "correct": 1,
+    "explanation": "Aerolíneas Argentinas – Argentína nemzeti légitársasága; a jele stilizált kondor.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Aerolineas"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#98",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/098.png",
+    "options": [
+      "GOL",
+      "Aeroméxico",
+      "WestJet",
+      "Copa Airlines"
+    ],
+    "correct": 1,
+    "explanation": "Aeroméxico – Mexikó egyik vezető légitársasága; a jele azték sasharcos feje.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#99",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/099.png",
+    "options": [
+      "Air Canada",
+      "Air Transat",
+      "WestJet",
+      "Alaska Airlines"
+    ],
+    "correct": 0,
+    "explanation": "Air Canada – Kanada legnagyobb légitársasága; a jele körbe foglalt juharlevél.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#100",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/100.png",
+    "options": [
+      "Breeze Airways",
+      "Air Transat",
+      "WestJet",
+      "Avianca"
+    ],
+    "correct": 1,
+    "explanation": "Air Transat – Montréali székhelyű kanadai légitársaság; a jele kék csillag.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#101",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/101.png",
+    "options": [
+      "Southwest Airlines",
+      "LATAM",
+      "Allegiant Air",
+      "Azul"
+    ],
+    "correct": 2,
+    "explanation": "Allegiant Air – Las Vegas-i központú amerikai fapados légitársaság; a jele felkelő nap.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Allegiant"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#102",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/102.png",
+    "options": [
+      "American Airlines",
+      "Copa Airlines",
+      "WestJet",
+      "Boliviana de Aviación"
+    ],
+    "correct": 0,
+    "explanation": "American Airlines – Az Egyesült Államok egyik legnagyobb légitársasága; a piros-fehér-kék jelben sasfej látható.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "American"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#103",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/103.png",
+    "options": [
+      "Azul",
+      "Frontier Airlines",
+      "Avelo Airlines",
+      "JetBlue"
+    ],
+    "correct": 2,
+    "explanation": "Avelo Airlines – Amerikai fapados légitársaság, 2021-ben indult ezen a néven.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Avelo"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#104",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/104.png",
+    "options": [
+      "American Airlines",
+      "Avianca",
+      "Alaska Airlines",
+      "JetBlue"
+    ],
+    "correct": 1,
+    "explanation": "Avianca – Kolumbia legnagyobb légitársasága, a világ egyik legrégebbi, ma is működő légitársasága.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#105",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/105.png",
+    "options": [
+      "United Airlines",
+      "WestJet",
+      "Azul",
+      "Southwest Airlines"
+    ],
+    "correct": 2,
+    "explanation": "Azul – Brazil légitársaság; a jele Brazília színes négyzetekből kirakott térképe.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Azul Brazilian Airlines",
+      "Azul Linhas Aéreas"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#106",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/106.png",
+    "options": [
+      "WestJet",
+      "Boliviana de Aviación",
+      "Allegiant Air",
+      "Volaris"
+    ],
+    "correct": 1,
+    "explanation": "Boliviana de Aviación – Bolívia nemzeti légitársasága, rövidítve BoA.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "BoA",
+      "Boliviana"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#107",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/107.png",
+    "options": [
+      "Breeze Airways",
+      "United Airlines",
+      "Avelo Airlines",
+      "JetBlue"
+    ],
+    "correct": 0,
+    "explanation": "Breeze Airways – Amerikai fapados légitársaság, David Neeleman, a JetBlue alapítója hozta létre.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Breeze"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#108",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/108.png",
+    "options": [
+      "American Airlines",
+      "LATAM",
+      "Copa Airlines",
+      "Breeze Airways"
+    ],
+    "correct": 2,
+    "explanation": "Copa Airlines – Panama nemzeti légitársasága.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Copa"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#109",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/109.png",
+    "options": [
+      "Avelo Airlines",
+      "Cubana de Aviación",
+      "Volaris",
+      "WestJet"
+    ],
+    "correct": 1,
+    "explanation": "Cubana de Aviación – Kuba nemzeti légitársasága; a jele a kubai zászlót idézi.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Cubana"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#110",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/110.png",
+    "options": [
+      "Delta Air Lines",
+      "Air Canada",
+      "American Airlines",
+      "United Airlines"
+    ],
+    "correct": 0,
+    "explanation": "Delta Air Lines – Atlantai központú amerikai légitársaság; a háromszög a görög delta betűre utal.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Delta",
+      "Delta Airlines"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#111",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/111.png",
+    "options": [
+      "Breeze Airways",
+      "Frontier Airlines",
+      "JetBlue",
+      "Cubana de Aviación"
+    ],
+    "correct": 1,
+    "explanation": "Frontier Airlines – Denveri központú amerikai fapados légitársaság; a jele zöld F betű.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Frontier"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#112",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/112.png",
+    "options": [
+      "Allegiant Air",
+      "Paranair",
+      "Volaris",
+      "GOL"
+    ],
+    "correct": 3,
+    "explanation": "GOL – Brazil fapados légitársaság; a jele két egymásba fonódó gyűrű.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "GOL Linhas Aéreas"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#113",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/113.png",
+    "options": [
+      "Hawaiian Airlines",
+      "Allegiant Air",
+      "Avianca",
+      "Cubana de Aviación"
+    ],
+    "correct": 0,
+    "explanation": "Hawaiian Airlines – Hawaii légitársasága; a jele Pualani, az „ég virága”, hibiszkusszal a hajában.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Hawaiian"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#114",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/114.png",
+    "options": [
+      "United Airlines",
+      "Alaska Airlines",
+      "Paranair",
+      "LATAM"
+    ],
+    "correct": 2,
+    "explanation": "Paranair – Paraguayi légitársaság.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#115",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/115.png",
+    "options": [
+      "Southwest Airlines",
+      "United Airlines",
+      "GOL",
+      "Aeroméxico"
+    ],
+    "correct": 0,
+    "explanation": "Southwest Airlines – Dallasi központú amerikai fapados légitársaság; a jele háromszínű szív.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Southwest"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#116",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/116.png",
+    "options": [
+      "Breeze Airways",
+      "Surinam Airways",
+      "Copa Airlines",
+      "Paranair"
+    ],
+    "correct": 1,
+    "explanation": "Surinam Airways – Suriname nemzeti légitársasága; a jele stilizált madár.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#117",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/117.png",
+    "options": [
+      "Porter Airlines",
+      "Hawaiian Airlines",
+      "LATAM",
+      "United Airlines"
+    ],
+    "correct": 3,
+    "explanation": "United Airlines – Chicagói központú amerikai légitársaság; a földgömböt a 2010-ben vele egyesült Continentaltól örökölte.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "könnyű",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "United"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#118",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/118.png",
+    "options": [
+      "American Airlines",
+      "Azul",
+      "Viva",
+      "Paranair"
+    ],
+    "correct": 2,
+    "explanation": "Viva – Mexikói fapados légitársaság, korábban Viva Aerobus.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "nehéz",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org",
+    "accept": [
+      "Viva Aerobus"
+    ]
+  },
+  {
+    "id": "legitarsasag_logok#119",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/119.png",
+    "options": [
+      "Aeroméxico",
+      "Azul",
+      "Volaris",
+      "Viva"
+    ],
+    "correct": 2,
+    "explanation": "Volaris – Mexikói fapados légitársaság; a jele színes képpontokból álló csillag.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  },
+  {
+    "id": "legitarsasag_logok#120",
+    "question": "Melyik légitársaság logója látható a képen?",
+    "logo_path": "data/airline_logos/120.png",
+    "options": [
+      "Air Canada",
+      "WestJet",
+      "Cubana de Aviación",
+      "Aeroméxico"
+    ],
+    "correct": 1,
+    "explanation": "WestJet – Calgaryi központú kanadai légitársaság; a jele stilizált juharlevél.",
+    "topic": "legitarsasag_logok",
+    "sub": "amerika",
+    "difficulty": "közepes",
+    "credit": "Az embléma a légitársaság védjegye · forrás: Soaring Symbols",
+    "credit_url": "https://soaringsymbols.org"
+  }
+]

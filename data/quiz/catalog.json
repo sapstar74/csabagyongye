@@ -123,6 +123,30 @@
       "subs": []
     },
     {
+      "key": "legitarsasag_logok",
+      "name": "Légitársaságok logói",
+      "group": "Kép",
+      "file": "legitarsasag_logok.json",
+      "subs": [
+        {
+          "key": "europa",
+          "name": "Európa"
+        },
+        {
+          "key": "azsia",
+          "name": "Ázsia és Csendes-óceán"
+        },
+        {
+          "key": "kozel_kelet_afrika",
+          "name": "Közel-Kelet és Afrika"
+        },
+        {
+          "key": "amerika",
+          "name": "Amerika"
+        }
+      ]
+    },
+    {
       "key": "magyar történelem",
       "name": "Magyar történelem",
       "group": "Történelem",
